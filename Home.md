@@ -12,4 +12,4 @@ There are 3 SCAO prototypes:
 
 They are described into details on [fablabo web site](http://fablabo.net/wiki/SCAO).
 
-![Schéma](/SCAO/blob/master/kicad/e-p-433/e-p-433.pdf)
+![Schéma](AIREL46/SCAO/blob/master/kicad/e-p-433/e-p-433.pdf)
