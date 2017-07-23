@@ -11,4 +11,5 @@ There are 3 SCAO prototypes:
 * The third own is actually developed and it consists of two [IOT devices](https://en.wikipedia.org/wiki/Internet_of_things).
 
 They are described into details on [fablabo web site](http://fablabo.net/wiki/SCAO).
-![Schéma](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-433/e-p-433.pdf)
+![Schéma](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/Assemblage_b.svg)
+
