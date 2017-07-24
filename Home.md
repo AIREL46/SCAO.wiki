@@ -1,5 +1,5 @@
 Welcome to the **SCAO** wiki!
-
+# Culinary concept of Quiet Cook
 The culinary concept of **Quiet Cook** aims to preserve the nutritional qualities of food, saving time and saving energy.
 This concept is realized by means of computers. It materializes into a Computerized Cooking System SCAO, in french **S**ystème de **C**uisson **A**ssistée Par **O**rdinateur (SCAO).
 
