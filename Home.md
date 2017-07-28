@@ -3,7 +3,7 @@ L'objet de la e-poignée 433 MHZ est double :
 * la mesure de la température sur le couvercle de la casserole
 * la transmission de la valeur mesurée au e-rupteur 433 MHZ.
 # Description
-! [Assemblage de la e-poignée 433 MHZ] (https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/Assemblage_d.png)
+![Assemblage de la e-poignée 433 MHZ](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/Assemblage_d.png)
 La e-poignée 433 MHZ communique avec le e-rupteur par  radio.
 Elle est équipé de 2 amplificateurs de thermocouple, une batterie LI-ION, un chargeur de batterie, d'un microcontrôleur Teensy 3.2 et un émetteur 433 MHZ. Dans un effort de miniaturisation, un circuit imprimé regroupe ces composants (CMS et traversants).
 # Nomenclature
@@ -134,7 +134,7 @@ Une nomenclature permet de répertorier les éléments de la e-poignée 433, la 
  |}
 La modélisation des différents sous-ensembles fait appel principalement à deux logiciels :
 * [Openscad](http://www.openscad.org/) pour les pièces fabriquées en impression 3D.
-* [kicad] (http://www.kicad-pcb.org/) pour le CI CMS e-p-433.
+* [kicad](http://www.kicad-pcb.org/) pour le CI CMS e-p-433.
 
 # WBS
 Le ["Work Breakdown Structure" (WBS)] (https://en.wikipedia.org/wiki/Work_breakdown_structure) représenté par le tableau ci-dessous permet de structurer le projet principal en plusieurs projets éléméntaires.
@@ -240,7 +240,7 @@ Le ["Work Breakdown Structure" (WBS)] (https://en.wikipedia.org/wiki/Work_breakd
  |}
 
 # Description fonctionnelle
-![Schéma fonctionnel de la e-poignée 433 MHZ] (https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-433/e-p-433.png)
+![Schéma fonctionnel de la e-poignée 433 MHZ](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-433/e-p-433.png)
 # Description matérielle
 La structure de ce paragraphe suit les articles de la nomenclature de la e-poignée 433MHZ.
 
@@ -248,17 +248,17 @@ Les articles de visserie repérés [1], [2], [5], [6], [10], [11], [12], [14], [
 
 Les autres repérés [3], [4], [9], [13], [16], font l'objet de paragraphes spécifiques.
 ##Batterie LI-ION [4] ===
-La [Lithium Ion Battery - 400mAh] (https://www.sparkfun.com/products/13851) est décrite sur les sites Wikipédia français et anglais :
-* [Accumulateur lithium-ion] (https://fr.wikipedia.org/wiki/Accumulateur_lithium-ion)
+La [Lithium Ion Battery - 400mAh](https://www.sparkfun.com/products/13851) est décrite sur les sites Wikipédia français et anglais :
+* [Accumulateur lithium-ion](https://fr.wikipedia.org/wiki/Accumulateur_lithium-ion)
 * [Lithium-ion battery] (https://en.wikipedia.org/wiki/Lithium-ion_battery).
 Son utilisation nécessite :
-*  un chargeur adapté à ce type de technologie [SparkFun LiPo Charger Basic - Micro-USB] (https://www.sparkfun.com/products/10217)
-* une attention particulière à la température en fonctionnement conduisant au strict respect des recommandations du constructeur. La [datasheet] (https://cdn.sparkfun.com/datasheets/Prototyping/spe-00-502535-400mah-en-1.0ver.pdf) du constructeur, concernant "Operating Temperature Range", en fonction du mode de fonctionnement, indique :
+*  un chargeur adapté à ce type de technologie [SparkFun LiPo Charger Basic - Micro-USB](https://www.sparkfun.com/products/10217)
+* une attention particulière à la température en fonctionnement conduisant au strict respect des recommandations du constructeur. La [datasheet](https://cdn.sparkfun.com/datasheets/Prototyping/spe-00-502535-400mah-en-1.0ver.pdf) du constructeur, concernant "Operating Temperature Range", en fonction du mode de fonctionnement, indique :
 ** Charge 0 ~ 45°C
 ** Discharge –20 ~ 60°C.
 
 ##CI CMS e-p-433 [3]
-[Schéma du circuit CMS e-p-433] (https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-433/e-p-433-a.png)
+[Schéma du circuit CMS e-p-433](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-433/e-p-433-a.png)
 ### Amplificateur de thermocouple
 ### Microcontrôleur
 ### Calibration
