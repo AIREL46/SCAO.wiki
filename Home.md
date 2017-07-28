@@ -137,7 +137,7 @@ La modélisation des différents sous-ensembles fait appel principalement à deu
 * [kicad](http://www.kicad-pcb.org/) pour le CI CMS e-p-433.
 
 # WBS
-Le ["Work Breakdown Structure" (WBS)] (https://en.wikipedia.org/wiki/Work_breakdown_structure) représenté par le tableau ci-dessous permet de structurer le projet principal en plusieurs projets éléméntaires.
+Le ["Work Breakdown Structure" (WBS)](https://en.wikipedia.org/wiki/Work_breakdown_structure) représenté par le tableau ci-dessous permet de structurer le projet principal en plusieurs projets éléméntaires.
 {| class="wikitable alternance centre"
  |+ WBS CI CMS e-p-433 (Rep : 3)
  |-
@@ -250,7 +250,7 @@ Les autres repérés [3], [4], [9], [13], [16], font l'objet de paragraphes spé
 ##Batterie LI-ION [4] ===
 La [Lithium Ion Battery - 400mAh](https://www.sparkfun.com/products/13851) est décrite sur les sites Wikipédia français et anglais :
 * [Accumulateur lithium-ion](https://fr.wikipedia.org/wiki/Accumulateur_lithium-ion)
-* [Lithium-ion battery] (https://en.wikipedia.org/wiki/Lithium-ion_battery).
+* [Lithium-ion battery](https://en.wikipedia.org/wiki/Lithium-ion_battery).
 Son utilisation nécessite :
 *  un chargeur adapté à ce type de technologie [SparkFun LiPo Charger Basic - Micro-USB](https://www.sparkfun.com/products/10217)
 * une attention particulière à la température en fonctionnement conduisant au strict respect des recommandations du constructeur. La [datasheet](https://cdn.sparkfun.com/datasheets/Prototyping/spe-00-502535-400mah-en-1.0ver.pdf) du constructeur, concernant "Operating Temperature Range", en fonction du mode de fonctionnement, indique :
@@ -271,4 +271,3 @@ Son utilisation nécessite :
 ## Entretoise M5 [16]
 
 # Description logicielle
-
