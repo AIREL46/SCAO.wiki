@@ -1,3 +1,4 @@
+# e-p-433
 # Objet
 L'objet de la e-poignée 433 MHZ est double :
 * la mesure de la température sur le couvercle de la casserole
@@ -9,6 +10,11 @@ La e-poignée 433 MHZ communique avec le e-rupteur par  radio.
 Elle est équipé de 2 amplificateurs de thermocouple, une batterie LI-ION, un chargeur de batterie, d'un microcontrôleur Teensy 3.2 et un émetteur 433 MHZ. Dans un effort de miniaturisation, un circuit imprimé regroupe ces composants (CMS et traversants).
 # Nomenclature
 Une nomenclature permet de répertorier les éléments de la e-poignée 433, la première colonne indique le niveau de décomposition :
+Designation | Founisseur | Type   | Reference | Rep | Qty
+
+   Vis M3   |            |  Achat |         |     1  |   4
+
+CI CMS e-p-433 |[RL](http://fablabo.net/wiki/Utilisateur:LERUSTE_REGIS)|Management|     |    |   |
 
 {| class="wikitable alternance centre"
  |+ Nomenclature de la e-poignée-433
