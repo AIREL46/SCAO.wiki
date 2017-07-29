@@ -15,11 +15,11 @@ Niv|Designation | Founisseur | Type | Reference| Rep | Qty
 ------------|------------|-------------|-------------|-------------|-------------|-------------
 •|Vis M3 | |Achat||1|4
 • | Rondelles M3 | |Achat ||2| 4
-•|CI CMS e-p-433 |[RL](http://fablabo.net/wiki/Utilisateur:LERUSTE_REGIS)|Management|     |    |   |
+•|CI CMS e-p-433 |[RL](http://fablabo.net/wiki/Utilisateur:LERUSTE_REGIS)|Management|     |  3  |  1 |
 •| Lithium Ion Battery - 400mAh  | [Sparkfun](https://www.sparkfun.com) |Achat|[PRT-13851](https://www.sparkfun.com/products/13851 )|4|1
  •| Entretoises M3 | |Achat |  | 5 | 4
  •| Rondelles |  | Achat |  | 6 | 4
- •| Jupe[Iot city](http://www.citedelobjetconnecte.com/) | IMP3D | [jupe-433.gcode](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/jupe-433.gcode) | 9 | 1
+ •| Jupe |[Iot city](http://www.citedelobjetconnecte.com/) | IMP3D | [jupe-433.gcode](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/jupe-433.gcode) | 9 | 1
  •| Ecrou M5 |  | Achat |  | 10 | 1
  •| Entretoises M3 |  | Achat |  | 11 | 4
  •| Rondelle M5 |  | Achat |  | 12 | 1
