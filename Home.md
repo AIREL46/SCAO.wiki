@@ -13,134 +13,21 @@ Une nomenclature permet de répertorier les éléments de la e-poignée 433, la 
 
 Niv|Designation | Founisseur | Type | Reference| Rep | Qty
 ------------|------------|-------------|-------------|-------------|-------------|-------------
-1|Vis M3 | |Achat||1|4
-1|CI CMS e-p-433 |[RL](http://fablabo.net/wiki/Utilisateur:LERUSTE_REGIS)|Management|     |    |   |
-•| Lithium Ion Battery - 400mAh  | [https://www.sparkfun.com Sparkfun] |Achat|[https://www.sparkfun.com/products/13851 PRT-13851]|4|1
+•|Vis M3 | |Achat||1|4
+• | Rondelles M3 | |Achat ||2| 4
+•|CI CMS e-p-433 |[RL](http://fablabo.net/wiki/Utilisateur:LERUSTE_REGIS)|Management|     |    |   |
+•| Lithium Ion Battery - 400mAh  | [Sparkfun](https://www.sparkfun.com) |Achat|[PRT-13851](https://www.sparkfun.com/products/13851 )|4|1
+ •| Entretoises M3 | |Achat |  | 5 | 4
+ •| Rondelles |  | Achat |  | 6 | 4
+ •| Jupe[Iot city](http://www.citedelobjetconnecte.com/) | IMP3D | [jupe-433.gcode](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/jupe-433.gcode) | 9 | 1
+ •| Ecrou M5 |  | Achat |  | 10 | 1
+ •| Entretoises M3 |  | Achat |  | 11 | 4
+ •| Rondelle M5 |  | Achat |  | 12 | 1
+ •| Isolateur | [Iot city](http://www.citedelobjetconnecte.com/) | Découpe laser | [Isolateur_a.dxf](https://github.com/AIREL46/SCAO/blob/master/Ping/LibreCAD/Isolateur_a.dxf) | 13 | 1
+ •| Rondelles M3 |  | Achat |  | 14 | 4
+ •| Vis M3 |  | Achat |  | 15 | 4
+ •| Entretoise M5 |  | Achat |  | 16 | 4
 
-{| class="wikitable alternance centre"
- |+ Nomenclature de la e-poignée-433
- |-
- |
- ! scope="col" | Désignation
- ! scope="col" | Fournisseur
- ! scope="col" | Type
- ! scope="col" | Référence
- ! scope="col" | Repère
- ! scope="col" | Qte
- |-
- ! scope="row" | •
- | Vis M3
- | <center></center>
- | <center>Achat</center>
- | <center></center>
- | <center>1</center>
- | <center>4</center>
- |-
- ! scope="row" | •
- | Rondelles M3
- | <center></center>
- | <center>Achat</center>
- | <center></center>
- | <center>2</center>
- | <center>4</center>
- |-
- ! scope="row" | •
- | CI CMS e-p-433
- | <center>[http://fablabo.net/wiki/Utilisateur:LERUSTE_REGIS RL]</center>
- | <center>Management</center>
- | <center>[http://fablabo.net/wiki/E-poign%C3%A9e-433#WBS WBS]</center>
- | <center>3</center>
- | <center>1</center>
- |-
- ! scope="row" | •
- | Lithium Ion Battery - 400mAh 
- | <center>[https://www.sparkfun.com Sparkfun] </center>
- | <center>Achat</center>
- | <center>[https://www.sparkfun.com/products/13851 PRT-13851]</center>
- | <center>4</center>
- | <center>1</center>
- |-
- ! scope="row" | •
- | Entretoises M3
- | <center></center>
- | <center>Achat</center>
- | <center></center>
- | <center>5</center>
- | <center>4</center>
- |-
- ! scope="row" | •
- | Rondelles
- | <center></center>
- | <center>Achat</center>
- | <center></center>
- | <center>6</center>
- | <center>4</center>
- |-
- ! scope="row" | •
- | Jupe
- | <center>[http://www.citedelobjetconnecte.com/ Iot city]</center>
- | <center>IMP3D</center>
- | <center>[https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/jupe-433.gcode jupe-433.gcode]</center>
- | <center>9</center>
- | <center>1</center>
- |-
- ! scope="row" | •
- | Ecrou M5
- | <center></center>
- | <center>Achat</center>
- | <center></center>
- | <center>10</center>
- | <center>1</center>
- |-
- ! scope="row" | •
- | Entretoises M3
- | <center></center>
- | <center>Achat</center>
- | <center></center>
- | <center>11</center>
- | <center>4</center>
- |-
- ! scope="row" | •
- | Rondelle M5
- | <center></center>
- | <center>Achat</center>
- | <center></center>
- | <center>12</center>
- | <center>1</center>
- |-
- ! scope="row" | •
- | Isolateur
- | <center>[http://www.citedelobjetconnecte.com/ Iot city]</center>
- | <center>Découpe laser</center>
- | <center>[https://github.com/AIREL46/SCAO/blob/master/Ping/LibreCAD/Isolateur_a.dxf Isolateur_a.dxf]</center>
- | <center>13</center>
- | <center>1</center>
- |-
- ! scope="row" | •
- | Rondelles M3
- | <center></center>
- | <center>Achat</center>
- | <center></center>
- | <center>14</center>
- | <center>4</center>
- |-
- ! scope="row" | •
- | Vis M3
- | <center></center>
- | <center>Achat</center>
- | <center></center>
- | <center>15</center>
- | <center>4</center>
- |-
- ! scope="row" | •
- | Entretoise M5
- | <center></center>
- | <center>Achat</center>
- | <center></center>
- | <center>16</center>
- | <center>4</center>
- |-
- |}
 La modélisation des différents sous-ensembles fait appel principalement à deux logiciels :
 * [Openscad](http://www.openscad.org/) pour les pièces fabriquées en impression 3D.
 * [kicad](http://www.kicad-pcb.org/) pour le CI CMS e-p-433.
