@@ -10,11 +10,12 @@ La e-poignée 433 MHZ communique avec le e-rupteur par  radio.
 Elle est équipé de 2 amplificateurs de thermocouple, une batterie LI-ION, un chargeur de batterie, d'un microcontrôleur Teensy 3.2 et un émetteur 433 MHZ. Dans un effort de miniaturisation, un circuit imprimé regroupe ces composants (CMS et traversants).
 # Nomenclature
 Une nomenclature permet de répertorier les éléments de la e-poignée 433, la première colonne indique le niveau de décomposition :
-Designation | Founisseur | Type   | Reference | Rep | Qty
 
-   Vis M3   |            |  Achat |         |     1  |   4
-
-CI CMS e-p-433 |[RL](http://fablabo.net/wiki/Utilisateur:LERUSTE_REGIS)|Management|     |    |   |
+Niv|Designation | Founisseur | Type | Reference| Rep | Qty
+------------|------------|-------------|-------------|-------------|-------------|-------------
+1|Vis M3 | |Achat||1|4
+1|CI CMS e-p-433 |[RL](http://fablabo.net/wiki/Utilisateur:LERUSTE_REGIS)|Management|     |    |   |
+•| Lithium Ion Battery - 400mAh  | [https://www.sparkfun.com Sparkfun] |Achat|[https://www.sparkfun.com/products/13851 PRT-13851]|4|1
 
 {| class="wikitable alternance centre"
  |+ Nomenclature de la e-poignée-433
