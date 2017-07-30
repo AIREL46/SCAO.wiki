@@ -72,6 +72,7 @@ Son utilisation nécessite :
 ## CI CMS e-p-433 [3]
 ![Schéma du circuit CMS e-p-433](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-433/e-p-433-a.png)
 ### Amplificateur de thermocouple
+L'amplificateur de thermocouple est conçu à partir du circuit intégré [CMS](https://fr.wikipedia.org/wiki/Composant_mont%C3%A9_en_surface) [ANALOG DEVICES](http://www.analog.com/en/index.html) [AD8495](http://pdf.datasheetcatalog.com/datasheet/analogdevices2/AD8494_8495_8496_8497.pdf). Son schéma électrique :
 ### Microcontrôleur
 ### Calibration
 ### Battery manager
