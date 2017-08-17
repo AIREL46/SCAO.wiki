@@ -77,10 +77,13 @@ L'amplificateur de thermocouple est conçu à partir du circuit intégré [CMS](
 ### Microcontrôleur
 ![Schéma du microcontrôleur](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-433/e-p-433-mic.png)
 ### Calibration
+![Schéma du circuit calibration](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-433/e-p-433-cal.png)
 ### Battery manager
 ![Schéma Battery manager](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-433/e-p-433-bm.png)
 ### 3XLEDS
+![Schéma du circuit LEDS](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-433/e-p-433-led.png)
 ### Emetteur 433MHZ
+![Schéma du circuit Emetteur](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-433/e-p-433-tr.png)
 ## La jupe [9]
 ## L'isolateur [13]
 ## Entretoise M5 [16]
