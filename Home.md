@@ -50,7 +50,7 @@ Designation | Founisseur | Type | Ref1| Ref2 | Note
   CI - Composants traversants | [RL](http://fablabo.net/wiki/Utilisateur:LERUSTE_REGIS) | Fabrication | BOM + schémas |  | 
 
 # Description fonctionnelle
-
+![Schéma fonctionnel de la e-poignée 433 MHZ](http://fablabo.net/mediawiki/images/1/16/E-p-433.png)
 # Description matérielle
 La structure de ce paragraphe suit les articles de la nomenclature de la e-poignée 433MHZ.
 
