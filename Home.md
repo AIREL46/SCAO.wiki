@@ -50,7 +50,7 @@ Designation | Founisseur | Type | Ref1| Ref2 | Note
   CI - Composants traversants | [RL](http://fablabo.net/wiki/Utilisateur:LERUSTE_REGIS) | Fabrication | BOM + schémas |  | 
 
 # Description fonctionnelle
-![Schéma fonctionnel de la e-poignée 433 MHZ](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-433/e-p-433.png)
+
 # Description matérielle
 La structure de ce paragraphe suit les articles de la nomenclature de la e-poignée 433MHZ.
 
@@ -70,13 +70,15 @@ Son utilisation nécessite :
 ** Discharge –20 ~ 60°C.
 
 ## CI CMS e-p-433 [3]
-![Schéma du circuit CMS e-p-433](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-433/e-p-433-a.png)
+![Schéma du circuit CMS e-p-433](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-433/e-p-433.png)
 ### Amplificateur de thermocouple
 L'amplificateur de thermocouple est conçu à partir du circuit intégré [CMS](https://fr.wikipedia.org/wiki/Composant_mont%C3%A9_en_surface) [ANALOG DEVICES](http://www.analog.com/en/index.html) [AD8495](http://pdf.datasheetcatalog.com/datasheet/analogdevices2/AD8494_8495_8496_8497.pdf). Son schéma électrique :
-![Schéma de l'amplificateur de thermocouple](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-433/e-p-433-b.png)
+![Schéma de l'amplificateur de thermocouple](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-433/e-p-433-a.png)
 ### Microcontrôleur
+![Schéma du microcontrôleur](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-433/e-p-433-mic.png)
 ### Calibration
 ### Battery manager
+![Schéma Battery manager](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-433/e-p-433-bm.png)
 ### 3XLEDS
 ### Emetteur 433MHZ
 ## La jupe [9]
