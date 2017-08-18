@@ -32,23 +32,6 @@ La modélisation des différents sous-ensembles fait appel principalement à deu
 * [Openscad](http://www.openscad.org/) pour les pièces fabriquées en impression 3D.
 * [kicad](http://www.kicad-pcb.org/) pour le CI CMS e-p-433.
 
-# WBS
-Le ["Work Breakdown Structure" (WBS)](https://en.wikipedia.org/wiki/Work_breakdown_structure) représenté par le tableau ci-dessous permet de structurer le projet principal en plusieurs projets éléméntaires.
-
-Designation | Founisseur | Type | Ref1| Ref2 | Note
-------------|------------|-------------|-------------|-------------|-------------
- Projet |[Kicad](http://kicad-pcb.org/) |  | [e-p-433.pro](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-433/e-p-433.pro) || |
- Schéma électrique | [Kicad](http://kicad-pcb.org/) | [Eeschema](http://kicad-pcb.org/discover/eeschema/) | [e-p-433.sch](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-433/e-p-433.sch) |  | 
- Génération netlist | [Kicad](http://kicad-pcb.org/) | [Eeschema](http://kicad-pcb.org/discover/eeschema/) | [e-p-433.net](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-433/e-p-433.net) |  | 
- Génération BOM | [Kicad](http://kicad-pcb.org/) | [Eeschema](http://kicad-pcb.org/discover/eeschema/) | e-p-433 | [e-p-433.ods](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-433/e-p-433.ods) | LibreOffice Calc
-  Edition PCB | [Kicad](http://kicad-pcb.org/) | [Pcbnew](http://kicad-pcb.org/discover/pcbnew/) | e-p-433.kicad_pcb | e-p-433.net |
-  Génération fichiers GERBER | [Kicad](http://kicad-pcb.org/) | [Pcbnew](http://kicad-pcb.org/discover/pcbnew/) | [e-p-433.kicad_pcb](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-433/e-p-433.kicad_pcb) | Gerber | 
-  Génération plan de perçage | [Kicad](http://kicad-pcb.org/) | [Pcbnew](http://kicad-pcb.org/discover/pcbnew/) | e-p-433.kicad_pcb |[e-p-433.drl](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-433/e-p-433.drl) | 
-  CI nu et stencil | A définir | Achat | Fichiers Gerber |  | 
-  Lot de composants | A définir | Achat | BOM |  | 
-  CI - CMS | [Iot city](http://www.citedelobjetconnecte.com/) | Fabrication | BOM + schémas |  | 
-  CI - Composants traversants | [RL](http://fablabo.net/wiki/Utilisateur:LERUSTE_REGIS) | Fabrication | BOM + schémas |  | 
-
 # Description fonctionnelle
 ![Schéma fonctionnel de la e-poignée 433 MHZ](http://fablabo.net/mediawiki/images/1/16/E-p-433.png)
 # Description matérielle
@@ -71,6 +54,24 @@ Son utilisation nécessite :
 
 ## CI CMS e-p-433 [3]
 ![Schéma du circuit CMS e-p-433](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-433/e-p-433.png)
+### WBS
+Le ["Work Breakdown Structure" (WBS)](https://en.wikipedia.org/wiki/Work_breakdown_structure) représenté par le tableau ci-dessous permet de structurer le projet principal en plusieurs projets éléméntaires.
+
+Designation | Founisseur | Type | Ref1| Ref2 | Note
+------------|------------|-------------|-------------|-------------|-------------
+ Projet |[Kicad](http://kicad-pcb.org/) |  | [e-p-433.pro](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-433/e-p-433.pro) || |
+ Schéma électrique | [Kicad](http://kicad-pcb.org/) | [Eeschema](http://kicad-pcb.org/discover/eeschema/) | [e-p-433.sch](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-433/e-p-433.sch) |  | 
+ Génération netlist | [Kicad](http://kicad-pcb.org/) | [Eeschema](http://kicad-pcb.org/discover/eeschema/) | [e-p-433.net](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-433/e-p-433.net) |  | 
+ Génération BOM | [Kicad](http://kicad-pcb.org/) | [Eeschema](http://kicad-pcb.org/discover/eeschema/) | e-p-433 | [e-p-433.ods](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-433/e-p-433.ods) | LibreOffice Calc
+  Edition PCB | [Kicad](http://kicad-pcb.org/) | [Pcbnew](http://kicad-pcb.org/discover/pcbnew/) | e-p-433.kicad_pcb | e-p-433.net |
+  Génération fichiers GERBER | [Kicad](http://kicad-pcb.org/) | [Pcbnew](http://kicad-pcb.org/discover/pcbnew/) | [e-p-433.kicad_pcb](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-433/e-p-433.kicad_pcb) | Gerber | 
+  Génération plan de perçage | [Kicad](http://kicad-pcb.org/) | [Pcbnew](http://kicad-pcb.org/discover/pcbnew/) | e-p-433.kicad_pcb |[e-p-433.drl](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-433/e-p-433.drl) | 
+  CI nu et stencil | A définir | Achat | Fichiers Gerber |  | 
+  Lot de composants | A définir | Achat | BOM |  | 
+  CI - CMS | [Iot city](http://www.citedelobjetconnecte.com/) | Fabrication | BOM + schémas |  | 
+  CI - Composants traversants | [RL](http://fablabo.net/wiki/Utilisateur:LERUSTE_REGIS) | Fabrication | BOM + schémas |  | 
+
+
 ### Amplificateur de thermocouple
 L'amplificateur de thermocouple est conçu à partir du circuit intégré [CMS](https://fr.wikipedia.org/wiki/Composant_mont%C3%A9_en_surface) [ANALOG DEVICES](http://www.analog.com/en/index.html) [AD8495](http://pdf.datasheetcatalog.com/datasheet/analogdevices2/AD8494_8495_8496_8497.pdf). Son schéma électrique :
 ![Schéma de l'amplificateur de thermocouple](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-433/e-p-433-a.png)
