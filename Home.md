@@ -15,7 +15,7 @@ Niv|Designation | Founisseur | Type | Reference| Rep | Qty
 ------------|------------|-------------|-------------|-------------|-------------|-------------
 •|Vis M3 | |Achat||1|4
 • | Rondelles M3 | |Achat ||2| 4
-•|CI CMS e-p-433 |[RL](http://fablabo.net/wiki/Utilisateur:LERUSTE_REGIS)|Management|     |  3  |  1 |
+•|CI CMS e-p-433 |[RL](http://fablabo.net/wiki/Utilisateur:LERUSTE_REGIS)|Management|  WBS   |  3  |  1 |
 •| Lithium Ion Battery - 400mAh  | [Sparkfun](https://www.sparkfun.com) |Achat|[PRT-13851](https://www.sparkfun.com/products/13851 )|4|1
  •| Entretoises M3 | |Achat |  | 5 | 4
  •| Rondelles |  | Achat |  | 6 | 4
@@ -34,6 +34,19 @@ La modélisation des différents sous-ensembles fait appel principalement à deu
 
 # Description fonctionnelle
 ![Schéma fonctionnel de la e-poignée 433 MHZ](http://fablabo.net/mediawiki/images/1/16/E-p-433.png)
+La fonction globale e-p-433 est la [mesure de la température](http://fablabo.net/wiki/SCAO#Mesure_de_la_temp.C3.A9rature) sur l'entretoise [16] et sa transmission radio au e-rupteur e-r-433. Cette fonction se décline par :
+*La capture avec contact de la température sur l'entretoise [16] à l'aide d'un thermocouple
+*Le traitement du signal délivré par le thermocouple :
+**Le filtrage
+**L'amplification
+**La conversion analogique digitale
+*La transmission radio vers le e-r-433
+*Des fonctions secondaires :
+**Battery manager
+**Calibration
+**IHM
+
+**La conversion a 
 # Description matérielle
 La structure de ce paragraphe suit les articles de la nomenclature de la e-poignée 433MHZ.
 
