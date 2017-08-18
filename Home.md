@@ -76,8 +76,10 @@ L'amplificateur de thermocouple est conçu à partir du circuit intégré [CMS](
 ## L'isolateur [13]
 ## Entretoise M5 [16]
 
-# Prototypage
-Le prototypage définit au paragraphe [Réalisation du SCAO](http://fablabo.net/wiki/SCAO#R.C3.A9alisation) est interprété, au sens large, comme regroupant toutes les activités qui concourent à la réalisation du prototype. Ces activités touchent l'approvisionnement des composants, le matériel et le logiciel.
+# Prototypage
+
+Le prototypage définit au paragraphe [Réalisation du SCAO](http://fablabo.net/wiki/SCAO#R.C3.A9alisation) est interprété, au sens large, comme regroupant toutes les activités qui concourent à la réalisation du prototype. Ces activités touchent l'approvisionnement des composants, les réalisations matérielle et le logicielle.
+
 ## Batterie LI-ION [4]
 Approvisionnement.
 ## CI CMS e-p-433 [3]
