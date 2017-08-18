@@ -34,11 +34,11 @@ La modélisation des différents sous-ensembles fait appel principalement à deu
 
 # Description fonctionnelle
 ![Schéma fonctionnel de la e-poignée 433 MHZ](http://fablabo.net/mediawiki/images/1/16/E-p-433.png)
-La fonction globale e-p-433 est la [mesure de la température](http://fablabo.net/wiki/SCAO#Mesure_de_la_temp.C3.A9rature) sur l'entretoise [16] et sa transmission radio au e-rupteur e-r-433. Cette fonction se décline par :
+La fonction globale e-p-433 est la [mesure de la température](http://fablabo.net/wiki/SCAO#Mesure_de_la_temp.C3.A9rature) sur l'entretoise [16] et sa transmission en mode radio au e-rupteur [e-r-433](http://fablabo.net/wiki/E-rupteur-433). Cette fonction se décline par :
 * La capture avec contact de la température sur l'entretoise [16] à l'aide d'un thermocouple
 * Le traitement du signal délivré par le thermocouple (filtrage, amplification, conversion analogique digitale)
 * La transmission radio vers le e-r-433
-* Des fonctions secondaires (Battery manager, calibration, IHM). 
+* Des fonctions secondaires : Battery manager, calibration, [IHM](https://fr.wikipedia.org/wiki/Interactions_homme-machine). 
 # Description matérielle
 La structure de ce paragraphe suit les articles de la nomenclature de la e-poignée 433MHZ.
 
