@@ -55,9 +55,9 @@ Son utilisation nécessite :
 ## CI CMS e-p-433 [3]
 ![Schéma du circuit CMS e-p-433](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-433/e-p-433.png)
 ### WBS
-Le ["Work Breakdown Structure" (WBS)](https://en.wikipedia.org/wiki/Work_breakdown_structure) représenté par le tableau ci-dessous permet de structurer le projet principal en plusieurs projets éléméntaires.
+La réalisation du CI CMS e-p-433 [3] est traitée en un projet séparé. Il fait appel à un ["Work Breakdown Structure" (WBS)](https://en.wikipedia.org/wiki/Work_breakdown_structure).Le principe du WBS consiste à décomposer le projet en tâches élémentaires. Ces tâches sont représentées par le tableau ci-dessous :
 
-Designation | Founisseur | Type | Ref1| Ref2 | Note
+Designation de la tâche | Founisseur | Type | Ref1| Ref2 | Note
 ------------|------------|-------------|-------------|-------------|-------------
  Projet |[Kicad](http://kicad-pcb.org/) |  | [e-p-433.pro](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-433/e-p-433.pro) || |
  Schéma électrique | [Kicad](http://kicad-pcb.org/) | [Eeschema](http://kicad-pcb.org/discover/eeschema/) | [e-p-433.sch](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-433/e-p-433.sch) |  | 
