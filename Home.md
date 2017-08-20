@@ -13,7 +13,7 @@ Une nomenclature permet de répertorier les éléments de la e-poignée 433, la 
 
 Niv|Designation | Founisseur | Type | Reference| Rep | Qty
 ------------|------------|-------------|-------------|-------------|-------------|-------------
-•|Vis M3 | |Achat||1|4
+•|Vis M3 | |Achat||1|4http://fablabo.net/wiki/20170409091838
 • | Rondelles M3 | |Achat ||2| 4
 •|CI CMS e-p-433 |[RL](http://fablabo.net/wiki/Utilisateur:LERUSTE_REGIS)|Management|  WBS   |  3  |  1 |
 •| Lithium Ion Battery - 400mAh  | [Sparkfun](https://www.sparkfun.com) |Achat|[PRT-13851](https://www.sparkfun.com/products/13851 )|4|1
@@ -102,8 +102,7 @@ IMP3D
 Découpe laser
 ## Entretoise M5 équipée [16]
 Appro + atelier
-L'entretoise M5 équipée [16] est constituée :
-* Une entretoise M5, approvisionnée dans le commerce, modifiée en atelier :
-  * [Usinage](http://fablabo.net/wiki/20170409091838)
-  * Perçage d'un trou, de 1mm de diamètre, à mi-hauteur de la partie hexagonale, pour permettre l'introduction du thermocouple
-  * Introduction du thermocouple et maintien interne avec une goutte de super glu et maintien externe à l'aide du gaine thermorétractable.
+L'entretoise M5 équipée [16] est constituée d'une entretoise M5, approvisionnée dans le commerce, modifiée en atelier selon les indications suivantes :
+* [Usinage d'une fraisure](http://fablabo.net/wiki/20170409091838)
+* Perçage d'un trou, de 1mm de diamêtre, à mi-hauteur de la partie hexagonale, pour permettre l'introduction du thermocouple
+* Introduction du thermocouple et maintien interne avec une goutte de super glu et maintien externe à l'aide du gaine thermorétractable.
