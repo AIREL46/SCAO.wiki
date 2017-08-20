@@ -13,7 +13,7 @@ Une nomenclature permet de répertorier les éléments de la e-poignée 433, la 
 
 Niv|Designation | Founisseur | Type | Reference| Rep | Qty
 ------------|------------|-------------|-------------|-------------|-------------|-------------
-•|Vis M3 | |Achat||1|4http://fablabo.net/wiki/20170409091838
+•|Vis M3 | |Achat||1|4
 • | Rondelles M3 | |Achat ||2| 4
 •|CI CMS e-p-433 |[RL](http://fablabo.net/wiki/Utilisateur:LERUSTE_REGIS)|Management|  WBS   |  3  |  1 |
 •| Lithium Ion Battery - 400mAh  | [Sparkfun](https://www.sparkfun.com) |Achat|[PRT-13851](https://www.sparkfun.com/products/13851 )|4|1
