@@ -102,3 +102,8 @@ IMP3D
 Découpe laser
 ## Entretoise M5 équipée [16]
 Appro + atelier
+L'entretoise M5 équipée [16] est constituée :
+* Une entretoise M5, approvisionnée dans le commerce, modifiée en atelier :
+** [Usinage](http://fablabo.net/wiki/20170409091838)
+** Perçage d'un trou, de 1mm de diamètre, à mi-hauteur de la partie hexagonale, pour permettre l'introduction du thermocouple
+** Introduction du thermocouple et maintien interne avec une goutte de super glu et maintien externe à l'aide du gaine thermorétractable.
