@@ -26,7 +26,9 @@ Niv|Designation | Founisseur | Type | Reference| Rep | Qty
  •| Isolateur | [Iot city](http://www.citedelobjetconnecte.com/) | Découpe laser | [Isolateur_a.dxf](https://github.com/AIREL46/SCAO/blob/master/Ping/LibreCAD/Isolateur_a.dxf) | 13 | 1
  •| Rondelles M3 |  | Achat |  | 14 | 4
  •| Vis M3 |  | Achat |  | 15 | 4
- •| Entretoise M5 |  | Achat |  | 16 | 4
+ •| Entretoise M5 équipée |  | Atelier |  | 16 | 1
+ ••| Entretoise M5 |  | Achat |  |  | 1
+ ••| Thermocouple type K |  | Achat |  |  | 1
 
 La modélisation des différents sous-ensembles fait appel principalement à deux logiciels :
 * [Openscad](http://www.openscad.org/) pour les pièces fabriquées en impression 3D.
@@ -39,7 +41,8 @@ La fonction globale e-p-433 est la [mesure de la température](http://fablabo.ne
 * Le traitement du signal délivré par le thermocouple (filtrage, amplification, conversion analogique digitale)
 * La transmission radio vers le e-r-433
 * Des fonctions secondaires : Battery manager, calibration, [IHM](https://fr.wikipedia.org/wiki/Interactions_homme-machine). 
-# Description matérielle
+# Prototypage
+Le prototypage définit par le [SCAO](http://fablabo.net/wiki/SCAO#Prototypage) est interprété, au sens large, comme regroupant toutes les activités qui concourent à la réalisation du prototype. Ces activités touchent l'approvisionnement des composants, les réalisations matérielle et le logicielle.
 La structure de ce paragraphe suit les articles de la nomenclature de la e-poignée 433MHZ.
 
 Les articles de visserie repérés [1], [2], [5], [6], [10], [11], [12], [14], [15], ne font pas l'objet de paragraphes spécifiques.
@@ -56,33 +59,9 @@ Son utilisation nécessite :
 * une attention particulière à la température en fonctionnement conduisant au strict respect des recommandations du constructeur. La [datasheet](https://cdn.sparkfun.com/datasheets/Prototyping/spe-00-502535-400mah-en-1.0ver.pdf) du constructeur, concernant "Operating Temperature Range", en fonction du mode de fonctionnement, indique :
 ** Charge 0 ~ 45°C
 ** Discharge –20 ~ 60°C.
-
-## CI CMS e-p-433 [3]
-![Schéma du circuit CMS e-p-433](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-433/e-p-433.png)
-### Amplificateur de thermocouple
-L'amplificateur de thermocouple est conçu à partir du circuit intégré [CMS](https://fr.wikipedia.org/wiki/Composant_mont%C3%A9_en_surface) [ANALOG DEVICES](http://www.analog.com/en/index.html) [AD8495](http://pdf.datasheetcatalog.com/datasheet/analogdevices2/AD8494_8495_8496_8497.pdf). Son schéma électrique :
-![Schéma de l'amplificateur de thermocouple](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-433/e-p-433-a.png)
-### Microcontrôleur
-![Schéma du microcontrôleur](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-433/e-p-433-mic.png)
-### Calibration
-![Schéma du circuit calibration](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-433/e-p-433-cal.png)
-### Battery manager
-![Schéma Battery manager](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-433/e-p-433-bm.png)
-### 3XLEDS
-![Schéma du circuit LEDS](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-433/e-p-433-led.png)
-### Emetteur 433MHZ
-![Schéma du circuit Emetteur](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-433/e-p-433-tr.png)
-## La jupe [9]
-## L'isolateur [13]
-## Entretoise M5 [16]
-
-# Prototypage
-
-Le prototypage définit par le [SCAO](http://fablabo.net/wiki/SCAO#Prototypage) est interprété, au sens large, comme regroupant toutes les activités qui concourent à la réalisation du prototype. Ces activités touchent l'approvisionnement des composants, les réalisations matérielle et le logicielle.
-
-## Batterie LI-ION [4]
 Approvisionnement.
 ## CI CMS e-p-433 [3]
+![Schéma du circuit CMS e-p-433](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-433/e-p-433.png)
 ### WBS
 La réalisation du CI CMS e-p-433 [3] est traitée en un projet séparé. Il fait appel à un ["Work Breakdown Structure" (WBS)](https://en.wikipedia.org/wiki/Work_breakdown_structure). Le principe du WBS consiste à décomposer le projet en tâches élémentaires. Ces tâches sont représentées par le tableau ci-dessous :
 
@@ -99,10 +78,23 @@ Designation de la tâche | Founisseur | Type | Ref1| Ref2 | Note
   Lot de composants | A définir | Achat | BOM |  | 
   CI - CMS | [Iot city](http://www.citedelobjetconnecte.com/) | Fabrication | BOM + schémas |  | 
   CI - Composants traversants | [RL](http://fablabo.net/wiki/Utilisateur:LERUSTE_REGIS) | Fabrication | BOM + schémas |  |
+
+### Amplificateur de thermocouple
+L'amplificateur de thermocouple est conçu à partir du circuit intégré [CMS](https://fr.wikipedia.org/wiki/Composant_mont%C3%A9_en_surface) [ANALOG DEVICES](http://www.analog.com/en/index.html) [AD8495](http://pdf.datasheetcatalog.com/datasheet/analogdevices2/AD8494_8495_8496_8497.pdf). Son schéma électrique :
+![Schéma de l'amplificateur de thermocouple](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-433/e-p-433-a.png)
+### Microcontrôleur
+![Schéma du microcontrôleur](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-433/e-p-433-mic.png)
+### Calibration
+![Schéma du circuit calibration](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-433/e-p-433-cal.png)
+### Battery manager
+![Schéma Battery manager](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-433/e-p-433-bm.png)
+### 3XLEDS
+![Schéma du circuit LEDS](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-433/e-p-433-led.png)
+### Emetteur 433MHZ
+![Schéma du circuit Emetteur](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-433/e-p-433-tr.png)
 ## La jupe [9]
 IMP3D
 ## L'isolateur [13]
 Découpe laser
 ## Entretoise M5 [16]
 Appro + modif
-
