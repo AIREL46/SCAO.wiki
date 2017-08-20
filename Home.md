@@ -59,6 +59,7 @@ Son utilisation nécessite :
 * une attention particulière à la température en fonctionnement conduisant au strict respect des recommandations du constructeur. La [datasheet](https://cdn.sparkfun.com/datasheets/Prototyping/spe-00-502535-400mah-en-1.0ver.pdf) du constructeur, concernant "Operating Temperature Range", en fonction du mode de fonctionnement, indique :
 ** Charge 0 ~ 45°C
 ** Discharge –20 ~ 60°C.
+
 Approvisionnement.
 ## CI CMS e-p-433 [3]
 ![Schéma du circuit CMS e-p-433](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-433/e-p-433.png)
@@ -97,5 +98,5 @@ Designation de la tâche | Founisseur | Type | Ref1| Ref2 | Note
 IMP3D
 ## L'isolateur [13]
 Découpe laser
-## Entretoise M5 [16]
-Appro + modif
+## Entretoise M5 équipée [16]
+Appro + atelier
