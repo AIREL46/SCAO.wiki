@@ -62,18 +62,19 @@ Son utilisation nécessite :
 Approvisionnement.
 ## CI CMS e-p-433 [3]
 ![Schéma du circuit CMS e-p-433](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-433/e-p-433.png)
-### Amplificateur de thermocouple
+### Description des fonctions
+#### Amplificateur de thermocouple
 L'amplificateur de thermocouple est conçu à partir du circuit intégré [CMS](https://fr.wikipedia.org/wiki/Composant_mont%C3%A9_en_surface) [ANALOG DEVICES](http://www.analog.com/en/index.html) [AD8495](http://pdf.datasheetcatalog.com/datasheet/analogdevices2/AD8494_8495_8496_8497.pdf). Son schéma électrique :
 ![Schéma de l'amplificateur de thermocouple](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-433/e-p-433-a.png)
-### Microcontrôleur
+#### Microcontrôleur
 ![Schéma du microcontrôleur](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-433/e-p-433-mic.png)
-### Calibration
+#### Calibration
 ![Schéma du circuit calibration](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-433/e-p-433-cal.png)
-### Battery manager
+#### Battery manager
 ![Schéma Battery manager](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-433/e-p-433-bm.png)
-### 3XLEDS
+#### 3XLEDS
 ![Schéma du circuit LEDS](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-433/e-p-433-led.png)
-### Emetteur 433MHZ
+#### Emetteur 433MHZ
 ![Schéma du circuit Emetteur](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-433/e-p-433-tr.png)
 ### WBS
 La réalisation du CI CMS e-p-433 [3] est traitée en un projet séparé. Il fait appel à un ["Work Breakdown Structure" (WBS)](https://en.wikipedia.org/wiki/Work_breakdown_structure). Le principe du WBS consiste à décomposer le projet en tâches élémentaires. Ces tâches sont représentées par le tableau ci-dessous :
