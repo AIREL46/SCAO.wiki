@@ -3,7 +3,7 @@
 L'objet de la e-poignée 433 MHZ est double :
 * la mesure de la température sur le couvercle de la casserole
 * la transmission de la valeur mesurée au e-rupteur 433 MHZ.
-# Description
+# Description physique
 ![Assemblage de la e-poignée 433 MHZ](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/Assemblage_d.png)
 
 La e-poignée 433 MHZ communique avec le e-rupteur par  radio.
@@ -50,6 +50,7 @@ Les articles de visserie repérés [1], [2], [5], [6], [10], [11], [12], [14], [
 Les autres repérés [3], [4], [9], [13], [16], font l'objet de paragraphes spécifiques.
 
 ## Batterie LI-ION [4]
+### Description 
 La [Lithium Ion Battery - 400mAh](https://www.sparkfun.com/products/13851) est décrite sur les sites Wikipédia français et anglais :
 * [Accumulateur lithium-ion](https://fr.wikipedia.org/wiki/Accumulateur_lithium-ion)
 * [Lithium-ion battery](https://en.wikipedia.org/wiki/Lithium-ion_battery).
@@ -59,23 +60,24 @@ Son utilisation nécessite :
 * une attention particulière à la température en fonctionnement conduisant au strict respect des recommandations du constructeur. La [datasheet](https://cdn.sparkfun.com/datasheets/Prototyping/spe-00-502535-400mah-en-1.0ver.pdf) du constructeur, concernant "Operating Temperature Range", en fonction du mode de fonctionnement, indique :
 ** Charge 0 ~ 45°C
 ** Discharge –20 ~ 60°C.
-
+### Réalisation
 Approvisionnement.
 ## CI CMS e-p-433 [3]
+### Description
 ![Schéma du circuit CMS e-p-433](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-433/e-p-433.png)
-### Description des fonctions
-#### Amplificateur de thermocouple
+#### Description des fonctions
+##### Amplificateur de thermocouple
 L'amplificateur de thermocouple est conçu à partir du circuit intégré [CMS](https://fr.wikipedia.org/wiki/Composant_mont%C3%A9_en_surface) [ANALOG DEVICES](http://www.analog.com/en/index.html) [AD8495](http://pdf.datasheetcatalog.com/datasheet/analogdevices2/AD8494_8495_8496_8497.pdf). Son schéma électrique :
 ![Schéma de l'amplificateur de thermocouple](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-433/e-p-433-a.png)
-#### Microcontrôleur
+##### Microcontrôleur
 ![Schéma du microcontrôleur](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-433/e-p-433-mic.png)
-#### Calibration
+##### Calibration
 ![Schéma du circuit calibration](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-433/e-p-433-cal.png)
-#### Battery manager
+##### Battery manager
 ![Schéma Battery manager](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-433/e-p-433-bm.png)
-#### 3XLEDS
+##### 3XLEDS
 ![Schéma du circuit LEDS](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-433/e-p-433-led.png)
-#### Emetteur 433MHZ
+##### Emetteur 433MHZ
 ![Schéma du circuit Emetteur](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-433/e-p-433-tr.png)
 ### WBS
 La réalisation du CI CMS e-p-433 [3] est traitée en un projet séparé. Il fait appel à un ["Work Breakdown Structure" (WBS)](https://en.wikipedia.org/wiki/Work_breakdown_structure). Le principe du WBS consiste à décomposer le projet en tâches élémentaires. Ces tâches sont représentées par le tableau ci-dessous :
