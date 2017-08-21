@@ -48,6 +48,11 @@ La structure de ce paragraphe suit les articles de la nomenclature de la e-poign
 Les articles de visserie repérés [1], [2], [5], [6], [10], [11], [12], [14], [15], ne font pas l'objet de paragraphes spécifiques.
 
 Les autres repérés [3], [4], [9], [13], [16], font l'objet de paragraphes spécifiques.
+## Entretoise M5 équipée [16]
+L'entretoise M5 équipée [16] est constituée d'une entretoise M5 et d'un thermocouple approvisionnés dans le commerce. L'entretoise est modifiée en atelier selon les indications suivantes :
+* [Usinage d'une fraisure](http://fablabo.net/wiki/20170409091838)
+* Perçage d'un trou, de 1mm de diamêtre, à mi-hauteur de la partie hexagonale, pour permettre l'introduction du thermocouple
+* Introduction du thermocouple et maintien interne avec une goutte de super glu et maintien externe à l'aide du gaine thermorétractable.
 
 ## Batterie LI-ION [4]
 ### Description 
@@ -100,8 +105,3 @@ Designation de la tâche | Founisseur | Type | Ref1| Ref2 | Note
 IMP3D
 ## L'isolateur [13]
 Découpe laser
-## Entretoise M5 équipée [16]
-L'entretoise M5 équipée [16] est constituée d'une entretoise M5 et d'un thermocouple approvisionnés dans le commerce. L'entretoise est modifiée en atelier selon les indications suivantes :
-* [Usinage d'une fraisure](http://fablabo.net/wiki/20170409091838)
-* Perçage d'un trou, de 1mm de diamêtre, à mi-hauteur de la partie hexagonale, pour permettre l'introduction du thermocouple
-* Introduction du thermocouple et maintien interne avec une goutte de super glu et maintien externe à l'aide du gaine thermorétractable.
