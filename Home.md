@@ -1,4 +1,4 @@
-# e-p-433
+ e-p-433
 # Objet
 L'objet de la e-poignée 433 MHZ est double :
 * la mesure de la température sur le couvercle de la casserole
@@ -48,6 +48,11 @@ La structure de ce paragraphe suit les articles de la nomenclature de la e-poign
 Les articles de visserie repérés [1], [2], [5], [6], [10], [11], [12], [14], [15], ne font pas l'objet de paragraphes spécifiques.
 
 Les autres repérés [3], [4], [9], [13], [16], font l'objet de paragraphes spécifiques.
+## La jupe [9]
+IMP3D
+## L'isolateur [13]
+Découpe laser
+
 ## Entretoise M5 équipée [16]
 L'entretoise M5 équipée [16] est constituée d'une entretoise M5 et d'un thermocouple approvisionnés dans le commerce. L'entretoise est modifiée en atelier selon les indications suivantes :
 * [Usinage d'une fraisure](http://fablabo.net/wiki/20170409091838)
@@ -99,9 +104,5 @@ Designation de la tâche | Founisseur | Type | Ref1| Ref2 | Note
   CI nu et stencil | A définir | Achat | Fichiers Gerber |  | 
   Lot de composants | A définir | Achat | BOM |  | 
   CI - CMS | [Iot city](http://www.citedelobjetconnecte.com/) | Fabrication | BOM + schémas |  | 
-  CI - Composants traversants | [RL](http://fablabo.net/wiki/Utilisateur:LERUSTE_REGIS) | Fabrication | BOM + schémas |  |
+  CI - Composants traversants | [RL](http://fablabo.net/wiki/Utilisateur:LERUSTE_REGIS) | Fabrication | BOM + schémas |  
 
-## La jupe [9]
-IMP3D
-## L'isolateur [13]
-Découpe laser
