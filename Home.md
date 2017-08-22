@@ -50,6 +50,7 @@ Les articles de visserie repérés [1], [2], [5], [6], [10], [11], [12], [14], [
 Les autres repérés [3], [4], [9], [13], [16], font l'objet de paragraphes spécifiques.
 ## La jupe [9]
 IMP3D
+![jupe-433](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/jupe-433.png)
 ## L'isolateur [13]
 Découpe laser
 
