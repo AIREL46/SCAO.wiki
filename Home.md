@@ -53,12 +53,15 @@ IMP3D
 ![jupe-433](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/jupe-433.png)
 ## L'isolateur [13]
 Découpe laser
-
+![Isolateur de la e-poignée 433 MHZ](https://github.com/AIREL46/SCAO/blob/master/Ping/LibreCAD/isolateur-433.png)
 ## Entretoise M5 équipée [16]
 L'entretoise M5 équipée [16] est constituée d'une entretoise M5 et d'un thermocouple approvisionnés dans le commerce. L'entretoise est modifiée en atelier selon les indications suivantes :
-* [Usinage d'une fraisure](http://fablabo.net/wiki/20170409091838)
+* ![Usinage d'une fraisure](http://fablabo.net/wiki/20170409091838)
 * Perçage d'un trou, de 1mm de diamêtre, à mi-hauteur de la partie hexagonale, pour permettre l'introduction du thermocouple
 * Introduction du thermocouple et maintien interne avec une goutte de super glu et maintien externe à l'aide du gaine thermorétractable.
+
+Une alternative est une entretoise spécifique en aluminium :
+![Entretoise aluminium de la e-poignée 433 MHZ](https://github.com/AIREL46/SCAO/blob/master/Ping/LibreCAD/ent-alu.png)
 
 ## Batterie LI-ION [4]
 ### Description 
