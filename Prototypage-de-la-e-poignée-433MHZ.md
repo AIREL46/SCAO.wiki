@@ -51,13 +51,13 @@ Ce paragraphe est structuré selon les articles de la nomenclature de la e-poign
 Les articles de visserie repérés [1], [2], [5], [6], [10], [11], [12], [14], [15], ne font pas l'objet de paragraphes spécifiques.
 
 Les autres repérés [3], [4], [9], [13], [16], font l'objet de paragraphes spécifiques.
-## Entretoise M5 équipée [16]
+## Entretoise M5 équipée
 ### Objet
 L'objet de l'entretoise est double :
-* de constituer la fixation mécanique de la e-p-433 sur le couvercle
-* de prévoir le logement du thermocouple pour qu'il puisse être correctement maintenu et positionner.
+* de constituer la fixation mécanique de la e-p-433 sur le couvercle [18]
+* de prévoir le logement du thermocouple [17] pour qu'il puisse être correctement maintenu et positionner.
 ### Conception
-L'entretoise M5 équipée [16] est constituée d'une entretoise M5 et d'un thermocouple approvisionnés dans le commerce. L'entretoise est modifiée en atelier selon les indications suivantes :
+L'entretoise M5 équipée est constituée d'une entretoise M5 [16] et d'un thermocouple [17] approvisionnés dans le commerce. L'entretoise est modifiée en atelier selon les indications suivantes :
 * [Usinage d'une fraisure](http://fablabo.net/wiki/20170409091838)
 ![Entretoise M5](http://fablabo.net/mediawiki/images/b/b0/Ent-M5.png)
 * Perçage d'un trou, de 1mm de diamêtre, à mi-hauteur de la partie hexagonale, pour permettre l'introduction du thermocouple
