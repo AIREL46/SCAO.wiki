@@ -52,6 +52,9 @@ Les articles de visserie repérés [1], [2], [5], [6], [10], [11], [12], [14], [
 Les autres repérés [3], [4], [9], [13], [16], font l'objet de paragraphes spécifiques.
 ## Entretoise M5 équipée [16]
 ### Objet
+L'objet de l'entretoise est double :
+* de constituer la fixation mécanique de la e-p-433 sur le couvercle
+* de prévoir le logement du thermocouple pour qu'il puisse être correctement maintenu et positionner.
 ### Conception
 L'entretoise M5 équipée [16] est constituée d'une entretoise M5 et d'un thermocouple approvisionnés dans le commerce. L'entretoise est modifiée en atelier selon les indications suivantes :
 * [Usinage d'une fraisure](http://fablabo.net/wiki/20170409091838)
@@ -62,20 +65,24 @@ L'entretoise M5 équipée [16] est constituée d'une entretoise M5 et d'un therm
 Une alternative est une entretoise spécifique en aluminium :
 ![Entretoise aluminium de la e-poignée 433 MHZ](https://github.com/AIREL46/SCAO/blob/master/Ping/LibreCAD/ent-alu.png)
 ### Réalisation
+Atelier salon
 ## La jupe [9]
 ### Objet
+La jupe [9] habille la partie inférieure de la e-p-433.
 ### Conception
 ![jupe-433](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/jupe-433.png)
 ### Réalisation
 IMP3D
 ## L'isolateur [13]
 ### Objet
+L'objet de l'isolateur est de réaliser une isolation thermique entre l'entretoise [16] et la jupe [9].
 ### Conception
 ![Isolateur de la e-poignée 433 MHZ](https://github.com/AIREL46/SCAO/blob/master/Ping/LibreCAD/isolateur-433.png)
 ### Réalisation
 Découpe laser
 ## Batterie LI-ION [4]
 ### Objet
+L'objet de la batterie LI-ION est l'alimentation en tension continue des circuits électroniques du CI CMS e-p-433 [3].
 ### Conception 
 La [Lithium Ion Battery - 400mAh](https://www.sparkfun.com/products/13851) est décrite sur les sites Wikipédia français et anglais :
 * [Accumulateur lithium-ion](https://fr.wikipedia.org/wiki/Accumulateur_lithium-ion)
@@ -90,6 +97,7 @@ Son utilisation nécessite :
 Approvisionnement.
 ## CI CMS e-p-433 [3]
 ### Objet
+L'objet du CI CMS e-p-433 [3] est de grouper toutes les composants électroniques de l'e-p-433 à l'exception du thermocouple.
 ### Conception
 ![Schéma du circuit CMS e-p-433](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-433/e-p-433.png)
 #### Conception des fonctions
