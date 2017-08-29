@@ -29,9 +29,10 @@ Niv|Designation | Founisseur | Type | Reference| Rep | Qty
  •| Isolateur | [Iot city](http://www.citedelobjetconnecte.com/) | Découpe laser | [Isolateur_a.dxf](https://github.com/AIREL46/SCAO/blob/master/Ping/LibreCAD/Isolateur_a.dxf) | 13 | 1
  •| Rondelles M3 |  | Achat |  | 14 | 4
  •| Vis M3 |  | Achat |  | 15 | 4
- •| Entretoise M5 équipée |  | Atelier |  | 16 | 1
- ••| Entretoise M5 |  | Achat |  |  | 1
- ••| Thermocouple type K |  | Achat |  |  | 1
+ •| Entretoise M5 équipée |  | Atelier |  |  | 1
+ ••| Entretoise M5 |  | Achat |  | 16 | 1
+ ••| Thermocouple type K |  | Achat |  | 17 | 1
+ •| Couvercle |  | Achat |  | 18 | 1
 
 La modélisation des différents sous-ensembles fait appel principalement à deux logiciels :
 * [Openscad](http://www.openscad.org/) pour les pièces fabriquées en impression 3D.
