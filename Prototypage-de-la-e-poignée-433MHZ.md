@@ -44,13 +44,15 @@ La fonction globale e-p-433 est la [mesure de la température](http://fablabo.ne
 * Le traitement du signal délivré par le thermocouple (filtrage, amplification, conversion analogique digitale)
 * La transmission radio vers le e-r-433
 * Des fonctions secondaires : Battery manager, calibration, [IHM](https://fr.wikipedia.org/wiki/Interactions_homme-machine). 
-# Recherche, conception et réalisation
-La structure de ce paragraphe suit les articles de la nomenclature de la e-poignée 433MHZ.
+# Description détaillée
+Ce paragraphe est structuré selon les articles de la nomenclature de la e-poignée 433MHZ.
 
 Les articles de visserie repérés [1], [2], [5], [6], [10], [11], [12], [14], [15], ne font pas l'objet de paragraphes spécifiques.
 
 Les autres repérés [3], [4], [9], [13], [16], font l'objet de paragraphes spécifiques.
 ## Entretoise M5 équipée [16]
+### Objet
+### Conception
 L'entretoise M5 équipée [16] est constituée d'une entretoise M5 et d'un thermocouple approvisionnés dans le commerce. L'entretoise est modifiée en atelier selon les indications suivantes :
 * [Usinage d'une fraisure](http://fablabo.net/wiki/20170409091838)
 ![Entretoise M5](http://fablabo.net/mediawiki/images/b/b0/Ent-M5.png)
@@ -59,16 +61,22 @@ L'entretoise M5 équipée [16] est constituée d'une entretoise M5 et d'un therm
 
 Une alternative est une entretoise spécifique en aluminium :
 ![Entretoise aluminium de la e-poignée 433 MHZ](https://github.com/AIREL46/SCAO/blob/master/Ping/LibreCAD/ent-alu.png)
-
+### Réalisation
 ## La jupe [9]
-IMP3D
+### Objet
+### Conception
 ![jupe-433](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/jupe-433.png)
+### Réalisation
+IMP3D
 ## L'isolateur [13]
-Découpe laser
+### Objet
+### Conception
 ![Isolateur de la e-poignée 433 MHZ](https://github.com/AIREL46/SCAO/blob/master/Ping/LibreCAD/isolateur-433.png)
-
+### Réalisation
+Découpe laser
 ## Batterie LI-ION [4]
-### Description 
+### Objet
+### Conception 
 La [Lithium Ion Battery - 400mAh](https://www.sparkfun.com/products/13851) est décrite sur les sites Wikipédia français et anglais :
 * [Accumulateur lithium-ion](https://fr.wikipedia.org/wiki/Accumulateur_lithium-ion)
 * [Lithium-ion battery](https://en.wikipedia.org/wiki/Lithium-ion_battery).
@@ -81,9 +89,10 @@ Son utilisation nécessite :
 ### Réalisation
 Approvisionnement.
 ## CI CMS e-p-433 [3]
-### Description
+### Objet
+### Conception
 ![Schéma du circuit CMS e-p-433](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-433/e-p-433.png)
-#### Description des fonctions
+#### Conception des fonctions
 ##### Amplificateur de thermocouple
 L'amplificateur de thermocouple est conçu à partir du circuit intégré [CMS](https://fr.wikipedia.org/wiki/Composant_mont%C3%A9_en_surface) [ANALOG DEVICES](http://www.analog.com/en/index.html) [AD8495](http://pdf.datasheetcatalog.com/datasheet/analogdevices2/AD8494_8495_8496_8497.pdf). Son schéma électrique :
 ![Schéma de l'amplificateur de thermocouple](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-433/e-p-433-amp.png)
@@ -97,7 +106,7 @@ L'amplificateur de thermocouple est conçu à partir du circuit intégré [CMS](
 ![Schéma du circuit LEDS](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-433/e-p-433-led.png)
 ##### Emetteur 433MHZ
 ![Schéma du circuit Emetteur](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-433/e-p-433-tr.png)
-### WBS
+### Réalisation (WBS)
 La réalisation du CI CMS e-p-433 [3] est traitée en un projet séparé. Il fait appel à un ["Work Breakdown Structure" (WBS)](https://en.wikipedia.org/wiki/Work_breakdown_structure). Le principe du WBS consiste à décomposer le projet en tâches élémentaires. Ces tâches sont représentées par le tableau ci-dessous :
 
 Designation de la tâche | Founisseur | Type | Ref1| Ref2 | Note
