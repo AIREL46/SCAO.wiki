@@ -1,4 +1,5 @@
- e-p-433
+# Contexte
+Dans le cadre du **S**ystème de **C**uisson **A**ssistée par **O**rdinateur [**SCAO**](http://fablabo.net/wiki/SCAO) et de son [prototype N°3](http://fablabo.net/wiki/SCAO#Prototype_n.C2.B03), la e-poignée 433MHZ [e-p-433](http://fablabo.net/wiki/E-poign%C3%A9e-433) est l'un des objets connectés de ce prototype.
 # Objet
 L'objet de la e-poignée 433 MHZ est double :
 * la mesure de la température sur le couvercle de la casserole
