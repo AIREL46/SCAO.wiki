@@ -1,5 +1,7 @@
 # Contexte
 Dans le cadre du **S**ystème de **C**uisson **A**ssistée par **O**rdinateur [**SCAO**](http://fablabo.net/wiki/SCAO) et de son [prototype N°3](http://fablabo.net/wiki/SCAO#Prototype_n.C2.B03), la e-poignée 433MHZ [e-p-433](http://fablabo.net/wiki/E-poign%C3%A9e-433) est l'un des objets connectés de ce prototype.
+
+Le prototypage définit par le [SCAO](http://fablabo.net/wiki/SCAO#Prototypage) est interprété, au sens large, comme regroupant toutes les activités qui concourent à la réalisation du prototype. Ces activités touchent les domaines de la recherche, de la conception et de la réalisation. Par exemples, pour la recherche, le dépot de brevet. Pour la conception, la modélisation 3D, la définition des schémas électriques, le dessin des circuits imprimés et la génération des fichiers informatiques compatibles aux machines numériques de réalisation. Pour la réalisation, le fablab, les entreprises spécialisées et l'atelier salon.
 # Objet
 L'objet de la e-poignée 433 MHZ est double :
 * la mesure de la température sur le couvercle de la casserole
@@ -42,8 +44,7 @@ La fonction globale e-p-433 est la [mesure de la température](http://fablabo.ne
 * Le traitement du signal délivré par le thermocouple (filtrage, amplification, conversion analogique digitale)
 * La transmission radio vers le e-r-433
 * Des fonctions secondaires : Battery manager, calibration, [IHM](https://fr.wikipedia.org/wiki/Interactions_homme-machine). 
-# Prototypage
-Le prototypage définit par le [SCAO](http://fablabo.net/wiki/SCAO#Prototypage) est interprété, au sens large, comme regroupant toutes les activités qui concourent à la réalisation du prototype. Ces activités touchent l'approvisionnement des composants, les réalisations matérielle et le logicielle.
+# Réalisation
 La structure de ce paragraphe suit les articles de la nomenclature de la e-poignée 433MHZ.
 
 Les articles de visserie repérés [1], [2], [5], [6], [10], [11], [12], [14], [15], ne font pas l'objet de paragraphes spécifiques.
