@@ -44,7 +44,7 @@ La fonction globale e-p-433 est la [mesure de la température](http://fablabo.ne
 * Le traitement du signal délivré par le thermocouple (filtrage, amplification, conversion analogique digitale)
 * La transmission radio vers le e-r-433
 * Des fonctions secondaires : Battery manager, calibration, [IHM](https://fr.wikipedia.org/wiki/Interactions_homme-machine). 
-# Réalisation
+# Recherche, conception et réalisation
 La structure de ce paragraphe suit les articles de la nomenclature de la e-poignée 433MHZ.
 
 Les articles de visserie repérés [1], [2], [5], [6], [10], [11], [12], [14], [15], ne font pas l'objet de paragraphes spécifiques.
