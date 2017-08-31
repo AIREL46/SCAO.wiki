@@ -68,7 +68,7 @@ Une alternative est une entretoise spécifique en aluminium :
 ### Réalisation du capteur de température
 Atelier salon
 #### Réalisation du thermocouple équipé
-
+![Thermocouple équipé](https://github.com/AIREL46/SCAO/blob/master/wiki/thermo-equ.png)
 #### Réalisation de l'entretoise spécifique
 ## La jupe [9]
 ### Objet
