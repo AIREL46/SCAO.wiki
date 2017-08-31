@@ -29,7 +29,7 @@ Niv|Designation | Founisseur | Type | Reference| Rep | Qty
  •| Isolateur | [Iot city](http://www.citedelobjetconnecte.com/) | Découpe laser | [Isolateur_a.dxf](https://github.com/AIREL46/SCAO/blob/master/Ping/LibreCAD/Isolateur_a.dxf) | 13 | 1
  •| Rondelles M3 |  | Achat |  | 14 | 4
  •| Vis M3 |  | Achat |  | 15 | 4
- •| Entretoise M5 équipée |  | Atelier |  |  | 1
+ •| Capteur de température |  | Atelier |  |  | 1
  ••| Entretoise M5 |  | Achat |  | 16 | 1
  ••| Thermocouple type K |  | Achat |  | 17 | 1
  •| Couvercle |  | Achat |  | 18 | 1
@@ -50,14 +50,14 @@ Ce paragraphe est structuré selon les articles de la nomenclature de la e-poign
 
 Les articles de visserie repérés [1], [2], [5], [6], [10], [11], [12], [14], [15], ne font pas l'objet de paragraphes spécifiques.
 
-Les autres repérés [3], [4], [9], [13], [16], font l'objet de paragraphes spécifiques.
-## Entretoise M5 équipée
+Les autres repérés [3], [4], [9], [13], [16] et [17], font l'objet de paragraphes spécifiques.
+## Capteur de température [16] et [17]
 ### Objet
-L'objet de l'entretoise est double :
+L'objet du capteur de température [16] et [17] est double :
 * de constituer la fixation mécanique de la e-p-433 sur le couvercle [18]
 * de prévoir le logement du thermocouple [17] pour qu'il puisse être correctement maintenu et positionner.
 ### Conception
-L'entretoise M5 équipée est constituée d'une entretoise M5 [16] et d'un thermocouple [17] approvisionnés dans le commerce. L'entretoise est modifiée en atelier selon les indications suivantes :
+Le capteur de température est constituée d'une entretoise M5 [16] et d'un thermocouple [17] approvisionnés dans le commerce. L'entretoise est modifiée en atelier selon les indications suivantes :
 * [Usinage d'une fraisure](http://fablabo.net/wiki/20170409091838)
 ![Entretoise M5](http://fablabo.net/mediawiki/images/b/b0/Ent-M5.png)
 * Perçage d'un trou, de 1mm de diamêtre, à mi-hauteur de la partie hexagonale, pour permettre l'introduction du thermocouple
@@ -65,8 +65,11 @@ L'entretoise M5 équipée est constituée d'une entretoise M5 [16] et d'un therm
 
 Une alternative est une entretoise spécifique en aluminium :
 ![Entretoise aluminium de la e-poignée 433 MHZ](https://github.com/AIREL46/SCAO/blob/master/Ping/LibreCAD/ent-alu.png)
-### Réalisation
+### Réalisation du capteur de température
 Atelier salon
+#### Réalisation du thermocouple équipé
+
+#### Réalisation de l'entretoise spécifique
 ## La jupe [9]
 ### Objet
 La jupe [9] habille la partie inférieure de la e-p-433.
