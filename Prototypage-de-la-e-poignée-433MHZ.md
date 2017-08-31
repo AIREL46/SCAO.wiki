@@ -29,9 +29,8 @@ Niv|Designation | Founisseur | Type | Reference| Rep | Qty
  •| Isolateur | [Iot city](http://www.citedelobjetconnecte.com/) | Découpe laser | [Isolateur_a.dxf](https://github.com/AIREL46/SCAO/blob/master/Ping/LibreCAD/Isolateur_a.dxf) | 13 | 1
  •| Rondelles M3 |  | Achat |  | 14 | 4
  •| Vis M3 |  | Achat |  | 15 | 4
- •| Capteur de température |  | Atelier |  |  | 1
- ••| Entretoise M5 |  | Achat |  | 16 | 1
- ••| Thermocouple type K |  | Achat |  | 17 | 1
+ •| Entretoise de fixation |  | Atelier |  | 16 | 1
+ •| Capteur de température |  | Atelier |  | 17 | 1
  •| Couvercle |  | Achat |  | 18 | 1
 
 La modélisation des différents sous-ensembles fait appel principalement à deux logiciels :
@@ -40,8 +39,8 @@ La modélisation des différents sous-ensembles fait appel principalement à deu
 
 # Description fonctionnelle
 ![Schéma fonctionnel de la e-poignée 433 MHZ](http://fablabo.net/mediawiki/images/1/16/E-p-433.png)
-La fonction globale e-p-433 est la [mesure de la température](http://fablabo.net/wiki/SCAO#Mesure_de_la_temp.C3.A9rature) sur l'entretoise [16] et sa transmission en mode radio au e-rupteur [e-r-433](http://fablabo.net/wiki/E-rupteur-433). Cette fonction se décline par :
-* La capture avec contact de la température sur l'entretoise [16] à l'aide d'un thermocouple
+La fonction globale e-p-433 est la [mesure de la température](http://fablabo.net/wiki/SCAO#Mesure_de_la_temp.C3.A9rature) sur l'entretoise de fixation [16] et sa transmission en mode radio au e-rupteur [e-r-433](http://fablabo.net/wiki/E-rupteur-433). Cette fonction se décline par :
+* La capture avec contact de la température sur l'entretoise [16] à l'aide d'un capteur de température [17]
 * Le traitement du signal délivré par le thermocouple (filtrage, amplification, conversion analogique digitale)
 * La transmission radio vers le e-r-433
 * Des fonctions secondaires : Battery manager, calibration, [IHM](https://fr.wikipedia.org/wiki/Interactions_homme-machine). 
@@ -51,25 +50,28 @@ Ce paragraphe est structuré selon les articles de la nomenclature de la e-poign
 Les articles de visserie repérés [1], [2], [5], [6], [10], [11], [12], [14], [15], ne font pas l'objet de paragraphes spécifiques.
 
 Les autres repérés [3], [4], [9], [13], [16] et [17], font l'objet de paragraphes spécifiques.
-## Capteur de température [16] et [17]
+## Entretoise de fixation [16]
 ### Objet
-L'objet du capteur de température [16] et [17] est double :
-* de constituer la fixation mécanique de la e-p-433 sur le couvercle [18]
-* de prévoir le logement du thermocouple [17] pour qu'il puisse être correctement maintenu et positionner.
-### Conception
-Le capteur de température est constituée d'une entretoise M5 [16] et d'un thermocouple [17] approvisionnés dans le commerce. L'entretoise est modifiée en atelier selon les indications suivantes :
+L'objet de l'entretoise de fixation [16] est de constituer la fixation mécanique de la e-p-433 sur le couvercle [18]. En complément, de prévoir le logement du capteur de température [17] pour qu'il puisse être correctement maintenu et positionner.
+### Conception et réalisation
+#### Version 1
+L'entretoise de fixation [16] est constituée d'une entretoise M5. Elle est modifiée en atelier selon les indications suivantes :
 * [Usinage d'une fraisure](http://fablabo.net/wiki/20170409091838)
 ![Entretoise M5](http://fablabo.net/mediawiki/images/b/b0/Ent-M5.png)
-* Perçage d'un trou, de 1mm de diamêtre, à mi-hauteur de la partie hexagonale, pour permettre l'introduction du thermocouple
-* Introduction du thermocouple et maintien interne avec une goutte de super glu et maintien externe à l'aide du gaine thermorétractable.
-
-Une alternative est une entretoise spécifique en aluminium :
+* Perçage d'un trou, de 1mm de diamêtre, à mi-hauteur de la partie hexagonale, pour permettre l'introduction du thermocouple.
+#### Version 2
+L'entretoise de fixation [16] est constituée d'une entretoise spécifique en aluminium :
 ![Entretoise aluminium de la e-poignée 433 MHZ](https://github.com/AIREL46/SCAO/blob/master/Ping/LibreCAD/ent-alu.png)
-### Réalisation du capteur de température
-Atelier salon
-#### Réalisation du thermocouple équipé
+## Capteur de température [17]
+### Objet
+L'objet du capteur de température est la mise à disposition d'une valeur électrique proportionnelle à la température du couvercle [18] de la casserole.
+### Conception et réalisation
+Le capteur de température [17] est conçu et réalisé à partir d'un thermocouple de type K qui utilise une jonction **chromel** (nickel + chrome) **/ alumel** (nickel + aluminium).
+En principe, un thermocouple peut être  fabriquer soi-même de  [manière "artisanal"](http://forums.futura-sciences.com/electronique/173470-fabrication-dun-thermocouple.html), j'ai moi-même essayé mais sans succès pour le moment. La difficulté est de réaliser la soudure du chromel et de l'alumel. Il faut faire appel à une source de chaleur qui permette d'atteindre la fusion des 2 alliages. De mon expérience, un briquet, la gazinière ou une lampe à souder de type "camping gaz" sont insuffisants. Dans le meilleur des cas, l'intensité de la source de chaleur permet aux 2 alliages de prendre la couleur rouge clair. En conclusion, un poste de soudure de type [chalumeau](https://fr.wikipedia.org/wiki/Chalumeau_(outil)) est nécessaire.
+#### Version 1
+* Introduction du thermocouple et maintien interne avec une goutte de super glu et maintien externe à l'aide du gaine thermorétractable.
+#### Version 2
 ![Thermocouple équipé](https://github.com/AIREL46/SCAO/blob/master/wiki/thermo-equ.png)
-#### Réalisation de l'entretoise spécifique
 ## La jupe [9]
 ### Objet
 La jupe [9] habille la partie inférieure de la e-p-433.
