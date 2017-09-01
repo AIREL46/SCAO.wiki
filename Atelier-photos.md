@@ -12,7 +12,7 @@ Ce bâti offre les réglages suivants :
   * hauteur
   * orientation.
 
-L'appareil de photo est un reflex numérique PENTAX K200D.
+L'appareil de photo est un reflex numérique [PENTAX K200D](https://www.fnac.com/Pentax-K200D-nu-kit-chargeur/a2233811/w-4?ectrans=1&ploc=9055543&Origin=EF_GOOGLE_FNAC_PHO&plid=&pcrid=104783831283&gclid=EAIaIQobChMIxreE7PqD1gIVSrftCh2Y2gYcEAAYASAAEgLWGPD_BwE&ptid=dsa-92483716349).
 Pour limiter le volume des fichiers, les réglages suivants sont préconisés :
 * Pixels enregistrés = <big>2M</big>
 * Niveau de qualité JPEG = <big>*</big>
