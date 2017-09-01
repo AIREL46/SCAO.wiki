@@ -71,6 +71,20 @@ Le capteur de température [17] est conçu et réalisé à partir d'un thermocou
 Un article de la revue Mesures atteste que [les thermocouples devraient représenter la plus grande part du marché en 2023](http://www.mesures.com/component/k2/item/14381-les-capteurs-de-temperature-a-la-fete).
 
 En principe, un thermocouple peut être  fabriquer soi-même de  [manière "artisanal"](http://forums.futura-sciences.com/electronique/173470-fabrication-dun-thermocouple.html), j'ai moi-même essayé mais sans succès pour le moment. La difficulté est de réaliser la soudure du chromel et de l'alumel. Il faut faire appel à une source de chaleur qui permette d'atteindre la fusion des 2 alliages. De mon expérience, un briquet, la gazinière ou une lampe à souder de type "camping gaz" sont insuffisants. Dans le meilleur des cas, l'intensité de la source de chaleur permet aux 2 alliages de prendre la couleur rouge clair. En conclusion, un poste de soudure de type [chalumeau](https://fr.wikipedia.org/wiki/Chalumeau_(outil)) est nécessaire.
+
+Un exemple de câble de thermocouple est montré ci-dessous :
+
+![Câble du thermocouple](https://github.com/AIREL46/SCAO/blob/master/wiki/thermo-cable.png)
+
+Il provient d'un thermocouple de [type K](https://fr.wikipedia.org/wiki/Thermocouple#Type_K), à l'origine, le câble était trop long, il a donc été coupé, ce câble :
+* longueur = 90 mm
+* la gaine est blanche/verte
+* les 2 fils :
+  * vert (recouvert d'une gaine thermorétractable bleue)
+  * blanc (recouvert d'une gaine thermorétractable blanche)
+Les mesures à l'Ohmêtre des 2 fils donnent :
+* R(vert) = 8 Ohms
+* R(blanc) = 3,5 Ohms.
 #### Version 1
 * Introduction du thermocouple dans le trou de l'entretoise. Sont maintien est assuré par :
   * une goutte de super glu introduite dans le trou
