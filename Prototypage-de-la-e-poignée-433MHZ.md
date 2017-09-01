@@ -82,6 +82,7 @@ Il provient d'un thermocouple de [type K](https://fr.wikipedia.org/wiki/Thermoco
 * les 2 fils :
   * vert (recouvert d'une gaine thermorétractable bleue)
   * blanc (recouvert d'une gaine thermorétractable blanche)
+
 Les mesures à l'Ohmêtre des 2 fils donnent :
 * R(vert) = 8 Ohms
 * R(blanc) = 3,5 Ohms.
