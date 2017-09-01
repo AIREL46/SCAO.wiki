@@ -66,7 +66,7 @@ L'entretoise de fixation [16] est constituée d'une entretoise spécifique en al
 ### Objet
 L'objet du capteur de température est la mise à disposition d'une valeur électrique proportionnelle à la température du couvercle [18] de la casserole.
 ### Conception et réalisation
-Le capteur de température [17] est conçu et réalisé à partir d'un thermocouple de type K qui utilise une jonction **chromel** (nickel + chrome) **/ alumel** (nickel + aluminium).
+Le capteur de température [17] est conçu et réalisé à partir d'un thermocouple de type K qui utilise une jonction **chromel** (nickel + chrome) **/ alumel** (nickel + aluminium). [Les thermocouples devraient représenter la plus grande part du marché en 2023](http://www.mesures.com/component/k2/item/14381-les-capteurs-de-temperature-a-la-fete).
 En principe, un thermocouple peut être  fabriquer soi-même de  [manière "artisanal"](http://forums.futura-sciences.com/electronique/173470-fabrication-dun-thermocouple.html), j'ai moi-même essayé mais sans succès pour le moment. La difficulté est de réaliser la soudure du chromel et de l'alumel. Il faut faire appel à une source de chaleur qui permette d'atteindre la fusion des 2 alliages. De mon expérience, un briquet, la gazinière ou une lampe à souder de type "camping gaz" sont insuffisants. Dans le meilleur des cas, l'intensité de la source de chaleur permet aux 2 alliages de prendre la couleur rouge clair. En conclusion, un poste de soudure de type [chalumeau](https://fr.wikipedia.org/wiki/Chalumeau_(outil)) est nécessaire.
 #### Version 1
 * Introduction du thermocouple dans le trou de l'entretoise. Sont maintien est assuré par :
