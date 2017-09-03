@@ -62,6 +62,9 @@ L'entretoise de fixation [16] est constituée d'une entretoise M5. Elle est modi
 #### Version 2
 L'entretoise de fixation [16] est constituée d'une entretoise spécifique en aluminium :
 ![Entretoise aluminium de la e-poignée 433 MHZ](https://github.com/AIREL46/SCAO/blob/master/Ping/LibreCAD/ent-alu.png)
+
+![Entretoise aluminium de la e-poignée 433 MHZ](https://github.com/AIREL46/SCAO/blob/master/wiki/ent-alu-photo.png)
+
 ## Capteur de température [17]
 ### Objet
 L'objet du capteur de température est la mise à disposition d'une valeur électrique proportionnelle à la température du couvercle [18] de la casserole.
