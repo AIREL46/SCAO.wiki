@@ -73,6 +73,9 @@ Le capteur de température [17] est conçu et réalisé à partir d'un thermocou
 
 Un article de la revue Mesures atteste que [les thermocouples devraient représenter la plus grande part du marché en 2023](http://www.mesures.com/component/k2/item/14381-les-capteurs-de-temperature-a-la-fete).
 
+La photo ci-contre  montre la [soudure chaude](https://fr.wikipedia.org/wiki/Thermocouple)
+![Thermocouple soudure](https://github.com/AIREL46/SCAO/blob/master/wiki/thermo-soud.png) d'un thermocouple de type K.
+
 En principe, un thermocouple peut être  fabriquer soi-même de  [manière "artisanal"](http://forums.futura-sciences.com/electronique/173470-fabrication-dun-thermocouple.html), j'ai moi-même essayé mais sans succès pour le moment. La difficulté est de réaliser la soudure du chromel et de l'alumel. Il faut faire appel à une source de chaleur qui permette d'atteindre la fusion des 2 alliages. De mon expérience, un briquet, la gazinière ou une lampe à souder de type "camping gaz" sont insuffisants. Dans le meilleur des cas, l'intensité de la source de chaleur permet aux 2 alliages de prendre la couleur rouge clair. En conclusion, un poste de soudure de type [chalumeau](https://fr.wikipedia.org/wiki/Chalumeau_(outil)) est nécessaire. Par exemple le [micro chalumeau](https://www.multirex.net/micro-chalumeau-2800,fr,4,200024.cfm).
 
 Un exemple de câble de thermocouple est montré ci-dessous :
