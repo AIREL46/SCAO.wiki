@@ -1,15 +1,15 @@
 # Contexte
-Dans le cadre du **S**ystème de **C**uisson **A**ssistée par **O**rdinateur [**SCAO**](http://fablabo.net/wiki/SCAO) et de son [prototype N°3](http://fablabo.net/wiki/SCAO#Prototype_n.C2.B03), la e-poignée 433MHZ [e-p-433](http://fablabo.net/wiki/E-poign%C3%A9e-433) est l'un des objets connectés de ce prototype.
+Dans le cadre du **S**ystème de **C**uisson **A**ssistée par **O**rdinateur [**SCAO**](http://fablabo.net/wiki/SCAO) et de son [prototype N°3](http://fablabo.net/wiki/SCAO#Prototype_n.C2.B03), la [e-poignée 433MHZ](http://fablabo.net/wiki/E-poign%C3%A9e-433), en abréviation **e-p-433**, est l'un des objets connectés de ce prototype.
 
 Le prototypage définit par le [SCAO](http://fablabo.net/wiki/SCAO#Prototypage) est interprété, au sens large, comme regroupant toutes les activités qui concourent à la réalisation du prototype.
 # Objet
-L'objet de la e-poignée 433 MHZ est double :
+L'objet de la e-p-433 est double :
 * la mesure de la température sur le couvercle de la casserole
 * la transmission de la valeur mesurée au e-rupteur 433 MHZ.
 # Description physique
-![Assemblage de la e-poignée 433 MHZ](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/Assemblage_d.png)
+![Assemblage de la e-p-433](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/Assemblage_d.png)
 
-La e-poignée 433 MHZ communique avec le e-rupteur par  radio.
+La e-p-433 communique avec le e-rupteur par radio.
 Elle est équipé de 2 amplificateurs de thermocouple, une batterie LI-ION, un chargeur de batterie, d'un microcontrôleur Teensy 3.2 et un émetteur 433 MHZ. Dans un effort de miniaturisation, un circuit imprimé regroupe ces composants (CMS et traversants).
 # Nomenclature
 Une nomenclature permet de répertorier les éléments de la e-poignée 433, la première colonne indique le niveau de décomposition :
@@ -40,10 +40,10 @@ La modélisation des différents sous-ensembles fait appel principalement à deu
 # Description fonctionnelle
 ![Schéma fonctionnel de la e-poignée 433 MHZ](http://fablabo.net/mediawiki/images/1/16/E-p-433.png)
 La fonction globale e-p-433 est la [mesure de la température](http://fablabo.net/wiki/SCAO#Mesure_de_la_temp.C3.A9rature) sur l'entretoise de fixation [16] et sa transmission en mode radio au e-rupteur [e-r-433](http://fablabo.net/wiki/E-rupteur-433). Cette fonction se décline par :
-* La capture avec contact de la température sur l'entretoise [16] à l'aide d'un capteur de température [17]
+* La capture avec contact de la température sur l'entretoise de fixation [16] à l'aide d'un capteur de température [17]
 * Le traitement du signal délivré par le thermocouple (filtrage, amplification, conversion analogique digitale)
 * La transmission radio vers le e-r-433
-* Des fonctions secondaires : Battery manager, calibration, [IHM](https://fr.wikipedia.org/wiki/Interactions_homme-machine). 
+* Des fonctions secondaires : Battery manager, calibration et [IHM](https://fr.wikipedia.org/wiki/Interactions_homme-machine). 
 # Description détaillée
 Ce paragraphe est structuré selon les articles de la nomenclature de la e-poignée 433MHZ.
 
@@ -52,8 +52,28 @@ Les articles de visserie repérés [1], [2], [5], [6], [10], [11], [12], [14], [
 Les autres repérés [3], [4], [9], [13], [16] et [17], font l'objet de paragraphes spécifiques.
 ## Entretoise de fixation [16]
 ### Objet
-L'objet de l'entretoise de fixation [16] est de constituer la fixation mécanique de la e-p-433 sur le couvercle [18]. En complément, de prévoir le logement du capteur de température [17] pour qu'il puisse être correctement maintenu et positionner.
+L'objet de l'entretoise de fixation [16] est de :
+* constituer la fixation mécanique de la e-p-433 sur le couvercle [18]. 
+* En complément, de prévoir le logement du capteur de température [17] pour qu'il puisse être correctement maintenu et positionner.
 ### Conception et réalisation
+Le couvercle de la casserole [18] est représenté sur la photo ci-dessous :
+
+![Vue de dessus du couvercle](https://github.com/AIREL46/SCAO/blob/master/wiki/couv-dessus.png)
+
+Sur ce couvercle :
+* au centre, une tige filetée M5 soudée, prévue par le constructeur pour fixer sa poignée, dans notre cas la e-p-433,
+* sur la photo ci-dessous, une surface circulaire plane, d'un diamêtre d'environ 38 mm. Après serrage de l'entretoise, sur cette surface, nous pouvons imaginer :
+  * une fixation correcte de l'ensemble e-p-443,
+  * un contact thermique dont la qualité va dépendre de 2 paramêtres :
+     * l'intimité de contact des deux pièces,
+     * de l'importance de leur surface commune.
+
+![Partie plate du couvercle](https://github.com/AIREL46/SCAO/blob/master/wiki/couv-plat.png) 
+
+Sur la photo ci-dessous, le détail de la tige filetée M5 :
+
+![Tige filletée M3](https://github.com/AIREL46/SCAO/blob/master/wiki/couv-M3.png)
+
 #### Version 1
 L'entretoise de fixation [16] est constituée d'une entretoise M5. Elle est modifiée en atelier selon les indications suivantes :
 * [Usinage d'une fraisure](http://fablabo.net/wiki/20170409091838)
@@ -76,7 +96,7 @@ Un article de la revue Mesures atteste que [les thermocouples devraient représe
 La photo ci-contre  montre la [soudure chaude](https://fr.wikipedia.org/wiki/Thermocouple)
 ![Thermocouple soudure](https://github.com/AIREL46/SCAO/blob/master/wiki/thermo-soud.png) d'un thermocouple de type K.
 
-En principe, un thermocouple peut être  fabriquer soi-même de  [manière "artisanal"](http://forums.futura-sciences.com/electronique/173470-fabrication-dun-thermocouple.html), j'ai moi-même essayé mais sans succès pour le moment. La difficulté est de réaliser la soudure du chromel et de l'alumel. Il faut faire appel à une source de chaleur qui permette d'atteindre la fusion des 2 alliages. De mon expérience, un briquet, la gazinière ou une lampe à souder de type "camping gaz" sont insuffisants. Dans le meilleur des cas, l'intensité de la source de chaleur permet aux 2 alliages de prendre la couleur rouge clair. En conclusion, un poste de soudure de type [chalumeau](https://fr.wikipedia.org/wiki/Chalumeau_(outil)) est nécessaire. Par exemple le [micro chalumeau](https://www.multirex.net/micro-chalumeau-2800,fr,4,200024.cfm).
+En principe, un thermocouple peut être  fabriquer soi-même de  [manière "artisanal"](http://forums.futura-sciences.com/electronique/173470-fabrication-dun-thermocouple.html), j'ai moi-même essayé mais sans succès pour le moment. La difficulté est de réaliser la soudure du chromel et de l'alumel. Il faut faire appel à une source de chaleur qui permette d'atteindre la fusion des 2 alliages. De mon expérience, la température atteinte à l'aide d'un briquet, de la gazinière ou d'une lampe à souder de type "camping gaz" est insuffisante. Dans le meilleur des cas, l'intensité de la source de chaleur permet aux 2 alliages de prendre la couleur rouge clair. En conclusion, un poste de soudure de type [chalumeau](https://fr.wikipedia.org/wiki/Chalumeau_(outil)) est nécessaire. Par exemple le [micro chalumeau](https://www.multirex.net/micro-chalumeau-2800,fr,4,200024.cfm).
 
 Un exemple de câble de thermocouple est montré ci-dessous :
 
@@ -92,6 +112,7 @@ Il provient d'un thermocouple de [type K](https://fr.wikipedia.org/wiki/Thermoco
 Les mesures à l'Ohmêtre des 2 fils donnent :
 * R(vert) = 8 Ohms
 * R(blanc) = 3,5 Ohms.
+Ces mesures mettent en évidence les valeurs non négligeables des résistances des 2 fils constituants du thermocouple.
 #### Version 1
 * Introduction du thermocouple dans le trou de l'entretoise. Sont maintien est assuré par :
   * une goutte de super glu introduite dans le trou
@@ -103,12 +124,12 @@ Les mesures à l'Ohmêtre des 2 fils donnent :
 La jupe [9] habille la partie inférieure de la e-p-433.
 ### Conception
 ![jupe-433](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/jupe-433.png)
-### Réalisation
+### Réalisationson
 IMP3D
 ## L'isolateur [13]
 ### Objet
 L'objet de l'isolateur est de réaliser une isolation thermique entre l'entretoise [16] et la jupe [9].
-### Conception
+### Conceptionson
 ![Isolateur de la e-poignée 433 MHZ](https://github.com/AIREL46/SCAO/blob/master/Ping/LibreCAD/isolateur-433.png)
 ### Réalisation
 Découpe laser
@@ -157,7 +178,7 @@ Designation de la tâche | Founisseur | Type | Ref1| Ref2 | Note
  Génération BOM | [Kicad](http://kicad-pcb.org/) | [Eeschema](http://kicad-pcb.org/discover/eeschema/) | e-p-433 | [e-p-433.ods](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-433/e-p-433.ods) | LibreOffice Calc
   Edition PCB | [Kicad](http://kicad-pcb.org/) | [Pcbnew](http://kicad-pcb.org/discover/pcbnew/) | e-p-433.kicad_pcb | e-p-433.net |
   Génération fichiers GERBER | [Kicad](http://kicad-pcb.org/) | [Pcbnew](http://kicad-pcb.org/discover/pcbnew/) | [e-p-433.kicad_pcb](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-433/e-p-433.kicad_pcb) | Gerber | 
-  Génération plan de per## CI CMS e-p-433 [3]çage | [Kicad](http://kicad-pcb.org/) | [Pcbnew](http://kicad-pcb.org/discover/pcbnew/) | e-p-433.kicad_pcb |[e-p-433.drl](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-433/e-p-433.drl) | 
+  Génération plan de perçage | [Kicad](http://kicad-pcb.org/) | [Pcbnew](http://kicad-pcb.org/discover/pcbnew/) | e-p-433.kicad_pcb |[e-p-433.drl](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-433/e-p-433.drl) | 
   CI nu et stencil | A définir | Achat | Fichiers Gerber |  | 
   Lot de composants | A définir | Achat | BOM |  | 
   CI - CMS | [Iot city](http://www.citedelobjetconnecte.com/) | Fabrication | BOM + schémas |  | 
