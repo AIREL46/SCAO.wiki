@@ -29,14 +29,14 @@ Niv|Designation | Founisseur | Type | Reference| Rep | Qty
  •| Isolateur | [Iot city](http://www.citedelobjetconnecte.com/) | Découpe laser | [Isolateur_a.dxf](https://github.com/AIREL46/SCAO/blob/master/Ping/LibreCAD/Isolateur_a.dxf) | 13 | 1
  •| Rondelles M3 |  | Achat |  | 14 | 4
  •| Vis M3 |  | Achat |  | 15 | 4
- •| Entretoise de fixation |  | Atelier |  | 16 | 1
+ •| Entretoise de fixation |  https://github.com/AIREL46/SCAO/blob/master/wiki/ent-alu-dessus.png| Atelier |  | 16 | 1
  •| Capteur de température |  | Atelier |  | 17 | 1
  •| Couvercle |  | Achat |  | 18 | 1
 
 La modélisation des différents sous-ensembles fait appel principalement à deux logiciels :
 * [Openscad](http://www.openscad.org/) pour les pièces fabriquées en impression 3D.
 * [kicad](http://www.kicad-pcb.org/) pour le CI CMS e-p-433.
-
+https://github.com/AIREL46/SCAO/blob/master/wiki/ent-alu-dessus.png
 # Description fonctionnelle
 ![Schéma fonctionnel de la e-poignée 433 MHZ](http://fablabo.net/mediawiki/images/1/16/E-p-433.png)
 La fonction globale e-p-433 est la [mesure de la température](http://fablabo.net/wiki/SCAO#Mesure_de_la_temp.C3.A9rature) sur l'entretoise de fixation [16] et sa transmission en mode radio au e-rupteur [e-r-433](http://fablabo.net/wiki/E-rupteur-433). Cette fonction se décline par :
@@ -86,16 +86,18 @@ Elle est modifiée en atelier selon les indications suivantes :
 L'entretoise de fixation [16] est constituée d'une entretoise spécifique en aluminium :
 * Le dessin de l'entretoise :
 ![Dessin de l'entretoise aluminium de la e-p-433](https://github.com/AIREL46/SCAO/blob/master/Ping/LibreCAD/ent-alu.png)
-* La photo de l'entretoise :
+* La photo de l'entretoise vue de dessus :
 
 ![Vue de dessus de l'entretoise alu](https://github.com/AIREL46/SCAO/blob/master/wiki/ent-alu-dessus.png)
+
+* La photo de l'entretoise vue de dessous :
+
+![Vue de dessus de l'entretoise alu](https://github.com/AIREL46/SCAO/blob/master/wiki/ent-alu-dessous.png)
 
 * La photo de l'entretoise avec ses 3 entretoises M3 :
 
 ![Entretoise avec ses 3 entretoises M3](https://github.com/AIREL46/SCAO/blob/master/wiki/ent-alu-dessus-3ent.png)
 ## Capteur de température [17]
-* La photo de l'entretoise avec le capteur de température
-![Entretoise aluminium de la e-poignée 433 MHZ](https://github.com/AIREL46/SCAO/blob/master/wiki/ent-alu-photo.png)
 ### Objet
 L'objet du capteur de température est la mise à disposition d'une valeur électrique proportionnelle à la température du couvercle [18] de la casserole.
 ### Conception et réalisation
@@ -129,6 +131,10 @@ Ces mesures mettent en évidence les valeurs non négligeables des résistances 
   * une gaine thermorétractable pour envelopper l'ensemble entretoise/thermocouple.
 #### Version 2
 ![Thermocouple équipé](https://github.com/AIREL46/SCAO/blob/master/wiki/thermo-equ.png)
+
+* La photo de l'entretoise avec le capteur de température
+
+![Entretoise aluminium de la e-poignée 433 MHZ](https://github.com/AIREL46/SCAO/blob/master/wiki/ent-alu-photo.png)
 ## La jupe [9]
 ### Objet
 La jupe [9] habille la partie inférieure de la e-p-433.
