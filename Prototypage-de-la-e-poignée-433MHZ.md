@@ -75,17 +75,27 @@ Sur la photo ci-dessous, le détail de la tige filetée M5 :
 ![Tige filletée M3](https://github.com/AIREL46/SCAO/blob/master/wiki/couv-M3.png)
 
 #### Version 1
-L'entretoise de fixation [16] est constituée d'une entretoise M5. Elle est modifiée en atelier selon les indications suivantes :
+L'entretoise de fixation [16] est constituée d'une entretoise M5.
+![Entretoise standard M5](https://github.com/AIREL46/SCAO/blob/master/wiki/ent-standard.png)
+
+Elle est modifiée en atelier selon les indications suivantes :
 * [Usinage d'une fraisure](http://fablabo.net/wiki/20170409091838)
 ![Entretoise M5](http://fablabo.net/mediawiki/images/b/b0/Ent-M5.png)
 * Perçage d'un trou, de 1mm de diamêtre, à mi-hauteur de la partie hexagonale, pour permettre l'introduction du thermocouple.
 #### Version 2
 L'entretoise de fixation [16] est constituée d'une entretoise spécifique en aluminium :
-![Entretoise aluminium de la e-poignée 433 MHZ](https://github.com/AIREL46/SCAO/blob/master/Ping/LibreCAD/ent-alu.png)
+* Le dessin de l'entretoise :
+![Dessin de l'entretoise aluminium de la e-p-433](https://github.com/AIREL46/SCAO/blob/master/Ping/LibreCAD/ent-alu.png)
+* La photo de l'entretoise :
 
-![Entretoise aluminium de la e-poignée 433 MHZ](https://github.com/AIREL46/SCAO/blob/master/wiki/ent-alu-photo.png)
+![Vue de dessus de l'entretoise alu](https://github.com/AIREL46/SCAO/blob/master/wiki/ent-alu-dessus.png)
 
+* La photo de l'entretoise avec ses 3 entretoises M3 :
+
+![Entretoise avec ses 3 entretoises M3](https://github.com/AIREL46/SCAO/blob/master/wiki/ent-alu-dessus-3ent.png)
 ## Capteur de température [17]
+* La photo de l'entretoise avec le capteur de température
+![Entretoise aluminium de la e-poignée 433 MHZ](https://github.com/AIREL46/SCAO/blob/master/wiki/ent-alu-photo.png)
 ### Objet
 L'objet du capteur de température est la mise à disposition d'une valeur électrique proportionnelle à la température du couvercle [18] de la casserole.
 ### Conception et réalisation
