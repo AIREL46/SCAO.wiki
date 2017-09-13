@@ -124,6 +124,7 @@ Il provient d'un thermocouple de [type K](https://fr.wikipedia.org/wiki/Thermoco
 Les mesures à l'Ohmêtre des 2 fils donnent :
 * R(vert) = 8 Ohms
 * R(blanc) = 3,5 Ohms.
+
 Ces mesures mettent en évidence les valeurs non négligeables des résistances des 2 fils constituants du thermocouple.
 #### Version 1
 * Introduction du thermocouple dans le trou de l'entretoise. Sont maintien est assuré par :
@@ -132,9 +133,13 @@ Ces mesures mettent en évidence les valeurs non négligeables des résistances 
 #### Version 2
 ![Thermocouple équipé](https://github.com/AIREL46/SCAO/blob/master/wiki/thermo-equ.png)
 
-* La photo de l'entretoise avec le capteur de température
+* La photo de l'entretoise avec le capteur de température :
 
 ![Entretoise aluminium de la e-poignée 433 MHZ](https://github.com/AIREL46/SCAO/blob/master/wiki/ent-alu-photo.png)
+
+Le capteur de température équipé de son thermocouple est introduit dans le trou prévu à cet effet. La vis de serrage noire (visible sur la photo) assure le maintien du capteur. Son serrage est effectuer avec une clé [Allen](https://fr.wikipedia.org/wiki/Cl%C3%A9_Allen) de 2.
+
+Les 3 entretoises M3 sont prévues pour assurer la fixation de l'isolateur [13].
 ## La jupe [9]
 ### Objet
 La jupe [9] habille la partie inférieure de la e-p-433.
