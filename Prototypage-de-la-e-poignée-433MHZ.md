@@ -6,6 +6,7 @@ Le prototypage définit par le [SCAO](http://fablabo.net/wiki/SCAO#Prototypage) 
 L'objet de la e-p-433 est double :
 * la mesure de la température sur le couvercle de la casserole
 * la transmission de la valeur mesurée au e-rupteur 433 MHZ.
-Deux version :
+
+Deux versions :
 * [V1](https://github.com/AIREL46/SCAO/wiki/Prototypage-de-la-e-poign%C3%A9e-433MHZ-V1)
 * [V2](https://github.com/AIREL46/SCAO/wiki/Prototypage-de-la-e-poign%C3%A9e-433MHZ-V2)
