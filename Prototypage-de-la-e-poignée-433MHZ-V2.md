@@ -1,9 +1,12 @@
-La version V2 utilise des sondes de température, LM35 ou DS18B20, à la place des thermocouples.
+La version V2 utilise des capteurs de température, LM35 ou DS18B20, à la place des thermocouples.
 
 Sur le site [Carnet du maker](https://www.carnetdumaker.net) :
-* [Interfacer la sonde LM35 avec une carte Arduino](https://www.carnetdumaker.net/articles/mesurer-une-temperature-avec-un-capteur-lm35-et-une-carte-arduino-genuino/)
-* [Interfacer la sonde DS18B20 avec une carte Arduino](https://www.carnetdumaker.net/articles/mesurer-une-temperature-avec-un-capteur-1-wire-ds18b20-et-une-carte-arduino-genuino/)
+* [Interfacer le capteur LM35 avec une carte Arduino](https://www.carnetdumaker.net/articles/mesurer-une-temperature-avec-un-capteur-lm35-et-une-carte-arduino-genuino/)
+* [Interfacer le capteur DS18B20 avec une carte Arduino](https://www.carnetdumaker.net/articles/mesurer-une-temperature-avec-un-capteur-1-wire-ds18b20-et-une-carte-arduino-genuino/)
 
+Comparaison :
+* Le capteur LM35 est une capteur analogique qui délivre une tension proportionnelle à la température (-55°C à +150°C dans sa version la plus précise et avec le montage adéquat. Chaque degré Celsius correspond à une tension de +10mV. 
+* le capteur DS18B20 est un capteur de température numérique intégrant tout le nécessaire requis pour faire la mesure : capteur analogique, convertisseur analogique / numérique, électronique de communication et alimentation. Il communique via un bus 1-Wire et possède une résolution numérique de 12 bits (programmable, voir chapitre bonus) avec une plage de mesure de -55°C à +125°C. La précision analogique du capteur est de 0,5°C entre -10°C et +85°C. 
 # Description physique
 ![Assemblage de la e-p-433](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/Assemblage_d.png)
 
