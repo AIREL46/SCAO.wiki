@@ -3,8 +3,8 @@ La version V2 utilise des capteurs de température, LM35 ou DS18B20, à la place
 Sur le site [Carnet du maker](https://www.carnetdumaker.net) :
 * [Interfacer le capteur LM35 avec une carte Arduino](https://www.carnetdumaker.net/articles/mesurer-une-temperature-avec-un-capteur-lm35-et-une-carte-arduino-genuino/)
 * [Interfacer le capteur DS18B20 avec une carte Arduino](https://www.carnetdumaker.net/articles/mesurer-une-temperature-avec-un-capteur-1-wire-ds18b20-et-une-carte-arduino-genuino/)
-** [datasheet](https://datasheets.maximintegrated.com/en/ds/DS18B20-PAR.pdf)
-** [dimensions du boîtier TO-92](http://eesemi.com/to92.htm)
+*  [datasheet](https://datasheets.maximintegrated.com/en/ds/DS18B20-PAR.pdf)
+*  [dimensions du boîtier TO-92](http://eesemi.com/to92.htm)
 
 Comparaison :
 * Le capteur LM35 est une capteur analogique qui délivre une tension proportionnelle à la température (-55°C à +150°C). Chaque degré Celsius correspond à une tension de +10mV. La précision garantie par le fabricant est de +/-1°C à 25°C et +/-1.5°C à -55°C ou +150°C pour la version la moins précise, ce qui est largement suffisant pour la plupart des applications. La version plus précise du LM35 (nommée "LM35A") a une précision garantie de +/-0.5°C à 25°C et +/-1°C à -55°C ou +150°C.
