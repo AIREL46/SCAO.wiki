@@ -1,3 +1,7 @@
+La version V2 utilise des sondes de température, LM35 ou DS18B20, à la place des thermocouples.
+
+[Interfacer la sonde DS18B20 avec une carte Arduino](https://www.carnetdumaker.net/articles/mesurer-une-temperature-avec-un-capteur-1-wire-ds18b20-et-une-carte-arduino-genuino/)
+
 # Description physique
 ![Assemblage de la e-p-433](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/Assemblage_d.png)
 
