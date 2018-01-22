@@ -2,6 +2,8 @@ La version V2 utilise des capteurs de température, LM35 ou DS18B20, à la place
 
 Sur le site [Carnet du maker](https://www.carnetdumaker.net) :
 * [Interfacer le capteur LM35 avec une carte Arduino](https://www.carnetdumaker.net/articles/mesurer-une-temperature-avec-un-capteur-lm35-et-une-carte-arduino-genuino/)
+  * [datasheet](http://www.ti.com/lit/ds/symlink/lm35.pdf)
+  * [dimensions du boîtier TO-92](http://eesemi.com/to92.htm)
 * [Interfacer le capteur DS18B20 avec une carte Arduino](https://www.carnetdumaker.net/articles/mesurer-une-temperature-avec-un-capteur-1-wire-ds18b20-et-une-carte-arduino-genuino/)
   *  [datasheet](https://datasheets.maximintegrated.com/en/ds/DS18B20-PAR.pdf)
   *  [dimensions du boîtier TO-92](http://eesemi.com/to92.htm)
