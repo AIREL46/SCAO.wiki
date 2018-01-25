@@ -28,7 +28,7 @@ Niv|Designation | Founisseur | Type | Reference| Rep | Qty
  •| Entretoises M3 | |Achat |  | 5 | 4
  •| Rondelles |  | Achat |  | 6 | 4
  •| Jupe |[Iot city](http://www.citedelobjetconnecte.com/) | IMP3D | [jupe-433.gcode](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/jupe-433.gcode) | 7 | 1
- •| Entretoises M3 |  | Achat |  | 11 | 4
+ •| Entretoises M3 |  | Achat |  | 8 | 4
  •| Isolateur | [Iot city](http://www.citedelobjetconnecte.com/) | Découpe laser | [Isolateur_a.dxf](https://github.com/AIREL46/SCAO/blob/master/Ping/LibreCAD/Isolateur_a.dxf) | 9 | 1
  •| Rondelles M3 |  | Achat |  | 10 | 4
  •| Vis M3 |  | Achat |  | 11 | 4
