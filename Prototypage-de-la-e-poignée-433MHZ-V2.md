@@ -27,15 +27,16 @@ Niv|Designation | Founisseur | Type | Reference| Rep | Qty
 •| Lithium Ion Battery - 400mAh  | [Sparkfun](https://www.sparkfun.com) |Achat|[PRT-13851](https://www.sparkfun.com/products/13851 )|4|1
  •| Entretoises M3 | |Achat |  | 5 | 4
  •| Rondelles |  | Achat |  | 6 | 4
- •| Jupe |[Iot city](http://www.citedelobjetconnecte.com/) | IMP3D | [jupe-433.gcode](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/jupe-433.gcode) | 7 | 1
- •| Entretoises M3 |  | Achat |  | 8 | 4
- •| Isolateur | [Iot city](http://www.citedelobjetconnecte.com/) | Découpe laser | [Isolateur_a.dxf](https://github.com/AIREL46/SCAO/blob/master/Ping/LibreCAD/Isolateur_a.dxf) | 9 | 1
- •| Rondelles M3 |  | Achat |  | 10 | 4
- •| Vis M3 |  | Achat |  | 11 | 4
- •| Entretoise de fixation |  https://github.com/AIREL46/SCAO/blob/master/wiki/ent-alu-dessus.png| Atelier |  | 12 | 1
- •| Capteur de température |  | Atelier |  | 13 | 1
- •| Vis M4 - 4 (capteur) |  | Achat |  | 14 | 1
- •| Couvercle |  | Achat |  | 15 | 1
+ •| Capteur de température | DS 18B 2O | Achat |  | 7 | 1
+ •| Jupe |[Iot city](http://www.citedelobjetconnecte.com/) | IMP3D | [jupe-433.gcode](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/jupe-433.gcode) | 8 | 1
+ •| Entretoises M3 |  | Achat |  | 9 | 4
+ •| Isolateur | [Iot city](http://www.citedelobjetconnecte.com/) | Découpe laser | [Isolateur_a.dxf](https://github.com/AIREL46/SCAO/blob/master/Ping/LibreCAD/Isolateur_a.dxf) | 10 | 1
+ •| Rondelles M3 |  | Achat |  | 11 | 4
+ •| Vis M3 |  | Achat |  | 12 | 4
+ •| Entretoise de fixation |  https://github.com/AIREL46/SCAO/blob/master/wiki/ent-alu-dessus.png| Atelier |  | 13 | 1
+ •| Capteur de température | DS 18B 2O | Achat |  | 14 | 1
+ •| Vis M4 - 4 (capteur) |  | Achat |  | 15 | 1
+ •| Couvercle |  | Achat |  | 16 | 1
 
 La modélisation des différents sous-ensembles fait appel principalement à deux logiciels :
 * [Openscad](http://www.openscad.org/) pour les pièces fabriquées en impression 3D.
