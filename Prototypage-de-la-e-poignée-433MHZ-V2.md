@@ -30,9 +30,12 @@ Niv|Designation | Founisseur | Type | Reference| Rep | Qty
  •| Capteur de température | DS 18B 2O | Achat |  | 7 | 1
  •| Jupe |[Iot city](http://www.citedelobjetconnecte.com/) | IMP3D | [jupe-433.gcode](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/jupe-433.gcode) | 8 | 1
  •| Entretoises M3 |  | Achat |  | 9 | 4
+ •| Vis M3 |  | Achat |  | 10 | 4
+ •| Rondelles M3 |  | Achat |  | 11 | 4
  •| Isolateur | [Iot city](http://www.citedelobjetconnecte.com/) | Découpe laser | [Isolateur_a.dxf](https://github.com/AIREL46/SCAO/blob/master/Ping/LibreCAD/Isolateur_a.dxf) | 12 | 1
  •| Rondelles M3 |  | Achat |  | 13 | 4
  •| Vis M3 |  | Achat |  | 14 | 4
+ •| Entretoises M3 |  | Achat |  | 15 | 4
  •| Entretoise de fixation |  https://github.com/AIREL46/SCAO/blob/master/wiki/ent-alu-dessus.png| Atelier |  | 16 | 1
  •| Capteur de température | DS 18B 2O | Achat |  | 17 | 1
  •| Vis M4 - 4 (capteur) |  | Achat |  | 18 | 1
