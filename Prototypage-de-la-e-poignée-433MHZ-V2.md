@@ -23,7 +23,8 @@ Niv|Designation | Founisseur | Type | Reference| Rep | Qty
 ------------|------------|-------------|-------------|-------------|-------------|-------------
 •|Vis M3 | |Achat||1|4
 • | Rondelles M3 | |Achat ||2| 4
-•|CI e-p-433 |[RL](http://fablabo.net/wiki/Utilisateur:LERUSTE_REGIS)|Management|  WBS   |  3  |  1 |
+•|Plate-forme d'essais e-p-433 |[RL](http://fablabo.net/wiki/Utilisateur:LERUSTE_REGIS)|Management|   |  3  |  1 |
+•|3a|[RL](o.net/wiki/Utilisateur:LERUSTE_REGIS)|Management|   |  3  |  1 |
 •| Lithium Ion Battery - 400mAh  | [Sparkfun](https://www.sparkfun.com) |Achat|[PRT-13851](https://www.sparkfun.com/products/13851 )|4|1
  •| Entretoises M3 | |Achat |  | 5 | 4
  •| Rondelles |  | Achat |  | 6 | 4
