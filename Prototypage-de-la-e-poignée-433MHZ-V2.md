@@ -25,11 +25,13 @@ Niv|Designation | Founisseur | Type | Reference| Rep | Qty
 • | Rondelles M3 - ep=0.4 |[Bricovis](https://www.bricovis.fr/std/accueil.php) |Achat ||2| 4
 •|Plate-forme d'essais équipée e-p-433 |[RL](http://fablabo.net/wiki/Utilisateur:LERUSTE_REGIS)|Management|   |  3  |  1 |
 ••|Chargeur|[SparkFun LiPo Charger Basic - Mini-USB](https://www.sparkfun.com/products/10401)|Achat|   |  3a  |  1 |
-••|Bread board|[Platine enfichable](http://www.conrad.fr/ce/fr/product/1572787/Platine-enfichable-TRU-COMPONENTS-0165-40-8-8010-1398700-transparent-Nbr-total-de-poles-400-L-x-l-x-h-84-x-543-x-9-m/?ref=detview1&rt=detview1&rb=2)|Achat|   |  3b  |  1 |
-••|Entretoise M2.5 X 4.8 - 6|[Bricovis](https://www.bricovis.fr/std/accueil.php)|Achat|   |  3c  |  1 |
-••|Plate-forme d'essais|[LNA Prototypes](http://www.lna-proto.com/)|Achat|[plateforme-essais.stl](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/plateforme-essais.stl)|  3d  |  1 |
-••|Rondelle M2.5 - ep=0.4|[Bricovis](https://www.bricovis.fr/std/accueil.php)|Achat|   |  3e |  1 |
+••|Vis M2.5 X 6.7|[Bricovis](https://www.bricovis.fr/std/accueil.php)|Achat|   |  3b  |  1 |
+••|Rondelle isolante M2.5 ep=?|[Bricovis](https://www.bricovis.fr/std/accueil.php)|Achat|   |  3c  |  1 |
+••|Entretoise M2.5 X 4.8 - 6|[Bricovis](https://www.bricovis.fr/std/accueil.php)|Achat|   |  3d  |  1 |
+••|Rondelle isolante M2.5 ep=?|[Bricovis](https://www.bricovis.fr/std/accueil.php)|Achat|   |  3e  |  1 |
 ••|Ecrou M2.5 - ep=1.6 |[Bricovis](https://www.bricovis.fr/std/accueil.php)|Achat|   |  3f  |  1 |
+••|Bread board|[Platine enfichable](http://www.conrad.fr/ce/fr/product/1572787/Platine-enfichable-TRU-COMPONENTS-0165-40-8-8010-1398700-transparent-Nbr-total-de-poles-400-L-x-l-x-h-84-x-543-x-9-m/?ref=detview1&rt=detview1&rb=2)|Achat|   |  3g  |  1 |
+••|Plate-forme d'essais|[LNA Prototypes](http://www.lna-proto.com/)|Achat|[plateforme-essais.stl](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/plateforme-essais.stl)|  3h  |  1 |
 •| Lithium Ion Battery - 400mAh  | [Sparkfun](https://www.sparkfun.com) |Achat|[PRT-13851](https://www.sparkfun.com/products/13851 )|4|1
  •| Entretoises M3 |[Bricovis](https://www.bricovis.fr/std/accueil.php)|Achat |  | 5 | 4
  •| Rondelles |[Bricovis](https://www.bricovis.fr/std/accueil.php)| Achat |  | 6 | 4
