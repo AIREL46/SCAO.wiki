@@ -39,12 +39,12 @@ Niv|Designation | Founisseur | Type | Reference| Rep | Qty
  •| Jupe |[LNA Prototypes](http://www.lna-proto.com/)| IMP3D | [jupe-433.stl](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/jupe-433.stl) | 8 | 1
  •| Entretoises M3X5-8 |[Bricovis](https://www.bricovis.fr/std/accueil.php)| Achat |  | 9 | 4
  •| Vis M3 |[Bricovis](https://www.bricovis.fr/std/accueil.php)| Achat |  | 10 | 4
- •| Rondelles M3 |[Bricovis](https://www.bricovis.fr/std/accueil.php)| Achat |  | 11 | 4
- •| Isolateur | [LNA Prototypes](http://www.lna-proto.com/)| Découpe laser | [Isolateur_a.dxf](https://github.com/AIREL46/SCAO/blob/master/Ping/LibreCAD/Isolateur_a.dxf) | 12 | 1
+ •| Rondelles M3 ep=0.4 |[Bricovis](https://www.bricovis.fr/std/accueil.php)| Achat |  | 11 | 4
+ •| Isolateur ep=10| [LNA Prototypes](http://www.lna-proto.com/)| Découpe laser | [Isolateur_a.dxf](https://github.com/AIREL46/SCAO/blob/master/Ping/LibreCAD/Isolateur_a.dxf) | 12 | 1
  •| Rondelles M3-ep=0.4|[Bricovis](https://www.bricovis.fr/std/accueil.php)| Achat |  | 13 | 4
  •| Vis M3X4 |[Bricovis](https://www.bricovis.fr/std/accueil.php)| Achat |  | 14 | 4
  •| Entretoises M3X4.7/8.1 |[Bricovis](https://www.bricovis.fr/std/accueil.php)| Achat |  | 15 | 4
- •| Entretoise de fixation |  https://github.com/AIREL46/SCAO/blob/master/wiki/ent-alu-dessus.png| Atelier |  | 16 | 1
+ •| Entretoise de fixation ep=10|  https://github.com/AIREL46/SCAO/blob/master/wiki/ent-alu-dessus.png| Atelier |  | 16 | 1
  •| Capteur de température DS 18B 2O| [Conrad](http://www.conrad.fr) | Achat | [1123323 - 62](http://www.conrad.fr/ce/fr/product/1123323/CI-linaire-Capteur-de-temprature-Maxim-Integrated-DS18B20-Numrique-local-1-Wire-TO-92-3-1-pcs?queryFromSuggest=true) | 17 | 1
  •| Vis M4 - 4 (capteur) |[Bricovis](https://www.bricovis.fr/std/accueil.php)| Achat |  | 18 | 1
  •| Couvercle |  | Achat |  | 19 | 1
