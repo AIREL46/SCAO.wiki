@@ -20,4 +20,5 @@ La photo, à destination de sites Internet, nécessite les précautions suivante
   * Niveau de qualité JPEG = <big>*</big>.
 * Pour la photo culinaire, de ne pas utiliser le flash, de compenser le manque éventuel de lumière en mettant à profit le montage sur pied de l'appareil qui permet d'optimiser le couple <big>temps de pose</big> et <big>valeur d'ouverture</big> :
   * programmer la prise de vue avec <big>retardateur</big> (2 secondes) pour éviter les bougés liés à l'appui sur le déclencheur, ce réglage est accessible à l'aide du menu **Fn** (mode Pr. de vues)
-  * utiliser le mode de capture <big>M</big> (manuel) et effectuer les réglages de temps de pose et de valeur d'ouverture (appui simultané sur le bouton **AV**)à l'aide de la **molette de réglages**.
+  * utiliser le mode de capture <big>M</big> (manuel) et effectuer les réglages de temps de pose et de valeur d'ouverture (appui simultané sur le bouton **AV**)à l'aide de la **molette de réglages**
+  * si la sensibilité est réglé sur **AUTO**, en mode de capture <big>M</big>, sa valeur est : **ISO 100**, si la plage dynamique est réglé sur **ARRET** ou **ISO 200**, sur **ON**.
