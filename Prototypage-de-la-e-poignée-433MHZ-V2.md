@@ -40,7 +40,7 @@ Niv|Designation | Founisseur | Type | Reference| Rep | Qty
  •| Entretoises M3X5-8 |[Bricovis](https://www.bricovis.fr/std/accueil.php)| Achat |  | 9 | 4
  •| Vis M3 |[Bricovis](https://www.bricovis.fr/std/accueil.php)| Achat |  | 10 | 4
  •| Rondelles M3 ep=0.4 |[Bricovis](https://www.bricovis.fr/std/accueil.php)| Achat |  | 11 | 4
- •| Isolateur ep=10| [LNA Prototypes](http://www.lna-proto.com/)| Découpe laser | [Isolateur_a.dxf](https://github.com/AIREL46/SCAO/blob/master/Ping/LibreCAD/Isolateur_a.dxf) | 12 | 1
+ •| Isolateur ep=2.54| [LNA Prototypes](http://www.lna-proto.com/)| Découpe laser | [Isolateur_a.dxf](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/isolateur-bruno.stl) | 12 | 1
  •| Rondelles M3-ep=0.4|[Bricovis](https://www.bricovis.fr/std/accueil.php)| Achat |  | 13 | 4
  •| Vis M3X4 |[Bricovis](https://www.bricovis.fr/std/accueil.php)| Achat |  | 14 | 4
  •| Entretoises M3X4.7/8.1 |[Bricovis](https://www.bricovis.fr/std/accueil.php)| Achat |  | 15 | 4
