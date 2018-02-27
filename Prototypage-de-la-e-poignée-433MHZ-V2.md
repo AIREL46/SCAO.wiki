@@ -91,7 +91,8 @@ Sur la photo ci-dessous, le détail de la tige filetée M5 :
 
 L'entretoise de fixation [16] est constituée d'une entretoise spécifique en laiton :
 * Le dessin de l'entretoise :
-![Dessin de l'entretoise aluminium de la e-p-433-v2](https://github.com/AIREL46/SCAO/blob/master/Ping/LibreCAD/ent-alu.png)
+![Dessin en 2D de l'entretoise de fixation de la e-p-433-v2](https://github.com/AIREL46/SCAO/blob/master/Ping/LibreCAD/ent-fixation.png)
+![Dessin en 3D de l'entretoise de fixation de la e-p-433-v2](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/ent-fixation.png)
 ## Capteur de température [17]
 ### Objet
 L'objet du capteur de température est la mise à disposition d'une valeur électrique proportionnelle à la température du couvercle [18] de la casserole.
