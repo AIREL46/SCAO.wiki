@@ -54,7 +54,7 @@ La modélisation des différents sous-ensembles fait appel principalement à deu
 * [kicad](http://www.kicad-pcb.org/) pour le CI CMS e-p-433.
 https://github.com/AIREL46/SCAO/blob/master/wiki/ent-alu-dessus.png
 # Description fonctionnelle
-![Schéma fonctionnel de la e-poignée 433 MHZ](http://fablabo.net/mediawiki/images/1/16/E-p-433.png)
+![Schéma fonctionnel de la e-poignée 433 MHZ](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-433/e-p-433-v2.png)
 La fonction globale e-p-433 est la [mesure de la température](http://fablabo.net/wiki/SCAO#Mesure_de_la_temp.C3.A9rature) sur l'entretoise de fixation [16] et sa transmission en mode radio au e-rupteur [e-r-433](http://fablabo.net/wiki/E-rupteur-433). Cette fonction se décline par :
 * La capture avec contact de la température sur l'entretoise de fixation [16] à l'aide d'un capteur de température [17]
 * Le traitement du signal délivré par le thermocouple (filtrage, amplification, conversion analogique digitale)
