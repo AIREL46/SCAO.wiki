@@ -17,7 +17,7 @@ Comparaison :
 La e-p-433 communique avec le e-rupteur par radio.
 Elle est équipé de 2 entrées de sonde de température, une batterie LI-ION, un chargeur de batterie, d'un microcontrôleur Teensy 3.2 et un émetteur 433 MHZ. Dans un effort de miniaturisation, un circuit imprimé regroupe ces composants (CMS et traversants).
 # Nomenclature
-Une nomenclature permet de répertorier les éléments de la e-poignée 433, la première colonne indique le niveau de décomposition :
+Une nomenclature permet de répertorier les éléments de la e-poignée 433, la première colonne indique le niveau de décomposition :2
 
 Niv|Designation | Founisseur | Type | Reference| Rep | Qty
 ------------|------------|-------------|-------------|-------------|-------------|-------------
@@ -90,8 +90,10 @@ Sur la photo ci-dessous, le détail de la tige filetée M5 :
 ![Tige filletée M3](https://github.com/AIREL46/SCAO/blob/master/wiki/couv-M3.png)
 
 L'entretoise de fixation [16] est constituée d'une entretoise spécifique en laiton :
-* Le dessin de l'entretoise :
+* Le dessin en 2D de l'entretoise :
 ![Dessin en 2D de l'entretoise de fixation de la e-p-433-v2](https://github.com/AIREL46/SCAO/blob/master/Ping/LibreCAD/ent-fixation.png)
+
+* Le dessin en 3D de l'entretoise :
 ![Dessin en 3D de l'entretoise de fixation de la e-p-433-v2](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/ent-fixation.png)
 ## Capteur de température [17]
 ### Objet
