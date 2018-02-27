@@ -57,19 +57,19 @@ https://github.com/AIREL46/SCAO/blob/master/wiki/ent-alu-dessus.png
 ![Schéma fonctionnel de la e-poignée 433 MHZ](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-433/e-p-433-v2.png)
 La fonction globale e-p-433 est la [mesure de la température](http://fablabo.net/wiki/SCAO#Mesure_de_la_temp.C3.A9rature) sur l'entretoise de fixation [16] et sa transmission en mode radio au e-rupteur [e-r-433](http://fablabo.net/wiki/E-rupteur-433). Cette fonction se décline par :
 * La capture avec contact de la température sur l'entretoise de fixation [16] à l'aide d'un capteur de température [17]
-* Le traitement du signal délivré par le thermocouple (filtrage, amplification, conversion analogique digitale)
+* Le traitement des données délivrées par les thermomètres digitaux
 * La transmission radio vers le e-r-433
 * Des fonctions secondaires : Battery manager, calibration et [IHM](https://fr.wikipedia.org/wiki/Interactions_homme-machine). 
 # Description détaillée
-Ce paragraphe est structuré selon les articles de la nomenclature de la e-poignée 433MHZ.
+Ce paragraphe est structuré selon les articles de la nomenclature de la e-p-433-v2.
 
-Les articles de visserie repérés [1], [2], [5], [6], [10], [11], [12], [14], [15], ne font pas l'objet de paragraphes spécifiques.
+Les articles de visserie repérés [1], [2], [5], [6], [10], [11], [13], [14], [15], [18], ne font pas l'objet de paragraphes spécifiques.
 
-Les autres repérés [3], [4], [9], [13], [16] et [17], font l'objet de paragraphes spécifiques.
+Les autres repérés [3], [4], [7], [8], [9], [12], [16] et [17], font l'objet de paragraphes spécifiques.
 ## Entretoise de fixation [16]
 ### Objet
 L'objet de l'entretoise de fixation [16] est de :
-* constituer la fixation mécanique de la e-p-433 sur le couvercle [18]. 
+* constituer la fixation mécanique de la e-p-433-v2 sur le couvercle [19]. 
 * En complément, de prévoir le logement du capteur de température [17] pour qu'il puisse être correctement maintenu et positionner.
 ### Conception et réalisation
 Le couvercle de la casserole [18] est représenté sur la photo ci-dessous :
@@ -79,7 +79,7 @@ Le couvercle de la casserole [18] est représenté sur la photo ci-dessous :
 Sur ce couvercle :
 * au centre, une tige filetée M5 soudée, prévue par le constructeur pour fixer sa poignée, dans notre cas la e-p-433,
 * sur la photo ci-dessous, une surface circulaire plane, d'un diamêtre d'environ 38 mm. Après serrage de l'entretoise, sur cette surface, nous pouvons imaginer :
-  * une fixation correcte de l'ensemble e-p-443,
+  * une fixation correcte de l'ensemble e-p-443-v2,
   * un contact thermique dont la qualité va dépendre de 2 paramêtres :
      * l'intimité de contact des deux pièces,
      * de l'importance de leur surface commune.
@@ -90,16 +90,8 @@ Sur la photo ci-dessous, le détail de la tige filetée M5 :
 
 ![Tige filletée M3](https://github.com/AIREL46/SCAO/blob/master/wiki/couv-M3.png)
 
-#### Version 1
-L'entretoise de fixation [16] est constituée d'une entretoise M5.
-![Entretoise standard M5](https://github.com/AIREL46/SCAO/blob/master/wiki/ent-standard.png)
-
-Elle est modifiée en atelier selon les indications suivantes :
-* [Usinage d'une fraisure](http://fablabo.net/wiki/20170409091838)
-![Entretoise M5](http://fablabo.net/mediawiki/images/b/b0/Ent-M5.png)
-* Perçage d'un trou, de 1mm de diamêtre, à mi-hauteur de la partie hexagonale, pour permettre l'introduction du thermocouple.
 #### Version 2
-L'entretoise de fixation [16] est constituée d'une entretoise spécifique en aluminium :
+L'entretoise de fixation [16] est constituée d'une entretoise spécifique en laiton :
 * Le dessin de l'entretoise :
 ![Dessin de l'entretoise aluminium de la e-p-433](https://github.com/AIREL46/SCAO/blob/master/Ping/LibreCAD/ent-alu.png)
 * La photo de l'entretoise vue de dessus :
