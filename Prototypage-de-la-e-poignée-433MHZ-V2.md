@@ -39,7 +39,7 @@ Niv|Designation | Founisseur | Type | Reference| Rep | Qty
  •| Jupe |[LNA Prototypes](http://www.lna-proto.com/)| IMP3D | [jupe-433.stl](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/jupe-433.stl) | 8 | 1
  •| Entretoises M3X5-8 |[Bricovis](https://www.bricovis.fr/std/accueil.php)| Achat |  | 9 | 4
  •| Vis M3 |[Bricovis](https://www.bricovis.fr/std/accueil.php)| Achat |  | 10 | 4
- •| Rondelles M3 ep=0.4 |[Bricovis](https://www.bricovis.fr/std/accueil.php)| Achat |  | 11 | 4
+ •| Rondelles M3 ep=0.4 |[Bricovis](https://www.bricovis.fr/std/accueil.php)| Achaluminiumat |  | 11 | 4
  •| Isolateur ep=2.54| [LNA Prototypes](http://www.lna-proto.com/)| Découpe laser | [isolateur-bruno.stl](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/isolateur-bruno.stl) | 12 | 1
  •| Rondelles M3-ep=0.4|[Bricovis](https://www.bricovis.fr/std/accueil.php)| Achat |  | 13 | 4
  •| Vis M3X4 |[Bricovis](https://www.bricovis.fr/std/accueil.php)| Achat |  | 14 | 4
@@ -51,11 +51,10 @@ Niv|Designation | Founisseur | Type | Reference| Rep | Qty
 
 La modélisation des différents sous-ensembles fait appel principalement à deux logiciels :
 * [Openscad](http://www.openscad.org/) pour les pièces fabriquées en impression 3D.
-* [kicad](http://www.kicad-pcb.org/) pour le CI CMS e-p-433.
-https://github.com/AIREL46/SCAO/blob/master/wiki/ent-alu-dessus.png
+* [kicad](http://www.kicad-pcb.org/) pour le schéma électrique de l'e-p-433-v2.
 # Description fonctionnelle
-![Schéma fonctionnel de la e-poignée 433 MHZ](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-433/e-p-433-v2.png)
-La fonction globale e-p-433 est la [mesure de la température](http://fablabo.net/wiki/SCAO#Mesure_de_la_temp.C3.A9rature) sur l'entretoise de fixation [16] et sa transmission en mode radio au e-rupteur [e-r-433](http://fablabo.net/wiki/E-rupteur-433). Cette fonction se décline par :
+![Schéma fonctionnel de la e-p-433-v2](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-433/e-p-433-v2.png)
+La fonction globale e-p-433-v2 est la [mesure de la température](http://fablabo.net/wiki/SCAO#Mesure_de_la_temp.C3.A9rature) sur l'entretoise de fixation [16] et sa transmission en mode radio au e-rupteur [e-r-433](http://fablabo.net/wiki/E-rupteur-433). Cette fonction se décline par :
 * La capture avec contact de la température sur l'entretoise de fixation [16] à l'aide d'un capteur de température [17]
 * Le traitement des données délivrées par les thermomètres digitaux
 * La transmission radio vers le e-r-433
@@ -90,21 +89,9 @@ Sur la photo ci-dessous, le détail de la tige filetée M5 :
 
 ![Tige filletée M3](https://github.com/AIREL46/SCAO/blob/master/wiki/couv-M3.png)
 
-#### Version 2
 L'entretoise de fixation [16] est constituée d'une entretoise spécifique en laiton :
 * Le dessin de l'entretoise :
-![Dessin de l'entretoise aluminium de la e-p-433](https://github.com/AIREL46/SCAO/blob/master/Ping/LibreCAD/ent-alu.png)
-* La photo de l'entretoise vue de dessus :
-
-![Vue de dessus de l'entretoise alu](https://github.com/AIREL46/SCAO/blob/master/wiki/ent-alu-dessus.png)
-
-* La photo de l'entretoise vue de dessous :
-
-![Vue de dessus de l'entretoise alu](https://github.com/AIREL46/SCAO/blob/master/wiki/ent-alu-dessous.png)
-
-* La photo de l'entretoise avec ses 3 entretoises M3 :
-
-![Entretoise avec ses 3 entretoises M3](https://github.com/AIREL46/SCAO/blob/master/wiki/ent-alu-dessus-3ent.png)
+![Dessin de l'entretoise aluminium de la e-p-433-v2](https://github.com/AIREL46/SCAO/blob/master/Ping/LibreCAD/ent-alu.png)
 ## Capteur de température [17]
 ### Objet
 L'objet du capteur de température est la mise à disposition d'une valeur électrique proportionnelle à la température du couvercle [18] de la casserole.
