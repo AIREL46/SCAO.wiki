@@ -9,7 +9,7 @@ Sur le site [Carnet du maker](https://www.carnetdumaker.net) :
   *  [dimensions du boîtier TO-92](http://eesemi.com/to92.htm)
 
 Comparaison :
-* Le capteur LM35 est une capteur analogique qui délivre une tension proportionnelle à la température (-55°C à +150°C). Chaque degré Celsius correspond à une tension de +10mV. La précision garantie par le fabricant est de +/-1°C à 25°C et +/-1.5°C à -55°C ou +150°C pour la version la moins précise, ce qui est largement suffisant pour la plupart des applications. La version plus précise du LM35 (nommée "LM35A") a une précision garantie de +/-0.5°C à 25°C et +/-1°C à -55°C ou +150°C.
+* Le capteur LM35 est une capteur analogique qui délivre une tension proportionnelle à la température (-55°C à +150°C). Chaque degré Celsius correspond à une tension de +10mV. La précision garantie par le fabricant est de +/-1°C à 25°C et +/-1.5°C à -55°C ou +150°C pour la version la moins précise, ce qui est largement suffisan2t pour la plupart des applications. La version plus précise du LM35 (nommée "LM35A") a une précision garantie de +/-0.5°C à 25°C et +/-1°C à -55°C ou +150°C.
 * le capteur DS18B20 est un capteur de température numérique intégrant tout le nécessaire requis pour faire la mesure : capteur analogique, convertisseur analogique / numérique, électronique de communication et alimentation. Il communique via un bus 1-Wire et possède une résolution numérique de 12 bits (programmable, voir chapitre bonus) avec une plage de mesure de -55°C à +125°C. La précision analogique du capteur est de 0,5°C entre -10°C et +85°C. 
 # Description physique
 ![Assemblage de la e-p-433](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/Assemblage_f.png)
@@ -27,7 +27,7 @@ Niv|Designation | Founisseur | Type | Reference| Rep | Qty
 ••| Charger-Mini-USB|[SparkFun](https://www.sparkfun.com)|Achat| [PRT-10401](https://www.sparkfun.com/products/10401)|  3a  |  1 |
 ••|Vis M2.5 X 6.7|[Bricovis](https://www.bricovis.fr/std/accueil.php)|Achat|   |  3b  |  1 |
 ••|Rondelle isolante M2.5 ep=1.3|[Bricovis](https://www.bricovis.fr/std/accueil.php)|Achat|   |  3c  |  1 |
-••|Entretoise M2.5 X 4.8 - 6|[Bricovis](https://www.bricovis.fr/std/accueil.php)|Achat|   |  3d  |  1 |
+••|Entretoise M2.5 X 4.8 - 6|[Bricovis](https://www.bricovis.fr/std/accueil.php)|Achat|  2 |  3d  |  1 |
 ••|Rondelle isolante M2.5 ep=1.3|[Bricovis](https://www.bricovis.fr/std/accueil.php)|Achat|   |  3e  |  1 |
 ••|Ecrou M2.5 - ep=1.6 |[Bricovis](https://www.bricovis.fr/std/accueil.php)|Achat|   |  3f  |  1 |
 ••|Bread board|[Conrad](http://www.conrad.fr)|Achat|[1572787 - 62](http://www.conrad.fr/ce/fr/product/1572787/Platine-enfichable-TRU-COMPONENTS-0165-40-8-8010-1398700-transparent-Nbr-total-de-poles-400-L-x-l-x-h-84-x-543-x-9-m/?ref=detview1&rt=detview1&rb=2)|  3g  |  1 |
@@ -99,36 +99,8 @@ L'entretoise de fixation [16] est constituée d'une entretoise spécifique en la
 ### Objet
 L'objet du capteur de température est la mise à disposition d'une valeur électrique proportionnelle à la température du couvercle [18] de la casserole.
 ### Conception et réalisation
-Le capteur de température [17] est conçu et réalisé à partir d'un thermocouple de type K qui utilise une jonction **chromel** (nickel + chrome) **/ alumel** (nickel + aluminium).
+Le capteur de température [17] est conçu et réalisé à partir d'un 
 
-Un article de la revue Mesures atteste que [les thermocouples devraient représenter la plus grande part du marché en 2023](http://www.mesures.com/component/k2/item/14381-les-capteurs-de-temperature-a-la-fete).
-
-La photo ci-contre  montre la [soudure chaude](https://fr.wikipedia.org/wiki/Thermocouple)
-![Thermocouple soudure](https://github.com/AIREL46/SCAO/blob/master/wiki/thermo-soud.png) d'un thermocouple de type K.
-
-En principe, un thermocouple peut être  fabriquer soi-même de  [manière "artisanal"](http://forums.futura-sciences.com/electronique/173470-fabrication-dun-thermocouple.html), j'ai moi-même essayé mais sans succès pour le moment. La difficulté est de réaliser la soudure du chromel et de l'alumel. Il faut faire appel à une source de chaleur qui permette d'atteindre la fusion des 2 alliages. De mon expérience, la température atteinte à l'aide d'un briquet, de la gazinière ou d'une lampe à souder de type "camping gaz" est insuffisante. Dans le meilleur des cas, l'intensité de la source de chaleur permet aux 2 alliages de prendre la couleur rouge clair. En conclusion, un poste de soudure de type [chalumeau](https://fr.wikipedia.org/wiki/Chalumeau_(outil)) est nécessaire. Par exemple le [micro chalumeau](https://www.multirex.net/micro-chalumeau-2800,fr,4,200024.cfm).
-
-Un exemple de câble de thermocouple est montré ci-dessous :
-
-![Câble du thermocouple](https://github.com/AIREL46/SCAO/blob/master/wiki/thermo-cable.png)
-
-Il provient d'un thermocouple de [type K](https://fr.wikipedia.org/wiki/Thermocouple#Type_K), à l'origine, le câble était trop long, il a donc été coupé, ce câble :
-* longueur = 90 mm
-* la gaine est blanche/verte
-* les 2 fils :
-  * vert (recouvert d'une gaine thermorétractable bleue)
-  * blanc (recouvert d'une gaine thermorétractable blanche)
-
-Les mesures à l'Ohmêtre des 2 fils donnent :
-* R(vert) = 8 Ohms
-* R(blanc) = 3,5 Ohms.
-
-Ces mesures mettent en évidence les valeurs non négligeables des résistances des 2 fils constituants du thermocouple.
-#### Version 1
-* Introduction du thermocouple dans le trou de l'entretoise. Sont maintien est assuré par :
-  * une goutte de super glu introduite dans le trou
-  * une gaine thermorétractable pour envelopper l'ensemble entretoise/thermocouple.
-#### Version 2
 ![Thermocouple équipé](https://github.com/AIREL46/SCAO/blob/master/wiki/thermo-equ.png)
 
 * La photo de l'entretoise avec le capteur de température :
