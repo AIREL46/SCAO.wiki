@@ -10,7 +10,7 @@ Sur le site [Carnet du maker](https://www.carnetdumaker.net) :
 
 Comparaison :
 * Le capteur LM35 est une capteur analogique qui délivre une tension proportionnelle à la température (-55°C à +150°C). Chaque degré Celsius correspond à une tension de +10mV. La précision garantie par le fabricant est de +/-1°C à 25°C et +/-1.5°C à -55°C ou +150°C pour la version la moins précise, ce qui est largement suffisan2t pour la plupart des applications. La version plus précise du LM35 (nommée "LM35A") a une précision garantie de +/-0.5°C à 25°C et +/-1°C à -55°C ou +150°C.
-* le capteur DS18B20 est un capteur de température numérique (thermomètre digital) intégrant tout le nécessaire requis pour faire la mesure : capteur analogique, convertisseur analogique / numérique, électronique de communication et alimentation. Il communique via un bus 1-Wire et possède une résolution numérique de 12 bits (programmable, voir chapitre bonus) avec une plage de mesure de -55°C à +125°C. La précision analogique du capteur est de 0,5°C entre -10°C et +85°C. 
+* le capteur DS18B20 est un capteur de température numérique (thermomètre digital) intPing/openscad/Assemblage_f-a.pngégrant tout le nécessaire requis pour faire la mesure : capteur analogique, convertisseur analogique / numérique, électronique de communication et alimentation. Il communique via un bus 1-Wire et possède une résolution numérique de 12 bits (programmable, voir chapitre bonus) avec une plage de mesure de -55°C à +125°C. La précision analogique du capteur est de 0,5°C entre -10°C et +85°C. 
 # Description physique
 ![Assemblage de la e-p-433](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/Assemblage_f.png)
 
@@ -108,9 +108,7 @@ Les 2 thermomètres digitaux se concrétisent par des circuits DS18B20.
 Le thermomètre digital [17] est introduit dans le logement de l'entretoise de fixation [16]. La vis de serrage [18] assure son maintien. Le serrage est effectuer avec une clé [Allen](https://fr.wikipedia.org/wiki/Cl%C3%A9_Allen) de 2.
 
 Le thermomètre digital [7] est introduit dans le logement de la jupe [8] selon la figure ci-dessous :
-
-Figure à créer
-
+![Assemblage thermomètre digital - jupe](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/Assemblage_f-a.png)
 Le maintien du thermomètre digital est assuré par :
 * l'ajustement optimum des dimensions : celles du thermomètre digital et celles de son logement
 * la connectique.
