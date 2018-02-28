@@ -111,7 +111,7 @@ Le thermomètre digital [7] est introduit dans le logement de la jupe [8] selon 
 ![Assemblage thermomètre digital - jupe](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/Assemblage_f-a.png)
 Le maintien du thermomètre digital est assuré par :
 * l'ajustement optimum des dimensions : celles du thermomètre digital et celles de son logement
-* la connectique.
+* la connectique (non représentée sur la figure ci-dessus).
 ## La jupe [8]
 ### Objet
 La jupe [8] habille la partie inférieure de la e-p-433.
