@@ -114,8 +114,6 @@ Figure à créer
 Le maintien du thermomètre digital est assuré par :
 * l'ajustement optimum entre le thermomètre digital et son logement
 * la connectique.
-
-Les 4 entretoises M3 [15] sont prévues pour assurer la fixation de l'isolateur [13].
 ## La jupe [8]
 ### Objet
 La jupe [8] habille la partie inférieure de la e-p-433.
