@@ -112,7 +112,7 @@ Le thermomètre digital [7] est introduit dans le logement de la jupe [8] selon 
 Figure à créer
 
 Le maintien du thermomètre digital est assuré par :
-* l'ajustement optimum entre le thermomètre digital et son logement
+* l'ajustement optimum des dimensions : celles du thermomètre digital et celles de son logement
 * la connectique.
 ## La jupe [8]
 ### Objet
