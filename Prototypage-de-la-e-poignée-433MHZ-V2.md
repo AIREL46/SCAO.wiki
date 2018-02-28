@@ -97,15 +97,24 @@ L'entretoise de fixation [16] est constituée d'une entretoise spécifique en la
 
 * Le dessin en 3D de l'entretoise :
 ![Dessin en 3D de l'entretoise de fixation de la e-p-433-v2](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/ent-fixation.png)
-## thermomètres digitaux [7] et[17]
+## Thermomètres digitaux [17] et [7]
 ### Objet
-L'objet des thermomètres digitaux est la transmission périodique :
-* de la température mesurée sur le couvercle [19] de la casserole
-* de la température mesurée sur la batterie [4].
-### Conception et réalisation
-Le capteur de température [17] est conçu et réalisé à partir d'un 
+L'objet est la transmission périodique :
+* pour le thermomètre digital [17], de la température mesurée sur le couvercle [19] de la casserole
+* pour le thermomètre digital [7], de la température mesurée sur la batterie [4].
+### Conception et réalisation des thermomètres digitaux
+Les 2 thermomètres digitaux se concrétise par des circuits DS18B20
+Le thermomètre digital [17] est introduit dans le logement de l'entretoise de fixation [8].
 
 La vis de serrage [18] assure le maintien du thermomètre digital dans son logement. Son serrage est effectuer avec une clé [Allen](https://fr.wikipedia.org/wiki/Cl%C3%A9_Allen) de 2.
+
+Le thermomètre digital [7] est introduit dans le logement de la jupe [16] selon la figure ci-dessous :
+
+Figure à créer
+
+Le maintien du thermomètre digital est assuré par :
+* l'ajustement optimum entre le thermomètre digital et son logement
+* la connectique.
 
 Les 4 entretoises M3 [15] sont prévues pour assurer la fixation de l'isolateur [13].
 ## La jupe [8]
