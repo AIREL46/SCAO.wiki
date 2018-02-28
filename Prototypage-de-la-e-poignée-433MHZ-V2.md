@@ -103,10 +103,9 @@ L'objet est la transmission périodique :
 * pour le thermomètre digital [17], de la température mesurée sur le couvercle [19] de la casserole
 * pour le thermomètre digital [7], de la température mesurée sur la batterie [4].
 ### Conception et réalisation des thermomètres digitaux
-Les 2 thermomètres digitaux se concrétise par des circuits DS18B20
-Le thermomètre digital [17] est introduit dans le logement de l'entretoise de fixation [8].
+Les 2 thermomètres digitaux se concrétise par des circuits DS18B20.
 
-La vis de serrage [18] assure le maintien du thermomètre digital dans son logement. Son serrage est effectuer avec une clé [Allen](https://fr.wikipedia.org/wiki/Cl%C3%A9_Allen) de 2.
+Le thermomètre digital [17] est introduit dans le logement de l'entretoise de fixation [8]. La vis de serrage [18] assure le maintien du thermomètre digital dans son logement. Son serrage est effectuer avec une clé [Allen](https://fr.wikipedia.org/wiki/Cl%C3%A9_Allen) de 2.
 
 Le thermomètre digital [7] est introduit dans le logement de la jupe [16] selon la figure ci-dessous :
 
