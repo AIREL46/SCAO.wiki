@@ -10,7 +10,7 @@ Sur le site [Carnet du maker](https://www.carnetdumaker.net) :
 
 Comparaison :
 * Le capteur LM35 est une capteur analogique qui délivre une tension proportionnelle à la température (-55°C à +150°C). Chaque degré Celsius correspond à une tension de +10mV. La précision garantie par le fabricant est de +/-1°C à 25°C et +/-1.5°C à -55°C ou +150°C pour la version la moins précise, ce qui est largement suffisan2t pour la plupart des applications. La version plus précise du LM35 (nommée "LM35A") a une précision garantie de +/-0.5°C à 25°C et +/-1°C à -55°C ou +150°C.
-* le capteur DS18B20 est un capteur de température numérique intégrant tout le nécessaire requis pour faire la mesure : capteur analogique, convertisseur analogique / numérique, électronique de communication et alimentation. Il communique via un bus 1-Wire et possède une résolution numérique de 12 bits (programmable, voir chapitre bonus) avec une plage de mesure de -55°C à +125°C. La précision analogique du capteur est de 0,5°C entre -10°C et +85°C. 
+* le capteur DS18B20 est un capteur de température numérique (thermomètre digital) intégrant tout le nécessaire requis pour faire la mesure : capteur analogique, convertisseur analogique / numérique, électronique de communication et alimentation. Il communique via un bus 1-Wire et possède une résolution numérique de 12 bits (programmable, voir chapitre bonus) avec une plage de mesure de -55°C à +125°C. La précision analogique du capteur est de 0,5°C entre -10°C et +85°C. 
 # Description physique
 ![Assemblage de la e-p-433](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/Assemblage_f.png)
 
@@ -35,7 +35,7 @@ Niv|Designation | Founisseur | Type | Reference| Rep | Qty
 •| Lithium Ion Battery - 400mAh  | [Sparkfun](https://www.sparkfun.com) |Achat|[PRT-13851](https://www.sparkfun.com/products/13851 )|4|1
  •| Entretoises M3X8 |[Bricovis](https://www.bricovis.fr/std/accueil.php)|Achat |  | 5 | 4
  •| Libre ||  |  | 6 | 
- •| Capteur de température DS 18B 2O| [Conrad](http://www.conrad.fr) | Achat | [1123323 - 62](http://www.conrad.fr/ce/fr/product/1123323/CI-linaire-Capteur-de-temprature-Maxim-Integrated-DS18B20-Numrique-local-1-Wire-TO-92-3-1-pcs?queryFromSuggest=true) | 7 | 1
+ •| thermomètre digital DS 18B 2O| [Conrad](http://www.conrad.fr) | Achat | [1123323 - 62](http://www.conrad.fr/ce/fr/product/1123323/CI-linaire-Capteur-de-temprature-Maxim-Integrated-DS18B20-Numrique-local-1-Wire-TO-92-3-1-pcs?queryFromSuggest=true) | 7 | 1
  •| Jupe |[LNA Prototypes](http://www.lna-proto.com/)| IMP3D | [jupe-433.stl](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/jupe-433.stl) | 8 | 1
  •| Entretoises M3X5-8 |[Bricovis](https://www.bricovis.fr/std/accueil.php)| Achat |  | 9 | 4
  •| Vis M3 |[Bricovis](https://www.bricovis.fr/std/accueil.php)| Achat |  | 10 | 4
@@ -45,8 +45,8 @@ Niv|Designation | Founisseur | Type | Reference| Rep | Qty
  •| Vis M3X4 |[Bricovis](https://www.bricovis.fr/std/accueil.php)| Achat |  | 14 | 4
  •| Entretoises M3X4.7/8.1 |[Bricovis](https://www.bricovis.fr/std/accueil.php)| Achat |  | 15 | 4
  •| Entretoise de fixation ep=10|  https://github.com/AIREL46/SCAO/blob/master/wiki/ent-alu-dessus.png| Atelier | [ent-alu.png](https://github.com/AIREL46/SCAO/blob/master/Ping/LibreCAD/ent-alu.png) | 16 | 1
- •| Capteur de température DS 18B 2O| [Conrad](http://www.conrad.fr) | Achat | [1123323 - 62](http://www.conrad.fr/ce/fr/product/1123323/CI-linaire-Capteur-de-temprature-Maxim-Integrated-DS18B20-Numrique-local-1-Wire-TO-92-3-1-pcs?queryFromSuggest=true) | 17 | 1
- •| Vis M4 - 4 (capteur) |[Bricovis](https://www.bricovis.fr/std/accueil.php)| Achat |  | 18 | 1
+ •| thermomètre digital DS 18B 2O| [Conrad](http://www.conrad.fr) | Achat | [1123323 - 62](http://www.conrad.fr/ce/fr/product/1123323/CI-linaire-Capteur-de-temprature-Maxim-Integrated-DS18B20-Numrique-local-1-Wire-TO-92-3-1-pcs?queryFromSuggest=true) | 17 | 1
+ •| Vis M4 - 4 (thermomètre digital) |[Bricovis](https://www.bricovis.fr/std/accueil.php)| Achat |  | 18 | 1
  •| Couvercle |  | Achat |  | 19 | 1
 
 La modélisation des différents sous-ensembles fait appel principalement à deux logiciels :
@@ -71,7 +71,7 @@ Les autres repérés [3], [4], [7], [8], [9], [12], [16] et [17], font l'objet d
 ### Objet
 L'objet de l'entretoise de fixation [16] est de :
 * constituer la fixation mécanique de la e-p-433-v2 sur le couvercle [19]. 
-* En complément, de prévoir le logement du capteur de température [17] pour qu'il puisse être correctement maintenu et positionner.
+* En complément, de prévoir le logement du thermomètre digital [17] pour qu'il puisse être correctement maintenu et positionner.
 ### Conception et réalisation
 Le couvercle de la casserole [18] est représenté sur la photo ci-dessous :
 
@@ -97,18 +97,20 @@ L'entretoise de fixation [16] est constituée d'une entretoise spécifique en la
 
 * Le dessin en 3D de l'entretoise :
 ![Dessin en 3D de l'entretoise de fixation de la e-p-433-v2](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/ent-fixation.png)
-## Capteur de température [17]
+## thermomètres digitaux [7] et[17]
 ### Objet
-L'objet du capteur de température est la mise à disposition d'une valeur électrique proportionnelle à la température du couvercle [18] de la casserole.
+L'objet des thermomètres digitaux est la transmission périodique :
+* de la température mesurée sur le couvercle [19] de la casserole
+* de la température mesurée sur la batterie [4].
 ### Conception et réalisation
 Le capteur de température [17] est conçu et réalisé à partir d'un 
 
-Le capteur de température équipé de son xxxx est introduit dans le trou prévu à cet effet. La vis de serrage noire assure le maintien du capteur. Son serrage est effectuer avec une clé [Allen](https://fr.wikipedia.org/wiki/Cl%C3%A9_Allen) de 2.
+La vis de serrage [18] assure le maintien du thermomètre digital dans son logement. Son serrage est effectuer avec une clé [Allen](https://fr.wikipedia.org/wiki/Cl%C3%A9_Allen) de 2.
 
-Les 3 entretoises M3 sont prévues pour assurer la fixation de l'isolateur [13].
+Les 4 entretoises M3 [15] sont prévues pour assurer la fixation de l'isolateur [13].
 ## La jupe [8]
 ### Objet
-La jupe [9] habille la partie inférieure de la e-p-433.
+La jupe [8] habille la partie inférieure de la e-p-433.
 ### Conception
 ![jupe-433](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/jupe-433.png)
 ### RéalisationIMP3D
