@@ -109,7 +109,7 @@ Le thermomètre digital [17] est introduit dans le logement de l'entretoise de f
 
 Le thermomètre digital [7] est introduit dans le logement de la jupe [8] selon la figure ci-dessous :
 ![Assemblage thermomètre digital - jupe](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/Assemblage_f-a.png)
-Le maintien du thermomètre digital est assuré par :
+L'aide au montage ainsi que le maintien du thermomètre digital sont assurés par :
 * l'ajustement des dimensions du logement par rapport à celles du thermomètre digital :
   * +200 % selon l'axe des x pour offrir une marge de manoeuvre au guidage du thermomètre digital
   * +3 % selon les axes y et z pour ménager une marge d'ajustement
