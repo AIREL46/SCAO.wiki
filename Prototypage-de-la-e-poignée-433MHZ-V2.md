@@ -118,7 +118,7 @@ L'aide au montage ainsi que le maintien du thermomètre digital sont assurés pa
 ### Objet
 La jupe [8] habille la partie inférieure de la e-p-433.
 ### Conception
-![jupe-433](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/jupe-433.png)
+![jupe-433](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/jupe-433-v2.png)
 ### RéalisationIMP3D
 ## L'isolateur [12]
 ### Objet
