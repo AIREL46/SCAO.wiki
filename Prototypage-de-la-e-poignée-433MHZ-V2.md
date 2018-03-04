@@ -77,7 +77,7 @@ Les autres repérés [3], [4], [7], [8], [9], [12], [16] et [17], font l'objet d
 L'objet de l'entretoise de fixation [16] est de :
 * constituer la fixation mécanique de la e-p-433-v2 sur le couvercle [19]. 
 * En complément, de prévoir le logement du thermomètre digital [17] pour qu'il puisse être correctement maintenu et positionner.
-### Conception et réalisation
+### [Modélisation](https://fr.wikipedia.org/wiki/Mod%C3%A9lisation) et réalisation
 Le couvercle de la casserole [18] est représenté sur la photo ci-dessous :
 
 ![Vue de dessus du couvercle](https://github.com/AIREL46/SCAO/blob/master/wiki/couv-dessus.png)
@@ -97,17 +97,17 @@ Sur la photo ci-dessous, le détail de la tige filetée M5 :
 ![Tige filletée M3](https://github.com/AIREL46/SCAO/blob/master/wiki/couv-M3.png)
 
 L'entretoise de fixation [16] est constituée d'une entretoise spécifique en laiton :
-* Le dessin en 2D de l'entretoise :
+* sa [modélisation 2D](https://fr.wikipedia.org/wiki/Mod%C3%A9lisation) sous [librecad](https://fr.wikipedia.org/wiki/LibreCAD):
 ![Dessin en 2D de l'entretoise de fixation de la e-p-433-v2](https://github.com/AIREL46/SCAO/blob/master/Ping/LibreCAD/ent-fixation.png)
 
-* Le dessin en 3D de l'entretoise :
+* sa [modélisation 3D](https://fr.wikipedia.org/wiki/Mod%C3%A9lisation_tridimensionnelle) [openscad](https://fr.wikipedia.org/wiki/OpenSCAD):
 ![Dessin en 3D de l'entretoise de fixation de la e-p-433-v2](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/ent-fixation.png)
 ## Thermomètres digitaux [17] et [7]
 ### Objet
 L'objet est la capture périodique :
 * pour le thermomètre digital [17], de la température mesurée sur le couvercle [19] de la casserole
 * pour le thermomètre digital [7], de la température mesurée sur la batterie [4].
-### Conception et réalisation des thermomètres digitaux
+### Modélisation et réalisation des thermomètres digitaux
 Les 2 thermomètres digitaux [17] et [7] se concrétisent par des circuits DS18B20.
 
 Le thermomètre digital [17] est introduit dans le logement de l'entretoise de fixation [16]. La vis de serrage [18] assure son maintien. Le serrage est effectuer avec une clé [Allen](https://fr.wikipedia.org/wiki/Cl%C3%A9_Allen) de 2.
@@ -122,9 +122,10 @@ L'aide au montage ainsi que le maintien du thermomètre digital sont assurés pa
 ## La jupe [8]
 ### Objet
 La jupe [8] habille la partie inférieure de la e-p-433-v2.
-### Conception
+### [Modelisation 3D](https://fr.wikipedia.org/wiki/Mod%C3%A9lisation_tridimensionnelle)
 ![jupe-433](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/jupe-433-v2.png)
-### RéalisationIMP3D
+### Réalisation
+IMP3D
 ## L'isolateur [12]
 ### Objet
 L'objet de l'isolateur est de réaliser une isolation thermique entre l'entretoise [16] et la jupe [9].
