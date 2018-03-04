@@ -49,7 +49,7 @@ Niv|Designation | Founisseur | Type | Reference| Rep | Qty
  •| Rondelles M3-ep=0.4|[Bricovis](https://www.bricovis.fr/std/accueil.php)| Achat |  | 13 | 4
  •| Vis M3X4 |[Bricovis](https://www.bricovis.fr/std/accueil.php)| Achat |  | 14 | 4
  •| Entretoises M3X4.7/8.1 |[Bricovis](https://www.bricovis.fr/std/accueil.php)| Achat |  | 15 | 4
- •| Entretoise de fixation ep=10|  | Atelier | [ent-fixation.dxf](https://github.com/AIREL46/SCAO/blob/master/Ping/LibreCAD/ent-fixation.dxf) | 16 | 1
+ •| Entretoise de fixation ep=10| [Olivier](http://fablabo.net/wiki/Cahier_de_recettes) | [Atelier salon](http://fablabo.net/wiki/SCAO#Les_ateliers_de_prototypage) | [ent-fixation.dxf](https://github.com/AIREL46/SCAO/blob/master/Ping/LibreCAD/ent-fixation.dxf) | 16 | 1
  •| thermomètre digital DS 18B 2O| [Conrad](http://www.conrad.fr) | Achat | [1123323 - 62](http://www.conrad.fr/ce/fr/product/1123323/CI-linaire-Capteur-de-temprature-Maxim-Integrated-DS18B20-Numrique-local-1-Wire-TO-92-3-1-pcs?queryFromSuggest=true) | 17 | 1
  •| Vis M4 - 4 (thermomètre digital) |[Bricovis](https://www.bricovis.fr/std/accueil.php)| Achat |  | 18 | 1
  •| Couvercle |  | Achat |  | 19 | 1
