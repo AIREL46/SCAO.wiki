@@ -77,7 +77,7 @@ Les autres repérés [3], [4], [7], [8], [9], [12], [16] et [17], font l'objet d
 L'objet de l'entretoise de fixation [16] est de :
 * constituer la fixation mécanique de la e-p-433-v2 sur le couvercle [19]. 
 * En complément, de prévoir le logement du thermomètre digital [17] pour qu'il puisse être correctement maintenu et positionner.
-# Constitution du couvercle
+### Constitution du couvercle
 Le couvercle de la casserole [18] est représenté sur la photo ci-dessous :
 
 ![Vue de dessus du couvercle](https://github.com/AIREL46/SCAO/blob/master/wiki/couv-dessus.png)
@@ -99,13 +99,13 @@ Sur la photo ci-dessous, le détail de la tige filetée M5 :
 ### [Modélisation](https://fr.wikipedia.org/wiki/Mod%C3%A9lisation) et réalisation
 L'entretoise de fixation [16] est constituée d'une entretoise spécifique en laiton.
 
-Sa [modélisation 2D](https://fr.wikipedia.org/wiki/Mod%C3%A9lisation) sous [librecad](https://fr.wikipedia.org/wiki/LibreCAD):
+Sa [modélisation 2D](https://fr.wikipedia.org/wiki/Mod%C3%A9lisation) sous [librecad](https://fr.wikipedia.org/wiki/LibreCAD) :
 ![Dessin en 2D de l'entretoise de fixation de la e-p-433-v2](https://github.com/AIREL46/SCAO/blob/master/Ping/LibreCAD/ent-fixation.png)
 
-Sa [modélisation 3D](https://fr.wikipedia.org/wiki/Mod%C3%A9lisation_tridimensionnelle) [openscad](https://fr.wikipedia.org/wiki/OpenSCAD):
+Sa [modélisation 3D](https://fr.wikipedia.org/wiki/Mod%C3%A9lisation_tridimensionnelle) sous [openscad](https://fr.wikipedia.org/wiki/OpenSCAD):
 ![Dessin en 3D de l'entretoise de fixation de la e-p-433-v2](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/ent-fixation.png)
 
-Elle est réalisée par [usinage](https://fr.wikipedia.org/wiki/Usinage) 
+Elle est réalisée par [usinage](https://fr.wikipedia.org/wiki/Usinage) dans l'[atelier salon](http://fablabo.net/wiki/SCAO#Les_ateliers_de_prototypage).
 ## Thermomètres digitaux [17] et [7]
 ### Objet
 L'objet est la capture périodique :
