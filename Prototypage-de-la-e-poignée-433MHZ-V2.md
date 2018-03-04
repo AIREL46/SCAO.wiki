@@ -1,5 +1,8 @@
-La version V2 utilise des capteurs de température, LM35 ou DS18B20, à la place des thermocouples.
-
+# Remarques préliminaires
+La e-poignée 433MHZ version V2, dont l'abréviation est e-p-433-v2, est caractérisée par :
+* l'utilisation de capteurs de température, LM35 ou DS18B20 (thermomètre digital), à la place des thermocouples
+* le fait que cette version est une version d'essais regroupant les composants électroniques sur une breadboard Arduino.
+# Recherche du capteur de température
 Sur le site [Carnet du maker](https://www.carnetdumaker.net) :
 * [Interfacer le capteur LM35 avec une carte Arduino](https://www.carnetdumaker.net/articles/mesurer-une-temperature-avec-un-capteur-lm35-et-une-carte-arduino-genuino/)
   * [datasheet](http://www.ti.com/lit/ds/symlink/lm35.pdf)
@@ -10,20 +13,22 @@ Sur le site [Carnet du maker](https://www.carnetdumaker.net) :
 
 Comparaison :
 * Le capteur LM35 est une capteur analogique qui délivre une tension proportionnelle à la température (-55°C à +150°C). Chaque degré Celsius correspond à une tension de +10mV. La précision garantie par le fabricant est de +/-1°C à 25°C et +/-1.5°C à -55°C ou +150°C pour la version la moins précise, ce qui est largement suffisan2t pour la plupart des applications. La version plus précise du LM35 (nommée "LM35A") a une précision garantie de +/-0.5°C à 25°C et +/-1°C à -55°C ou +150°C.
-* le capteur DS18B20 est un capteur de température numérique (thermomètre digital) intPing/openscad/Assemblage_f-a.pngégrant tout le nécessaire requis pour faire la mesure : capteur analogique, convertisseur analogique / numérique, électronique de communication et alimentation. Il communique via un bus 1-Wire et possède une résolution numérique de 12 bits (programmable, voir chapitre bonus) avec une plage de mesure de -55°C à +125°C. La précision analogique du capteur est de 0,5°C entre -10°C et +85°C. 
+* le capteur DS18B20 est un capteur de température numérique (thermomètre digital) intégrant tout le nécessaire requis pour faire la mesure : capteur analogique, convertisseur analogique / numérique, électronique de communication et alimentation. Il communique via un bus 1-Wire et possède une résolution numérique de 12 bits (programmable, voir chapitre bonus) avec une plage de mesure de -55°C à +125°C. La précision analogique du capteur est de 0,5°C entre -10°C et +85°C. 
+# Objet
+L'objet de la e-p-433-v2 est de mesurer périodiquement la température sur le couvercle [19] de la casserole et de la transmettre par radio au e-r-433. 
 # Description physique
-![Assemblage de la e-p-433](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/Assemblage_f.png)
+![Assemblage de la e-p-433-v2](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/Assemblage_f.png)
 
-La e-p-433 communique avec le e-rupteur par radio.
-Elle est équipé de 2 entrées de sonde de température, une batterie LI-ION, un chargeur de batterie, d'un microcontrôleur Teensy 3.2 et un émetteur 433 MHZ. Dans un effort de miniaturisation, un circuit imprimé regroupe ces composants (CMS et traversants).
+La e-p-433-v2 communique avec le e-rupteur par radio.
+Elle est équipé de 2 thermomètres digitaux [17] et [7], une batterie LI-ION [4], un chargeur de batterie [3a], d'un microcontrôleur Teensy 3.2 et un émetteur 433 MHZ. Les composants électroniques sont regroupés sur une breadboard Arduino (3b].
 # Nomenclature
-Une nomenclature permet de répertorier les éléments de la e-poignée 433, la première colonne indique le niveau de décomposition :2
+Une nomenclature permet de répertorier les éléments de la e-poignée 433, la première colonne indique le niveau de décomposition
 
 Niv|Designation | Founisseur | Type | Reference| Rep | Qty
 ------------|------------|-------------|-------------|-------------|-------------|-------------
 •|Vis M3 X 4 |[Bricovis](https://www.bricovis.fr/std/accueil.php)|Achat|[TCL03/004ZN](https://www.bricovis.fr/std/vis-tete-cylindrique-7.php#Grille)|1|4
 • | Rondelles M3 - ep=0.4 |[Bricovis](https://www.bricovis.fr/std/accueil.php) |Achat ||2| 4
-•|Plate-forme d'essais équipée e-p-433 |[RL](http://fablabo.net/wiki/Utilisateur:LERUSTE_REGIS)|Management|   |  3  |  1 |
+•|Plate-forme d'essais équipée e-p-433-v2 |[RL](http://fablabo.net/wiki/Utilisateur:LERUSTE_REGIS)|Management|   |  3  |  1 |
 ••| Charger-Mini-USB|[SparkFun](https://www.sparkfun.com)|Achat| [PRT-10401](https://www.sparkfun.com/products/10401)|  3a  |  1 |
 ••|Vis M2.5 X 6.7|[Bricovis](https://www.bricovis.fr/std/accueil.php)|Achat|   |  3b  |  1 |
 ••|Rondelle isolante M2.5 ep=1.3|[Bricovis](https://www.bricovis.fr/std/accueil.php)|Achat|   |  3c  |  1 |
@@ -39,12 +44,12 @@ Niv|Designation | Founisseur | Type | Reference| Rep | Qty
  •| Jupe |[LNA Prototypes](http://www.lna-proto.com/)| IMP3D | [jupe-433.stl](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/jupe-433.stl) | 8 | 1
  •| Entretoises M3X5-8 |[Bricovis](https://www.bricovis.fr/std/accueil.php)| Achat |  | 9 | 4
  •| Vis M3 |[Bricovis](https://www.bricovis.fr/std/accueil.php)| Achat |  | 10 | 4
- •| Rondelles M3 ep=0.4 |[Bricovis](https://www.bricovis.fr/std/accueil.php)| Achaluminiumat |  | 11 | 4
- •| Isolateur ep=2.54| [LNA Prototypes](http://www.lna-proto.com/)| Découpe laser | [isolateur-bruno.stl](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/isolateur-bruno.stl) | 12 | 1
+ •| Rondelles M3 ep=0.4 |[Bricovis](https://www.bricovis.fr/std/accueil.php)| Achat |  | 11 | 4
+ •| Isolateur ep=2.54| [LNA Prototypes](http://www.lna-proto.com/)| Découpe laser | [isolateur-isolateur-433-v2.stl](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/isolateur-433-v2.stl) | 12 | 1
  •| Rondelles M3-ep=0.4|[Bricovis](https://www.bricovis.fr/std/accueil.php)| Achat |  | 13 | 4
  •| Vis M3X4 |[Bricovis](https://www.bricovis.fr/std/accueil.php)| Achat |  | 14 | 4
  •| Entretoises M3X4.7/8.1 |[Bricovis](https://www.bricovis.fr/std/accueil.php)| Achat |  | 15 | 4
- •| Entretoise de fixation ep=10|  https://github.com/AIREL46/SCAO/blob/master/wiki/ent-alu-dessus.png| Atelier | [ent-alu.png](https://github.com/AIREL46/SCAO/blob/master/Ping/LibreCAD/ent-alu.png) | 16 | 1
+ •| Entretoise de fixation ep=10|  | Atelier | [ent-fixation.dxf](https://github.com/AIREL46/SCAO/blob/master/Ping/LibreCAD/ent-fixation.dxf) | 16 | 1
  •| thermomètre digital DS 18B 2O| [Conrad](http://www.conrad.fr) | Achat | [1123323 - 62](http://www.conrad.fr/ce/fr/product/1123323/CI-linaire-Capteur-de-temprature-Maxim-Integrated-DS18B20-Numrique-local-1-Wire-TO-92-3-1-pcs?queryFromSuggest=true) | 17 | 1
  •| Vis M4 - 4 (thermomètre digital) |[Bricovis](https://www.bricovis.fr/std/accueil.php)| Achat |  | 18 | 1
  •| Couvercle |  | Achat |  | 19 | 1
@@ -78,7 +83,7 @@ Le couvercle de la casserole [18] est représenté sur la photo ci-dessous :
 ![Vue de dessus du couvercle](https://github.com/AIREL46/SCAO/blob/master/wiki/couv-dessus.png)
 
 Sur ce couvercle :
-* au centre, une tige filetée M5 soudée, prévue par le constructeur pour fixer sa poignée, dans notre cas la e-p-433,
+* au centre, une tige filetée M5 soudée, prévue par le constructeur pour fixer sa poignée, dans notre cas la e-p-433-v2,
 * sur la photo ci-dessous, une surface circulaire plane, d'un diamêtre d'environ 38 mm. Après serrage de l'entretoise, sur cette surface, nous pouvons imaginer :
   * une fixation correcte de l'ensemble e-p-443-v2,
   * un contact thermique dont la qualité va dépendre de 2 paramêtres :
@@ -99,11 +104,11 @@ L'entretoise de fixation [16] est constituée d'une entretoise spécifique en la
 ![Dessin en 3D de l'entretoise de fixation de la e-p-433-v2](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/ent-fixation.png)
 ## Thermomètres digitaux [17] et [7]
 ### Objet
-L'objet est la transmission périodique :
+L'objet est la capture périodique :
 * pour le thermomètre digital [17], de la température mesurée sur le couvercle [19] de la casserole
 * pour le thermomètre digital [7], de la température mesurée sur la batterie [4].
 ### Conception et réalisation des thermomètres digitaux
-Les 2 thermomètres digitaux se concrétisent par des circuits DS18B20.
+Les 2 thermomètres digitaux [17] et [7] se concrétisent par des circuits DS18B20.
 
 Le thermomètre digital [17] est introduit dans le logement de l'entretoise de fixation [16]. La vis de serrage [18] assure son maintien. Le serrage est effectuer avec une clé [Allen](https://fr.wikipedia.org/wiki/Cl%C3%A9_Allen) de 2.
 
@@ -116,7 +121,7 @@ L'aide au montage ainsi que le maintien du thermomètre digital sont assurés pa
 * la connectique (non représentée sur la figure ci-dessus).
 ## La jupe [8]
 ### Objet
-La jupe [8] habille la partie inférieure de la e-p-433.
+La jupe [8] habille la partie inférieure de la e-p-433-v2.
 ### Conception
 ![jupe-433](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/jupe-433-v2.png)
 ### RéalisationIMP3D
@@ -129,7 +134,7 @@ L'objet de l'isolateur est de réaliser une isolation thermique entre l'entretoi
 Découpe laser
 ## Batterie LI-ION [4]
 ### Objet
-L'objet de la batterie LI-ION est l'alimentation en tension continue des circuits électroniques du CI CMS e-p-433 [3].
+L'objet de la batterie LI-ION est l'alimentation en tension continue des circuits électroniques du CI CMS e-p-433-v2 [3].
 ### Conception 
 La [Lithium Ion Battery - 400mAh](https://www.sparkfun.com/products/13851) est décrite sur les sites Wikipédia français et anglais :
 * [Accumulateur lithium-ion](https://fr.wikipedia.org/wiki/Accumulateur_lithium-ion)
