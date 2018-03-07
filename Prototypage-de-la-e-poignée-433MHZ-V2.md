@@ -20,7 +20,7 @@ L'objet de la e-p-433-v2 est de mesurer périodiquement la température sur le c
 ![Assemblage de la e-p-433-v2](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/Assemblage_f.png)
 
 La e-p-433-v2 communique avec le e-rupteur par radio.
-Elle est équipé de 2 thermomètres digitaux [17] et [7], une batterie LI-ION [4], un chargeur de batterie [3a], d'un microcontrôleur Teensy 3.2 et un émetteur 433 MHZ. Les composants électroniques sont regroupés sur une breadboard Arduino (3b].
+Elle est équipé de 2 thermomètres digitaux [17] et [7], une batterie LI-ION [4], un chargeur de batterie [3c], d'un microcontrôleur Teensy 3.2 et un émetteur 433 MHZ. Les composants électroniques sont regroupés sur une breadboard Arduino (3b].
 # Nomenclature
 Une nomenclature permet de répertorier les éléments de la e-poignée 433, la première colonne indique le niveau de décomposition
 
@@ -79,7 +79,7 @@ L'objet de l'entretoise de fixation [16] est de :
 * constituer la fixation mécanique de la e-p-433-v2 sur le couvercle [19]. 
 * En complément, de prévoir le logement du thermomètre digital [17] pour qu'il puisse être correctement maintenu et positionner.
 ### Constitution du couvercle
-Le couvercle de la casserole [18] est représenté sur la photo ci-dessous :
+Le couvercle de la casserole [19] est représenté sur la photo ci-dessous :
 
 ![Vue de dessus du couvercle](https://github.com/AIREL46/SCAO/blob/master/wiki/couv-dessus.png)
 
@@ -120,6 +120,8 @@ Le thermomètre digital [17] est introduit dans le logement de l'entretoise de f
 
 Le thermomètre digital [7] est introduit dans le logement de la jupe [8] selon la figure ci-dessous :
 ![Assemblage thermomètre digital - jupe](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/Assemblage_f-a.png)
+
+Ce logement est modélisé en 3D selon l'empreinte du thermomètre digital [7].
 L'aide au montage ainsi que le maintien du thermomètre digital sont assurés par :
 * l'ajustement des dimensions du logement par rapport à celles du thermomètre digital :
   * +200 % selon l'axe des x pour offrir une marge de manoeuvre au guidage du thermomètre digital
