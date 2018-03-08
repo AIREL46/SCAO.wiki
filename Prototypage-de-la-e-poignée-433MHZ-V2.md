@@ -144,7 +144,7 @@ IMP3D
 ### Objet
 L'objet de l'isolateur est de réaliser une isolation thermique entre l'entretoise [16] et la jupe [9].
 ### Modelisation 2D
-![Isolateur de la e-poignée 433 MHZ](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/isolateur-433-v2.png)
+![Isolateur de la e-poignée 433 MHZ](https://github.com/AIREL46/SCAO/blob/master/Ping/LibreCAD/isolateur-433-v2.png)
 ### Réalisation
 Découpe laser
 ## Batterie LI-ION [4]
