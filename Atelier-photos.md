@@ -9,8 +9,7 @@ Il utilise :
 
 Le bâti offre les réglages suivants :
   * horizontalité de l'appareil, à l'aide d'un niveau à bulle d'air
-  * hauteur
-  * orientation.
+  * hauteur et orientation, à l'aide d'une vis "papillon" (non visible sur la photo).
 
 L'appareil de photo est un reflex numérique [PENTAX K200D](https://www.fnac.com/Pentax-K200D-nu-kit-chargeur/a2233811/w-4?ectrans=1&ploc=9055543&Origin=EF_GOOGLE_FNAC_PHO&plid=&pcrid=104783831283&gclid=EAIaIQobChMIxreE7PqD1gIVSrftCh2Y2gYcEAAYASAAEgLWGPD_BwE&ptid=dsa-92483716349) (voir mode d'emploi de l'appareil).
 
