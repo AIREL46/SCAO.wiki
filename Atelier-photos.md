@@ -7,7 +7,7 @@ Il utilise :
 
 ![Bâti](https://github.com/AIREL46/SCAO/blob/master/wiki/bati.JPG)
 
-Ce bâti offre les réglages suivants :
+Le bâti offre les réglages suivants :
   * horizontalité de l'appareil, à l'aide d'un niveau à bulle d'air
   * hauteur
   * orientation.
