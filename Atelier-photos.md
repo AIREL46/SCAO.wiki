@@ -3,7 +3,7 @@ L'objet de l'atelier photos est la photographie :
 * des illustrations dédiées aux wikis.
 
 Il utilise :
-* un bâti sur lequel vient se fixer l'appareil de photo (voir sur la photo ci-dessous, la vis de fixation située sur la partie orange) :
+* un bâti dont la base est maintenu par serrage dans l'étau. Sur ce bati, l'appareil de photo est fixé (voir sur la photo ci-dessous, la vis de fixation située sur la partie orange) :
 
 ![Bâti](https://github.com/AIREL46/SCAO/blob/master/wiki/bati.JPG)
 
