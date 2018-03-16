@@ -167,4 +167,4 @@ Approvisionnement.
 L'objet de la plate-forme d'essais e-p-433-v2 [3] est de grouper toutes les composants électroniques de l'e-p-433-v2 à l'exception des 2 thermomètres digitaux.
 ### Modélisation
 #### Schéma électrique
-[Schéma électrique de l'e-p-433-v2](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-433-v2/e-p-433-v2-1.png)
+![Schéma électrique de l'e-p-433-v2](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-433-v2/e-p-433-v2-1.png)
