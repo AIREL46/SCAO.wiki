@@ -168,3 +168,10 @@ L'objet de la plate-forme d'essais e-p-433-v2 [3] est de grouper toutes les comp
 ### Modélisation
 #### Schéma électrique
 ![Schéma électrique de l'e-p-433-v2](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-433-v2/e-p-433-v2-1.png)
+### Câblage de la breadboard Arduino
+Photo
+### Logiciels Arduino de référence
+Test de l'émetteur
+[e-433mhz.ino](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-433mhz/e-433mhz.ino)
+Mesures des tension Vusb, Vbat et V-3.3
+[test.ino](https://github.com/AIREL46/SCAO/blob/master/Arduino/test/test.ino)
