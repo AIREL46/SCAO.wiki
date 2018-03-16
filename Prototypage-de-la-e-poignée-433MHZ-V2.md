@@ -171,7 +171,10 @@ L'objet de la plate-forme d'essais e-p-433-v2 [3] est de grouper toutes les comp
 ### Câblage de la breadboard Arduino
 Photo
 ### Logiciels Arduino de référence
-Test de l'émetteur
+Test de l'émetteur et des 3 leds (verte, jaune, rouge)
+
 [e-433mhz.ino](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-433mhz/e-433mhz.ino)
+
 Mesures des tension Vusb, Vbat et V-3.3
+
 [test.ino](https://github.com/AIREL46/SCAO/blob/master/Arduino/test/test.ino)
