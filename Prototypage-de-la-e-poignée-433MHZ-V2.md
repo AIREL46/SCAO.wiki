@@ -8,7 +8,7 @@ Sur le site [Carnet du maker](https://www.carnetdumaker.net) :
   * [datasheet](http://www.ti.com/lit/ds/symlink/lm35.pdf)
   * [dimensions du boîtier TO-92](http://eesemi.com/to92.htm)
 * [Interfacer le capteur DS18B20 avec une carte Arduino](https://www.carnetdumaker.net/articles/mesurer-une-temperature-avec-un-capteur-1-wire-ds18b20-et-une-carte-arduino-genuino/)
-  *  [datasheet](https://datasheets.maximintegrated.com/en/ds/DS18B20-PAR.pdf)
+  *  [datasheet](https://datasheets.maximintegrated.com/en/ds/DS18B20.pdf)
   *  [dimensions du boîtier TO-92](http://eesemi.com/to92.htm)
 
 Comparaison :
