@@ -162,10 +162,11 @@ Son utilisation nécessite :
 ** Discharge –20 ~ 60°C.
 ### Réalisation
 Approvisionnement.
-## Plate-forme d'essais e-p-433-v2 [3]
+## Plate-forme d'essais équipée e-p-433-v2 [3]
 ### Objet
-L'objet de la plate-forme d'essais e-p-433-v2 [3] est de grouper toutes les composants électroniques de l'e-p-433-v2 à l'exception des 2 thermomètres digitaux.
-### Modélisation
+L'objet de la plate-forme d'essais équipée e-p-433-v2 [3] est de grouper toutes les composants électroniques de l'e-p-433-v2 à l'exception des 2 thermomètres digitaux.
+### Constitution (voir la nomemclature pour les sous-ensembles repérés [3a] à [3f] et [3h] à [3i], seule la plate-forme d'essais [3g] est traitée ci-dessous.
+### Modélisation de la plate-forme d'essais [3g]
 #### Modélisation 2D
 ![Modélisation 2D](https://github.com/AIREL46/SCAO/blob/master/Ping/LibreCAD/plateforme-essais.png)
 #### Modélisation 3D
