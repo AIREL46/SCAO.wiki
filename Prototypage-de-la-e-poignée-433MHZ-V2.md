@@ -26,8 +26,8 @@ Une nomenclature permet de répertorier les éléments de la e-poignée 433, la 
 
 Niv|Designation | Founisseur | Type | Reference| Rep | Qty
 ------------|------------|-------------|-------------|-------------|-------------|-------------
-•|Vis M3 X 4 |[Bricovis](https://www.bricovis.fr/std/accueil.php)|Achat|[TCL03/004ZN](https://www.bricovis.fr/std/vis-tete-cylindrique-7.php#Grille)|1|4
-• | Rondelles M3 - ep=0.4 |[Bricovis](https://www.bricovis.fr/std/accueil.php) |Achat ||2| 4
+•|Vis M3 X 5 |[Bricovis](https://www.bricovis.fr/std/accueil.php)|Achat|[TCL03/004ZN](https://www.bricovis.fr/std/vis-tete-cylindrique-7.php#Grille)|1|4
+• | Rondelles M3 - ep=0.5 |[Bricovis](https://www.bricovis.fr/std/accueil.php) |Achat ||2| 4
 •|Plate-forme d'essais équipée e-p-433-v2 |[RL](http://fablabo.net/wiki/Utilisateur:LERUSTE_REGIS)|Management|   |  3  |  1 |
 ••|Vis M2.5 X 6.7|[Bricovis](https://www.bricovis.fr/std/accueil.php)|Achat|   |  3a  |  1 |
 ••|Bread board|[Conrad](http://www.conrad.fr)|Achat|[1572787 - 62](http://www.conrad.fr/ce/fr/product/1572787/Platine-enfichable-TRU-COMPONENTS-0165-40-8-8010-1398700-transparent-Nbr-total-de-poles-400-L-x-l-x-h-84-x-543-x-9-m/?ref=detview1&rt=detview1&rb=2)|  3b  |  1 |
@@ -36,21 +36,21 @@ Niv|Designation | Founisseur | Type | Reference| Rep | Qty
 ••|Rondelle isolante M2.5 ep=1.3|[Bricovis](https://www.bricovis.fr/std/accueil.php)|Achat|   |  3e  |  1 |
 ••|Entretoise M2.5 X 4.8 - 6|[Bricovis](https://www.bricovis.fr/std/accueil.php)|Achat|  2 |  3f  |  1 |
 ••|Plate-forme d'essais|[LNA Prototypes](http://www.lna-proto.com/)|Achat|[plateforme-essais.stl](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/plateforme-essais.stl)|  3g  |  1 |
- •| Rondelles M3 ep=0.4 |[Bricovis](https://www.bricovis.fr/std/accueil.php)| Achat |  | 3h | 1
+••| Rondelles M3 ep=0.5 |[Bricovis](https://www.bricovis.fr/std/accueil.php)| Achat |  | 3h | 1
 ••|Ecrou M2.5 - ep=1.6 |[Bricovis](https://www.bricovis.fr/std/accueil.php)|Achat|   |  3i  |  1 |
 •| Lithium Ion Battery - 400mAh  | [Sparkfun](https://www.sparkfun.com) |Achat|[PRT-13851](https://www.sparkfun.com/products/13851 )|4|1
  •| Entretoises M3X8 |[Bricovis](https://www.bricovis.fr/std/accueil.php)|Achat |  | 5 | 4
  •| Libre ||  |  | 6 | 
  •| thermomètre digital DS 18B 2O| [Conrad](http://www.conrad.fr) | Achat | [1123323 - 62](http://www.conrad.fr/ce/fr/product/1123323/CI-linaire-Capteur-de-temprature-Maxim-Integrated-DS18B20-Numrique-local-1-Wire-TO-92-3-1-pcs?queryFromSuggest=true) | 7 | 1
  •| Jupe |[LNA Prototypes](http://www.lna-proto.com/)| IMP3D | [jupe-433.stl](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/jupe-433.stl) | 8 | 1
- •| Entretoises M3X5-8 |[Bricovis](https://www.bricovis.fr/std/accueil.php)| Achat |  | 9 | 4
- •| Vis M3 |[Bricovis](https://www.bricovis.fr/std/accueil.php)| Achat |  | 10 | 4
- •| Rondelles M3 ep=0.4 |[Bricovis](https://www.bricovis.fr/std/accueil.php)| Achat |  | 11 | 4
- •| Isolateur ep=2.54| [LNA Prototypes](http://www.lna-proto.com/)| Découpe laser | [isolateur-isolateur-433-v2.stl](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/isolateur-433-v2.stl) | 12 | 1
- •| Rondelles M3-ep=0.4|[Bricovis](https://www.bricovis.fr/std/accueil.php)| Achat |  | 13 | 4
- •| Vis M3X4 |[Bricovis](https://www.bricovis.fr/std/accueil.php)| Achat |  | 14 | 4
- •| Entretoises M3X4.7/8.1 |[Bricovis](https://www.bricovis.fr/std/accueil.php)| Achat |  | 15 | 4
- •| Entretoise de fixation ep=10| [Olivier](http://fablabo.net/wiki/Cahier_de_recettes) | [Atelier salon](http://fablabo.net/wiki/SCAO#Les_ateliers_de_prototypage) | [ent-fixation.dxf](https://github.com/AIREL46/SCAO/blob/master/Ping/LibreCAD/ent-fixation.dxf) | 16 | 1
+ •| Entretoises M3X4.9-8-prof=4.6 |[Bricovis](https://www.bricovis.fr/std/accueil.php)| Achat |  | 9 | 4
+ •| Vis M3-6 |[Bricovis](https://www.bricovis.fr/std/accueil.php)| Achat |  | 10 | 4
+ •| Rondelles M3 ep=0.5 |[Bricovis](https://www.bricovis.fr/std/accueil.php)| Achat |  | 11 | 4
+ •| Isolateur ep=2 [Olivier](http://fablabo.net/wiki/Cahier_de_recettes)| [Usinage](http://fablabo.net/wiki/SCAO#Les_ateliers_de_prototypage) | [isolateur-isolateur-433-v2.stl](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/isolateur-433-v2.stl) | 12 | 1
+ •| Libre||  |  | 13 | 
+ •| Vis M3X6 |[Bricovis](https://www.bricovis.fr/std/accueil.php)| Achat |  | 14 | 4
+ •| Entretoises M3X4.9/8-prof=4.6 |[Bricovis](https://www.bricovis.fr/std/accueil.php)| Achat |  | 15 | 4
+ •| Entretoise de fixation ep=10| [Olivier](http://fablabo.net/wiki/Cahier_de_recettes) | [Usinage](http://fablabo.net/wiki/SCAO#Les_ateliers_de_prototypage) | [ent-fixation.dxf](https://github.com/AIREL46/SCAO/blob/master/Ping/LibreCAD/ent-fixation.dxf) | 16 | 1
  •| thermomètre digital DS 18B 2O| [Conrad](http://www.conrad.fr) | Achat | [1123323 - 62](http://www.conrad.fr/ce/fr/product/1123323/CI-linaire-Capteur-de-temprature-Maxim-Integrated-DS18B20-Numrique-local-1-Wire-TO-92-3-1-pcs?queryFromSuggest=true) | 17 | 1
  •| Vis M4 - 4 (thermomètre digital) |[Bricovis](https://www.bricovis.fr/std/accueil.php)| Achat |  | 18 | 1
  •| Couvercle |  | Achat |  | 19 | 1
