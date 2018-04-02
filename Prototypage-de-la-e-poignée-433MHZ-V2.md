@@ -39,14 +39,14 @@ Niv|Designation | Founisseur | Type | Reference| Rep | Qty
 ••| Rondelles M3 ep=0.5 |[Bricovis](https://www.bricovis.fr/std/accueil.php)| Achat |  | 3h | 1
 ••|Ecrou M2.5 - ep=1.6 |[Bricovis](https://www.bricovis.fr/std/accueil.php)|Achat|   |  3i  |  1 |
 •| Lithium Ion Battery - 400mAh  | [Sparkfun](https://www.sparkfun.com) |Achat|[PRT-13851](https://www.sparkfun.com/products/13851 )|4|1
- •| Entretoises M3X8 |[Bricovis](https://www.bricovis.fr/std/accueil.php)|Achat |  | 5 | 4
+ •| Entretoises M3X10 |[Bricovis](https://www.bricovis.fr/std/accueil.php)|Achat |  | 5 | 4
  •| Libre ||  |  | 6 | 
  •| thermomètre digital DS 18B 2O| [Conrad](http://www.conrad.fr) | Achat | [1123323 - 62](http://www.conrad.fr/ce/fr/product/1123323/CI-linaire-Capteur-de-temprature-Maxim-Integrated-DS18B20-Numrique-local-1-Wire-TO-92-3-1-pcs?queryFromSuggest=true) | 7 | 1
  •| Jupe |[LNA Prototypes](http://www.lna-proto.com/)| IMP3D | [jupe-433.stl](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/jupe-433.stl) | 8 | 1
  •| Entretoises M3X4.9-8-prof=4.6 |[Bricovis](https://www.bricovis.fr/std/accueil.php)| Achat |  | 9 | 4
  •| Vis M3-6 |[Bricovis](https://www.bricovis.fr/std/accueil.php)| Achat |  | 10 | 4
  •| Rondelles M3 ep=0.5 |[Bricovis](https://www.bricovis.fr/std/accueil.php)| Achat |  | 11 | 4
- •| Isolateur ep=2 [Olivier](http://fablabo.net/wiki/Cahier_de_recettes)| [Usinage](http://fablabo.net/wiki/SCAO#Les_ateliers_de_prototypage) | [isolateur-isolateur-433-v2.stl](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/isolateur-433-v2.stl) | 12 | 1
+ •| Isolateur ep=2 | [Olivier](http://fablabo.net/wiki/Cahier_de_recettes)| [Usinage](http://fablabo.net/wiki/SCAO#Les_ateliers_de_prototypage) | [isolateur-isolateur-433-v2.stl](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/isolateur-433-v2.stl) | 12 | 1
  •| Libre||  |  | 13 | 
  •| Vis M3X6 |[Bricovis](https://www.bricovis.fr/std/accueil.php)| Achat |  | 14 | 4
  •| Entretoises M3X4.9/8-prof=4.6 |[Bricovis](https://www.bricovis.fr/std/accueil.php)| Achat |  | 15 | 4
