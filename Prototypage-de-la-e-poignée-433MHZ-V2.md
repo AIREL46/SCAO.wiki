@@ -171,6 +171,7 @@ L'objet de la plate-forme d'essais équipée e-p-433-v2 [3] est de grouper toute
 * (voir la nomemclature pour les sous-ensembles repérés [3a] à [3f] et [3h] à [3i])
 * la plate-forme d'essais [3g] est traitée ci-dessous.
 ### Modélisation de la plate-forme d'essais [3g]
+Prévoir une modification pour le passage des câbles des thermomètres digitaux.
 #### Modélisation 2D
 ![Modélisation 2D](https://github.com/AIREL46/SCAO/blob/master/Ping/LibreCAD/plateforme-essais.png)
 #### Modélisation 3D
