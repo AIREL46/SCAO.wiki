@@ -60,7 +60,6 @@ La modélisation des différents sous-ensembles fait appel principalement à deu
 * [kicad](http://www.kicad-pcb.org/) pour le schéma électrique de l'e-p-433-v2.
 # Description fonctionnelle
 ![Schéma fonctionnel de la e-p-433-v2](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-433-v2/e-p-433-v2.png)
-![Schéma fonctionnel de la e-p-433-v2](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-433/e-p-433-v2.png)
 La fonction globale e-p-433-v2 est la [mesure de la température](http://fablabo.net/wiki/SCAO#Mesure_de_la_temp.C3.A9rature) sur l'entretoise de fixation [16] et sa transmission en mode radio au e-rupteur [e-r-433](http://fablabo.net/wiki/E-rupteur-433). Cette fonction se décline par :
 * La capture avec contact des températures :
   * sur l'entretoise de fixation [16] à l'aide d'un premier thermomètre digital [17]
