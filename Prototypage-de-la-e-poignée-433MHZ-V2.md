@@ -46,7 +46,7 @@ Niv|Designation | Founisseur | Type | Reference| Rep | Qty
  •| Entretoises M3X4.9-8-prof=4.6 |[Bricovis](https://www.bricovis.fr/std/accueil.php)| Achat |  | 9 | 4
  •| Vis M3-6 |[Bricovis](https://www.bricovis.fr/std/accueil.php)| Achat |  | 10 | 4
  •| Rondelles M3 ep=0.5 |[Bricovis](https://www.bricovis.fr/std/accueil.php)| Achat |  | 11 | 4
- •| Isolateur ep=2 | [Olivier](http://fablabo.net/wiki/Cahier_de_recettes)| [Usinage](http://fablabo.net/wiki/SCAO#Les_ateliers_de_prototypage) | [isolateur-isolateur-433-v2.stl](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/isolateur-433-v2.stl) | 12 | 1
+ •| Isolateur ep=2 | [Olivier](http://fablabo.net/wiki/Cahier_de_recettes)| [Usinage](http://fablabo.net/wiki/SCAO#Les_ateliers_de_prototypage) | [isolateur-433-v2.stl](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/isolateur-433-v2.stl) | 12 | 1
  •| Libre||  |  | 13 | 
  •| Vis M3X6 |[Bricovis](https://www.bricovis.fr/std/accueil.php)| Achat |  | 14 | 4
  •| Entretoises M3X4.9/8-prof=4.6 |[Bricovis](https://www.bricovis.fr/std/accueil.php)| Achat |  | 15 | 4
@@ -130,12 +130,14 @@ L'aide au montage ainsi que le maintien du thermomètre digital sont assurés pa
 ## La jupe [8]
 ### Objet
 La jupe [8] habille la partie inférieure de la e-p-433-v2. Elle garde les mêmes fontionnatités que celle de la [version USB](http://fablabo.net/wiki/E-poign%C3%A9e).
-
-Sa plate-forme supérieure est spécifique, elle est équipée :
+### Caractéristiques
+La plate-forme supérieure de la jupe est spécifique, elle est équipée :
 * pour accueillir la batterie [4]
 * d'oblonds pour favoriser la ventilation
 * d'1 logement dédié au thermomètre digital [7]
 * de trous pour sangler la batterie [4].
+
+La hauteur de la jupe **hj** est estimée
 ### [Modelisation 3D](https://fr.wikipedia.org/wiki/Mod%C3%A9lisation_tridimensionnelle)
 ![jupe-433](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/jupe-433-v2.png)
 ### Réalisation
