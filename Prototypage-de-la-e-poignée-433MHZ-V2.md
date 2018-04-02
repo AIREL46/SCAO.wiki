@@ -12,7 +12,7 @@ Sur le site [Carnet du maker](https://www.carnetdumaker.net) :
   *  [dimensions du boîtier TO-92](http://eesemi.com/to92.htm)
 
 Comparaison :
-* Le capteur LM35 est une capteur analogique qui délivre une tension proportionnelle à la température (-55°C à +150°C). Chaque degré Celsius correspond à une tension de +10mV. La précision garantie par le fabricant est de +/-1°C à 25°C et +/-1.5°C à -55°C ou +150°C pour la version la moins précise, ce qui est largement suffisan2t pour la plupart des applications. La version plus précise du LM35 (nommée "LM35A") a une précision garantie de +/-0.5°C à 25°C et +/-1°C à -55°C ou +150°C.
+* Le capteur LM35 est une capteur analogique qui délivre une tension proportioCalcnnelle à la température (-55°C à +150°C). Chaque degré Celsius correspond à une tension de +10mV. La précision garantie par le fabricant est de +/-1°C à 25°C et +/-1.5°C à -55°C ou +150°C pour la version la moins précise, ce qui est largement suffisan2t pour la plupart des applications. La version plus précise du LM35 (nommée "LM35A") a une précision garantie de +/-0.5°C à 25°C et +/-1°C à -55°C ou +150°C.
 * le capteur DS18B20 est un capteur de température numérique (thermomètre digital) intégrant tout le nécessaire requis pour faire la mesure : capteur analogique, convertisseur analogique / numérique, électronique de communication et alimentation. Il communique via un bus 1-Wire et possède une résolution numérique de 12 bits (programmable, voir chapitre bonus) avec une plage de mesure de -55°C à +125°C. La précision analogique du capteur est de 0,5°C entre -10°C et +85°C. 
 # Objet
 L'objet de la e-p-433-v2 est de mesurer périodiquement la température sur le couvercle [19] de la casserole et de la transmettre par radio au e-r-433. 
@@ -137,8 +137,7 @@ La plate-forme supérieure de la jupe est spécifique, elle est équipée :
 * d'1 logement dédié au thermomètre digital [7]
 * de trous pour sangler la batterie [4].
 
-La hauteur de la jupe **hj** est estimée à l'aide de la  
-[feuille de calcul **Calc**](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/jupe-hauteur.ods)
+La hauteur de la jupe **hj** est estimée à l'aide de la [feuille de calcul **Calc**](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/jupe-hauteur.ods).
 ### [Modelisation 3D](https://fr.wikipedia.org/wiki/Mod%C3%A9lisation_tridimensionnelle)
 ![jupe-433](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/jupe-433-v2.png)
 ### Réalisation
