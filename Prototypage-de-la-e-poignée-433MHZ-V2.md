@@ -34,7 +34,7 @@ Niv|Designation | Founisseur | Type | Reference| Rep | Qty
 ••|Rondelle isolante M2.5 ep=1.3|[Bricovis](https://www.bricovis.fr/std/accueil.php)|Achat|   |  3c  |  1 |
 ••| Charger-Mini-USB|[SparkFun](https://www.sparkfun.com)|Achat| [PRT-10401](https://www.sparkfun.com/products/10401)|  3d  |  1 |
 ••|Rondelle isolante M2.5 ep=1.3|[Bricovis](https://www.bricovis.fr/std/accueil.php)|Achat|   |  3e  |  1 |
-••|Entretoise M2.5 X 4.8 - 6|[Bricovis](https://www.bricovis.fr/std/accueil.php)|Achat|  2 |  3f  |  1 |
+••|Entretoise M2.5 X 4.8 - 6|[Bricovis](https://www.bricovis.fr/std/accueil.php)|Achat|   |  3f  |  1 |
 ••|Plate-forme d'essais|[LNA Prototypes](http://www.lna-proto.com/)|Achat|[plateforme-essais.stl](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/plateforme-essais.stl)|  3g  |  1 |
 ••| Rondelles M3 ep=0.5 |[Bricovis](https://www.bricovis.fr/std/accueil.php)| Achat |  | 3h | 1
 ••|Ecrou M2.5 - ep=1.6 |[Bricovis](https://www.bricovis.fr/std/accueil.php)|Achat|   |  3i  |  1 |
