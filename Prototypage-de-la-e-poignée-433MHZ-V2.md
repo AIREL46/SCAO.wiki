@@ -148,7 +148,7 @@ L'objet de l'isolateur est de réaliser une isolation thermique entre l'entretoi
 ### Modelisation 2D
 ![Isolateur de la e-poignée 433 MHZ](https://github.com/AIREL46/SCAO/blob/master/Ping/LibreCAD/isolateur-433-v2.png)
 ### Réalisation
-Découpe laser
+[Usinage](http://fablabo.net/wiki/SCAO#Les_ateliers_de_prototypage)
 ## Batterie LI-ION [4]
 ### Objet
 L'objet de la batterie LI-ION est l'alimentation en tension continue des circuits électroniques du CI CMS e-p-433-v2 [3].
