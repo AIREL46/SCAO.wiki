@@ -137,8 +137,8 @@ La plate-forme supérieure de la jupe est spécifique, elle est équipée :
 * d'1 logement dédié au thermomètre digital [7]
 * de trous pour sangler la batterie [4].
 
-La hauteur de la jupe **hj** est estimée
-![hj](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/jupe-hauteur.ods)
+La hauteur de la jupe **hj** est estimée à l'aide de la  
+[feuille de calcul **Calc**](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/jupe-hauteur.ods)
 ### [Modelisation 3D](https://fr.wikipedia.org/wiki/Mod%C3%A9lisation_tridimensionnelle)
 ![jupe-433](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/jupe-433-v2.png)
 ### Réalisation
