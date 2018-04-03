@@ -190,7 +190,7 @@ Mesures des tension Vusb, Vbat et V3.3
 Designation | Chargeur connecté (Volt) | Chargeur déconnecté (Volt)
  :---      |     :---:      |          :---:
 **Vusb**|4.930|5.030
-**Vin**|4.190|4.140
+**Vbat**|4.190|4.140
 **V3.3**|3.272|3.280
 
 [test.ino](https://github.com/AIREL46/SCAO/blob/master/Arduino/test/test.ino)
