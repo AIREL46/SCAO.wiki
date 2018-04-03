@@ -187,7 +187,7 @@ Test de l'émetteur et des 3 leds (verte, jaune, rouge)
 
 Mesures des tension Vusb, Vbat et V3.3
 
-Designation | Chargeur connecté (Volt) | Chargeur déconnecté (Volt)
+Désignation | Chargeur connecté (Volt) | Chargeur déconnecté (Volt)
  :---      |     :---:      |          :---:
 **Vusb**|4.930|5.030
 **Vbat**|4.190|4.140
