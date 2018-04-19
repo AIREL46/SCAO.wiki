@@ -181,7 +181,7 @@ Prévoir une modification pour le passage des câbles des thermomètres digitaux
 ### Câblage de la breadboard Arduino
 Photo
 ### Logiciels Arduino de référence
-#### Test de l'émetteur et des 3 leds (verte, jaune, rouge)
+#### Test de l'émetteur et des 3 leds (verte, jaune, rouge)
 
 [e-433mhz.ino](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-433mhz/e-433mhz.ino)
 
