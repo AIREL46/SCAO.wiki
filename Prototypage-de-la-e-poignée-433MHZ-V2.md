@@ -181,8 +181,8 @@ Prévoir une modification pour le passage des câbles des thermomètres digitaux
 ### Câblage de la breadboard Arduino
 Photo
 ### Logiciels Arduino de référence
-L'utilisation du port série peut poser problème, pour contourner cette difficulté :
-* [Utilisation des port série](https://doc.ubuntu-fr.org/arduino#utilisation_des_ports_serie_du_menu)
+L'utilisation des ports séries peut poser problème, pour contourner cette difficulté :
+* [Utilisation des ports séries](https://doc.ubuntu-fr.org/arduino#utilisation_des_ports_serie_du_menu)
 * [Minicom](https://help.ubuntu.com/community/Minicom)
 [e-p-433-v2.ino](https://github.com/AIREL46/SCAO/tree/master/Arduino/e-p-433-v2/e-p-433-v2.ino)
 #### Test de l'émetteur et des 3 leds (verte, jaune, rouge)
