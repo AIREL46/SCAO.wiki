@@ -182,7 +182,8 @@ Prévoir une modification pour le passage des câbles des thermomètres digitaux
 Photo
 ### Logiciels Arduino de référence
 L'utilisation des ports séries peut poser problème, pour contourner cette difficulté :
-* [Utilisation des ports séries](https://doc.ubuntu-fr.org/arduino#utilisation_des_ports_serie_du_menu)
+* [Arduino serial monitor](https://www.arduino.cc/en/Guide/Environment#toc12)
+* [Ubuntu utilisation des ports séries](https://doc.ubuntu-fr.org/arduino#utilisation_des_ports_serie_du_menu)
 * [Minicom](https://help.ubuntu.com/community/Minicom)
 [e-p-433-v2.ino](https://github.com/AIREL46/SCAO/tree/master/Arduino/e-p-433-v2/e-p-433-v2.ino)
 #### Test de l'émetteur et des 3 leds (verte, jaune, rouge)
