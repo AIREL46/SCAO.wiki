@@ -188,6 +188,9 @@ L'utilisation des ports séries peut poser problème, pour contourner cette diff
 
 Le programme :
 * [e-p-433-v2.ino](https://github.com/AIREL46/SCAO/tree/master/Arduino/e-p-433-v2/e-p-433-v2.ino)
+
+Sleep :
+[Sleep](https://playground.arduino.cc/Learning/ArduinoSleepCode)
 #### Test de l'émetteur et des 3 leds (verte, jaune, rouge)
 
 [e-433mhz.ino](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-433mhz/e-433mhz.ino)
