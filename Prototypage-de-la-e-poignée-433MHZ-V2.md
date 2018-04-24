@@ -187,6 +187,7 @@ Photo
   * Flash memory : 262 KO
   * RAM memory : 65 KO
   * EEPROM : 2 KO
+  * Multiple low power modes.
 ### Logiciels Arduino de référence
 L'utilisation des ports séries peut poser problème, pour contourner cette difficulté :
 * [Arduino serial monitor](https://www.arduino.cc/en/Guide/Environment#toc12)
