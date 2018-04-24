@@ -180,6 +180,13 @@ Prévoir une modification pour le passage des câbles des thermomètres digitaux
 ![Schéma électrique de l'e-p-433-v2](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-433-v2/e-p-433-v2-1.png)
 ### Câblage de la breadboard Arduino
 Photo
+### Teensy 3.2
+* [Teensy USB Development Board](https://www.pjrc.com/teensy/index.html)
+* [Le microcontôleur MK20DX256 32 bit ARM Cortex-M4 72 MHz](http://www.farnell.com/datasheets/2291968.pdf?_ga=2.119649294.76583199.1524563492-1031362663.1516620873&_gac=1.11808256.1524564310.EAIaIQobChMIkvXUvtHS2gIVFxgbCh2PyAsFEAAYASAAEgKuO_D_BwE)
+* Les caractéristiques du microcontôleur :
+  * Flash memory : 262 KO
+  * RAM memory : 65 KO
+  * EEPROM : 2 KO
 ### Logiciels Arduino de référence
 L'utilisation des ports séries peut poser problème, pour contourner cette difficulté :
 * [Arduino serial monitor](https://www.arduino.cc/en/Guide/Environment#toc12)
