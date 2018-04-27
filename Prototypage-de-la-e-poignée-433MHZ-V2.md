@@ -212,11 +212,11 @@ Désignation | ibat (ma) | Remarque
 **Idem + led jaune permanente**|48.4|
 #### Mesures des tensions (Vusb, Vbat et V3.3) :
 
-Désignation | Chargeur connecté (Volt) | Chargeur déconnecté (Volt)
+Désignation | Chargeur connecté (mV) | Chargeur déconnecté (mV)
  :---      |     :---:      |          :---:
-**Vusb**|4.930|5.030
-**Vbat**|4.190|4.140
-**V3.3**|3.272|3.280
+**Vusb**|4930|5030
+**Vbat**|4190|4140
+**V3.3**|3272|3280
 
 [test.ino](https://github.com/AIREL46/SCAO/blob/master/Arduino/test/test.ino)
 #### Capture de la température (thermomètres digitaux)
