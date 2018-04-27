@@ -205,10 +205,10 @@ Sleep :
 #### Mesures de courant débité par la batterie :
 Un multimètre (mA) connecté en série entre le + de la batterie  et l'entrée Vin du microcontrôleur.
 
-Désignation | ibat (ma) | 
+Désignation | ibat (ma) | Remarque
  :---      |     :---:      |          :---:
 **Sans leds**|41.5|
-**Avec led verte et led Teensyt permanentes**|45.5|
+**Avec led verte et led Teensy permanentes**|45.5|
 **Idem + led jaune permanente**|48.4|
 #### Mesures des tensions (Vusb, Vbat et V3.3) :
 
