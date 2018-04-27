@@ -205,7 +205,7 @@ Sleep :
 #### Mesures de courant débité par la batterie (ibat) :
 Un multimètre (mA) connecté en série entre le + de la batterie  et l'entrée Vin du microcontrôleur.
 
-Désignation | ibat (ma) | Remarque
+Désignation | ibat (mA) | Remarque
  :---      |     :---:      |          :---:
 **Sans leds**|41.5|
 **Avec led verte et led Teensy permanentes**|45.5|
