@@ -202,7 +202,14 @@ Sleep :
 #### Test de l'émetteur et des 3 leds (verte, jaune, rouge)
 
 [e-433mhz.ino](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-433mhz/e-433mhz.ino)
+#### Mesures de courant débité par la batterie :
+Un multimètre (mA) connecté en série entre le + de la batterie  et l'entrée Vin du microcontrôleur.
 
+Désignation | ibat (ma) | 
+ :---      |     :---:      |          :---:
+**Sans leds**|41.5|
+**Avec led verte et led Teensyt permanentes**|45.5|
+**Idem + led jaune permanente**|48.4|
 #### Mesures des tensions (Vusb, Vbat et V3.3) :
 
 Désignation | Chargeur connecté (Volt) | Chargeur déconnecté (Volt)
