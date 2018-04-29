@@ -191,6 +191,8 @@ Photo
 * [Schéma](https://www.pjrc.com/teensy/schematic.html)
 * [LP 38691 - 500mA Low Dropout CMOS Linear Regulators Stable with Ceramic Output Capacitors](http://www.ti.com/product/LP38691) 
 * [Flash memory - MKL02Z32VFG4](https://www.nxp.com/docs/en/data-sheet/KL02P32M48SF0.pdf)
+* [EAGLE (program)](https://en.wikipedia.org/wiki/EAGLE_(program))
+* [Eagle Libraries](https://www.pjrc.com/teensy/eagle_lib.html)
 ### Logiciels Arduino de référence
 L'utilisation des ports séries peut poser problème, pour contourner cette difficulté :
 * [Arduino serial monitor](https://www.arduino.cc/en/Guide/Environment#toc12)
