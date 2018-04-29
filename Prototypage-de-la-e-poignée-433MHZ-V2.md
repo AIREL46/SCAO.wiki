@@ -188,6 +188,8 @@ Photo
   * RAM memory : 65 KO
   * EEPROM : 2 KO
   * Multiple low power modes.
+* [Schéma](https://www.pjrc.com/teensy/schematic.html)
+* [LP 38691 - 500mA Low Dropout CMOS Linear Regulators Stable with Ceramic Output Capacitors](http://www.ti.com/product/LP38691) 
 ### Logiciels Arduino de référence
 L'utilisation des ports séries peut poser problème, pour contourner cette difficulté :
 * [Arduino serial monitor](https://www.arduino.cc/en/Guide/Environment#toc12)
