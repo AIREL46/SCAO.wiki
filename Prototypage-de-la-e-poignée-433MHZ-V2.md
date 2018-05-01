@@ -193,6 +193,7 @@ Photo
 * [Flash memory - MKL02Z32VFG4](https://www.nxp.com/docs/en/data-sheet/KL02P32M48SF0.pdf)
 * [EAGLE (program)](https://en.wikipedia.org/wiki/EAGLE_(program))
 * [Eagle Libraries](https://www.pjrc.com/teensy/eagle_lib.html)
+* [Time Library](https://www.pjrc.com/teensy/td_libs_Time.html)
 ### Logiciels Arduino de référence
 L'utilisation des ports séries peut poser problème, pour contourner cette difficulté :
 * [Arduino serial monitor](https://www.arduino.cc/en/Guide/Environment#toc12)
