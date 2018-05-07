@@ -26,8 +26,8 @@ Une nomenclature permet de répertorier les éléments de la e-poignée 433, la 
 
 Niv|Designation | Founisseur | Type | Reference| Rep | Qty
 ------------|------------|-------------|-------------|-------------|-------------|-------------
-•|Vis M3 X 5 |[Bricovis](https://www.bricovis.fr/std/accueil.php)|Achat|[TCL03/004ZN](https://www.bricovis.fr/std/vis-tete-cylindrique-7.php#Grille)|1|4
-• | Rondelles M3 - ep=0.5 |[Bricovis](https://www.bricovis.fr/std/accueil.php) |Achat ||2| 4
+•|Vis hexagonale M3 X 5 |[Bricovis](https://www.bricovis.fr/std/accueil.php)|Achat|[TCL03/004ZN](https://www.bricovis.fr/std/vis-tete-cylindrique-7.php#Grille)|1|4
+• | Libre || ||2| 
 •|Plate-forme d'essais équipée e-p-433-v2 |[RL](http://fablabo.net/wiki/Utilisateur:LERUSTE_REGIS)|Management|   |  3  |  1 |
 ••|Vis M2.5 X 6.7|[Bricovis](https://www.bricovis.fr/std/accueil.php)|Achat|   |  3a  |  1 |
 ••|Bread board|[Conrad](http://www.conrad.fr)|Achat|[1572787 - 62](http://www.conrad.fr/ce/fr/product/1572787/Platine-enfichable-TRU-COMPONENTS-0165-40-8-8010-1398700-transparent-Nbr-total-de-poles-400-L-x-l-x-h-84-x-543-x-9-m/?ref=detview1&rt=detview1&rb=2)|  3b  |  1 |
@@ -39,7 +39,7 @@ Niv|Designation | Founisseur | Type | Reference| Rep | Qty
 ••| Rondelles M3 ep=0.5 |[Bricovis](https://www.bricovis.fr/std/accueil.php)| Achat |  | 3h | 1
 ••|Ecrou M2.5 - ep=1.6 |[Bricovis](https://www.bricovis.fr/std/accueil.php)|Achat|   |  3i  |  1 |
 •| Lithium Ion Battery - 400mAh  | [Sparkfun](https://www.sparkfun.com) |Achat|[PRT-13851](https://www.sparkfun.com/products/13851 )|4|1
- •| Entretoises M3X10 |[Bricovis](https://www.bricovis.fr/std/accueil.php)|Achat |  | 5 | 4
+ •| Entretoises hexagonale M3X10 |[Bricovis](https://www.bricovis.fr/std/accueil.php)|Achat |  | 5 | 4
  •| Libre ||  |  | 6 | 
  •| thermomètre digital DS 18B 2O| [Conrad](http://www.conrad.fr) | Achat | [1123323 - 62](http://www.conrad.fr/ce/fr/product/1123323/CI-linaire-Capteur-de-temprature-Maxim-Integrated-DS18B20-Numrique-local-1-Wire-TO-92-3-1-pcs?queryFromSuggest=true) | 7 | 1
  •| Jupe |[LNA Prototypes](http://www.lna-proto.com/)| IMP3D | [jupe-433.stl](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/jupe-433.stl) | 8 | 1
