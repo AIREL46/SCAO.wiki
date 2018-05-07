@@ -179,7 +179,7 @@ Prévoir une modification pour le passage des câbles des thermomètres digitaux
 #### Schéma électrique
 ![Schéma électrique de l'e-p-433-v2](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-433-v2/e-p-433-v2-1.png)
 ### Câblage de la breadboard Arduino
-Photo
+![Photo de l'e-p-433-v2 câblée sur la breadboard](https://github.com/AIREL46/SCAO/blob/master/wiki/e-p-433-v2-breadboard.JPG)
 ### Teensy 3.2
 * [Teensy USB Development Board](https://www.pjrc.com/teensy/index.html)
 * [Le microcontôleur MK20DX256 32 bit ARM Cortex-M4 72 MHz](http://www.farnell.com/datasheets/2291968.pdf?_ga=2.119649294.76583199.1524563492-1031362663.1516620873&_gac=1.11808256.1524564310.EAIaIQobChMIkvXUvtHS2gIVFxgbCh2PyAsFEAAYASAAEgKuO_D_BwE)
