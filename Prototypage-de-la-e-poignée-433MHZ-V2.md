@@ -1,19 +1,14 @@
 # Remarques préliminaires
 La e-poignée 433MHZ version V2, dont l'abréviation est e-p-433-v2, est caractérisée par :
-* l'utilisation de capteurs de température, LM35 ou DS18B20 (thermomètre digital), à la place des thermocouples
+* l'utilisation de capteurs de température DS18B20 (thermomètre digital), à la place des thermocouples
 * le fait que cette version est une version d'essais regroupant les composants électroniques sur une breadboard Arduino.
 # Recherche du capteur de température
 Sur le site [Carnet du maker](https://www.carnetdumaker.net) :
-* [Interfacer le capteur LM35 avec une carte Arduino](https://www.carnetdumaker.net/articles/mesurer-une-temperature-avec-un-capteur-lm35-et-une-carte-arduino-genuino/)
-  * [datasheet](http://www.ti.com/lit/ds/symlink/lm35.pdf)
-  * [dimensions du boîtier TO-92](http://eesemi.com/to92.htm)
 * [Interfacer le capteur DS18B20 avec une carte Arduino](https://www.carnetdumaker.net/articles/mesurer-une-temperature-avec-un-capteur-1-wire-ds18b20-et-une-carte-arduino-genuino/)
   *  [datasheet](https://datasheets.maximintegrated.com/en/ds/DS18B20.pdf)
   *  [dimensions du boîtier TO-92](http://eesemi.com/to92.htm)
 
-Comparaison :
-* Le capteur LM35 est une capteur analogique qui délivre une tension proportionnelle à la température (-55°C à +150°C). Chaque degré Celsius correspond à une tension de +10mV. La précision garantie par le fabricant est de +/-1°C à 25°C et +/-1.5°C à -55°C ou +150°C pour la version la moins précise, ce qui est largement suffisan2t pour la plupart des applications. La version plus précise du LM35 (nommée "LM35A") a une précision garantie de +/-0.5°C à 25°C et +/-1°C à -55°C ou +150°C.
-* le capteur DS18B20 est un capteur de température numérique (thermomètre digital) intégrant tout le nécessaire requis pour faire la mesure : capteur analogique, convertisseur analogique / numérique, électronique de communication et alimentation. Il communique via un bus 1-Wire et possède une résolution numérique de 12 bits (programmable, voir chapitre bonus) avec une plage de mesure de -55°C à +125°C. La précision analogique du capteur est de 0,5°C entre -10°C et +85°C. 
+Le capteur DS18B20 est un capteur de température numérique (thermomètre digital) intégrant tout le nécessaire requis pour faire la mesure : capteur analogique, convertisseur analogique / numérique, électronique de communication et alimentation. Il communique via un bus 1-Wire et possède une résolution numérique de 12 bits (programmable, voir chapitre bonus) avec une plage de mesure de -55°C à +125°C. La précision analogique du capteur est de 0,5°C entre -10°C et +85°C. 
 # Objet
 L'objet de la e-p-433-v2 est de mesurer périodiquement la température sur le couvercle [19] de la casserole et de la transmettre par radio au e-r-433. 
 # Description physique
@@ -55,7 +50,8 @@ Niv|Designation | Founisseur | Type | Reference| Rep | Qty
  •| Vis M4 - 4 (thermomètre digital) |[Bricovis](https://www.bricovis.fr/std/accueil.php)| Achat |  | 18 | 1
  •| Couvercle |  | Achat |  | 19 | 1
 
-La modélisation des différents sous-ensembles fait appel principalement à deux logiciels :
+La modélisation des différents sous-ensembles fait appel principalement à trois logiciels :
+* [Librecad](http://librecad.org/) pour les pièces fabriquées en découpe laser
 * [Openscad](http://www.openscad.org/) pour les pièces fabriquées en impression 3D.
 * [kicad](http://www.kicad-pcb.org/) pour le schéma électrique de l'e-p-433-v2.
 # Description fonctionnelle
@@ -70,15 +66,10 @@ La fonction globale e-p-433-v2 est la [mesure de la température](http://fablabo
 # Description détaillée
 Ce paragraphe est structuré selon les articles de la nomenclature de la e-p-433-v2.
 
-Les articles de visserie repérés [1], [2], [5], [6], [10], [11], [13], [14], [15], [18], ne font pas l'objet de paragraphes spécifiques.
+Les articles de visserie repérés [1], [5], [10], [11], [14], [15], [18], ne font pas l'objet de paragraphes spécifiques.
 
-Les autres repérés [3], [4], [7], [8], [9], [12], [16] et [17], font l'objet de paragraphes spécifiques.
-## Entretoise de fixation [16]
-### Objet
-L'objet de l'entretoise de fixation [16] est de :
-* constituer la fixation mécanique de la e-p-433-v2 sur le couvercle [19]. 
-* En complément, de prévoir le logement du thermomètre digital [17] pour qu'il puisse être correctement maintenu et positionner.
-### Constitution du couvercle
+Les autres repérés [3], [4], [7], [8], [12], [16], [17], et [19], font l'objet de paragraphes spécifiques.
+##A) Constitution du couvercle [19]
 Le couvercle de la casserole [19] est représenté sur la photo ci-dessous :
 
 ![Vue de dessus du couvercle](https://github.com/AIREL46/SCAO/blob/master/wiki/couv-dessus.png)
@@ -97,6 +88,12 @@ Sur la photo ci-dessous, le détail de la tige filetée M5 :
 
 ![Tige filletée M3](https://github.com/AIREL46/SCAO/blob/master/wiki/couv-M3.png)
 
+
+##B) Entretoise de fixation [16]
+### Objet
+L'objet de l'entretoise de fixation [16] est de :
+* constituer la fixation mécanique de la e-p-433-v2 sur le couvercle [19]. 
+* En complément, de prévoir le logement du thermomètre digital [17] pour qu'il puisse être correctement maintenu et positionner.
 ### [Modélisation](https://fr.wikipedia.org/wiki/Mod%C3%A9lisation) et réalisation
 L'entretoise de fixation [16] est constituée d'une entretoise spécifique en laiton.
 
@@ -107,7 +104,7 @@ Sa [modélisation 3D](https://fr.wikipedia.org/wiki/Mod%C3%A9lisation_tridimensi
 ![Dessin en 3D de l'entretoise de fixation de la e-p-433-v2](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/ent-fixation.png)
 
 Elle est réalisée par [usinage](https://fr.wikipedia.org/wiki/Usinage) dans l'[atelier salon](http://fablabo.net/wiki/SCAO#Les_ateliers_de_prototypage).
-## Thermomètres digitaux [17] et [7]
+##C) Thermomètres digitaux [17] et [7]
 ### Objet
 L'objet est la capture périodique :
 * pour le thermomètre digital [17], de la température mesurée sur le couvercle [19] de la casserole
@@ -127,7 +124,7 @@ L'aide au montage ainsi que le maintien du thermomètre digital sont assurés pa
   * +200 % selon l'axe des x pour offrir une marge de manoeuvre au guidage du thermomètre digital
   * +3 % selon les axes y et z pour ménager une marge d'ajustement
 * la connectique (non représentée sur la figure ci-dessus).
-## La jupe [8]
+##D) La jupe [8]
 ### Objet
 La jupe [8] habille la partie inférieure de la e-p-433-v2. Elle garde les mêmes fontionnatités que celle de la [version USB](http://fablabo.net/wiki/E-poign%C3%A9e).
 ### Caractéristiques
@@ -142,14 +139,14 @@ La hauteur de la jupe **hj** est estimée à l'aide de la [feuille de calcul **C
 ![jupe-433](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/jupe-433-v2.png)
 ### Réalisation
 IMP3D
-## L'isolateur [12]
+##E) L'isolateur [12]
 ### Objet
 L'objet de l'isolateur est de réaliser une isolation thermique entre l'entretoise [16] et la jupe [9].
 ### Modelisation 2D
 ![Isolateur de la e-poignée 433 MHZ](https://github.com/AIREL46/SCAO/blob/master/Ping/LibreCAD/isolateur-433-v2.png)
 ### Réalisation
 [Usinage](http://fablabo.net/wiki/SCAO#Les_ateliers_de_prototypage)
-## Batterie LI-ION [4]
+##F) Batterie LI-ION [4]
 ### Objet
 L'objet de la batterie LI-ION est l'alimentation en tension continue des circuits électroniques du CI CMS e-p-433-v2 [3].
 ### Conception 
@@ -164,7 +161,7 @@ Son utilisation nécessite :
 ** Discharge –20 ~ 60°C.
 ### Réalisation
 Approvisionnement.
-## Plate-forme d'essais équipée e-p-433-v2 [3]
+##E) Plate-forme d'essais équipée e-p-433-v2 [3]
 ### Objet
 L'objet de la plate-forme d'essais équipée e-p-433-v2 [3] est de grouper toutes les composants électroniques de l'e-p-433-v2 à l'exception des 2 thermomètres digitaux.
 ### Constitution
