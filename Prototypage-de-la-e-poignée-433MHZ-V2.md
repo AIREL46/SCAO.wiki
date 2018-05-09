@@ -218,8 +218,5 @@ Désignation | Chargeur connecté (mV) | Chargeur déconnecté (mV)
 
 [test.ino](https://github.com/AIREL46/SCAO/blob/master/Arduino/test/test.ino)
 #### Capture de la température (thermomètres digitaux)
-Sur le site [Carnet du maker](https://www.carnetdumaker.net) :
-* [Interfacer le capteur DS18B20 avec une carte Arduino](https://www.carnetdumaker.net/articles/mesurer-une-temperature-avec-un-capteur-1-wire-ds18b20-et-une-carte-arduino-genuino/)
-  *  [datasheet](https://datasheets.maximintegrated.com/en/ds/DS18B20.pdf)
-  *  [dimensions du boîtier TO-92](http://eesemi.com/to92.htm)
+Sur le site [Carnet du maker](https://www.carnetdumaker.net) [Interfacer le capteur DS18B20 avec une carte Arduino](https://www.carnetdumaker.net/articles/mesurer-une-temperature-avec-un-capteur-1-wire-ds18b20-et-une-carte-arduino-genuino/), [datasheet](https://datasheets.maximintegrated.com/en/ds/DS18B20.pdf), [dimensions du boîtier TO-92](http://eesemi.com/to92.htm).
 
