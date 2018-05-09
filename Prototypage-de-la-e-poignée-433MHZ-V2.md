@@ -220,6 +220,8 @@ Désignation | Chargeur connecté (mV) | Chargeur déconnecté (mV)
 #### Capture de la température (thermomètres digitaux)
 Sur le site [Carnet du maker](https://www.carnetdumaker.net), [Interfacer le capteur DS18B20 avec une carte Arduino](https://www.carnetdumaker.net/articles/mesurer-une-temperature-avec-un-capteur-1-wire-ds18b20-et-une-carte-arduino-genuino/), [datasheet](https://datasheets.maximintegrated.com/en/ds/DS18B20.pdf), [dimensions du boîtier TO-92](http://eesemi.com/to92.htm).
 
+[Librairie one wire](https://www.pjrc.com/teensy/td_libs_OneWire.html)
+
 Un point important est le mode de lecture du capteur : **recherche** ou **adressage direct**.
 
 La e-p-433-v2 utilise deux thermomètres digitaux qui captent :
@@ -229,7 +231,3 @@ La e-p-433-v2 utilise deux thermomètres digitaux qui captent :
 Le mode de lecture par **recherche** ne garantit pas lequel des 2 thermomètres sera lu en premier. Ce mode présente donc un risque d'invertion des valeurs entre T1 et T2.
 
 Le mode de lecture par **adressage direct** nécessite la connaissance préalable des adresses respectives des 2 thermomètres. A l'aide du logiciel scanner ces adresses sont lues.
-
-
-Le mode par recherche pré
-
