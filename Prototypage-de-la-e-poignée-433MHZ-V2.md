@@ -69,7 +69,7 @@ Ce paragraphe est structuré selon les articles de la nomenclature de la e-p-433
 Les articles de visserie repérés [1], [5], [10], [11], [14], [15], [18], ne font pas l'objet de paragraphes spécifiques.
 
 Les autres repérés [3], [4], [7], [8], [12], [16], [17], et [19], font l'objet de paragraphes spécifiques.
-##A) Constitution du couvercle [19]
+## A) Constitution du couvercle [19]
 Le couvercle de la casserole [19] est représenté sur la photo ci-dessous :
 
 ![Vue de dessus du couvercle](https://github.com/AIREL46/SCAO/blob/master/wiki/couv-dessus.png)
@@ -89,7 +89,7 @@ Sur la photo ci-dessous, le détail de la tige filetée M5 :
 ![Tige filletée M3](https://github.com/AIREL46/SCAO/blob/master/wiki/couv-M3.png)
 
 
-##B) Entretoise de fixation [16]
+## B) Entretoise de fixation [16]
 ### Objet
 L'objet de l'entretoise de fixation [16] est de :
 * constituer la fixation mécanique de la e-p-433-v2 sur le couvercle [19]. 
@@ -104,7 +104,7 @@ Sa [modélisation 3D](https://fr.wikipedia.org/wiki/Mod%C3%A9lisation_tridimensi
 ![Dessin en 3D de l'entretoise de fixation de la e-p-433-v2](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/ent-fixation.png)
 
 Elle est réalisée par [usinage](https://fr.wikipedia.org/wiki/Usinage) dans l'[atelier salon](http://fablabo.net/wiki/SCAO#Les_ateliers_de_prototypage).
-##C) Thermomètres digitaux [17] et [7]
+## C) Thermomètres digitaux [17] et [7]
 ### Objet
 L'objet est la capture périodique :
 * pour le thermomètre digital [17], de la température mesurée sur le couvercle [19] de la casserole
@@ -124,7 +124,7 @@ L'aide au montage ainsi que le maintien du thermomètre digital sont assurés pa
   * +200 % selon l'axe des x pour offrir une marge de manoeuvre au guidage du thermomètre digital
   * +3 % selon les axes y et z pour ménager une marge d'ajustement
 * la connectique (non représentée sur la figure ci-dessus).
-##D) La jupe [8]
+## D) La jupe [8]
 ### Objet
 La jupe [8] habille la partie inférieure de la e-p-433-v2. Elle garde les mêmes fontionnatités que celle de la [version USB](http://fablabo.net/wiki/E-poign%C3%A9e).
 ### Caractéristiques
@@ -139,14 +139,14 @@ La hauteur de la jupe **hj** est estimée à l'aide de la [feuille de calcul **C
 ![jupe-433](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/jupe-433-v2.png)
 ### Réalisation
 IMP3D
-##E) L'isolateur [12]
+## E) L'isolateur [12]
 ### Objet
 L'objet de l'isolateur est de réaliser une isolation thermique entre l'entretoise [16] et la jupe [9].
 ### Modelisation 2D
 ![Isolateur de la e-poignée 433 MHZ](https://github.com/AIREL46/SCAO/blob/master/Ping/LibreCAD/isolateur-433-v2.png)
 ### Réalisation
 [Usinage](http://fablabo.net/wiki/SCAO#Les_ateliers_de_prototypage)
-##F) Batterie LI-ION [4]
+## F) Batterie LI-ION [4]
 ### Objet
 L'objet de la batterie LI-ION est l'alimentation en tension continue des circuits électroniques du CI CMS e-p-433-v2 [3].
 ### Conception 
@@ -161,7 +161,7 @@ Son utilisation nécessite :
 ** Discharge –20 ~ 60°C.
 ### Réalisation
 Approvisionnement.
-##E) Plate-forme d'essais équipée e-p-433-v2 [3]
+## G) Plate-forme d'essais équipée e-p-433-v2 [3]
 ### Objet
 L'objet de la plate-forme d'essais équipée e-p-433-v2 [3] est de grouper toutes les composants électroniques de l'e-p-433-v2 à l'exception des 2 thermomètres digitaux.
 ### Constitution
