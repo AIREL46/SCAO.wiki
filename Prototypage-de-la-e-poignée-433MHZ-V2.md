@@ -3,11 +3,6 @@ La e-poignée 433MHZ version V2, dont l'abréviation est e-p-433-v2, est caract�
 * l'utilisation de capteurs de température DS18B20 (thermomètre digital), à la place des thermocouples
 * le fait que cette version est une version d'essais regroupant les composants électroniques sur une breadboard Arduino.
 # Recherche du capteur de température
-Sur le site [Carnet du maker](https://www.carnetdumaker.net) :
-* [Interfacer le capteur DS18B20 avec une carte Arduino](https://www.carnetdumaker.net/articles/mesurer-une-temperature-avec-un-capteur-1-wire-ds18b20-et-une-carte-arduino-genuino/)
-  *  [datasheet](https://datasheets.maximintegrated.com/en/ds/DS18B20.pdf)
-  *  [dimensions du boîtier TO-92](http://eesemi.com/to92.htm)
-
 Le capteur DS18B20 est un capteur de température numérique (thermomètre digital) intégrant tout le nécessaire requis pour faire la mesure : capteur analogique, convertisseur analogique / numérique, électronique de communication et alimentation. Il communique via un bus 1-Wire et possède une résolution numérique de 12 bits (programmable, voir chapitre bonus) avec une plage de mesure de -55°C à +125°C. La précision analogique du capteur est de 0,5°C entre -10°C et +85°C. 
 # Objet
 L'objet de la e-p-433-v2 est de mesurer périodiquement la température sur le couvercle [19] de la casserole et de la transmettre par radio au e-r-433. 
@@ -223,5 +218,8 @@ Désignation | Chargeur connecté (mV) | Chargeur déconnecté (mV)
 
 [test.ino](https://github.com/AIREL46/SCAO/blob/master/Arduino/test/test.ino)
 #### Capture de la température (thermomètres digitaux)
-[Interfacer le capteur DS18B20 avec une carte Arduino](https://www.carnetdumaker.net/articles/mesurer-une-temperature-avec-un-capteur-1-wire-ds18b20-et-une-carte-arduino-genuino/)
+Sur le site [Carnet du maker](https://www.carnetdumaker.net) :
+* [Interfacer le capteur DS18B20 avec une carte Arduino](https://www.carnetdumaker.net/articles/mesurer-une-temperature-avec-un-capteur-1-wire-ds18b20-et-une-carte-arduino-genuino/)
+  *  [datasheet](https://datasheets.maximintegrated.com/en/ds/DS18B20.pdf)
+  *  [dimensions du boîtier TO-92](http://eesemi.com/to92.htm)
 
