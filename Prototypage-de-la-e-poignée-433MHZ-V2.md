@@ -220,9 +220,16 @@ Désignation | Chargeur connecté (mV) | Chargeur déconnecté (mV)
 #### Capture de la température (thermomètres digitaux)
 Sur le site [Carnet du maker](https://www.carnetdumaker.net), [Interfacer le capteur DS18B20 avec une carte Arduino](https://www.carnetdumaker.net/articles/mesurer-une-temperature-avec-un-capteur-1-wire-ds18b20-et-une-carte-arduino-genuino/), [datasheet](https://datasheets.maximintegrated.com/en/ds/DS18B20.pdf), [dimensions du boîtier TO-92](http://eesemi.com/to92.htm).
 
-Un point important est le mode de lecture du capteur : **recherche** ou **adressage direct**. La e-p-433-v2 utilise deux thermomètres digitaux qui captent :
+Un point important est le mode de lecture du capteur : **recherche** ou **adressage direct**.
+
+La e-p-433-v2 utilise deux thermomètres digitaux qui captent :
 * la température T1, relative à la **cuisson des aliments**, en provenance du thermomètre digital repéré [17] introduit dans l'entretoise de fixation [16] en contact intime avec le couvercle [19] de la casserole
-* la température T2, relative à la **surveillance de la batterie [4]**, en provenance du thermomètre digital repéré [4] introduit dans le logement de la jupe [8]
+* la température T2, relative à la **surveillance de la batterie [4]**, en provenance du thermomètre digital repéré [4] introduit dans le logement de la jupe [8] et en contact intime avec la batterie [4].
+
+Le mode de lecture par **recherche** ne garantit pas lequel des 2 thermomètres sera lu en premier. Ce mode présente donc un risque d'invertion des valeurs entre T1 et T2.
+
+Le mode de lecture par **adressage direct** nécessite la connaissance préalable des adresses respectives des 2 thermomètres. A l'aide du logiciel scanner ces adresses sont lues.
+
 
 Le mode par recherche pré
 
