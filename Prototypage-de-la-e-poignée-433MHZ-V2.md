@@ -137,14 +137,14 @@ La hauteur de la jupe **hj** est estimée à l'aide de la [feuille de calcul **C
 IMP3D
 ## E) L'isolateur [12]
 ### Objet
-L'objet de l'isolateur est de réaliser une isolation thermique entre l'entretoise [16] et la jupe [9].
+L'objet de l'isolateur est de réaliser une isolation thermique entre l'entretoise [16] et la jupe [8].
 ### Modelisation 2D
 ![Isolateur de la e-poignée 433 MHZ](https://github.com/AIREL46/SCAO/blob/master/Ping/LibreCAD/isolateur-433-v2.png)
 ### Réalisation
 [Usinage](http://fablabo.net/wiki/SCAO#Les_ateliers_de_prototypage)
 ## F) Batterie LI-ION [4]
 ### Objet
-L'objet de la batterie LI-ION est l'alimentation en tension continue des circuits électroniques du CI CMS e-p-433-v2 [3].
+L'objet de la batterie LI-ION est l'alimentation en tension continue des circuits électroniques de la plateforme d'essais équipée e-p-433-v2 [3].
 ### Conception 
 La [Lithium Ion Battery - 400mAh](https://www.sparkfun.com/products/13851) est décrite sur les sites Wikipédia français et anglais :
 * [Accumulateur lithium-ion](https://fr.wikipedia.org/wiki/Accumulateur_lithium-ion)
@@ -156,15 +156,16 @@ Son utilisation nécessite :
 ** Charge 0 ~ 45°C
 ** Discharge –20 ~ 60°C.
 ### Réalisation
-Approvisionnement.
+Approvisionnement selon la nomenclature.
+Prise en compte d'une consigne de sécurité à 42.5 °C
+
 ## G) Plate-forme d'essais équipée e-p-433-v2 [3]
 ### Objet
-L'objet de la plate-forme d'essais équipée e-p-433-v2 [3] est de grouper toutes les composants électroniques de l'e-p-433-v2 à l'exception des 2 thermomètres digitaux.
+L'objet de la plate-forme d'essais équipée e-p-433-v2 [3] est de grouper toutes les composants électroniques à l'exception des 2 thermomètres digitaux.
 ### Constitution
 * (voir la nomemclature pour les sous-ensembles repérés [3a] à [3f] et [3h] à [3i])
 * la plate-forme d'essais [3g] est traitée ci-dessous.
 ### Modélisation de la plate-forme d'essais [3g]
-Prévoir une modification pour le passage des câbles des thermomètres digitaux.
 #### Modélisation 2D
 ![Modélisation 2D](https://github.com/AIREL46/SCAO/blob/master/Ping/LibreCAD/plateforme-essais.png)
 #### Modélisation 3D
