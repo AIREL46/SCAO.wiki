@@ -112,6 +112,7 @@ Pour leur approvisionnement se reporter à la nomenclature.
 Le thermomètre digital [17] est introduit dans le logement de l'entretoise de fixation [16]. La vis de serrage [18] assure son maintien. Le serrage est effectuer avec une clé à 6 pans ([Allen](https://fr.wikipedia.org/wiki/Cl%C3%A9_Allen)) de 2.
 
 Le thermomètre digital [7] est appliqué sur la batterie et maintenu par un serre-câble. Cet ensemble est appliqué sur les plots de la jupe [8] et maintenu par un second serre-câble.
+![Assemblage jupe-thermomètre-batterie](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/Assemblage_f-a.png)
 ## D) La jupe [8]
 ### Objet
 La jupe [8] habille la partie inférieure de la e-p-433-v2. Elle garde les mêmes fontionnatités que celle de la [version USB](http://fablabo.net/wiki/E-poign%C3%A9e).
