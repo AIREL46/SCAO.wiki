@@ -116,10 +116,11 @@ Le thermomètre digital [7] est appliqué sur la batterie et maintenu par un ser
 ## D) La jupe [8]
 ### Objet
 La jupe [8] habille la partie inférieure de la e-p-433-v2. Elle garde les mêmes caractéristiques que celle de la [version USB](http://fablabo.net/wiki/E-poign%C3%A9e).
-### Spécificités relatives à la e-p-433-v2
-La plate-forme supérieure de la jupe est spécifique, elle est équipée :
-* d'oblonds et d'une ouverture centrale pour favoriser la ventilation
-* de 4 plots pour soutenir la batterie [4] et 2 lumières rectangulaires pour introduire un ou deux serre-câbles pour la maintenir.
+### Spécificités de la jupe de la e-p-433-v2
+Elles sont dues à la batterie [4] intallée sur la  plate-forme supérieure :
+* soutenue à l'aide de 4 plots de soutien
+* maintenue par un ou deux serre-câbles introduits des 2 côtés par 2 lumières rectangulaires
+* ventilée naturellement par une ouverture centrale et 1 oblond latéral.
 
 La hauteur de la jupe **hj** est estimée à l'aide de la [feuille de calcul **Calc**](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/jupe-hauteur.ods).
 ### [Modelisation 3D](https://fr.wikipedia.org/wiki/Mod%C3%A9lisation_tridimensionnelle)
