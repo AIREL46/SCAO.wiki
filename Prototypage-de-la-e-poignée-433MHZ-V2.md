@@ -166,8 +166,8 @@ L'objet de la plate-forme d'essais équipée e-p-433-v2 [3] est de grouper toute
 ![Schéma électrique de l'e-p-433-v2](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-433-v2/e-p-433-v2-1.png)
 ### Câblage de la breadboard Arduino
 ![Photo de l'e-p-433-v2 câblée sur la breadboard](https://github.com/AIREL46/SCAO/blob/master/wiki/e-p-433-v2-breadboard.JPG)
-# Description logiciel
-### Teensy 3.2
+# Description logicielle
+## Teensy 3.2
 * [Teensy USB Development Board](https://www.pjrc.com/teensy/index.html)
 * [Le microcontôleur MK20DX256 32 bit ARM Cortex-M4 72 MHz](http://www.farnell.com/datasheets/2291968.pdf?_ga=2.119649294.76583199.1524563492-1031362663.1516620873&_gac=1.11808256.1524564310.EAIaIQobChMIkvXUvtHS2gIVFxgbCh2PyAsFEAAYASAAEgKuO_D_BwE)
 * Les caractéristiques du microcontôleur :
@@ -181,22 +181,17 @@ L'objet de la plate-forme d'essais équipée e-p-433-v2 [3] est de grouper toute
 * [EAGLE (program)](https://en.wikipedia.org/wiki/EAGLE_(program))
 * [Eagle Libraries](https://www.pjrc.com/teensy/eagle_lib.html)
 * [Time Library](https://www.pjrc.com/teensy/td_libs_Time.html)
-### Logiciels Arduino de référence
+## Logiciels Arduino de référence
 L'utilisation des ports séries peut poser problème, pour contourner cette difficulté :
 * [Arduino serial monitor](https://www.arduino.cc/en/Guide/Environment#toc12)
 * [Ubuntu utilisation des ports séries](https://doc.ubuntu-fr.org/arduino#utilisation_des_ports_serie_du_menu)
 * [Minicom](https://help.ubuntu.com/community/Minicom)
 
-Le programme :
+## Le programme :
 * [e-p-433-v2.ino](https://github.com/AIREL46/SCAO/tree/master/Arduino/e-p-433-v2/e-p-433-v2.ino)
-
 Sleep :
 [Sleep](https://playground.arduino.cc/Learning/ArduinoSleepCode)
-#### Test de l'émetteur et des 3 leds (verte, jaune, rouge)
-
-[e-433mhz.ino](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-433mhz/e-433mhz.ino)
-[test.ino](https://github.com/AIREL46/SCAO/blob/master/Arduino/test/test.ino)
-#### Capture de la température (thermomètres digitaux)
+### a) Capture de la température (thermomètres digitaux)
 Sur le site [Carnet du maker](https://www.carnetdumaker.net), [Interfacer le capteur DS18B20 avec une carte Arduino](https://www.carnetdumaker.net/articles/mesurer-une-temperature-avec-un-capteur-1-wire-ds18b20-et-une-carte-arduino-genuino/), [datasheet](https://datasheets.maximintegrated.com/en/ds/DS18B20.pdf), [dimensions du boîtier TO-92](http://eesemi.com/to92.htm).
 
 [Librairie one wire](https://www.pjrc.com/teensy/td_libs_OneWire.html)
@@ -210,7 +205,10 @@ La e-p-433-v2 utilise deux thermomètres digitaux qui captent :
 Le mode de lecture par **recherche** ne garantit pas lequel des 2 thermomètres sera lu en premier. Ce mode présente donc un risque d'invertion des valeurs entre T1 et T2.
 
 Le mode de lecture par **adressage direct** nécessite la connaissance préalable des adresses respectives des 2 thermomètres. A l'aide du logiciel scanner ces adresses sont lues.
-
+### b) Mesures des tensions et calibration
+### c) [Built-in test (BIT)](https://en.wikipedia.org/wiki/Built-in_self-test)
+### d) Transmission
+### e) [Horodatage](https://fr.wikipedia.org/wiki/Horodatage)
 # Mesures
 ## Mesures de courant débité par la batterie (ibat) :
 Un multimètre (mA) connecté en série entre le + de la batterie  et l'entrée Vin du microcontrôleur.
