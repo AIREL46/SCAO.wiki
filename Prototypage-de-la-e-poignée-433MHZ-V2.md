@@ -189,8 +189,6 @@ L'utilisation des ports séries peut poser problème, pour contourner cette diff
 
 ## Le programme :
 * [e-p-433-v2.ino](https://github.com/AIREL46/SCAO/tree/master/Arduino/e-p-433-v2/e-p-433-v2.ino)
-Sleep :
-[Sleep](https://playground.arduino.cc/Learning/ArduinoSleepCode)
 ### a) Capture de la température (thermomètres digitaux)
 Sur le site [Carnet du maker](https://www.carnetdumaker.net), [Interfacer le capteur DS18B20 avec une carte Arduino](https://www.carnetdumaker.net/articles/mesurer-une-temperature-avec-un-capteur-1-wire-ds18b20-et-une-carte-arduino-genuino/), [datasheet](https://datasheets.maximintegrated.com/en/ds/DS18B20.pdf), [dimensions du boîtier TO-92](http://eesemi.com/to92.htm).
 
@@ -209,6 +207,7 @@ Le mode de lecture par **adressage direct** nécessite la connaissance préalabl
 ### c) [Built-in test (BIT)](https://en.wikipedia.org/wiki/Built-in_self-test)
 ### d) Transmission
 ### e) [Horodatage](https://fr.wikipedia.org/wiki/Horodatage)
+### f) [Mode sleep](https://en.wikipedia.org/wiki/Sleep_mode) [Arduino Sleep](https://playground.arduino.cc/Learning/ArduinoSleepCode)
 # Mesures
 ## Mesures de courant débité par la batterie (ibat) :
 Un multimètre (mA) connecté en série entre le + de la batterie  et l'entrée Vin du microcontrôleur.
