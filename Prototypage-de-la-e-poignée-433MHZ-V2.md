@@ -58,7 +58,7 @@ La fonction globale de l'e-p-433-v2 est la [mesure de la température](http://fa
 * Le traitement des données délivrées par les thermomètres digitaux
 * La transmission radio vers le e-r-433
 * Des fonctions secondaires : Battery manager, calibration et [IHM](https://fr.wikipedia.org/wiki/Interactions_homme-machine). 
-# Description détaillée
+# Description matériel
 Ce paragraphe est structuré selon les articles de la nomenclature de la e-p-433-v2.
 
 Les articles de visserie repérés [1], [5], [10], [11], [14], [15], [18], ne font pas l'objet de paragraphes spécifiques.
@@ -162,10 +162,11 @@ L'objet de la plate-forme d'essais équipée e-p-433-v2 [3] est de grouper toute
 ![Modélisation 2D](https://github.com/AIREL46/SCAO/blob/master/Ping/LibreCAD/plateforme-essais.png)
 #### Modélisation 3D
 ![Modélisation 3D](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/plateforme-essais.png)
-#### Schéma électrique
+# Description électrique
 ![Schéma électrique de l'e-p-433-v2](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-433-v2/e-p-433-v2-1.png)
 ### Câblage de la breadboard Arduino
 ![Photo de l'e-p-433-v2 câblée sur la breadboard](https://github.com/AIREL46/SCAO/blob/master/wiki/e-p-433-v2-breadboard.JPG)
+# Description logiciel
 ### Teensy 3.2
 * [Teensy USB Development Board](https://www.pjrc.com/teensy/index.html)
 * [Le microcontôleur MK20DX256 32 bit ARM Cortex-M4 72 MHz](http://www.farnell.com/datasheets/2291968.pdf?_ga=2.119649294.76583199.1524563492-1031362663.1516620873&_gac=1.11808256.1524564310.EAIaIQobChMIkvXUvtHS2gIVFxgbCh2PyAsFEAAYASAAEgKuO_D_BwE)
@@ -194,22 +195,6 @@ Sleep :
 #### Test de l'émetteur et des 3 leds (verte, jaune, rouge)
 
 [e-433mhz.ino](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-433mhz/e-433mhz.ino)
-#### Mesures de courant débité par la batterie (ibat) :
-Un multimètre (mA) connecté en série entre le + de la batterie  et l'entrée Vin du microcontrôleur.
-
-Désignation | ibat (mA) | Remarque
- :---      |     :---:      |          :---:
-**Sans leds**|41.5|
-**Avec led verte et led Teensy permanentes**|45.5|
-**Idem + led jaune permanente**|48.4|
-#### Mesures des tensions (Vusb, Vbat et V3.3) :
-
-Désignation | Chargeur connecté (mV) | Chargeur déconnecté (mV)
- :---      |     :---:      |          :---:
-**Vusb**|4930|5030
-**Vbat**|4190|4140
-**V3.3**|3272|3280
-
 [test.ino](https://github.com/AIREL46/SCAO/blob/master/Arduino/test/test.ino)
 #### Capture de la température (thermomètres digitaux)
 Sur le site [Carnet du maker](https://www.carnetdumaker.net), [Interfacer le capteur DS18B20 avec une carte Arduino](https://www.carnetdumaker.net/articles/mesurer-une-temperature-avec-un-capteur-1-wire-ds18b20-et-une-carte-arduino-genuino/), [datasheet](https://datasheets.maximintegrated.com/en/ds/DS18B20.pdf), [dimensions du boîtier TO-92](http://eesemi.com/to92.htm).
@@ -225,3 +210,21 @@ La e-p-433-v2 utilise deux thermomètres digitaux qui captent :
 Le mode de lecture par **recherche** ne garantit pas lequel des 2 thermomètres sera lu en premier. Ce mode présente donc un risque d'invertion des valeurs entre T1 et T2.
 
 Le mode de lecture par **adressage direct** nécessite la connaissance préalable des adresses respectives des 2 thermomètres. A l'aide du logiciel scanner ces adresses sont lues.
+
+# Mesures
+## Mesures de courant débité par la batterie (ibat) :
+Un multimètre (mA) connecté en série entre le + de la batterie  et l'entrée Vin du microcontrôleur.
+
+Désignation | ibat (mA) | Remarque
+ :---      |     :---:      |          :---:
+**Sans leds**|41.5|
+**Avec led verte et led Teensy permanentes**|45.5|
+**Idem + led jaune permanente**|48.4|
+## Mesures des tensions (Vusb, Vbat et V3.3) :
+
+Désignation | Chargeur connecté (mV) | Chargeur déconnecté (mV)
+ :---      |     :---:      |          :---:
+**Vusb**|4930|5030
+**Vbat**|4190|4140
+**V3.3**|3272|3280
+
