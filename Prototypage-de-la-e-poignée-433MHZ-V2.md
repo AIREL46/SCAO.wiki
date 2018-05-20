@@ -202,6 +202,7 @@ L'utilisation des ports séries peut poser problème, pour contourner cette diff
 * [Arduino serial monitor](https://www.arduino.cc/en/Guide/Environment#toc12)
 * [Ubuntu utilisation des ports séries](https://doc.ubuntu-fr.org/arduino#utilisation_des_ports_serie_du_menu)
 * [Minicom](https://help.ubuntu.com/community/Minicom)
+* [Arduino Sleep Code](https://playground.arduino.cc/Learning/ArduinoSleepCode)
 
 ## Le programme :
 * [e-p-433-v2.ino](https://github.com/AIREL46/SCAO/tree/master/Arduino/e-p-433-v2/e-p-433-v2.ino)
