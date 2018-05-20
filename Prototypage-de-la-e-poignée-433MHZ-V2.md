@@ -174,6 +174,8 @@ L'objet de ce programme est double :
  * la capture des températures délivrées par 2 thermomètres digitaux.
  * la transmission périodique de ces valeurs au e-rupteur (e-r-433).
 ## Teensy 3.2
+* [Single-board microcontroller](https://en.wikipedia.org/wiki/Single-board_microcontroller)
+* [Comparison of single-board microcontrollers](https://en.wikipedia.org/wiki/Comparison_of_single-board_microcontrollers)
 * [Teensy USB Development Board](https://www.pjrc.com/teensy/index.html)
 * [Le microcontôleur MK20DX256 32 bit ARM Cortex-M4 72 MHz](http://www.farnell.com/datasheets/2291968.pdf?_ga=2.119649294.76583199.1524563492-1031362663.1516620873&_gac=1.11808256.1524564310.EAIaIQobChMIkvXUvtHS2gIVFxgbCh2PyAsFEAAYASAAEgKuO_D_BwE)
 * Les caractéristiques du microcontôleur :
