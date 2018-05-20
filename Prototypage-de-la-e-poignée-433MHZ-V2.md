@@ -168,7 +168,7 @@ L'objet de la plate-forme d'essais équipée e-p-433-v2 [3] est de grouper toute
 ![Photo de l'e-p-433-v2 câblée sur la breadboard](https://github.com/AIREL46/SCAO/blob/master/wiki/e-p-433-v2-breadboard.JPG)
 # Description logicielle
 ## Introduction
-Dans l'[environnement de développement](https://fr.wikipedia.org/wiki/Environnement_de_d%C3%A9veloppement) [Arduino IDE](https://www.arduino.cc/en/Main/Software), le [programe e-p-433-v2](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-433-v2/e-p-433-v2.ino) constitue le code source qui permet l'édition, la compilation et le transfert du [firmware](https://fr.wikipedia.org/wiki/Firmware) à destination du [microcontrôleur](https://fr.wikipedia.org/wiki/Microcontr%C3%B4leur).
+Dans l'[environnement de développement](https://fr.wikipedia.org/wiki/Environnement_de_d%C3%A9veloppement) [Arduino IDE](https://www.arduino.cc/en/Main/Software), le [programe e-p-433-v2](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-433-v2/e-p-433-v2.ino) constitue le [code source](https://fr.wikipedia.org/wiki/Code_source) qui permet l'édition, la compilation et le transfert du [firmware](https://fr.wikipedia.org/wiki/Firmware) à destination du [microcontrôleur](https://fr.wikipedia.org/wiki/Microcontr%C3%B4leur).
 ## Objet
 L'objet de ce programme est double :
  * la capture des températures délivrées par 2 thermomètres digitaux.
