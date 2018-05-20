@@ -173,9 +173,17 @@ Dans l'[environnement de développement](https://fr.wikipedia.org/wiki/Environne
 L'objet de ce programme est double :
  * la capture des températures délivrées par 2 thermomètres digitaux.
  * la transmission périodique de ces valeurs au e-rupteur (e-r-433).
-## Teensy 3.2
+## Vocabulaire :
+* [Système embarqué](https://fr.wikipedia.org/wiki/Syst%C3%A8me_embarqu%C3%A9)
+* [Embedded system](https://en.wikipedia.org/wiki/Embedded_system)
 * [Single-board microcontroller](https://en.wikipedia.org/wiki/Single-board_microcontroller)
+* [Plateforme informatique](https://fr.wikipedia.org/wiki/Plate-forme_(informatique))
+* [Environnement de développement](https://fr.wikipedia.org/wiki/Environnement_de_d%C3%A9veloppement)
+* [Arduino](https://fr.wikipedia.org/wiki/Arduino)
+* [Internet of things (IoT)](https://en.wikipedia.org/wiki/Internet_of_things).
+## Comparison of single-board microcontrollers :
 * [Comparison of single-board microcontrollers](https://en.wikipedia.org/wiki/Comparison_of_single-board_microcontrollers)
+## Single-board microcontroller Teensy 3.2
 * [Teensy USB Development Board](https://www.pjrc.com/teensy/index.html)
 * [Le microcontôleur MK20DX256 32 bit ARM Cortex-M4 72 MHz](http://www.farnell.com/datasheets/2291968.pdf?_ga=2.119649294.76583199.1524563492-1031362663.1516620873&_gac=1.11808256.1524564310.EAIaIQobChMIkvXUvtHS2gIVFxgbCh2PyAsFEAAYASAAEgKuO_D_BwE)
 * Les caractéristiques du microcontôleur :
