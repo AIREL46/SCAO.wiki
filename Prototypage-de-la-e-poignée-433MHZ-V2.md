@@ -167,6 +167,12 @@ L'objet de la plate-forme d'essais équipée e-p-433-v2 [3] est de grouper toute
 ### Câblage de la breadboard Arduino
 ![Photo de l'e-p-433-v2 câblée sur la breadboard](https://github.com/AIREL46/SCAO/blob/master/wiki/e-p-433-v2-breadboard.JPG)
 # Description logicielle
+## Introduction
+Dans l'[environnement de développement](https://fr.wikipedia.org/wiki/Environnement_de_d%C3%A9veloppement) [Arduino IDE](https://www.arduino.cc/en/Main/Software), le [programe e-p-433-v2](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-433-v2/e-p-433-v2.ino) constitue le code source qui permet l'édition, la compilation et le transfert du [firmware](https://fr.wikipedia.org/wiki/Firmware) à destination du [microcontrôleur](https://fr.wikipedia.org/wiki/Microcontr%C3%B4leur).
+## Objet
+L'objet de ce programme est double :
+ * la capture des températures délivrées par 2 thermomètres digitaux.
+ * la transmission périodique de ces valeurs au e-rupteur (e-r-433).
 ## Teensy 3.2
 * [Teensy USB Development Board](https://www.pjrc.com/teensy/index.html)
 * [Le microcontôleur MK20DX256 32 bit ARM Cortex-M4 72 MHz](http://www.farnell.com/datasheets/2291968.pdf?_ga=2.119649294.76583199.1524563492-1031362663.1516620873&_gac=1.11808256.1524564310.EAIaIQobChMIkvXUvtHS2gIVFxgbCh2PyAsFEAAYASAAEgKuO_D_BwE)
