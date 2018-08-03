@@ -203,13 +203,18 @@ L'utilisation des ports séries peut poser problème, pour contourner cette diff
 * [Ubuntu utilisation des ports séries](https://doc.ubuntu-fr.org/arduino#utilisation_des_ports_serie_du_menu)
 * [Minicom](https://help.ubuntu.com/community/Minicom)
 * [Arduino Sleep Code](https://playground.arduino.cc/Learning/ArduinoSleepCode)
+
 Correspondant au Teensy 3.2, avec la cde 
+
 **lsusb **
+
 **Bus 004 Device 048: ID 16c0:0483 Van Ooijen Technische Informatica Teensyduino Serial**
 
 Concernant le port série de sortie, avec la cde :
-ls -l /dev/ttyACM0
-crw-rw-rw- 1 root dialout 166, 0 août   3 17:29 /dev/ttyACM0
+
+**ls -l /dev/ttyACM0**
+
+**crw-rw-rw- 1 root dialout 166, 0 août   3 17:29 /dev/ttyACM0**
 
 ## Le programme :
 * [e-p-433-v2.ino](https://github.com/AIREL46/SCAO/tree/master/Arduino/e-p-433-v2/e-p-433-v2.ino)
