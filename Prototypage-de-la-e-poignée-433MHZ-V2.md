@@ -152,7 +152,9 @@ Approvisionnement selon la nomenclature.
 Prise en compte d'une consigne de sécurité à 42.5 °C
 ### Energie électrique
 L'[énergie électrique](https://fr.wikipedia.org/wiki/%C3%89nergie_%C3%A9lectrique) fournie par la batterie est calculée périodiquement par le microcontrôleur, sont équation en régime permanent est 
+
 E=Pxt
+
 E en joules, P en Watts et t en secondes.
 Pour l'exprimer en Watt/heure, 1Wh=3600J.
 
