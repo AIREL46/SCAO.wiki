@@ -144,9 +144,11 @@ La [Lithium Ion Battery - 400mAh](https://www.sparkfun.com/products/13851) est d
 
 Son utilisation nécessite :
 * un chargeur adapté à ce type de technologie [SparkFun LiPo Charger Basic - Micro-USB](https://www.sparkfun.com/products/10217)
-* une attention particulière à la température en fonctionnement conduisant au strict respect des recommandations du constructeur. La [datasheet](https://cdn.sparkfun.com/datasheets/Prototyping/spe-00-502535-400mah-en-1.0ver.pdf) du constructeur, concernant "Operating Temperature Range", en fonction du mode de fonctionnement, indique : 
-  ** charge 0 -> 45°C
-  ** discharge –20 -> 60°C.
+* une attention particulière à la température en fonctionnement conduisant au strict respect des recommandations du constructeur.
+
+La [datasheet](https://cdn.sparkfun.com/datasheets/Prototyping/spe-00-502535-400mah-en-1.0ver.pdf) du constructeur, concernant "Operating Temperature Range", en fonction du mode de fonctionnement, indique : 
+* charge 0 -> 45°C
+* discharge –20 -> 60°C.
 ### Réalisation
 Approvisionnement selon la nomenclature.
 Prise en compte d'une consigne de sécurité à 42.5 °C
