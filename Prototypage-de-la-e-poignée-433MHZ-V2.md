@@ -269,5 +269,5 @@ Désignation | Chargeur connecté (mV) | Chargeur déconnecté (mV)
 **Vbat**|4190|4140
 **V3.3**|3272|3280
 
-[Energie consommée](https://github.com/AIREL46/SCAO/blob/master/wiki/journal-ec.png)
-[Evolution de la tension Vbat](https://github.com/AIREL46/SCAO/blob/master/wiki/journal-vbat.png)
+![Energie consommée](https://github.com/AIREL46/SCAO/blob/master/wiki/journal-ec.png)
+![Evolution de la tension Vbat](https://github.com/AIREL46/SCAO/blob/master/wiki/journal-vbat.png)
