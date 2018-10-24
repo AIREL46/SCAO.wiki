@@ -268,6 +268,7 @@ Désignation | Chargeur connecté (mV) | Chargeur déconnecté (mV)
 **Vusb**|4930|5030
 **Vbat**|4190|4140
 **V3.3**|3272|3280
-
-![Energie consommée](https://github.com/AIREL46/SCAO/blob/master/wiki/journal-ec.png)
+## Mesures itératives de la tension de batterie (Vbat) :
 ![Evolution de la tension Vbat](https://github.com/AIREL46/SCAO/blob/master/wiki/journal-vbat.png)
+## Mesures itératives de l'énergie délivrée par la batterie et consommée par le microcontrôleur :
+![Energie consommée](https://github.com/AIREL46/SCAO/blob/master/wiki/journal-ec.png)
