@@ -268,7 +268,9 @@ Désignation | Chargeur connecté (mV) | Chargeur déconnecté (mV)
 **Vusb**|4930|5030
 **Vbat**|4190|4140
 **V3.3**|3272|3280
-## Mesures itératives de la tension de batterie (Vbat) :
+## Mesures itératives :
+Les mesures [itératives](https://fr.wikipedia.org/wiki/It%C3%A9ration) sont réalisées automatiquement par le microcontrôleur, à partir du firmware contenu dans sa mémoire flash.
+### Mesures itératives de la tension de batterie (Vbat) :
 ![Evolution de la tension Vbat](https://github.com/AIREL46/SCAO/blob/master/wiki/journal-vbat.png)
-## Mesures itératives de l'énergie délivrée par la batterie et consommée par le microcontrôleur :
+### Mesures itératives de l'énergie délivrée par la batterie et consommée par le microcontrôleur :
 ![Energie consommée](https://github.com/AIREL46/SCAO/blob/master/wiki/journal-ec.png)
