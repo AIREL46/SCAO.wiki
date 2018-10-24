@@ -273,7 +273,7 @@ Les mesures [itératives](https://fr.wikipedia.org/wiki/It%C3%A9ration) sont ré
 
 La périodicité de l'itération est de 30 secondes. A chaque itération, le microcontôleur connecté (USB) à l'ordinateur transmets les valeurs mesurées à l'e-r-433 ainsi qu'à la console. Un [programme de capture](https://github.com/AIREL46/SCAO/blob/master/Arduino/capture.sh) exécuté par l'ordinateur permet l'édition d'un fichier journal (.txt). Ce fichier journal est ensuite importé dans Libreoffice Calc pour devenir un fichier [open document](https://fr.wikipedia.org/wiki/OpenDocument) de type tableur ayant pour extension .ods.
 
-Ce fichier .ods ouvert dans Libreoffice Calc permet la génération de diagrammes détaillés dans les paragraphes ci-dessous. La procédure pour générer ces diagrammes est expliquée dans le paragraphe [les logiciels applicatifs](http://fablabo.net/wiki/Atelier_logiciel#Les_logiciels_applicatifs) de l'[atelier logiciel](http://fablabo.net/wiki/Atelier_logiciel).
+Ce [fichier .ods](https://github.com/AIREL46/SCAO/blob/master/wiki/journal.ods) ouvert dans Libreoffice Calc permet la génération de diagrammes présentés dans les paragraphes ci-dessous. La procédure pour générer ces diagrammes est expliquée dans le paragraphe [les logiciels applicatifs](http://fablabo.net/wiki/Atelier_logiciel#Les_logiciels_applicatifs) de l'[atelier logiciel](http://fablabo.net/wiki/Atelier_logiciel).
 ### Mesures itératives de la tension de batterie (Vbat) :
 ![Evolution de la tension Vbat](https://github.com/AIREL46/SCAO/blob/master/wiki/journal-vbat.png)
 ### Mesures itératives de l'énergie délivrée par la batterie et consommée par le microcontrôleur :
