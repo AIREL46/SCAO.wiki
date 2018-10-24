@@ -270,6 +270,8 @@ Désignation | Chargeur connecté (mV) | Chargeur déconnecté (mV)
 **V3.3**|3272|3280
 ## Mesures itératives :
 Les mesures [itératives](https://fr.wikipedia.org/wiki/It%C3%A9ration) sont réalisées automatiquement par le microcontrôleur, à partir du firmware contenu dans sa mémoire flash.
+
+La périodicité de l'itération est de 30 secondes. A chaque itération, le microcontôleur connecté (USB) à l'ordinateur transmets les valeurs mesurées à l'e-r-433 ainsi qu'à la console. Un [programme de capture](https://github.com/AIREL46/SCAO/blob/master/Arduino/capture.sh) exécuté par l'ordinateur permet l'édition d'un fichier journal (.txt). Ce fichier journal est ensuite importé dans Libreoffice Calc pour devenir un fichier [open document](https://fr.wikipedia.org/wiki/OpenDocument)de type tableur ayant pour extension .ods.
 ### Mesures itératives de la tension de batterie (Vbat) :
 ![Evolution de la tension Vbat](https://github.com/AIREL46/SCAO/blob/master/wiki/journal-vbat.png)
 ### Mesures itératives de l'énergie délivrée par la batterie et consommée par le microcontrôleur :
