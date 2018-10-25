@@ -163,7 +163,14 @@ Pour l'exprimer en Watt/heure, 1Wh=3600J.
 ### Autonomie
 En référence au paragraphe "Mesures itératives" inclu dans ce wiki, l'autonomie de la batterie peut être estimée dans le 2 modes de fonctionnement (no-sleep et sleep) à partir du diagramme **"Evolution de la tension de batterie Vbat"**.
 
-Les 2 [droites](https://fr.wikipedia.org/wiki/Droite_(math%C3%A9matiques)) du dagramme ont pour [équation](https://fr.wikipedia.org/wiki/%C3%89quation) :`y=ax+b`
+Les 2 [droites](https://fr.wikipedia.org/wiki/Droite_(math%C3%A9matiques)) du [diagramme](https://fr.wikipedia.org/wiki/Diagramme#Math%C3%A9matiques) ont pour [équation](https://fr.wikipedia.org/wiki/%C3%89quation) :`y=ax+b`.
+
+Pour estimer l'[autonomie](https://fr.wikipedia.org/wiki/Autonomie#Technologie) de la batterie qui alimente le microcontrôleur en [énergie électrique](https://fr.wikipedia.org/wiki/%C3%89nergie_%C3%A9lectrique), l'équation devient :
+`Vbat=at+4100` où : 
+* Vbat est la tension aux bornes de la batterie,
+* a est la [pente](https://fr.wikipedia.org/wiki/Pente_(math%C3%A9matiques)) de la [droite](https://fr.wikipedia.org/wiki/Droite_(math%C3%A9matiques)) pour exprimer sa valeur à partir du fichier [journal.ods](https://github.com/AIREL46/SCAO/blob/master/wiki/journal.ods)
+* t est le temps
+* 4100 est la valeur de la tension en mV aux bornes de la batterie à l'instant 0
 ## G) Plate-forme d'essais équipée e-p-433-v2 [3]
 ### Objet
 L'objet de la plate-forme d'essais équipée e-p-433-v2 [3] est de grouper toutes les composants électroniques à l'exception des 2 thermomètres digitaux.
