@@ -173,6 +173,7 @@ Pour estimer l'[autonomie](https://fr.wikipedia.org/wiki/Autonomie#Technologie) 
 * Vbat(0) est la valeur de la tension en mV aux bornes de la batterie à l'instant 0
 
 Pour exprimer la valeur de la [pente](https://fr.wikipedia.org/wiki/Pente_(math%C3%A9matiques)) de la [droite], la formule ci-dessous est appliquée :
+
 `a=Vbat(t2)-Vbat(t1)/(t2-t1)`
 
 En utilisant les données du fichier [journal.ods](https://github.com/AIREL46/SCAO/blob/master/wiki/journal.ods), les valeurs extraites sont indiquées dans le tableau ci-dessous :
@@ -181,6 +182,7 @@ Instant t|t (mn)| Vbat sleep (mV)| Vbat no-sleep (mV)
 ------------|------------|-------------|-------------
 t1|0.5|4101|4052
 t2 |60.5|4083|3967 
+
 L'application de la formule donne sucessivement :
 * pour le mode sleep `a=(4083-4101)/(60.5-0.5)=-0.3 mV/h`
 * pour le mode no-sleep `a=(3967-4052)/(60.5-0.5)=1.417 mV/h`
