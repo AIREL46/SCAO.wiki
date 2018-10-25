@@ -174,12 +174,17 @@ Pour estimer l'[autonomie](https://fr.wikipedia.org/wiki/Autonomie#Technologie) 
 Pour exprimer la valeur de la [pente](https://fr.wikipedia.org/wiki/Pente_(math%C3%A9matiques)) de la [droite], la formule ci-dessous est appliquée :
 `a=Vbat(t2)-Vbat(t1)/(t2-t1)`
 En utilisant les données du fichier [journal.ods](https://github.com/AIREL46/SCAO/blob/master/wiki/journal.ods), les valeurs extraites sont indiquées dans le tableau ci-dessous :
+Instant t|t (mn)| Vbat sleep (mV)| Vbat no-sleep (mV) 
+------------|------------|-------------|-------------|-------------
+t1|0.5|4101|Achat|4052
+t2 |60.5|4083|3967 
+
 
 ## G) Plate-forme d'essais équipée e-p-433-v2 [3]
 ### Objet
 L'objet de la plate-forme d'essais équipée e-p-433-v2 [3] est de grouper toutes les composants électroniques à l'exception des 2 thermomètres digitaux.
 ### Constitution
-* (voir la nomemclature pour les sous-ensembles repérés [3a] à [3f] et [3h] à [3i])
+* (voir la nomenclature pour les sous-ensembles repérés [3a] à [3f] et [3h] à [3i])
 * la plate-forme d'essais [3g] est traitée ci-dessous.
 ### Modélisation de la plate-forme d'essais [3g]
 #### Modélisation 2D
