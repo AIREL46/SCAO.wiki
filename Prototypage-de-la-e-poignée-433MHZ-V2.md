@@ -160,7 +160,11 @@ E=Pxt
 E en joules, P en Watts et t en secondes.
 
 Pour l'exprimer en Watt/heure, 1Wh=3600J.
+### Autonomie
+En référence au paragraphe "Mesures itératives" inclu dans ce wiki, l'autonomie de la batterie peut être estimée dans le 2 modes de fonctionnement (no-sleep et sleep) à partir du diagramme **"Evolution de la tension de batterie Vbat"**.
 
+Les 2 [droites](https://fr.wikipedia.org/wiki/Droite_(math%C3%A9matiques)) du dagramme ont pour [équation](https://fr.wikipedia.org/wiki/%C3%89quation) :
+`**y=ax+b**`
 ## G) Plate-forme d'essais équipée e-p-433-v2 [3]
 ### Objet
 L'objet de la plate-forme d'essais équipée e-p-433-v2 [3] est de grouper toutes les composants électroniques à l'exception des 2 thermomètres digitaux.
