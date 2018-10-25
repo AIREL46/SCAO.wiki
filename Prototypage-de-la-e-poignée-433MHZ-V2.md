@@ -174,9 +174,10 @@ Pour estimer l'[autonomie](https://fr.wikipedia.org/wiki/Autonomie#Technologie) 
 Pour exprimer la valeur de la [pente](https://fr.wikipedia.org/wiki/Pente_(math%C3%A9matiques)) de la [droite], la formule ci-dessous est appliquée :
 `a=Vbat(t2)-Vbat(t1)/(t2-t1)`
 En utilisant les données du fichier [journal.ods](https://github.com/AIREL46/SCAO/blob/master/wiki/journal.ods), les valeurs extraites sont indiquées dans le tableau ci-dessous :
+
 Instant t|t (mn)| Vbat sleep (mV)| Vbat no-sleep (mV) 
-------------|------------|-------------|-------------|-------------
-t1|0.5|4101|Achat|4052
+------------|------------|-------------|-------------
+t1|0.5|4101|4052
 t2 |60.5|4083|3967 
 
 
