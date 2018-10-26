@@ -193,7 +193,7 @@ L'application de la formule donne sucessivement :
 * pour le mode no-sleep `a=(3967-4052)/(60.5-0.5)=-1.417 mV/mn`
 
 Pour calculer l'autonomie de la batterie correspondant à durée qui s'écoule entre la pleine charge (Vbat proche de 4200 mV) à `Vbat_min=3600 mV`, la formule Vbat=at+Vbat(0)=3600 donne :
-* pour le mode sleep `-0.3*t + 4101 = 3600 -> t=(3600-4101)/0.3 -> t=1670 mn t=27.83 h`
+* pour le mode sleep `-0.3*t + 4101 = 3600 -> t=(3600-4101)/-0.3 -> t=1670 mn t=27.83 h`
 * pour le mode no-sleep `-1.417*t + 4052 = 3600 -> t=(3600-4052)/-1.417 -> t=319 mn t=5.32 h`
 
 ## G) Plate-forme d'essais équipée e-p-433-v2 [3]
