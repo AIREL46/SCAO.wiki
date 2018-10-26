@@ -136,7 +136,7 @@ L'objet de l'isolateur est de réaliser une isolation thermique entre l'entretoi
 [Usinage](http://fablabo.net/wiki/SCAO#Les_ateliers_de_prototypage)
 ## F) Batterie LI-ION [4]
 ### Objet
-L'objet de la batterie LI-ION est l'alimentation en tension continue des circuits électroniques de la plateforme d'essais équipée e-p-433-v2 [3].
+L'objet de la batterie LI-ION est de fournir l'énergie électrique nécessaire aux circuits électroniques (principalement le microcontôleur) de la plateforme d'essais équipée e-p-433-v2 [3].
 ### Conception 
 La [Lithium Ion Battery - 400mAh](https://www.sparkfun.com/products/13851) est décrite sur les sites Wikipédia français et anglais :
 * [Accumulateur lithium-ion](https://fr.wikipedia.org/wiki/Accumulateur_lithium-ion)
@@ -151,11 +151,16 @@ La [datasheet](https://cdn.sparkfun.com/datasheets/Prototyping/spe-00-502535-400
 * discharge –20 -> 60°C.
 ### Réalisation
 Approvisionnement selon la nomenclature.
-Prise en compte d'une consigne de sécurité à 42.5 °C
+Prise en compte d'une consigne de sécurité à 42.5 °C.
+Sur le schéma fonctionnel rappellé ci-dessous, la batterie LI-ION [4] délivre la tension Vbat2, elle est :
+* connectée au chargeur (mini USB) qui recopie la tension Vbat2 vers le microcontôleur
+* surveillée en température à l'aide du thermomêtre digital [7] connecté au microcontôleur
+* connectée (au travers l'interrupteur SW2) à une extrémité d'une résistance de 1 Ohm dédiée à la mesure du courant ibat, l'autre extrémité marquée Vbat1 est reliée à l'entrée VIN du microcontrôleur qui mesure périodiquement les 2 tensions et calcul le courant.
+![Schéma fonctionnel de la e-p-433-v2](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-433-v2/e-p-433-v2.png)
 ### Energie électrique
 L'[énergie électrique](https://fr.wikipedia.org/wiki/%C3%89nergie_%C3%A9lectrique) fournie par la batterie est calculée périodiquement par le microcontrôleur, sont équation en régime permanent est : 
 
-E=Pxt
+E=P*t
 
 E en joules, P en Watts et t en secondes.
 
@@ -172,11 +177,11 @@ Pour estimer l'[autonomie](https://fr.wikipedia.org/wiki/Autonomie#Technologie) 
 * t est le temps exprimé en mn
 * Vbat(0) est la valeur de la tension en mV aux bornes de la batterie à l'instant 0
 
-Pour exprimer la valeur de la [pente](https://fr.wikipedia.org/wiki/Pente_(math%C3%A9matiques)) de la [droite], la formule ci-dessous est appliquée :
+Pour exprimer la valeur de la [pente](https://fr.wikipedia.org/wiki/Pente_(math%C3%A9matiques)) de la [droite](https://fr.wikipedia.org/wiki/Droite_(math%C3%A9matiques)) , la formule ci-dessous est appliquée :
 
 `a=Vbat(t2)-Vbat(t1)/(t2-t1)`
 
-En utilisant les données du fichier [journal.ods](https://github.com/AIREL46/SCAO/blob/master/wiki/journal.ods), les valeurs extraites sont indiquées dans le tableau ci-dessous :
+En utilisant les données du fichier [journal.ods](https://github.com/AIREL46/SCAO/blob/master/wiki/journal.ods), les valeurs extraites sont copiées dans le tableau ci-dessous :
 
 Instant t|t (mn)| Vbat sleep (mV)| Vbat no-sleep (mV) 
 ------------|------------|-------------|-------------
@@ -187,7 +192,7 @@ L'application de la formule donne sucessivement :
 * pour le mode sleep `a=(4083-4101)/(60.5-0.5)=-0.3 mV/mn`
 * pour le mode no-sleep `a=(3967-4052)/(60.5-0.5)=-1.417 mV/mn`
 
-Pour calculer l'autonomie de la batterie quand elle atteindra `Vbat_min=3600 mV`, la formule Vbat=at+Vbat(0)=3600 donne :
+Pour calculer l'autonomie de la batterie correspondant à durée qui s'écoule entre la pleine charge (Vbat proche de 4200 mV) à `Vbat_min=3600 mV`, la formule Vbat=at+Vbat(0)=3600 donne :
 * pour le mode sleep `-0.3*t + 4101 = 3600 -> t=(3600-4101)/0.3 -> t=1670 mn t=27.83 h`
 * pour le mode no-sleep `-1.417*t + 4052 = 3600 -> t=(3600-4052)/-1.417 -> t=319 mn t=5.32 h`
 
