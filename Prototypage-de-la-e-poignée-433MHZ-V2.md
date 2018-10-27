@@ -151,6 +151,21 @@ La [datasheet](https://cdn.sparkfun.com/datasheets/Prototyping/spe-00-502535-400
 * discharge –20 -> 60°C.
 ### Réalisation
 Approvisionnement selon la nomenclature.
+## G) Plate-forme d'essais équipée e-p-433-v2 [3]
+### Objet
+L'objet de la plate-forme d'essais équipée e-p-433-v2 [3] est de grouper toutes les composants électroniques à l'exception des 2 thermomètres digitaux.
+### Constitution
+* (voir la nomenclature pour les sous-ensembles repérés [3a] à [3f] et [3h] à [3i])
+* la plate-forme d'essais [3g] est traitée ci-dessous.
+### Modélisation de la plate-forme d'essais [3g]
+#### Modélisation 2D
+![Modélisation 2D](https://github.com/AIREL46/SCAO/blob/master/Ping/LibreCAD/plateforme-essais.png)
+#### Modélisation 3D
+![Modélisation 3D](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/plateforme-essais.png)
+# Description électrique
+## Schéma électrique
+![Schéma électrique de l'e-p-433-v2](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-433-v2/e-p-433-v2-1.png)
+## Batterie LI-ION [4]
 Prise en compte d'une consigne de sécurité à 42.5 °C.
 Sur le schéma fonctionnel rappellé ci-dessous, la batterie LI-ION [4] délivre la tension Vbat2, elle est :
 * connectée au chargeur (mini USB) qui recopie la tension Vbat2 vers le microcontôleur
@@ -196,21 +211,6 @@ Pour calculer l'autonomie de la batterie correspondant à durée qui s'écoule e
 * pour le mode sleep `-0.3*t + 4101 = 3600 -> t=(3600-4101)/-0.3 -> t=1670 mn t=27.83 h`
 * pour le mode no-sleep `-1.417*t + 4052 = 3600 -> t=(3600-4052)/-1.417 -> t=319 mn t=5.32 h`
 
-## G) Plate-forme d'essais équipée e-p-433-v2 [3]
-### Objet
-L'objet de la plate-forme d'essais équipée e-p-433-v2 [3] est de grouper toutes les composants électroniques à l'exception des 2 thermomètres digitaux.
-### Constitution
-* (voir la nomenclature pour les sous-ensembles repérés [3a] à [3f] et [3h] à [3i])
-* la plate-forme d'essais [3g] est traitée ci-dessous.
-### Modélisation de la plate-forme d'essais [3g]
-#### Modélisation 2D
-![Modélisation 2D](https://github.com/AIREL46/SCAO/blob/master/Ping/LibreCAD/plateforme-essais.png)
-#### Modélisation 3D
-![Modélisation 3D](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/plateforme-essais.png)
-# Description électrique
-## Schéma électrique
-![Schéma électrique de l'e-p-433-v2](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-433-v2/e-p-433-v2-1.png)
-## Batterie LI-ION [4]
 ## Câblage de la breadboard Arduino
 ![Photo de l'e-p-433-v2 câblée sur la breadboard](https://github.com/AIREL46/SCAO/blob/master/wiki/e-p-433-v2-breadboard.JPG)
 # Description logicielle
