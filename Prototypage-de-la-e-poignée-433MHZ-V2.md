@@ -208,8 +208,10 @@ L'objet de la plate-forme d'essais équipée e-p-433-v2 [3] est de grouper toute
 #### Modélisation 3D
 ![Modélisation 3D](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/plateforme-essais.png)
 # Description électrique
+## Schéma électrique
 ![Schéma électrique de l'e-p-433-v2](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-433-v2/e-p-433-v2-1.png)
-### Câblage de la breadboard Arduino
+## Batterie LI-ION [4]
+## Câblage de la breadboard Arduino
 ![Photo de l'e-p-433-v2 câblée sur la breadboard](https://github.com/AIREL46/SCAO/blob/master/wiki/e-p-433-v2-breadboard.JPG)
 # Description logicielle
 ## Introduction
