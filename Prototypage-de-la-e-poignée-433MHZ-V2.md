@@ -149,6 +149,7 @@ Son utilisation nécessite :
 La [datasheet](https://cdn.sparkfun.com/datasheets/Prototyping/spe-00-502535-400mah-en-1.0ver.pdf) du constructeur, concernant "Operating Temperature Range", en fonction du mode de fonctionnement, indique : 
 * charge 0 -> 45°C
 * discharge –20 -> 60°C.
+Prise en compte d'une consigne de sécurité à 42.5 °C.
 ### Réalisation
 Approvisionnement selon la nomenclature.
 ## G) Plate-forme d'essais équipée e-p-433-v2 [3]
@@ -166,13 +167,14 @@ L'objet de la plate-forme d'essais équipée e-p-433-v2 [3] est de grouper toute
 ## Schéma électrique
 ![Schéma électrique de l'e-p-433-v2](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-433-v2/e-p-433-v2-1.png)
 ## Batterie LI-ION [4]
-Prise en compte d'une consigne de sécurité à 42.5 °C.
 Sur le schéma fonctionnel rappellé ci-dessous, la batterie LI-ION [4] délivre la tension Vbat2, elle est :
 * connectée au chargeur (mini USB) qui recopie la tension Vbat2 vers le microcontôleur
 * surveillée en température à l'aide du thermomêtre digital [7] connecté au microcontôleur
 * connectée (au travers l'interrupteur SW2) à une extrémité d'une résistance de 1 Ohm dédiée à la mesure du courant ibat, l'autre extrémité marquée Vbat1 est reliée à l'entrée VIN du microcontrôleur qui mesure périodiquement les 2 tensions et calcul le courant.
+
 ![Schéma fonctionnel de la e-p-433-v2](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-433-v2/e-p-433-v2.png)
-### Energie électrique
+
+### Energie électrique délivrée par la batterie LI-ION [4]
 L'[énergie électrique](https://fr.wikipedia.org/wiki/%C3%89nergie_%C3%A9lectrique) fournie par la batterie est calculée périodiquement par le microcontrôleur, sont équation en régime permanent est : 
 
 E=P*t
@@ -180,8 +182,8 @@ E=P*t
 E en joules, P en Watts et t en secondes.
 
 Pour l'exprimer en Watt/heure, 1Wh=3600J.
-### Autonomie
-En référence au paragraphe "Mesures itératives" inclu dans ce wiki, l'autonomie de la batterie peut être estimée dans les 2 modes de fonctionnement (no-sleep et sleep) à partir du diagramme **"Evolution de la tension de batterie Vbat"**.
+### Autonomie de la batterie LI-ION [4]
+En référence au paragraphe "Mesures itératives" inclu dans ce wiki, l'autonomie de la batterie LI-ION [4] peut être estimée dans les 2 modes de fonctionnement (no-sleep et sleep) à partir du diagramme **"Evolution de la tension de batterie Vbat"**.
 
 Les 2 [droites](https://fr.wikipedia.org/wiki/Droite_(math%C3%A9matiques)) du [diagramme](https://fr.wikipedia.org/wiki/Diagramme#Math%C3%A9matiques) ont pour [équation](https://fr.wikipedia.org/wiki/%C3%89quation) : `y=ax+b`.
 
