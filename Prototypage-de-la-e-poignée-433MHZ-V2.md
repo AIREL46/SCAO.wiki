@@ -167,7 +167,9 @@ L'objet de la plate-forme d'essais équipée e-p-433-v2 [3] est de grouper toute
 ## Schéma électrique
 ![Schéma électrique de l'e-p-433-v2](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-433-v2/e-p-433-v2-1.png)
 ## Batterie LI-ION [4]
-Sur le schéma fonctionnel rappellé ci-dessous, la batterie LI-ION [4] délivre la tension Vbat2, elle est :
+Sur le schéma fonctionnel rappellé ci-dessous, la batterie LI-ION [4] délivre la tension Vbat2.
+
+Elle est :
 * connectée au chargeur (mini USB) qui recopie la tension Vbat2 vers le microcontôleur
 * surveillée en température à l'aide du thermomêtre digital [7] connecté au microcontôleur
 * connectée (au travers l'interrupteur SW2) à une extrémité d'une résistance de 1 Ohm dédiée à la mesure du courant ibat, l'autre extrémité marquée Vbat1 est reliée à l'entrée VIN du microcontrôleur qui mesure périodiquement les 2 tensions et calcul le courant.
