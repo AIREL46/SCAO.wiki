@@ -91,7 +91,7 @@ L'objet de l'entretoise de fixation [16] est de :
 * constituer la fixation mécanique de la e-p-433-v2 sur le couvercle [19]. 
 * En complément, de prévoir le logement du thermomètre digital [17] pour qu'il puisse être correctement maintenu et positionné.
 ### [Modélisation](https://fr.wikipedia.org/wiki/Mod%C3%A9lisation) et réalisation
-L'entretoise de fixation [16] est constituée d'une entretoise spécifique en laiton.
+L'entretoise de fixation [16] est constituée d'une entretoise spécifique en laiton approvisionné chez [L'OCTANT](https://www.octantenligne.com/).
 
 Sa [modélisation 2D](https://fr.wikipedia.org/wiki/Mod%C3%A9lisation) sous [librecad](https://fr.wikipedia.org/wiki/LibreCAD) :
 ![Dessin en 2D de l'entretoise de fixation de la e-p-433-v2](https://github.com/AIREL46/SCAO/blob/master/Ping/LibreCAD/ent-fixation.png)
