@@ -198,7 +198,7 @@ Pour estimer l'[autonomie](https://fr.wikipedia.org/wiki/Autonomie#Technologie) 
 
 Pour exprimer la valeur de la [pente](https://fr.wikipedia.org/wiki/Pente_(math%C3%A9matiques)) de la [droite](https://fr.wikipedia.org/wiki/Droite_(math%C3%A9matiques)) , la formule ci-dessous est appliquée :
 
-`a=Vbat(t2)-Vbat(t1)/(t2-t1)`
+`a=[Vbat(t2)-Vbat(t1)]/(t2-t1)`
 
 En utilisant les données du fichier [journal.ods](https://github.com/AIREL46/SCAO/blob/master/wiki/journal.ods), les valeurs extraites sont copiées dans le tableau ci-dessous :
 
@@ -211,9 +211,12 @@ L'application de la formule donne sucessivement :
 * pour le mode sleep `a=(4083-4101)/(60.5-0.5)=-0.3 mV/mn`
 * pour le mode no-sleep `a=(3967-4052)/(60.5-0.5)=-1.417 mV/mn`
 
-Pour calculer l'autonomie de la batterie correspondant à durée qui s'écoule entre la pleine charge (Vbat proche de 4200 mV) à `Vbat_min=3600 mV`, la formule Vbat=at+Vbat(0)=3600 donne :
+Pour calculer l'autonomie de la batterie correspondant à la durée qui s'écoule entre la pleine charge (Vbat proche de 4200 mV) et la valeur minimun (`Vbat_min=3600 mV`), la formule Vbat=at+Vbat(0)=3600 donne :
 * pour le mode sleep `-0.3*t + 4101 = 3600 -> t=(3600-4101)/-0.3 -> t=1670 mn t=27.83 h`
-* pour le mode no-sleep `-1.417*t + 4052 = 3600 -> t=(3600-4052)/-1.417 -> t=319 mn t=5.32 h`
+* pour le mode no-sleep `-1.417*t + 4052 = 3600 -> t=(3600-4052)/-1.417 -> t=319 mn t=5.32 h.
+
+En conclusion, le ratio des autonomies (modes sleep et no-sleeep) est égale à  **27.83/5.32**, soit **5.23**. En termes plus explicites, en passant d'un mode à l'autre, **l'autonomie de la batterie est 5 fois supérieure**.
+
 
 ## Câblage de la breadboard Arduino
 ![Photo de l'e-p-433-v2 câblée sur la breadboard](https://github.com/AIREL46/SCAO/blob/master/wiki/e-p-433-v2-breadboard.JPG)
