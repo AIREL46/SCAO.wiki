@@ -215,7 +215,7 @@ Pour calculer l'autonomie de la batterie correspondant à la durée qui s'écoul
 * pour le mode sleep `-0.3*t + 4101 = 3600 -> t=(3600-4101)/-0.3 -> t=1670 mn t=27.83 h`
 * pour le mode no-sleep `-1.417*t + 4052 = 3600 -> t=(3600-4052)/-1.417 -> t=319 mn t=5.32 h.
 
-En conclusion, le ratio des autonomies (modes sleep et no-sleeep) est égale à  **27.83/5.32**, soit **5.23**. En termes plus explicites, en passant d'un mode à l'autre, **l'autonomie de la batterie est 5 fois supérieure**.
+En conclusion, le ratio des autonomies (modes sleep et no-sleeep) est égale à  **27.83 / 5.32**, soit **5.23**. En termes plus explicites, en passant d'un mode à l'autre, **l'autonomie de la batterie est multipliée par 5**.
 
 
 ## Câblage de la breadboard Arduino
