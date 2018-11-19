@@ -94,7 +94,7 @@ L'objet de l'entretoise de fixation [16] est de :
 L'entretoise de fixation [16] est constituée d'une entretoise spécifique en laiton approvisionné chez [L'OCTANT](https://www.octantenligne.com/).
 
 Sa [modélisation 2D](https://fr.wikipedia.org/wiki/Mod%C3%A9lisation) sous [librecad](https://fr.wikipedia.org/wiki/LibreCAD) :
-![Dessin en 2D de l'entretoise de fixation de la e-p-433-v2](https://github.com/AIREL46/SCAO/blob/master/Ping/LibreCAD/ent-fixation.png)
+![Dessin en 2D de l'entretoise de fixation de la e-p-433-v2](https://github.com/AIREL46/SCAO/blob/master/Ping/LibreCAD/ent-fixation.pdf)
 
 Sa [modélisation 3D](https://fr.wikipedia.org/wiki/Mod%C3%A9lisation_tridimensionnelle) sous [openscad](https://fr.wikipedia.org/wiki/OpenSCAD):
 ![Dessin en 3D de l'entretoise de fixation de la e-p-433-v2](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/ent-fixation.png)
