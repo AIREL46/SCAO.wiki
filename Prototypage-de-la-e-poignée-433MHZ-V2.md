@@ -92,6 +92,7 @@ L'objet de l'entretoise de fixation [16] est de :
 * En complément, de prévoir le logement du thermomètre digital [17] pour qu'il puisse être correctement maintenu et positionné.
 ### [Modélisation](https://fr.wikipedia.org/wiki/Mod%C3%A9lisation) et réalisation
 a) **Première approche** : l'entretoise de fixation [16] est constituée d'une entretoise spécifique en laiton approvisionné chez [L'OCTANT](https://www.octantenligne.com/).
+
 b) **Seconde approche** : sous-traitance de la réalisation à [Usineur.fr](https://www.usineur.fr/customer/jobList).
 
 Sa [modélisation 2D](https://fr.wikipedia.org/wiki/Mod%C3%A9lisation) sous [librecad](https://fr.wikipedia.org/wiki/LibreCAD) :
