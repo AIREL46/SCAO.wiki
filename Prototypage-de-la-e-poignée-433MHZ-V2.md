@@ -261,6 +261,7 @@ Pour installer Teensyduino 1.44 :
 * Télécharger Teensyduino version 1.44
 * Installer udev Rules
 * Lancer le programme d'installation de Teensyduino.
+
 Pour plus de détail, cliquer sur le lien [Teensyduino](https://www.pjrc.com/teensy/teensyduino.html).
 ## Logiciels Arduino de référence
 L'utilisation des ports séries peut poser problème, pour contourner cette difficulté :
