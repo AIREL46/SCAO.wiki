@@ -240,6 +240,7 @@ L'objet de ce programme est double :
 ## Comparison of single-board microcontrollers :
 * [Comparison of single-board microcontrollers](https://en.wikipedia.org/wiki/Comparison_of_single-board_microcontrollers)
 ## Single-board microcontroller Teensy 3.2
+### Caractéristiques
 * [Teensy USB Development Board](https://www.pjrc.com/teensy/index.html)
 * [Le microcontôleur MK20DX256 32 bit ARM Cortex-M4 72 MHz](http://www.farnell.com/datasheets/2291968.pdf?_ga=2.119649294.76583199.1524563492-1031362663.1516620873&_gac=1.11808256.1524564310.EAIaIQobChMIkvXUvtHS2gIVFxgbCh2PyAsFEAAYASAAEgKuO_D_BwE)
 * Les caractéristiques du microcontôleur :
@@ -253,6 +254,14 @@ L'objet de ce programme est double :
 * [EAGLE (program)](https://en.wikipedia.org/wiki/EAGLE_(program))
 * [Eagle Libraries](https://www.pjrc.com/teensy/eagle_lib.html)
 * [Time Library](https://www.pjrc.com/teensy/td_libs_Time.html)
+### Teensyduino
+Teensyduino est un complément logiciel pour Arduino, permettant de réaliser des esquisses sur le Teensy 3.2.
+Pour installer Teensyduino 1.44 :
+* Installer l'Arduino IDE 1.8.7
+* Télécharger Teensyduino version 1.44
+* Installer udev Rules
+* Lancer le programme d'installation de Teensyduino.
+Pour plus de détail, cliquer sur le lien [Teensyduino](https://www.pjrc.com/teensy/teensyduino.html).
 ## Logiciels Arduino de référence
 L'utilisation des ports séries peut poser problème, pour contourner cette difficulté :
 * [Arduino serial monitor](https://www.arduino.cc/en/Guide/Environment#toc12)
