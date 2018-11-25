@@ -261,11 +261,16 @@ Pour installer Teensyduino 1.44, il convient de suivre simultanément les indica
 * sur le site PJRC accessible avec ce lien [Teensyduino](https://www.pjrc.com/teensy/teensyduino.html)
 * ainsi que celles ci-dessous :
 * **Install step 0** : 
-  * Télécharger Teensyduino version 1.44 dans le répertoire Téléchargemement et vérifier si le fichier est éxecutable
-  * Télécharger 49.teensy.rules, le fichier s'ouvre à l'aide de l'éditeur de firefox, dans son menu, cliquer sur _Enregister sous_ et choisir le répertoire _téléchargements_.
+  * Télécharger Teensyduino version 1.44 dans le répertoire _Téléchargemement_ et vérifier si le fichier est éxecutable (voir capture d'écran ci-dessous)
+  * Télécharger 49.teensy.rules, le fichier s'ouvre à l'aide de l'éditeur de firefox, dans son menu, cliquer sur _Enregister sous_ et choisir le répertoire _Téléchargements_.
 * **Install step 1** : Installer l'Arduino IDE 1.8.7
-* **Install step 2** Installer udev Rules
-* **Install step 3** : Lancer le programme d'installation de Teensyduino.
+* **Install step 2** Installer udev Rules avec la commande :
+  * ~sudo cp -v Téléchargements/49-teensy.rules /etc/udev/rules.d
+* **Install step 3** : Lancer le programme d'installation de Teensyduino :
+  * choisir le répertoire : ~arduino-1.8.7
+  * choisir l'installation des libraries
+* Lancer l'Arduino IDE, dans le menu **Outils - Type de cartes** choisir Teensy 3.2
+* Vérifier le bon fonctionnement de l'**Arduino IDE** complété par le logiciel **Teensyduino**.
 
 Pour plus de détail, cliquer sur le lien .
 ## Logiciels Arduino de référence
