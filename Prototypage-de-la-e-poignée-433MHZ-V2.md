@@ -257,9 +257,7 @@ L'objet de ce programme est double :
 ### Teensyduino
 Teensyduino est un complément logiciel pour Arduino, permettant de réaliser des esquisses sur le Teensy 3.2.
 
-Pour installer Teensyduino 1.44, il convient de suivre simultanément les indications données : 
-* sur le site PJRC accessible avec ce lien [Teensyduino](https://www.pjrc.com/teensy/teensyduino.html)
-* ainsi que celles ci-dessous :
+Pour installer Teensyduino 1.44, il convient de suivre simultanément les indications données par le site PJRC accessible avec ce lien [Teensyduino](https://www.pjrc.com/teensy/teensyduino.html) ainsi que celles ci-dessous :
 * **Install step 0** : 
   * Télécharger Teensyduino version 1.44 dans le répertoire _Téléchargemement_ et vérifier si le fichier est éxecutable (voir capture d'écran ci-dessous)
   * Télécharger 49.teensy.rules, le fichier s'ouvre à l'aide de l'éditeur de firefox, dans son menu, cliquer sur _Enregister sous_ et choisir le répertoire _Téléchargements_.
