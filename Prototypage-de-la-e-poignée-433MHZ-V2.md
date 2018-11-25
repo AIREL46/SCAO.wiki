@@ -268,7 +268,9 @@ Pour installer Teensyduino 1.44, en cliquant sur **linux installer (x86 -' bit)*
   * choisir le répertoire : ~arduino-1.8.7
   * choisir l'installation des libraries
 * Lancer l'Arduino IDE, dans le menu **Outils - Type de cartes** choisir Teensy 3.2
-* Vérifier le bon fonctionnement de l'**Arduino IDE** complété par le logiciel **Teensyduino**.
+* Vérifier le bon fonctionnement de l'**Arduino IDE** complété par le logiciel **Teensyduino**
+* Détruire les 2 fichiers du répertoire Téléchargement car ils ne sont plus nécessaires.
+
 N.B. : la capture d'écran ci-dessous montre :
 * après téléchargement, la présence des 2 fichiers nécessaires à l'installation
 * le fichier d'installation (couleur **blanche**)
