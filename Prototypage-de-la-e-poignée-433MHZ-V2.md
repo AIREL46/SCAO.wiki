@@ -270,7 +270,7 @@ Pour installer Teensyduino 1.44, il convient de suivre simultanément les indica
 * Lancer l'Arduino IDE, dans le menu **Outils - Type de cartes** choisir Teensy 3.2
 * Vérifier le bon fonctionnement de l'**Arduino IDE** complété par le logiciel **Teensyduino**.
 
-Pour plus de détail, cliquer sur le lien .
+![capture d'écran teensyduino](https://github.com/AIREL46/SCAO/blob/master/wiki/teensyduino.png)
 ## Logiciels Arduino de référence
 L'utilisation des ports séries peut poser problème, pour contourner cette difficulté :
 * [Arduino serial monitor](https://www.arduino.cc/en/Guide/Environment#toc12)
