@@ -257,7 +257,7 @@ L'objet de ce programme est double :
 ### Teensyduino
 Teensyduino est un complément logiciel permettant d'intégrer le Teensy 3.2 à la plateforme Arduino IDE.
 
-Pour installer ce complément logiciel, il convient de suivre la procédure accessible sur le site PJRC à l'aide du lien [Teensyduino](https://www.pjrc.com/teensy/teensyduino.html) et **simultanément** de tenir compte des indications complémentaires indiquées ci-dessous :
+Pour installer ce complément logiciel, il convient de suivre la procédure accessible sur le site PJRC à l'aide du lien [Teensyduino](https://www.pjrc.com/teensy/td_download.html) et **simultanément** de tenir compte des indications complémentaires indiquées ci-dessous :
 * **Install step 0** (attention : le step 0 n'est pas explicité sur le site PJRC) : 
   * Télécharger Teensyduino version 1.44, en cliquant sur **linux installer (x86 -' bit)**, dans le répertoire _Téléchargemements_ et vérifier si le fichier est éxecutable (voir capture d'écran ci-dessous)
   * Télécharger le fichier 49.teensy.rules, en cliquant sur **linux udev rules**, le fichier s'ouvre à l'aide de l'éditeur de firefox, dans son menu, cliquer sur _Enregister sous_ et choisir le répertoire _Téléchargements_.
