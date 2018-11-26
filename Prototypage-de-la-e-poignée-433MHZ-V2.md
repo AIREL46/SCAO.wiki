@@ -257,15 +257,15 @@ L'objet de ce programme est double :
 ### Teensyduino
 Teensyduino est un complément logiciel permettant d'intégrer le Teensy 3.2 à la plateforme Arduino IDE.
 
-Pour installer ce complément logiciel, il convient de suivre la procédure accessible sur le site PJRC à l'aide du lien [Teensyduino](https://www.pjrc.com/teensy/teensyduino.html) et **simultanément** tenir compte des indications complémentaires indiquées ci-dessous :
+Pour installer ce complément logiciel, il convient de suivre la procédure accessible sur le site PJRC à l'aide du lien [Teensyduino](https://www.pjrc.com/teensy/teensyduino.html) et **simultanément** de tenir compte des indications complémentaires indiquées ci-dessous :
 * **Install step 0** (attention : le step 0 n'est pas explicité sur le site PJRC) : 
   * Télécharger Teensyduino version 1.44, en cliquant sur **linux installer (x86 -' bit)**, dans le répertoire _Téléchargemements_ et vérifier si le fichier est éxecutable (voir capture d'écran ci-dessous)
-  * Télécharger 49.teensy.rules, en cliquant sur **linux udev rules**, le fichier s'ouvre à l'aide de l'éditeur de firefox, dans son menu, cliquer sur _Enregister sous_ et choisir le répertoire _Téléchargements_.
+  * Télécharger le fichier 49.teensy.rules, en cliquant sur **linux udev rules**, le fichier s'ouvre à l'aide de l'éditeur de firefox, dans son menu, cliquer sur _Enregister sous_ et choisir le répertoire _Téléchargements_.
 * **Install step 1** : Installer l'Arduino IDE 1.8.7
 * **Install step 2** Installer udev Rules avec la commande :
-  * **~ sudo cp -v Téléchargements/49-teensy.rules  /etc/udev/rules.d**
+  * ** ~ sudo cp -v Téléchargements/49-teensy.rules  /etc/udev/rules.d**
 * **Install step 3** : Lancer le programme d'installation de Teensyduino :
-  * choisir le répertoire : **~ arduino-1.8.7**
+  * choisir le répertoire : ** ~ arduino-1.8.7**
   * choisir l'installation des libraries
 * Lancer l'Arduino IDE, dans le menu **Outils - Type de cartes** choisir Teensy 3.2
 * Vérifier le bon fonctionnement de l'**Arduino IDE** complété par le logiciel **Teensyduino**
