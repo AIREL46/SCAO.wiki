@@ -255,7 +255,7 @@ L'objet de ce programme est double :
 * [Eagle Libraries](https://www.pjrc.com/teensy/eagle_lib.html)
 * [Time Library](https://www.pjrc.com/teensy/td_libs_Time.html)
 ### Teensyduino
-Teensyduino est un complément logiciel permettant d'intégrer le Teensy 3.2 à la plateforme Arduino IDE.
+Dans le cadre de ce projet, [Teensyduino](https://www.pjrc.com/teensy/teensyduino.html) est un complément logiciel permettant d'intégrer le Teensy 3.2 à la plateforme Arduino IDE.
 
 Pour installer ce complément logiciel, il convient de suivre la procédure accessible sur le site PJRC à l'aide du lien [Teensyduino](https://www.pjrc.com/teensy/td_download.html) et **simultanément** de tenir compte des indications complémentaires indiquées ci-dessous :
 * **Install step 0** (attention : le step 0 n'est pas explicité sur le site PJRC) : 
