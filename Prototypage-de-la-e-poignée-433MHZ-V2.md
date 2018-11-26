@@ -263,9 +263,9 @@ Pour installer ce complément logiciel, il convient de suivre la procédure acce
   * Télécharger le fichier 49.teensy.rules, en cliquant sur **linux udev rules**, le fichier s'ouvre à l'aide de l'éditeur de firefox, dans son menu, cliquer sur _Enregister sous_ et choisir le répertoire _Téléchargements_.
 * **Install step 1** : Installer l'Arduino IDE 1.8.7
 * **Install step 2** Installer udev Rules avec la commande :
-  * ** ~ sudo cp -v Téléchargements/49-teensy.rules  /etc/udev/rules.d**
+  * ~ sudo cp -v Téléchargements/49-teensy.rules  /etc/udev/rules.d
 * **Install step 3** : Lancer le programme d'installation de Teensyduino :
-  * choisir le répertoire : ** ~ arduino-1.8.7**
+  * choisir le répertoire :  ~ arduino-1.8.7
   * choisir l'installation des libraries
 * Lancer l'Arduino IDE, dans le menu **Outils - Type de cartes** choisir Teensy 3.2
 * Vérifier le bon fonctionnement de l'**Arduino IDE** complété par le logiciel **Teensyduino**
