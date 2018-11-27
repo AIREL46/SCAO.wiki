@@ -279,14 +279,18 @@ Pour installer ce complément logiciel, il convient de suivre la procédure acce
 ![capture d'écran teensyduino](https://github.com/AIREL46/SCAO/blob/master/wiki/teensyduino.png)
 ## Logiciels Arduino de référence
 ### Installation de l'Arduino IDE
-#### Arduino web Editor
+L'Arduino IDE existe selon 2 options :
+* Web Editor
+* Résident sur l'ordinateur
+#### Installation de l'Arduino IDE web Editor
 Sous Ubuntu, le premier lancement l'Arduino Create Agent n'assure pas l'installation du plugin, le message d'erreur est _"No plugin connection uploading is disabled until you reconnect"_, pour contourner cette difficulté, il convient de cliquer sur **"Install the Plugin"**, il en résulte la mise à disposition du fichier d'installation **.tar.gz** qui après extraction donne le fichier : **ArduinoCreateAgent-1.1-linux-x64.run**, dans une console ce fichier est exécuté à l'aide de la commande :+1: :
 
 <code>~ sudo ./ArduinoCreateAgent-1.1-linux-x64.run</code>
-#### Installation de l'Arduino IDE
+#### Installation de l'Arduino IDE résident sur l'ordinateur
 L'installation de l'Arduino IDE s'effectue selon les étapes suivantes :
 * choisir _Download the Arduino IDE (Linux 64 bit)_ sur le site [Arduino](https://www.arduino.cc/en/Main/Software)
-* télécharger <code>arduino-1.8.7</code>
+* télécharger (choisir : enregistrer le fichier) <code>arduino-1.8.7</code>
+* vérifier la présence dans le répertoire _Téléchargements_ de présence du fichier <code>arduino-1.8.7-linux64.tar.xz</code>
 * extraire avec la commande <code>tar Jxvf Téléchargements/arduino-1.8.7-linux64.tar.xz-linux64.tar.xz</code>
 * exécuter avec la commande <code>sudo ./arduino-1.8.7/install.sh</code>
 * lancer avec la commande <code>sudo ./arduino-1.8.7/arduino</code>.
