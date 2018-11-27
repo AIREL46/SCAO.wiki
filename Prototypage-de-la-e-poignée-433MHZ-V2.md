@@ -263,7 +263,7 @@ Pour installer ce complément logiciel, il convient de suivre la procédure acce
   * Télécharger le fichier 49.teensy.rules, en cliquant sur **linux udev rules**, le fichier s'ouvre à l'aide de l'éditeur de firefox, dans son menu, cliquer sur _Enregister sous_ et choisir le répertoire _Téléchargements_.
 * **Install step 1** : Installer l'Arduino IDE 1.8.7
 * **Install step 2** Installer udev Rules avec la commande :
-  * ~ sudo cp -v Téléchargements/49-teensy.rules  /etc/udev/rules.d
+  * <code>~ sudo cp -v Téléchargements/49-teensy.rules  /etc/udev/rules.d</code>
 * **Install step 3** : Lancer le programme d'installation de Teensyduino :
   * choisir le répertoire :  ~ arduino-1.8.7
   * choisir l'installation des libraries
@@ -280,7 +280,7 @@ Pour installer ce complément logiciel, il convient de suivre la procédure acce
 ## Logiciels Arduino de référence
 ### Installation de l'Arduino IDE
 #### Arduino web Editor
-Sous Ubuntu, le premier lancement l'Arduino Create Agent nassure pas l'installation du plugin, le message d'erreur est _"No plugin connection uploading is disabled until you reconnect"_, pour contourner cette difficulté, il convient de cliquer sur **"Install the Plugin"**, il en résulte la mise à disposition du fichier d'installation **.tar.gz** qui après extraction donne le fichier **ArduinoCreateAgent-1.1-linux-x64.run**, dans une console ce fichier est exécuté à l'aide de la commande :+1: :
+Sous Ubuntu, le premier lancement l'Arduino Create Agent n'assure pas l'installation du plugin, le message d'erreur est _"No plugin connection uploading is disabled until you reconnect"_, pour contourner cette difficulté, il convient de cliquer sur **"Install the Plugin"**, il en résulte la mise à disposition du fichier d'installation **.tar.gz** qui après extraction donne le fichier : **ArduinoCreateAgent-1.1-linux-x64.run**, dans une console ce fichier est exécuté à l'aide de la commande :+1: :
 
 <code>~ sudo ./ArduinoCreateAgent-1.1-linux-x64.run</code>
 #### Download the Arduino IDE
