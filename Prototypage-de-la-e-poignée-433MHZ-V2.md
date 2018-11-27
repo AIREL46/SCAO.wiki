@@ -291,7 +291,7 @@ L'installation de l'Arduino IDE s'effectue selon les étapes suivantes :
 * choisir _Download the Arduino IDE (Linux 64 bit)_ sur le site [Arduino](https://www.arduino.cc/en/Main/Software)
 * télécharger (choisir : enregistrer le fichier) <code>arduino-1.8.7</code>
 * vérifier la présence dans le répertoire _Téléchargements_ du fichier <code>arduino-1.8.7-linux64.tar.xz</code>
-* extraire avec la commande <code>tar Jxvf Téléchargements/arduino-1.8.7-linux64.tar.xz-linux64.tar.xz</code>
+* extraire avec la commande <code>tar Jxvf Téléchargements/arduino-1.8.7-linux64.tar.xz</code>
 * exécuter avec la commande <code>sudo ./arduino-1.8.7/install.sh</code>
 * lancer avec la commande <code>sudo ./arduino-1.8.7/arduino</code>.
 
