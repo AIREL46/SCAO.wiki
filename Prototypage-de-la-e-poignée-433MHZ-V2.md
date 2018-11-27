@@ -280,9 +280,9 @@ Pour installer ce complément logiciel, il convient de suivre la procédure acce
 ## Logiciels Arduino de référence
 ### Installation de l'Arduino IDE
 #### Arduino web Editor
-Sous Ubuntu, le premier lancement l'Arduino Create Agent nassure pas l'installation du plugin, le message d'erreur est _"No plugin connection uploading is disabled until you reconnect"_, pour contourner cette difficulté, il convient de cliquer sur **"Install the Plugin"**, il en résulte la mise à disposition du fichier d'installation **.tar.gz** qui après extraction donne le fichier **ArduinoCreateAgent-1.1-linux-x64.run**, dans une console ce fichier est exécuté à l'aide de la commande :+1: 
+Sous Ubuntu, le premier lancement l'Arduino Create Agent nassure pas l'installation du plugin, le message d'erreur est _"No plugin connection uploading is disabled until you reconnect"_, pour contourner cette difficulté, il convient de cliquer sur **"Install the Plugin"**, il en résulte la mise à disposition du fichier d'installation **.tar.gz** qui après extraction donne le fichier **ArduinoCreateAgent-1.1-linux-x64.run**, dans une console ce fichier est exécuté à l'aide de la commande :+1: :
 
-**~ sudo ./ArduinoCreateAgent-1.1-linux-x64.run**
+<code>~ sudo ./ArduinoCreateAgent-1.1-linux-x64.run</code>
 #### Download the Arduino IDE
 ### Les ports séries
 L'utilisation des ports séries peut poser problème, pour contourner cette difficulté :
