@@ -265,6 +265,7 @@ Pour installer ce complément logiciel, il convient de suivre la procédure acce
 * **Install step 2** Installer udev Rules avec la commande :
   * <code>~ sudo cp -v Téléchargements/49-teensy.rules  /etc/udev/rules.d</code>
 * **Install step 3** : Lancer le programme d'installation de Teensyduino :
+  * <code>~ sudo ./Téléchargements/TeensyduinoInstall.linux64</code>
   * choisir le répertoire :  ~ arduino-1.8.7
   * choisir l'installation des libraries
 * Lancer l'Arduino IDE, dans le menu **Outils - Type de cartes** choisir Teensy 3.2
