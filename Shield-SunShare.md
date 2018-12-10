@@ -2,6 +2,7 @@
 Liste des liens :
 * [Projet SunShare](https://pad.lamyne.org/s/H1AyUjmI7#)
 * [Compeur Linky](https://particuliers.engie.fr)
+* [Schéma d’un système photovoltaïque d’autoconsommation relié au réseau](https://particuliers.engie.fr/electricite/conseils-electricite/photovoltaique/schema-panneau-photovoltaique.html)
 * [Module Téléinfo USB](http://gce-electronics.com/fr/usb/655-module-teleinfo-usb.html)
 * [Compteur KE3201](https://www.gotronic.fr/art-compteur-electrique-monophase-ke3201-385.htm)
 * [Raspberry](https://www.raspberrypi.org/)
