@@ -1,6 +1,7 @@
 ## Etat des lieux ##
 Liste des liens :
 * [Projet SunShare](https://pad.lamyne.org/s/H1AyUjmI7#)
+* [Wikipédia Linky](https://fr.wikipedia.org/wiki/Linky)
 * [Compeur Linky](https://particuliers.engie.fr)
 * [Schéma d’un système photovoltaïque d’autoconsommation relié au réseau](https://particuliers.engie.fr/electricite/conseils-electricite/photovoltaique/schema-panneau-photovoltaique.html)
 * [Module Téléinfo USB](http://gce-electronics.com/fr/usb/655-module-teleinfo-usb.html)
