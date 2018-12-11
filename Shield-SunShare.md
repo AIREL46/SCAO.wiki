@@ -1,6 +1,7 @@
-# Etat des lieux #
+# Etat des lieux
 ## Croquis de l'installation ##
 ![Croquis de l'intallation](https://github.com/AIREL46/SCAO/blob/master/wiki/croquis-sunshare.png)
+
 ## Liste des liens : ##
 * [Projet SunShare](https://pad.lamyne.org/s/H1AyUjmI7#)
 * [Wikipédia Linky](https://fr.wikipedia.org/wiki/Linky)
