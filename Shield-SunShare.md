@@ -2,6 +2,10 @@
 ## Croquis de l'installation
 ![Croquis de l'intallation](https://github.com/AIREL46/SCAO/blob/master/wiki/croquis-sunshare.png)
 ## RS 485
+* La norme RS-485 ne précise et ne recommande aucun protocole de communication.
+*  La transmission se fait sur une ligne électrique, en pratique une paire torsadée, par des variations de tension en mode différentiel.
+* J'en déduis que l'onduleur doit transmettre périodiquement des informations de manière similaire au compteur linky.
+* L'onduleur met à disposition 3 sorties (+T/R, -T/R et RTN).
 * [RS 485 Wikipédia (en)](https://en.wikipedia.org/wiki/RS-485)
 * [RS 485 Wikipédia (fr)](https://fr.wikipedia.org/wiki/EIA-485)
 ## Liste des liens :
