@@ -1,5 +1,5 @@
 # Etat des lieux
-## Croquis de l'installation ##
+## Croquis de l'installation
 ![Croquis de l'intallation](https://github.com/AIREL46/SCAO/blob/master/wiki/croquis-sunshare.png)
 
 ## Liste des liens : ##
