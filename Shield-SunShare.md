@@ -6,6 +6,7 @@
 *  La transmission se fait sur une ligne électrique, en pratique une paire torsadée, par des variations de tension en mode différentiel.
 * J'en déduis que l'onduleur doit transmettre périodiquement des informations de manière similaire au compteur linky.
 * L'onduleur met à disposition 3 sorties (+T/R, -T/R et RTN).
+* A priori le [module PiTinfo V1.2](http://hallard.me/category/tinfo/) conviendrait pour interfacer les 2 signaux (+T/R et -T/R) la sortie RTN serait soit, non utilisée, soit relié à la masse du module PiTinfo.
 * [RS 485 Wikipédia (en)](https://en.wikipedia.org/wiki/RS-485)
 * [RS 485 Wikipédia (fr)](https://fr.wikipedia.org/wiki/EIA-485)
 ## Liste des liens :
