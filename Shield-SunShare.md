@@ -2,8 +2,8 @@
 ## Croquis de l'installation
 ![Croquis de l'intallation](https://github.com/AIREL46/SCAO/blob/master/wiki/croquis-sunshare.png)
 ## RS 485
-[RS 485 Wikipédia (en)](https://en.wikipedia.org/wiki/RS-485)
-[RS 485 Wikipédia (fr)](https://fr.wikipedia.org/wiki/EIA-485)
+* [RS 485 Wikipédia (en)](https://en.wikipedia.org/wiki/RS-485)
+* [RS 485 Wikipédia (fr)](https://fr.wikipedia.org/wiki/EIA-485)
 ## Liste des liens :
 * [Projet SunShare](https://pad.lamyne.org/s/H1AyUjmI7#)
 * [Wikipédia Linky](https://fr.wikipedia.org/wiki/Linky)
