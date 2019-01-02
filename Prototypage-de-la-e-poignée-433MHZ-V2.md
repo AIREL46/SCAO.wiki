@@ -65,9 +65,9 @@ En fonction de la spécificité de chacun de ces sous-ensembles, la réalisation
 * par l'achat
 * par la sous-traitance
 * au [Blue Lab44](https://bluelab44.fr/) de St Nazaire par impression 3D sur des machines comme : 
-  * Ultimaker 3 Extended
-  * Utimaker S5
-  * Mark Forged Mark two qui utilise les matériaux suivants : onyx, fibre de carbone, fibre de verre, nylon et kevlar.
+  * [Ultimaker 3 Extended](https://ultimaker.com/)
+  * [Utimaker S5](https://ultimaker.com/)
+  * [Mark Forged Mark two](https://markforged.com/) qui utilise les matériaux suivants : onyx, fibre de carbone, fibre de verre, nylon et kevlar.
 * dans l'[atelier salon](http://fablabo.net/wiki/SCAO#Les_ateliers_de_prototypage) de St Molf.
 
 Il est structuré selon les articles de la nomenclature de la e-p-433-v2.
