@@ -10,7 +10,7 @@ L'objet de la e-p-433-v2 est de mesurer périodiquement la température sur le c
 ![Assemblage de la e-p-433-v2](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/Assemblage_f.png)
 
 La e-p-433-v2 communique avec le e-rupteur par radio.
-Elle est équipé de 2 thermomètres digitaux [17] et [7], une batterie LI-ION [4], un chargeur de batterie [3c], d'un microcontrôleur Teensy 3.2 et un émetteur 433 MHZ. Les composants électroniques sont regroupés sur une breadboard Arduino (3b].
+Elle est équipé de 2 thermomètres digitaux [17] et [7], une batterie LI-ION [4], un chargeur de batterie [3d], d'un microcontrôleur Teensy 3.2 et un émetteur 433 MHZ. Les composants électroniques sont regroupés sur une breadboard Arduino (3b].
 # Nomenclature
 Une nomenclature permet de répertorier les éléments de la e-p-433-v2, la première colonne indique le niveau de décomposition
 
@@ -59,7 +59,12 @@ La fonction globale de l'e-p-433-v2 est la [mesure de la température](http://fa
 * La transmission radio vers le e-r-433
 * Des fonctions secondaires : Battery manager, calibration et [IHM](https://fr.wikipedia.org/wiki/Interactions_homme-machine). 
 # Description matériel
-Ce paragraphe est structuré selon les articles de la nomenclature de la e-p-433-v2.
+Ce paragraphe traite les sous-ensembles principaux de la e-p-433-v2, il aborde leur modélisation et leur réalisation. En fonction de la spécificité de chacun de ces sous-ensembles, la réalisation se concrétise par l'un des moyens suivants :
+* par l'achat
+* par la sous-traitance
+* au [Blue Lab44](https://bluelab44.fr/) de St Nazaire
+* dans l'[atelier salon](http://fablabo.net/wiki/SCAO#Les_ateliers_de_prototypage) de St Molf.
+Il est structuré selon les articles de la nomenclature de la e-p-433-v2.
 
 Les articles de visserie repérés [1], [5], [10], [11], [14], [15], [18], ne font pas l'objet de paragraphes spécifiques.
 
