@@ -59,10 +59,15 @@ La fonction globale de l'e-p-433-v2 est la [mesure de la température](http://fa
 * La transmission radio vers le e-r-433
 * Des fonctions secondaires : Battery manager, calibration et [IHM](https://fr.wikipedia.org/wiki/Interactions_homme-machine). 
 # Description matériel
-Ce paragraphe traite les sous-ensembles principaux de la e-p-433-v2, il aborde leur modélisation et leur réalisation. En fonction de la spécificité de chacun de ces sous-ensembles, la réalisation se concrétise par l'un des moyens suivants :
+Ce paragraphe traite les sous-ensembles principaux de la e-p-433-v2, il aborde leur modélisation et leur réalisation. 
+
+En fonction de la spécificité de chacun de ces sous-ensembles, la réalisation se concrétise par l'un des moyens suivants :
 * par l'achat
 * par la sous-traitance
-* au [Blue Lab44](https://bluelab44.fr/) de St Nazaire
+* au [Blue Lab44](https://bluelab44.fr/) de St Nazaire par impression 3D sur des machines comme :+1: 
+  * Ultimaker 3 Extended
+  * Utimaker S5
+  * Mark Forged Mark two qui utilise les matériaux suivants : onyx, fibre de carbone, fibre de verre, nylon et kevlar.
 * dans l'[atelier salon](http://fablabo.net/wiki/SCAO#Les_ateliers_de_prototypage) de St Molf.
 
 Il est structuré selon les articles de la nomenclature de la e-p-433-v2.
