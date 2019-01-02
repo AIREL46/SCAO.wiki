@@ -25,18 +25,18 @@ Niv|Designation | Founisseur | Type | Reference| Rep | Qty
 ••| Charger-Mini-USB ép=1.8|[SparkFun](https://www.sparkfun.com)|Achat| [PRT-10401](https://www.sparkfun.com/products/10401)|  3d  |  1 |
 ••|Rondelle isolante M2.5 ep=1.3|[Bricovis](https://www.bricovis.fr/std/accueil.php)|Achat|   |  3e  |  1 |
 ••|Entretoise M2.5 X 4.8 - 6|[Bricovis](https://www.bricovis.fr/std/accueil.php)|Achat|   |  3f  |  1 |
-••|Plate-forme d'essais|[LNA Prototypes](http://www.lna-proto.com/)|Achat|[plateforme-essais.stl](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/plateforme-essais.stl)|  3g  |  1 |
+••|Plate-forme d'essais|[Blue Lab44](https://bluelab44.fr/)|IMP3D|[plateforme-essais.stl](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/plateforme-essais.stl)|  3g  |  1 |
 ••| Rondelles M3 ep=0.5 |[Bricovis](https://www.bricovis.fr/std/accueil.php)| Achat |  | 3h | 1
 ••|Ecrou M2.5 - ep=1.6 |[Bricovis](https://www.bricovis.fr/std/accueil.php)|Achat|   |  3i  |  1 |
 •| Lithium Ion Battery - 400mAh ép=5.6  | [Sparkfun](https://www.sparkfun.com) |Achat|[PRT-13851](https://www.sparkfun.com/products/13851 )|4|1
  •| Entretoises hexagonale M3X10 |[Bricovis](https://www.bricovis.fr/std/accueil.php)|Achat |  | 5 | 4
  •| Libre ||  |  | 6 | 
  •| thermomètre digital DS 18B 2O| [Conrad](http://www.conrad.fr) | Achat | [1123323 - 62](http://www.conrad.fr/ce/fr/product/1123323/CI-linaire-Capteur-de-temprature-Maxim-Integrated-DS18B20-Numrique-local-1-Wire-TO-92-3-1-pcs?queryFromSuggest=true) | 7 | 1
- •| Jupe |[LNA Prototypes](http://www.lna-proto.com/)| IMP3D | [jupe-433.stl](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/jupe-433.stl) | 8 | 1
+ •| Jupe |[Blue Lab44](https://bluelab44.fr/)| IMP3D | [jupe-433.stl](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/jupe-433.stl) | 8 | 1
  •| Entretoises M3X4.9-8-prof=4.6 |[Bricovis](https://www.bricovis.fr/std/accueil.php)| Achat |  | 9 | 4
  •| Vis M3-6 |[Bricovis](https://www.bricovis.fr/std/accueil.php)| Achat |  | 10 | 4
  •| Rondelles M3 ep=0.5 |[Bricovis](https://www.bricovis.fr/std/accueil.php)| Achat |  | 11 | 4
- •| Isolateur ep=2 | [Olivier](http://fablabo.net/wiki/Cahier_de_recettes)| [Usinage](http://fablabo.net/wiki/SCAO#Les_ateliers_de_prototypage) | [isolateur-433-v2.stl](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/isolateur-433-v2.stl) | 12 | 1
+ •| Isolateur ep=2 | [Blue Lab44](https://bluelab44.fr/)| IMP3D | [isolateur-433-v2.stl](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/isolateur-433-v2.stl) | 12 | 1
  •| Libre||  |  | 13 | 
  •| Vis M3X6 |[Bricovis](https://www.bricovis.fr/std/accueil.php)| Achat |  | 14 | 4
  •| Entretoises M3X4.9/8-prof=4.6 |[Bricovis](https://www.bricovis.fr/std/accueil.php)| Achat |  | 15 | 4
@@ -87,7 +87,7 @@ Sur ce couvercle :
   * un contact thermique dont la qualité va dépendre de 3 paramêtres :
      * l'intimité de contact des deux pièces,
      * de l'importance de leur surface commune,
-     * des matières respectives des 2 pièces (inox et laiton).
+     * des matières respectives des 2 pièces (inox et aluminium).
 
 ![Partie plate du couvercle](https://github.com/AIREL46/SCAO/blob/master/wiki/couv-plat.png) 
 
@@ -112,7 +112,9 @@ Sa [modélisation 2D](https://fr.wikipedia.org/wiki/Mod%C3%A9lisation) sous [lib
 Sa [modélisation 3D](https://fr.wikipedia.org/wiki/Mod%C3%A9lisation_tridimensionnelle) sous [openscad](https://fr.wikipedia.org/wiki/OpenSCAD):
 ![Dessin en 3D de l'entretoise de fixation de la e-p-433-v2](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/ent-fixation.png)
 
-Elle est réalisée par [usinage](https://fr.wikipedia.org/wiki/Usinage) dans l'[atelier salon](http://fablabo.net/wiki/SCAO#Les_ateliers_de_prototypage).
+Elle est réalisée par [usinage](https://fr.wikipedia.org/wiki/Usinage) chez [Usineur.fr](https://www.usineur.fr/customer/jobList) selon le plan de la nomenclature.
+
+Les finitions (taraudage en particulier) sont réalisées par Olivier dans l'[atelier salon](http://fablabo.net/wiki/SCAO#Les_ateliers_de_prototypage).
 ## C) Thermomètres digitaux [17] et [7]
 ### Objet
 L'objet est la capture périodique :
@@ -139,14 +141,14 @@ La hauteur de la jupe **hj** est estimée à l'aide de la [feuille de calcul **C
 ### [Modelisation 3D](https://fr.wikipedia.org/wiki/Mod%C3%A9lisation_tridimensionnelle)
 ![jupe-433](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/jupe-433-v2.png)
 ### Réalisation
-IMP3D
+Elle est réalisée, à partir du fichier .stl disponible dans la nomenclature, en impression 3D au [Blue Lab44](https://bluelab44.fr/).
 ## E) L'isolateur [12]
 ### Objet
 L'objet de l'isolateur est de réaliser une isolation thermique entre l'entretoise [16] et la jupe [8].
 ### Modelisation 2D
 ![Isolateur de la e-poignée 433 MHZ](https://github.com/AIREL46/SCAO/blob/master/Ping/LibreCAD/isolateur-433-v2.png)
 ### Réalisation
-[Usinage](http://fablabo.net/wiki/SCAO#Les_ateliers_de_prototypage)
+Il est réalisé, à partir du fichier .stl disponible dans la nomenclature, en 3D sur l'imprimante [Markforged](https://markforged.com/) au [Blue Lab44](https://bluelab44.fr/).
 ## F) Batterie LI-ION [4]
 ### Objet
 L'objet de la batterie LI-ION est de fournir l'énergie électrique nécessaire aux circuits électroniques (principalement le microcontôleur) de la plateforme d'essais équipée e-p-433-v2 [3].
