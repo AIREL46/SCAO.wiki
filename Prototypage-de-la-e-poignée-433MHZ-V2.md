@@ -64,6 +64,7 @@ Ce paragraphe traite les sous-ensembles principaux de la e-p-433-v2, il aborde l
 * par la sous-traitance
 * au [Blue Lab44](https://bluelab44.fr/) de St Nazaire
 * dans l'[atelier salon](http://fablabo.net/wiki/SCAO#Les_ateliers_de_prototypage) de St Molf.
+
 Il est structuré selon les articles de la nomenclature de la e-p-433-v2.
 
 Les articles de visserie repérés [1], [5], [10], [11], [14], [15], [18], ne font pas l'objet de paragraphes spécifiques.
