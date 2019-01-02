@@ -61,10 +61,10 @@ La fonction globale de l'e-p-433-v2 est la [mesure de la température](http://fa
 # Description matériel
 Ce paragraphe traite les sous-ensembles principaux de la e-p-433-v2, il aborde leur modélisation et leur réalisation. 
 
-En fonction de la spécificité de chacun de ces sous-ensembles, la réalisation se concrétise par l'un des moyens suivants :
+En fonction de la spécificité de chacun de ces sous-ensembles, la réalisation se concrétise soit :
 * par l'achat
 * par la sous-traitance
-* au [Blue Lab44](https://bluelab44.fr/) de St Nazaire par impression 3D sur des machines comme :+1: 
+* au [Blue Lab44](https://bluelab44.fr/) de St Nazaire par impression 3D sur des machines comme : 
   * Ultimaker 3 Extended
   * Utimaker S5
   * Mark Forged Mark two qui utilise les matériaux suivants : onyx, fibre de carbone, fibre de verre, nylon et kevlar.
