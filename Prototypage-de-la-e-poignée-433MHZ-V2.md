@@ -236,7 +236,7 @@ La modélisation électrique concerne :
 #### Réalisation du câblage sur la breadboard [3b] Arduino
 ![Photo de l'e-p-433-v2 câblée sur la breadboard](https://github.com/AIREL46/SCAO/blob/master/wiki/e-p-433-v2-breadboard.JPG)
 #### Réalisation de l'antenne
-L'[antenne](https://fr.wikipedia.org/wiki/Antenne_radio%C3%A9lectrique) est une antenne **"quart d'onde"** constituée d'un simple fil rigide, sa longueur est calculée à partir de la formule  de la longueur d'onde :
+L'[antenne](https://fr.wikipedia.org/wiki/Antenne_radio%C3%A9lectrique) est une antenne **"quart d'onde"** constituée d'un simple fil rigide, sa longueur est calculée à partir de la formule  de la [longueur d'onde](https://fr.wikipedia.org/wiki/Longueur_d%27onde) :
 * **λ = c/f** , où :
   * λ est la longueur d'onde 
   * c est la vitesse de la lumière soit 3.10 puissance 8
