@@ -171,9 +171,18 @@ Approvisionnement selon la nomenclature.
 ### Objet
 L'objet de la plate-forme d'essais équipée e-p-433-v2 [3] est de grouper toutes les composants électroniques à l'exception des 2 thermomètres digitaux.
 ### Constitution
-* (voir la nomenclature pour les sous-ensembles repérés [3a] à [3f] et [3h] à [3i])
-* la plate-forme d'essais [3g] est traitée ci-dessous.
-N.B. : la breadboard [3b]est collée sur la plate-forme d'essais [3g].
+La plate-forme d'essais équipée e-p-433-v2 [3] est un assemblage constituée :
+* de visserie repérés [3a], [3c], [3h], [3e] à [3i]
+* du chargeur [3d] et de la breadboard [3b] sur laquelle est câblée les composants électroniques
+* la plate-forme d'essais [3g].
+
+N.B. : la breadboard [3b] est collée sur la plate-forme d'essais [3g].
+### Modélisation électrique
+La modélisation électrique concerne :
+* le chargeur [3d]
+* les composants électroniques câblés sur la breadboard [3b].
+#### Schéma électrique
+![Schéma électrique de l'e-p-433-v2](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-433-v2/e-p-433-v2-1.png)
 ### Modélisation de la plate-forme d'essais [3g]
 #### Modélisation 2D
 ![Modélisation 2D](https://github.com/AIREL46/SCAO/blob/master/Ping/LibreCAD/plateforme-essais.png)
@@ -182,8 +191,6 @@ N.B. : la breadboard [3b]est collée sur la plate-forme d'essais [3g].
 #### Réalisation
 La plate-forme d'essais [3g] est réalisée, à partir du fichier .stl de la nomenclature, en impression 3D au [Blue Lab44](https://bluelab44.fr/).
 # Description électrique
-## Schéma électrique
-![Schéma électrique de l'e-p-433-v2](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-433-v2/e-p-433-v2-1.png)
 ## Batterie LI-ION [4]
 Sur le schéma fonctionnel rappellé ci-dessous, la batterie LI-ION [4] délivre la tension Vbat2.
 
