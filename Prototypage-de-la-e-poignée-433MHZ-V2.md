@@ -167,30 +167,6 @@ La [datasheet](https://cdn.sparkfun.com/datasheets/Prototyping/spe-00-502535-400
 Prise en compte d'une consigne de sécurité à 42.5 °C.
 ### Réalisation
 Approvisionnement selon la nomenclature.
-## G) Plate-forme d'essais équipée e-p-433-v2 [3]
-### Objet
-L'objet de la plate-forme d'essais équipée e-p-433-v2 [3] est de grouper toutes les composants électroniques à l'exception des 2 thermomètres digitaux.
-### Constitution
-La plate-forme d'essais équipée e-p-433-v2 [3] est un assemblage constituée :
-* de visserie repérés [3a], [3c], [3h], [3e] à [3i]
-* du chargeur [3d] et de la breadboard [3b] sur laquelle est câblée les composants électroniques
-* la plate-forme d'essais [3g].
-
-N.B. : la breadboard [3b] est collée sur la plate-forme d'essais [3g].
-### Modélisation électrique
-La modélisation électrique concerne :
-* le chargeur [3d]
-* les composants électroniques câblés sur la breadboard [3b].
-#### Schéma électrique
-![Schéma électrique de l'e-p-433-v2](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-433-v2/e-p-433-v2-1.png)
-### Modélisation de la plate-forme d'essais [3g]
-#### Modélisation 2D
-![Modélisation 2D](https://github.com/AIREL46/SCAO/blob/master/Ping/LibreCAD/plateforme-essais.png)
-#### Modélisation 3D
-![Modélisation 3D](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/plateforme-essais.png)
-#### Réalisation
-La plate-forme d'essais [3g] est réalisée, à partir du fichier .stl de la nomenclature, en impression 3D au [Blue Lab44](https://bluelab44.fr/).
-# Description électrique
 ## Batterie LI-ION [4]
 Sur le schéma fonctionnel rappellé ci-dessous, la batterie LI-ION [4] délivre la tension Vbat2.
 
@@ -241,10 +217,31 @@ Pour calculer l'autonomie de la batterie correspondant à la durée qui s'écoul
 * pour le mode no-sleep `-1.417*t + 4052 = 3600 -> t=(3600-4052)/-1.417 -> t=319 mn t=5.32 h.
 
 En conclusion, le ratio des autonomies (modes sleep sur no-sleeep) est égale à  **27.83 / 5.32**, soit **5.23**. En termes plus explicites, le fonctionnement en **mode sleep** assure une **autonomie de la batterie 5 fois supérieure** par rapport au fonctionnement en **mode no-sleep**. Pour faciliter la compréhension de ce résultat, durant chaque itération de **30 secondes**, le temps de **travail** du microcontrôleur est d'environ **4 secondes**, le temps restant, soit **26 secondes**, il est **endormi** (mode sleep).
+## G) Plate-forme d'essais équipée e-p-433-v2 [3]
+### Objet
+L'objet de la plate-forme d'essais équipée e-p-433-v2 [3] est de grouper toutes les composants électroniques à l'exception des 2 thermomètres digitaux.
+### Constitution
+La plate-forme d'essais équipée e-p-433-v2 [3] est un assemblage constituée :
+* de visserie repérés [3a], [3c], [3h], [3e] à [3i]
+* du chargeur [3d] et de la breadboard [3b] sur laquelle est câblée les composants électroniques
+* la plate-forme d'essais [3g].
 
-
-## Câblage de la breadboard Arduino
+N.B. : la breadboard [3b] est collée sur la plate-forme d'essais [3g].
+### Modélisation électrique
+La modélisation électrique concerne :
+* le chargeur [3d]
+* les composants électroniques câblés sur la breadboard [3b].
+#### Schéma électrique
+![Schéma électrique de l'e-p-433-v2](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-433-v2/e-p-433-v2-1.png)
+#### Câblage de la breadboard Arduino
 ![Photo de l'e-p-433-v2 câblée sur la breadboard](https://github.com/AIREL46/SCAO/blob/master/wiki/e-p-433-v2-breadboard.JPG)
+### Modélisation de la plate-forme d'essais [3g]
+#### Modélisation 2D
+![Modélisation 2D](https://github.com/AIREL46/SCAO/blob/master/Ping/LibreCAD/plateforme-essais.png)
+#### Modélisation 3D
+![Modélisation 3D](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/plateforme-essais.png)
+#### Réalisation
+La plate-forme d'essais [3g] est réalisée, à partir du fichier .stl de la nomenclature, en impression 3D au [Blue Lab44](https://bluelab44.fr/).
 # Description logicielle
 ## Introduction
 Dans l'[environnement de développement](https://fr.wikipedia.org/wiki/Environnement_de_d%C3%A9veloppement) [Arduino IDE](https://www.arduino.cc/en/Main/Software), le [programe e-p-433-v2](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-433-v2/e-p-433-v2.ino) constitue le [code source](https://fr.wikipedia.org/wiki/Code_source) qui permet l'édition, la compilation et le transfert du [firmware](https://fr.wikipedia.org/wiki/Firmware) à destination du [microcontrôleur](https://fr.wikipedia.org/wiki/Microcontr%C3%B4leur).
