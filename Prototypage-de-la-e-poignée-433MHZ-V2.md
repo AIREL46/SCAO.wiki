@@ -240,7 +240,9 @@ L'[antenne](https://fr.wikipedia.org/wiki/Antenne_radio%C3%A9lectrique) est une 
 * **λ = c/f** , où :
   * λ est la longueur d'onde 
   * c est la vitesse de la lumière soit 3.10 puissance 8
-  * f est la fréquence soit 433.10 puissance 6.
+  * f est la fréquence soit 433.10 puissance 6
+  * λ = 0.7 m
+  * **λ/4 = 17 cm**.
 ### Modélisation de la plate-forme d'essais [3g]
 #### Modélisation 2D
 ![Modélisation 2D](https://github.com/AIREL46/SCAO/blob/master/Ping/LibreCAD/plateforme-essais.png)
