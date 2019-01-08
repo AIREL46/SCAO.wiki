@@ -360,10 +360,12 @@ Le mode de lecture par **recherche** ne garantit pas lequel des 2 thermomètres 
 
 Le mode de lecture par **adressage direct** nécessite la connaissance préalable des adresses respectives des 2 thermomètres. A l'aide du logiciel scanner ces adresses peuvent être lues. Il est indispensable que cette lecture soit effectuée avec un seul capteur connecté sur le bus onewire.
 ### b) Mesures des tensions et calibration
-### c) [Built-in test (BIT)](https://en.wikipedia.org/wiki/Built-in_self-test)
+### c) [Built-in test (BITE)](https://en.wikipedia.org/wiki/Built-in_self-test)
 ### d) Transmission
-### e) [Horodatage](https://fr.wikipedia.org/wiki/Horodatage)
-### f) [Mode sleep](https://en.wikipedia.org/wiki/Sleep_mode) [Arduino Sleep](https://playground.arduino.cc/Learning/ArduinoSleepCode)
+### e) [Horodatage](https://fr.wikipedia.org/wiki/Horodatage) et chronomètre
+### f) Visualisation des résultats
+### g) [Mode sleep](https://en.wikipedia.org/wiki/Sleep_mode) [Arduino Sleep](https://playground.arduino.cc/Learning/ArduinoSleepCode)
+### h) Bilan énergétique de la batterie 
 # Mesures
 ## Mesures de courant débité par la batterie (ibat) :
 Un multimètre (mA) connecté en série entre le + de la batterie  et l'entrée Vin du microcontrôleur.
