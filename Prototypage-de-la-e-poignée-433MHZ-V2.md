@@ -223,7 +223,7 @@ L'objet de la plate-forme d'essais équipée e-p-433-v2 [3] est de grouper toute
 ### Constitution
 La plate-forme d'essais équipée e-p-433-v2 [3] est un assemblage constituée :
 * de visserie repérés [3a], [3c], [3h], [3e] à [3i]
-* du chargeur [3d] et de la breadboard [3b] sur laquelle est câblée les composants électroniques
+* du chargeur [3d] et de la breadboard [3b] sur laquelle les composants électroniques sont câblés
 * la plate-forme d'essais [3g].
 
 N.B. : la breadboard [3b] est collée sur la plate-forme d'essais [3g].
