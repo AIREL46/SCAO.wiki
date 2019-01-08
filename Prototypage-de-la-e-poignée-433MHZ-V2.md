@@ -167,7 +167,7 @@ La [datasheet](https://cdn.sparkfun.com/datasheets/Prototyping/spe-00-502535-400
 Prise en compte d'une consigne de sécurité à 42.5 °C.
 ### Réalisation
 Approvisionnement selon la nomenclature.
-## Batterie LI-ION [4]
+### Environnement de la batterie LI-ION [4]
 Sur le schéma fonctionnel rappellé ci-dessous, la batterie LI-ION [4] délivre la tension Vbat2.
 
 Elle est :
