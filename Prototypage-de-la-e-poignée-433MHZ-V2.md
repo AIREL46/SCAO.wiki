@@ -144,12 +144,13 @@ L'objet de l'isolateur est de réaliser une isolation thermique entre l'entretoi
 ### Réalisation
 Il est réalisé, à partir du fichier .stl disponible dans la nomenclature, en 3D sur l'imprimante [Markforged](https://markforged.com/) au [Blue Lab44](https://bluelab44.fr/).
 ### Essai en température de l'onyx
-L'isolateur est testé en température. L'ensemble isolateur + entretoise de fixation est visé sur le couvercle d'une casserolle contenant de l'eau.
+L'isolateur est testé en température. L'ensemble _"isolateur + entretoise de fixation"_ est visé sur le couvercle d'une casserolle contenant de l'eau.
 Après une montée en température, des mesures sont effectuées avec un multimètre équipé d'une sonde de température, les résultats sont les suivants :
 * ébullition de l'eau, soit 100°C
 * sur le couvercle, 88°C
 * sur l'isolateur en onyx, 62°C.
-Constat : à cette température l'onyx ne subit ni ramolissement, ni déformation. 
+
+**Constat** : à cette température l'onyx ne subit ni ramolissement, ni déformation. 
 ## F) Batterie LI-ION [4]
 ### Objet
 L'objet de la batterie LI-ION est de fournir l'énergie électrique nécessaire aux circuits électroniques (principalement le microcontôleur) de la plateforme d'essais équipée e-p-433-v2 [3].
