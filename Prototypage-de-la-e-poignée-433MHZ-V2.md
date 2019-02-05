@@ -347,13 +347,17 @@ Concernant le port série de sortie, avec la cde :
 
 Le fonctionnement en mode "sleep code" inhibe la communication série entre l'ordinateur et le teensy 3.2.
 ## Clonage des Libraries
-Les Libraries se trouvent principalement sur Github, leur clonage s'effectue en suivant la procédure suivante : 
+Certaines libraries sont déjà présentes suite à l'installation l'Arduino IDE et Teensyduino.
+
+Avant d'effectuer le clonage, il convient de vérifier la présence de ces librairies dans le répertoire :
+* <code>~arduino-1.8.7/hardware/teensy/avr/libraries</code>
+Si elles sont absentes, on les trouvent principalement sur Github, leur clonage s'effectue en suivant la procédure suivante : 
 * <code>~ cd /root/Arduino/libraries</code>
-* <code>/root/Arduino/libraries$ sudo git clone https://github.com/SofaPirate/Chrono</code>
-* <code>/root/Arduino/libraries$ sudo git clone https://github.com/PaulStoffregen/OneWire</code>
-* <code>/root/Arduino/libraries$ sudo git clone https://github.com/duff2013/Snooze</code>
-* <code>/root/Arduino/libraries$ sudo git clone https://github.com/PaulStoffregen/Time</code>
-* <code>/root/Arduino/libraries$ sudo git clone https://github.com/manashmndl/VirtualWire</code>
+* <code>/root/Arduino/libraries$ sudo git clone https://github.com/SofaPirate/Chrono.git</code>
+* <code>/root/Arduino/libraries$ sudo git clone https://github.com/PaulStoffregen/OneWire.git</code>
+* <code>/root/Arduino/libraries$ sudo git clone https://github.com/duff2013/Snooze.git</code>
+* <code>/root/Arduino/libraries$ sudo git clone https://github.com/PaulStoffregen/Time.git</code>
+* <code>/root/Arduino/libraries$ sudo git clone https://github.com/manashmndl/VirtualWire.git</code>
 ## Le programme :
 * [e-p-433-v2.ino](https://github.com/AIREL46/SCAO/tree/master/Arduino/e-p-433-v2/e-p-433-v2.ino)
 ### a) Capture de la température (thermomètres digitaux)
