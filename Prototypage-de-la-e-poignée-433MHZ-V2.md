@@ -385,6 +385,21 @@ Le mode de lecture par **adressage direct** nécessite la connaissance préalabl
 ### g) [Mode sleep](https://en.wikipedia.org/wiki/Sleep_mode) [Arduino Sleep](https://playground.arduino.cc/Learning/ArduinoSleepCode)
 ### h) Bilan énergétique de la batterie 
 # Mesures
+## Mesures de la température T2 mesurée sur la batterie LI-ON [4]
+Sans le SCAO, le contexte de la mesure est :
+*la e-p-433-v2 est vissée sur le couvercle de la casserole remplie d'eau à mi hauteur, elle est connectée par un câble USB au micro-ordinateur portable, la batterie LI-ON [4] est donc en charge
+*sur la gazinière l'eau est chauffée jusqu'à ébullition puis maintenue
+*le firmware déroule son programme au sein du Teensy 3.2 et le micro-ordinateur portable receuille les résultats des mesures.
+
+La température T2 mesurée s'élève progressivement jusqu'à plafonnée à 48.25°C.
+
+**Constat :**
+
+T2 dépasse de 3.25°C la température maximale autorisée par le constructeur en mode charge.
+
+**Conclusion :**
+
+Donner la préférence au mode décharge (chargeur déconnecté), la plage de température préconisée par le constructeur est de -20 à 60°C, dans ce cas, il nous reste de la marge.
 ## Mesures de courant débité par la batterie (ibat) :
 Un multimètre (mA) connecté en série entre le + de la batterie  et l'entrée Vin du microcontrôleur.
 
