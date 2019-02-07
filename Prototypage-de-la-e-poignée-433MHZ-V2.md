@@ -387,9 +387,9 @@ Le mode de lecture par **adressage direct** nécessite la connaissance préalabl
 # Mesures
 ## Mesures de la température T2 mesurée sur la batterie LI-ON [4]
 Sans le SCAO, le contexte de la mesure est :
-*la e-p-433-v2 est vissée sur le couvercle de la casserole remplie d'eau à mi hauteur, elle est connectée par un câble USB au micro-ordinateur portable, la batterie LI-ON [4] est donc en charge
-*sur la gazinière l'eau est chauffée jusqu'à ébullition puis maintenue
-*le firmware déroule son programme au sein du Teensy 3.2 et le micro-ordinateur portable receuille les résultats des mesures.
+* la e-p-433-v2 est vissée sur le couvercle de la casserole remplie d'eau à mi hauteur, elle est connectée par un câble USB au micro-ordinateur portable, la batterie LI-ON [4] est donc en charge
+* sur la gazinière l'eau est chauffée jusqu'à ébullition puis maintenue
+* le firmware déroule son programme au sein du Teensy 3.2 et le micro-ordinateur portable receuille les résultats des mesures.
 
 La température T2 mesurée s'élève progressivement jusqu'à plafonnée à 48.25°C.
 
