@@ -386,10 +386,11 @@ La réalisation de la fonction horodatage par le microcontrôleur Teensy 3.2 se 
 * l'installation d'un cristal (micro-soudure) sur les entrées XTAL32 et EXTAL32 du microcontrôleur, ce cristal assure la fonction [RTC](https://fr.wikipedia.org/wiki/Horloge_temps_r%C3%A9el) qui permet le maintien de la date et de l'heure quand le microcontrôleur est hors tension 
 * l'alimentation permanente de l'entrée **Vbat** du microcontrôleur par une tension comprise entre 1.71 et 3.6 Volts, cette tension est obtenue à partir de celle délivrée par la batterie LI-ION [4] **Vbat1** (4.2V max) au travers de 2 diodes en séries pour provoquer une chute de tension de 2X0.6V, soit **3V**.
 * de compléter le programme [e-p-433-v2.ino](https://github.com/AIREL46/SCAO/tree/master/Arduino/e-p-433-v2/e-p-433-v2.ino) par des copier/coller adequats du programme TimeTeensy3.ino.
-La micro-soudure a été réalisée par [Stéphane Kerbart](https://fr.linkedin.com/in/st%C3%A9phane-kerbart-ba5912153) au [Blue Lab44](https://bluelab44.fr/) de St Nazaire :
-* station de soudure Weller (température réglable)
-* caméra USB "Digital Microscope" (commande cheese ou avec VLC)
-* pistolet à colle de chez Castorama
+
+La micro-soudure a été réalisée par [Stéphane Kerbart](https://fr.linkedin.com/in/st%C3%A9phane-kerbart-ba5912153) au [Blue Lab44](https://bluelab44.fr/) de St Nazaire avec :
+* une station de soudure Weller (température réglable)
+* une caméra USB "Digital Microscope" (commande cheese ou avec VLC)
+* pistolet à colle de chez Castorama pour fixer le cristal (colle molle après séchage).
 #### Chronomètre
 ### f) Visualisation des résultats
 ### g) [Mode sleep](https://en.wikipedia.org/wiki/Sleep_mode) [Arduino Sleep](https://playground.arduino.cc/Learning/ArduinoSleepCode)
