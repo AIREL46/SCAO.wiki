@@ -382,10 +382,14 @@ Le mode de lecture par **adressage direct** nécessite la connaissance préalabl
 ### d) Transmission
 ### e) [Horodatage](https://fr.wikipedia.org/wiki/Horodatage) et chronomètre
 #### Horodatage
-La réalisation de la fonction horodatage par le microcontrôleur Teensy 3.2 se réfère à [TimeTeensy3 Example Program](https://www.pjrc.com/teensy/td_libs_Time.html#teensy3) nécessite : 
-* l'installation d'un cristal sur les entrées XTAL32 et EXTAL32 du microcontrôleur, ce cristal assure la fonction [RTC](https://fr.wikipedia.org/wiki/Horloge_temps_r%C3%A9el) qui permet le maintien de la date et de l'heure
-* l'alimentation permanente de l'entrée Vbat du microcontrôleur par une tension comprise entre 1.71 et 3.6 Volts, cette tension est obtenue à partir de celle délivrée par la batterie Vbat1 (4.2V max) au travers de 2 diodes en séries pour provoquer une chute de tension de 2X0.6V, soit 3V.
+La réalisation de la fonction horodatage par le microcontrôleur Teensy 3.2 se réfère à [TimeTeensy3 Example Program](https://www.pjrc.com/teensy/td_libs_Time.html#teensy3), elle nécessite : 
+* l'installation d'un cristal (micro-soudure) sur les entrées XTAL32 et EXTAL32 du microcontrôleur, ce cristal assure la fonction [RTC](https://fr.wikipedia.org/wiki/Horloge_temps_r%C3%A9el) qui permet le maintien de la date et de l'heure quand le microcontrôleur est hors tension 
+* l'alimentation permanente de l'entrée **Vbat** du microcontrôleur par une tension comprise entre 1.71 et 3.6 Volts, cette tension est obtenue à partir de celle délivrée par la batterie LI-ION [4] **Vbat1** (4.2V max) au travers de 2 diodes en séries pour provoquer une chute de tension de 2X0.6V, soit **3V**.
 * de compléter le programme [e-p-433-v2.ino](https://github.com/AIREL46/SCAO/tree/master/Arduino/e-p-433-v2/e-p-433-v2.ino) par des copier/coller adequats du programme TimeTeensy3.ino.
+La micro-soudure a été réalisée par [Stéphane Kerbart](https://fr.linkedin.com/in/st%C3%A9phane-kerbart-ba5912153) au [Blue Lab44](https://bluelab44.fr/) de St Nazaire :
+* station de soudure Weller (température réglable)
+* caméra USB "Digital Microscope" (commande cheese ou avec VLC)
+* pistolet à colle de chez Castorama
 #### Chronomètre
 ### f) Visualisation des résultats
 ### g) [Mode sleep](https://en.wikipedia.org/wiki/Sleep_mode) [Arduino Sleep](https://playground.arduino.cc/Learning/ArduinoSleepCode)
@@ -395,7 +399,7 @@ La réalisation de la fonction horodatage par le microcontrôleur Teensy 3.2 se 
 Sans le SCAO, le contexte de la mesure est :
 * la e-p-433-v2 est vissée sur le couvercle de la casserole remplie d'eau à mi hauteur, elle est connectée par un câble USB au micro-ordinateur portable, la batterie LI-ON [4] est donc en charge
 * sur la gazinière l'eau est chauffée jusqu'à ébullition puis maintenue
-* le firmware déroule son programme au sein du Teensy 3.2 et le micro-ordinateur portable receuille les résultats des mesures.
+* le firmware déroule son programme au sein du Teensy 3.2 et le micro-ordinateur portable recueille les résultats des mesures.
 
 La température T2 mesurée s'élève progressivement jusqu'à plafonnée à 48.25°C.
 
