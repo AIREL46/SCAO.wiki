@@ -8,6 +8,7 @@ L'objet de la plateforme Vidéo Rapsberry pi est la réalisation des fonctions v
 * Avec la commande lspci : 04:00.0 Unassigned class [ff00]: Realtek Semiconductor Co., Ltd. RTL8411B PCI Express Card Reader (rev 01)
 * Sur Internet : [Bug](https://bugs.launchpad.net/ubuntu/+source/linux/+bug/1746837)
 * Bug Description : The latest kernel upgrade seems to break the driver (Ubuntu 4.4.0-112.135-generic 4.4.98).
-Sur ordinateur ASUS :+1: 
+
+Sur ordinateur ASUS : 
 * avec la command uname -r la version du kernel est : 4.15.0-45-generic
 * L'exécution de la commande apport-collect 1746837 amène à launchpad.net.
