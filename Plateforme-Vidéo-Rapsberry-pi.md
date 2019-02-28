@@ -5,3 +5,4 @@ L'objet de la plateforme Vidéo Rapsberry pi est la réalisation des fonctions v
 ## [Tutoriel "Premiere utilisation Raspberry Pi"](https://www.raspberrypi-france.fr/premiere-utilisation-raspberry-pi/)
 ## [Tutoriel "Installer Ubuntu Mate sur Raspberry Pi"](https://www.raspberrypi-france.fr/installer-ubuntu-mate-sur-raspberry-pi/)
 ## Carte SD
+04:00.0 Unassigned class [ff00]: Realtek Semiconductor Co., Ltd. RTL8411B PCI Express Card Reader (rev 01)
