@@ -16,4 +16,4 @@ Sur ordinateur ASUS :+1:
 
 L'exécution de la commande apport-collect 1746837
 
-amène au [launchpad.net](Linux airel-System-Product-Name 4.15.0-45-generic #48-Ubuntu SMP Tue Jan 29 16:28:13 UTC 2019 x86_64 x86_64 x86_64 GNU/Linuxhttps://launchpad.net/+authorize-token?oauth_token=GZRm8FfRcgl2PlCCHtxk&allow_permission=DESKTOP_INTEGRATION)
+amène à launchpad.net
