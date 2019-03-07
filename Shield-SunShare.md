@@ -23,3 +23,5 @@
 * [Module PiTinfo V1.2](http://hallard.me/category/tinfo/)
 * [PiTinfo V1.2 - Electrical drawing](https://raw.githubusercontent.com/hallard/teleinfo/master/PiTInfo/PiTlnfo-V1.2-smd-sch.png)
 * [Périmêtre d'équilibre](https://www.rte-france.com/sites/default/files/plaquette_dispositif_re_2.pdf)
+## Test du pit info :
+* [pitinfo-de-ch2i](https://pad.lamyne.org/s/H1AyUjmI7#pitinfo-de-ch2i-charles-hallard)
