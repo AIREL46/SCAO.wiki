@@ -94,7 +94,9 @@ Sur la photo ci-dessous, le détail de la tige filetée M5 :
 ### Objet
 L'objet de l'entretoise de fixation [16] est de :
 * constituer la fixation mécanique de la e-p-433-v2 sur le couvercle [19]. 
-* En complément, de prévoir le logement du thermomètre digital [17] pour qu'il puisse être correctement maintenu et positionné.
+* En complément, de prévoir deux logements :
+  * le premier pour le thermomètre digital [17] pour qu'il puisse être correctement maintenu et positionné.
+  * le deuxième pour insérer le connecteur de masse.
 ### [Modélisation](https://fr.wikipedia.org/wiki/Mod%C3%A9lisation) et réalisation
 a) **Première approche** : l'entretoise de fixation [16] est constituée d'une entretoise spécifique en laiton approvisionné chez [L'OCTANT](https://www.octantenligne.com/).
 
@@ -108,7 +110,7 @@ Sa [modélisation 3D](https://fr.wikipedia.org/wiki/Mod%C3%A9lisation_tridimensi
 
 Elle est réalisée par [usinage](https://fr.wikipedia.org/wiki/Usinage) chez [Usineur.fr](https://www.usineur.fr/customer/jobList) selon le plan de la nomenclature.
 
-Les finitions (taraudage en particulier) sont réalisées par Olivier dans l'[atelier salon](http://fablabo.net/wiki/SCAO#Les_ateliers_de_prototypage).
+Les finitions (taraudages en particulier) sont réalisées par Olivier dans l'[atelier salon](http://fablabo.net/wiki/SCAO#Les_ateliers_de_prototypage).
 ## C) Thermomètres digitaux [17] et [7]
 ### Objet
 L'objet est la capture périodique :
@@ -118,7 +120,8 @@ L'objet est la capture périodique :
 Les 2 thermomètres digitaux [17] et [7] se concrétisent par des circuits DS18B20.
 Pour leur approvisionnement se reporter à la nomenclature. 
 
-Le thermomètre digital [17] est introduit dans le logement de l'entretoise de fixation [16]. La vis de serrage [18] assure son maintien. Le serrage est effectuer avec une clé à 6 pans ([Allen](https://fr.wikipedia.org/wiki/Cl%C3%A9_Allen)) de 2.
+Le thermomètre digital [17] est introduit dans le logement de l'entretoise de fixation [16]. La vis de serrage [18] assure son maintien.
+Ce thermomètre constitué de composants électroniques est particulièrement vulnérable et ne doit pas être soumis à une pression de la vis trop importante. Pour remédier à cet inconvénient, du frein-filet médium est utilisé. Il est déposé   avant l'introduction de la vis de serrage [18]. Le serrage est effectué avec une clé à 6 pans [Allen](https://fr.wikipedia.org/wiki/Cl%C3%A9_Allen) de 2. En outre, ce montage empêche le desserrage en cas de vibration.
 
 Le thermomètre digital [7] est appliqué sur la batterie et maintenu par un serre-câble. Cet ensemble est appliqué sur les plots de la jupe [8] et maintenu par un second serre-câble.
 ![Assemblage jupe-thermomètre-batterie](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/Assemblage_f-a.png)
