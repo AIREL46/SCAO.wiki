@@ -17,7 +17,7 @@ L'objet de la plateforme Vidéo Rapsberry pi est la réalisation des fonctions v
 * connecter l'ordinateur portable sur un écran à l'aide de la connectique [HDMI](https://fr.wikipedia.org/wiki/High-Definition_Multimedia_Interface)
 
 ## Constats :
-* sur mon [https://fr.wikipedia.org/wiki/Lecteur_enregistreur_de_DVD lecteur-enregisteur], j'ai copié 2 vidéos du [https://fr.wikipedia.org/wiki/Disque_dur disque dur] vers le [https://fr.wikipedia.org/wiki/Lecteur_de_disque_optique lecteur] et [https://fr.wikipedia.org/wiki/Graveur_de_disque_optique graveur] de [https://fr.wikipedia.org/wiki/DVD-RW DVD-RW], j'ai ensuite récupéré le DVD-RW pour essayer d'accéder à ses fichiers, sous Linux, puis sous windows. Résultats : rien, aucun fichier, etc...
+* sur mon [lecteur-enregisteur](https://fr.wikipedia.org/wiki/Lecteur_enregistreur_de_DVD), j'ai copié 2 vidéos du [disque dur](https://fr.wikipedia.org/wiki/Disque_dur) vers le [lecteur](https://fr.wikipedia.org/wiki/Lecteur_de_disque_optique) et [graveur](https://fr.wikipedia.org/wiki/Graveur_de_disque_optique) de [DVD-RW](https://fr.wikipedia.org/wiki/DVD-RW), j'ai ensuite récupéré le DVD-RW pour essayer d'accéder à ses fichiers, sous Linux, puis sous windows. Résultats : rien, aucun fichier, etc...
 
 Les caractéristiques du [lecteur-enregisteur](https://fr.wikipedia.org/wiki/Lecteur_enregistreur_de_DVD) Philips HDR3700 sont : 
 * format d'enregistrement : +VR
