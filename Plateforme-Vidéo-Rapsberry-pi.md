@@ -12,6 +12,6 @@ L'objet de la plateforme Vidéo Rapsberry pi est la réalisation des fonctions v
 
 ## Objectifs :
 * récupérer les vidéos accumulées sur mon [lecteur-enregisteur](https://fr.wikipedia.org/wiki/Lecteur_enregistreur_de_DVD)
-* récupérer les vidéos de mon [décodeur TNT](https://fr.wikipedia.org/wiki/D%C3%A9codeur_TNT) stockées sur une [https://fr.wikipedia.org/wiki/Cl%C3%A9_USB clé USB]
+* récupérer les vidéos de mon [décodeur TNT](https://fr.wikipedia.org/wiki/D%C3%A9codeur_TNT) stockées sur une [clé USB](https://fr.wikipedia.org/wiki/Cl%C3%A9_USB)
 * regrouper ces vidéos sur mon ordinateur portable qui fonctionne sous linux Ubuntu
 * connecter l'ordinateur portable sur un écran à l'aide de la connectique [HDMI](https://fr.wikipedia.org/wiki/High-Definition_Multimedia_Interface)
