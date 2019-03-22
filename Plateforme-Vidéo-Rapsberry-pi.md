@@ -3,12 +3,9 @@ Plateforme Vidéo Rapsberry pi
 ## Objet
 L'objet de la plateforme Vidéo Rapsberry pi est la réalisation des fonctions vidéos à partir d'une carte Rapsberry équipé d'un shield TV
 ## [Tutoriel "Premiere utilisation Raspberry Pi"](https://www.raspberrypi-france.fr/premiere-utilisation-raspberry-pi/)
-## [Tutoriel "Installer Ubuntu Mate sur Raspberry Pi"](https://www.raspberrypi-france.fr/installer-ubuntu-mate-sur-raspberry-pi/)
+## [TVHAT pour regarder et enregistrer la TNT avec le Raspberry Pi](https://www.framboise314.fr/tvhat-pour-regarder-et-enregistrer-la-tnt-avec-le-raspberry-pi/)
 ## Carte SD
 * Avec la commande lspci : 04:00.0 Unassigned class [ff00]: Realtek Semiconductor Co., Ltd. RTL8411B PCI Express Card Reader (rev 01)
-* Sur Internet : [Bug](https://bugs.launchpad.net/ubuntu/+source/linux/+bug/1746837)
-* Bug Description : The latest kernel upgrade seems to break the driver (Ubuntu 4.4.0-112.135-generic 4.4.98).
-
-Sur ordinateur ASUS : 
-* avec la command uname -r la version du kernel est : 4.15.0-45-generic
-* L'exécution de la commande apport-collect 1746837 amène à launchpad.net.
+* Avec carte SD "grand format" : impossible de l'identifier
+* Avec carte micro-SD : miracle - l'identification est OK
+* N.B. : la réponse à la commande lspci est la même dans les 2 cas (Unassigned class [ff00]).
