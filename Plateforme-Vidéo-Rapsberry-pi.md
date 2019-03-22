@@ -9,3 +9,9 @@ L'objet de la plateforme Vidéo Rapsberry pi est la réalisation des fonctions v
 * Avec carte SD "grand format" : impossible de l'identifier
 * Avec carte micro-SD : miracle - l'identification est OK
 * N.B. : la réponse à la commande lspci est la même dans les 2 cas (Unassigned class [ff00]).
+
+## Objectifs :
+* récupérer les vidéos accumulées sur mon [lecteur-enregisteur](https://fr.wikipedia.org/wiki/Lecteur_enregistreur_de_DVD)
+* récupérer les vidéos de mon [décodeur TNT](https://fr.wikipedia.org/wiki/D%C3%A9codeur_TNT) stockées sur une [https://fr.wikipedia.org/wiki/Cl%C3%A9_USB clé USB]
+* regrouper ces vidéos sur mon ordinateur portable qui fonctionne sous linux Ubuntu
+* connecter l'ordinateur portable sur un écran à l'aide de la connectique [HDMI](https://fr.wikipedia.org/wiki/High-Definition_Multimedia_Interface)
