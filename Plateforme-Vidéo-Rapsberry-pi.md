@@ -4,6 +4,8 @@ Plateforme Vidéo Rapsberry pi
 L'objet de la plateforme Vidéo Rapsberry pi est la réalisation des fonctions vidéos à partir d'une carte Rapsberry équipé d'un shield TV
 ## [Tutoriel "Premiere utilisation Raspberry Pi"](https://www.raspberrypi-france.fr/premiere-utilisation-raspberry-pi/)
 ## [how-to-stream-digital-tv-with-the-raspberry-pi-tv-hat](https://thepihut.com/blogs/raspberry-pi-tutorials/how-to-stream-digital-tv-with-the-raspberry-pi-tv-hat)
+* New Out Of Box Software (NOOBS) is an easy operating system installation manager for the Raspberry Pi [NOOBS](https://www.raspberrypi.org/downloads/noobs/)
+* Il est installé sur la carte micro-SD, 2 fichiers pose problème, recovery.img et recovery7.img, ils sont normalement exécutable, mais après les avoir copier ils ne sont plus et impossible de changer de statut avec la cde chmod.
 ## Carte SD
 * Avec la commande lspci : 04:00.0 Unassigned class [ff00]: Realtek Semiconductor Co., Ltd. RTL8411B PCI Express Card Reader (rev 01)
 * Avec carte SD "grand format" : impossible de l'identifier
