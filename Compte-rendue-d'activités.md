@@ -19,4 +19,4 @@ Installation à partir d'une clé usb:
 * Création d’un répertoire de travail « wifi »
 * Arduino IDE + connection d’une Arduino Uno
 * cura
-* création d’un compte [GitHub](https://github.com/join?source=header)
+* Création d’un compte [GitHub](https://github.com/join?source=header)
