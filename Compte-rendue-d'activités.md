@@ -9,6 +9,8 @@ Mise en place du poste de travail :
 * commande linux : ls, cp, mv, mkdir, ... :<br/>
 [Commande Ubuntu de base](https://doc.ubuntu-fr.org/tutoriel/console_commandes_de_base)
 * rsync : paramétrer la sauvegarde automatique et journalière sur une clé USB
+1. Programmer votre sauvegarde avec [rsync](https://doc.ubuntu-fr.org/tutoriel/sauvegarder_home_avec_rsync)
+2. Planifier votre sauvegarde avec [gnome-schedule](https://doc.ubuntu-fr.org/gnome-schedule) 
 * git
 * clonage SCAO
 * création d’un répertoire de travail « wifi »
