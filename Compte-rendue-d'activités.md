@@ -7,11 +7,14 @@ Installation à partir d'une clé usb:
 3. Booter sur la clé usb (réglage dans le BIOS);
 4. Installation de [Ubuntu](https://doc.ubuntu-fr.org/tutoriel/installer_ubuntu_avec_le_live_cd)
 * commande linux : ls, cp, mv, mkdir, ... :<br/>
-[Commande Ubuntu de base](https://doc.ubuntu-fr.org/tutoriel/console_commandes_de_base)
+1. [Commande Ubuntu de base](https://doc.ubuntu-fr.org/tutoriel/console_commandes_de_base)
 * rsync : paramétrer la sauvegarde automatique et journalière sur une clé USB
 1. Programmer votre sauvegarde avec [rsync](https://doc.ubuntu-fr.org/tutoriel/sauvegarder_home_avec_rsync)
 2. Planifier votre sauvegarde avec [gnome-schedule](https://doc.ubuntu-fr.org/gnome-schedule) 
 * git
+1. Ouvrir un terminal dans Ubuntu
+2. Exécuter la commande [suivante](https://git-scm.com/download/linux) : sudo apt-get install git
+
 * clonage SCAO
 * création d’un répertoire de travail « wifi »
 * Arduino IDE + connection d’une Arduino Uno
