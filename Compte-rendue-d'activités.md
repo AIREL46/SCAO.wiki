@@ -1,7 +1,7 @@
 # Semaine 14
 Mise en place du poste de travail :
 * Ubuntu 18.04 LTS :
-## Installation à partir d'une clé usb:
+****Installation à partir d'une clé usb:
 1. Télécharger l'iso de ubuntu 18.04.2 LTS: [UBUNTU 18.04.2 LTS](https://www.ubuntu.com/download/desktop)
 2. Installer UNetbootin et suivre les étapes sur le site: [UNetbootin](https://unetbootin.github.io/)
 3. Booter sur la clé usb (réglage dans le BIOS);
