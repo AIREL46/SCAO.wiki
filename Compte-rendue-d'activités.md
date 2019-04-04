@@ -6,6 +6,7 @@ Installation à partir d'une clé usb:
 2. Installer UNetbootin et suivre les étapes sur le site: [UNetbootin](https://unetbootin.github.io/)
 3. 
 * commande linux : ls, cp, mv, mkdir, ...
+[Commande Ubuntu de base](https://doc.ubuntu-fr.org/tutoriel/console_commandes_de_base)
 * déjà dup : paramétrer la sauvegarde automatique et journalière sur une clé USB
 * git
 * clonage SCAO
