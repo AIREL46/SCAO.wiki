@@ -15,8 +15,8 @@ Installation à partir d'une clé usb:
 1. Ouvrir un terminal dans Ubuntu
 2. Exécuter la commande [suivante](https://git-scm.com/download/linux) : sudo apt-get install git
 
-* clonage SCAO
-* création d’un répertoire de travail « wifi »
+* Clonage SCAO
+* Création d’un répertoire de travail « wifi »
 * Arduino IDE + connection d’une Arduino Uno
 * cura
 * création d’un compte [GitHub](https://github.com/join?source=header)
