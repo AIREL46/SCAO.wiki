@@ -4,7 +4,8 @@ Mise en place du poste de travail :
 Installation à partir d'une clé usb:
 1. Télécharger l'iso de ubuntu 18.04.2 LTS: [UBUNTU 18.04.2 LTS](https://www.ubuntu.com/download/desktop)
 2. Installer UNetbootin et suivre les étapes sur le site: [UNetbootin](https://unetbootin.github.io/)
-3. 
+3. Booter sur la clé usb (réglage dans le BIOS);
+4. Installation de [Ubuntu](https://doc.ubuntu-fr.org/tutoriel/installer_ubuntu_avec_le_live_cd)
 * commande linux : ls, cp, mv, mkdir, ...
 [Commande Ubuntu de base](https://doc.ubuntu-fr.org/tutoriel/console_commandes_de_base)
 * déjà dup : paramétrer la sauvegarde automatique et journalière sur une clé USB
