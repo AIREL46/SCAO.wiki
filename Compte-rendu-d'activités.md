@@ -17,7 +17,7 @@ Installation à partir d'une clé usb:
 
 * Clonage SCAO
 1. Ouvrir un terminal
-2. Lancer la commande suivante: git clone https://github.com/AIREL46/SCAO.git
+2. Lancer la commande suivante: "git clone https://github.com/AIREL46/SCAO.git"
 * Création d’un répertoire de travail « wifi »
 * Arduino IDE + connection d’une Arduino Uno
 * Installation de [Cura](https://ultimaker.com/en/products/ultimaker-cura-software/list) (Prendre la dernière version pour Linux) <br/>
