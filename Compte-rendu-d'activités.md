@@ -18,5 +18,11 @@ Installation à partir d'une clé usb:
 * Clonage SCAO
 * Création d’un répertoire de travail « wifi »
 * Arduino IDE + connection d’une Arduino Uno
-* Installation de [Cura](https://ultimaker.com/en/products/ultimaker-cura-software/list) (Prendre la dernière version pour Linux)
+* Installation de [Cura](https://ultimaker.com/en/products/ultimaker-cura-software/list) (Prendre la dernière version pour Linux) <br/>
+Si le fihcier ne s'exécute pas:
+1. Faites un clic droit puis dans "propriétés" sur le fichier que vous venez de télécharger
+2. Aller dans permissions
+3. Dans accès propriétaire remplacer "Lecture seule" par "Lecture et écriture"
+4. Puis cocher la case en face "exécution:"
+5. Fermer la fenêtre et lancer l'application Cura 
 * Création d’un compte [GitHub](https://github.com/join?source=header)
