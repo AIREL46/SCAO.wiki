@@ -19,7 +19,13 @@ Installation à partir d'une clé usb:
 1. Ouvrir un terminal
 2. Lancer la commande suivante: "git clone https://github.com/AIREL46/SCAO.git"
 * Création d’un répertoire de travail « wifi »
-* Arduino IDE + connection d’une Arduino Uno
+* Arduino IDE + connection d’une Arduino Uno<br/>
+Pour l'installation de Arduino IDE:
+1. Ouvrir Logithèque Ubuntu
+2. Taper Arduino dans la barre de recherche
+3. Cliquer sur arduino-mhall 119
+4. Lancer l'installation
+5. Vous pouvez ouvrir Arduino IDE
 * Installation de [Cura](https://ultimaker.com/en/products/ultimaker-cura-software/list) (Prendre la dernière version pour Linux) <br/>
 Si le fihcier ne s'exécute pas:
 1. Faites un clic droit puis dans "propriétés" sur le fichier que vous venez de télécharger
