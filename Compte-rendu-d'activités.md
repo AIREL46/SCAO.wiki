@@ -31,7 +31,8 @@ Pour l'installation de Arduino IDE:
 5. Vous pouvez ouvrir Arduino IDE
 
 Connection d'une Arduino Uno
-* Installation de [Cura](https://ultimaker.com/en/products/ultimaker-cura-software/list) (Prendre la dernière version pour Linux) <br/>
+* Installation de [Cura](https://ultimaker.com/en/products/ultimaker-cura-software/list) (Prendre la dernière version pour Linux)
+
 Si le fihcier ne s'exécute pas:
 1. Faites un clic droit puis dans "propriétés" sur le fichier que vous venez de télécharger
 2. Aller dans permissions
