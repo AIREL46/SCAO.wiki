@@ -47,4 +47,10 @@ Si le fihcier ne s'exécute pas:
 3. Dans accès propriétaire remplacer "Lecture seule" par "Lecture et écriture"
 4. Puis cocher la case en face "exécution:"
 5. Fermer la fenêtre et lancer l'application Cura 
-* Création d’un compte [GitHub](https://github.com/join?source=header)
+* Création d’un compte [GitHub](https://github.com/join?source=header)7
+
+## Semaine 15
+* Comprendre les [Microcontroleurs](https://www.coursera.org/learn/microcontroleurs/)
+  * Concernant le MOOC: faire en détail les exercices, le câblage sur la breadboard et les quiz.
+* Réaliser en impression 3D la jupe de la e-pognée en modifiant le marquage : 433 est remplacé par wifi
+  * Pour l'impression 3D: maîtriser le processus à partir d'openscad, cura et l'imprimante Ultimaker.
