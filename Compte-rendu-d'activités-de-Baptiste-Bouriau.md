@@ -47,7 +47,7 @@ Si le fihcier ne s'exécute pas:
 3. Dans accès propriétaire remplacer "Lecture seule" par "Lecture et écriture"
 4. Puis cocher la case en face "exécution:"
 5. Fermer la fenêtre et lancer l'application Cura 
-* Création d’un compte [GitHub](https://github.com/join?source=header)7
+* Création d’un compte [GitHub](https://github.com/join?source=header)
 
 ## Semaine 15
 * Comprendre les [Microcontroleurs](https://www.coursera.org/learn/microcontroleurs/)
