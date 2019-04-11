@@ -52,5 +52,6 @@ Si le fihcier ne s'exécute pas:
 ## Semaine 15
 * Comprendre les [Microcontroleurs](https://www.coursera.org/learn/microcontroleurs/)
   * Concernant le MOOC: faire en détail les exercices, le câblage sur la breadboard et les quiz.
+* Installation d'[openscad](http://www.openscad.org/downloads.html)
 * Réaliser en impression 3D la jupe de la e-pognée en modifiant le marquage : 433 est remplacé par wifi
   * Pour l'impression 3D: maîtriser le processus à partir d'openscad, cura et l'imprimante Ultimaker.
