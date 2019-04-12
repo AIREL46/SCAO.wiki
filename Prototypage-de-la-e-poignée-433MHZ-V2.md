@@ -37,7 +37,9 @@ Niv|Designation | Founisseur | Type | Reference| Rep | Qty
  •| Entretoise de fixation ep=10| [Olivier](http://fablabo.net/wiki/Cahier_de_recettes) | [Usinage](http://fablabo.net/wiki/SCAO#Les_ateliers_de_prototypage) | [ent-fixation.dxf](https://github.com/AIREL46/SCAO/blob/master/Ping/LibreCAD/ent-fixation.dxf) | 16 | 1
  •| thermomètre digital DS 18B 2O| [Conrad](http://www.conrad.fr) | Achat | [1123323 - 62](http://www.conrad.fr/ce/fr/product/1123323/CI-linaire-Capteur-de-temprature-Maxim-Integrated-DS18B20-Numrique-local-1-Wire-TO-92-3-1-pcs?queryFromSuggest=true) | 17 | 1
  •| Vis à tête hexagonale creuse M4 - 4 (thermomètre digital) |[Bricovis](https://www.bricovis.fr/std/accueil.php)| Achat |  | 18 | 1
- •| Couvercle |  | Achat |  | 19 | 1
+ •| Connexion "masse mécanique") |Magasin|  |  | 19 | 1
+ •| Vis à tête hexagonale creuse M4 - 4 (masse mécanique) |[Bricovis](https://www.bricovis.fr/std/accueil.php)| Achat |  | 20 | 1
+ •| Couvercle |  | Achat |  | 21 | 1
 
 La modélisation des différents sous-ensembles fait appel principalement à trois logiciels :
 * [Librecad](http://librecad.org/) pour les pièces fabriquées en découpe laser
