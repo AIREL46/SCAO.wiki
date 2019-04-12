@@ -14,3 +14,6 @@ Projet du livre réalisés:
 * Installation d'[openscad](http://www.openscad.org/downloads.html)
 * Réaliser en impression 3D la jupe de la e-pognée en modifiant le marquage : 433 est remplacé par wifi
   * Pour l'impression 3D: maîtriser le processus à partir d'openscad, cura et l'imprimante Ultimaker.
+* Git
+
+![Schéma](https://user-images.githubusercontent.com/47318623/56029889-c6a96080-5d1b-11e9-8510-bfcb9a41da8b.png)
