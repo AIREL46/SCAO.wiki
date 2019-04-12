@@ -87,7 +87,7 @@ Faire un pull request sur GitHub
 
 ---
 
-Accepter le pull request sur GitHub, ensuite pour récupérer les changement en local (sur son PC), exécuter les commandes dans l'ordre suivant pour les récuperer:
+Accepter (ou non) le pull request sur GitHub, ensuite pour récupérer les changement en local (sur son PC), exécuter les commandes dans l'ordre suivant pour les récuperer:
 
     git fetch origin master
     git merge origin/master
