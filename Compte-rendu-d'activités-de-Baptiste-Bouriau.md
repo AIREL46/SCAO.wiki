@@ -1,5 +1,5 @@
 # 2019
 Les comptes rendus sont hebdomadaires, ils sont rédigés en regard de l'[emploi du temps](https://docs.google.com/spreadsheets/d/1TQuAG1ewuCHJlyscYGkUV8Z-z0TTrNZM7LpGFaUi7co/edit?ts=5ca1cdc5#gid=0).
 
-* [Semaine 14](https://github.com/AIREL46/SCAO/wiki/Semaine-14)
-* [Semaine 15](https://github.com/AIREL46/SCAO/wiki/Semaine-15)
+* [[Semaine 14|Semaine 14]]
+* [[Semaine 15|Semaine 15]]
