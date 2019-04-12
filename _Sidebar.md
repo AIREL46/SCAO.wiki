@@ -1,0 +1,1 @@
+[Compte rendu d'activités de Baptiste Bouriau](https://github.com/AIREL46/SCAO/wiki/Compte-rendu-d'activit%C3%A9s-de-Baptiste-Bouriau)
