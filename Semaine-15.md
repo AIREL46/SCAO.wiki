@@ -14,6 +14,30 @@ Projet du livre réalisés:
 * Installation d'[openscad](http://www.openscad.org/downloads.html)
 * Réaliser en impression 3D la jupe de la e-pognée en modifiant le marquage : 433 est remplacé par wifi
   * Pour l'impression 3D: maîtriser le processus à partir d'openscad, cura et l'imprimante Ultimaker.
-* Git
+* Git étapes:
+1. Fork projet sur GitHub
+2. git config --global user.name "Baptiste Bouriau"
+3. git config --global user.email "bouriau.compte@gmail.com"
+4. git clone https://github.com/BouriauB/SCAO
+5. git remote add upstream https://github.com/AIREL46/SCAO
 
-![Schéma](https://user-images.githubusercontent.com/47318623/56029889-c6a96080-5d1b-11e9-8510-bfcb9a41da8b.png)
+Récupération de nouveaux changements via AIREL46/SCAO:
+1. git fetch upstream
+2. git merge upstream/master origin/master #(merge de AIREL46/SCAO vers le repository local)
+
+Récupération de nouveaux changements via BouriauB/SCAO:
+1. git fetch origin
+2. git merge origin/master
+
+Modification ou création de nouveaux fichiers:
+1. git add fichier/dossier
+2. git commit -a -m "raison du commit"
+3. git push origin master
+4. (pull request sur github)
+
+---
+1. Acceptation du pull request sur GitHub
+2. git fetch origin master
+3. git merge origin/master
+
+![Schéma-git](https://user-images.githubusercontent.com/47318623/56029889-c6a96080-5d1b-11e9-8510-bfcb9a41da8b.png)
