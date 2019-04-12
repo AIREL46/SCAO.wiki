@@ -18,7 +18,7 @@ Niv|Designation | Founisseur | Type | Reference| Rep | Qty
 ••|Rondelle isolante d=2.5 ep=1.3|[Bricovis](https://www.bricovis.fr/std/accueil.php)|Achat|   |  3c  |  1 |
 ••| Charger-Mini-USB ép=1.8|[SparkFun](https://www.sparkfun.com)|Achat| [PRT-10401](https://www.sparkfun.com/products/10401)|  3d  |  1 |
 ••|Rondelle isolante d=2.5 ep=1.3|[Bricovis](https://www.bricovis.fr/std/accueil.php)|Achat|   |  3e  |  1 |
-••|Entretoise M2.5 X 4.8 - 6|[Bricovis](https://www.bricovis.fr/std/accueil.php)|Achat|   |  3f  |  1 |
+••|Entretoise M2.5 X 4.8 - 6|[Bricovis](https://www.bricovis.fr/19std/accueil.php)|Achat|   |  3f  |  1 |
 ••|Plate-forme d'essais|[Blue Lab44](https://bluelab44.fr/)|IMP3D|[plateforme-essais.stl](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/plateforme-essais.stl)|  3g  |  1 |
 ••| Rondelle d=3 ep=0.5 |[Bricovis](https://www.bricovis.fr/std/accueil.php)| Achat |  | 3h | 1
 ••|Ecrou M2.5 - ep=1.6 |[Bricovis](https://www.bricovis.fr/std/accueil.php)|Achat|   |  3i  |  1 |
@@ -37,7 +37,7 @@ Niv|Designation | Founisseur | Type | Reference| Rep | Qty
  •| Entretoise de fixation ep=10| [Olivier](http://fablabo.net/wiki/Cahier_de_recettes) | [Usinage](http://fablabo.net/wiki/SCAO#Les_ateliers_de_prototypage) | [ent-fixation.dxf](https://github.com/AIREL46/SCAO/blob/master/Ping/LibreCAD/ent-fixation.dxf) | 16 | 1
  •| thermomètre digital DS 18B 2O| [Conrad](http://www.conrad.fr) | Achat | [1123323 - 62](http://www.conrad.fr/ce/fr/product/1123323/CI-linaire-Capteur-de-temprature-Maxim-Integrated-DS18B20-Numrique-local-1-Wire-TO-92-3-1-pcs?queryFromSuggest=true) | 17 | 1
  •| Vis à tête hexagonale creuse M4 - 4 (thermomètre digital) |[Bricovis](https://www.bricovis.fr/std/accueil.php)| Achat |  | 18 | 1
- •| Connexion "masse mécanique") |Magasin|  |  | 19 | 1
+ •| Connexion "masse mécanique" |Magasin|  |  | 19 | 1
  •| Vis à tête hexagonale creuse M4 - 4 (masse mécanique) |[Bricovis](https://www.bricovis.fr/std/accueil.php)| Achat |  | 20 | 1
  •| Couvercle |  | Achat |  | 21 | 1
 
