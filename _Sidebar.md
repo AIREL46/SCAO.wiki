@@ -1,1 +1,8 @@
-[Compte rendu d'activités de Baptiste Bouriau](https://github.com/AIREL46/SCAO/wiki/Compte-rendu-d'activit%C3%A9s-de-Baptiste-Bouriau)
+
+* [[Atelier photos|Atelier photos]]
+* [[Plateforme Vidéo Rapsberry pi|Plateforme-Vidéo-Rapsberry-pi]]
+* [[Prototypage de la e poignée 433MHZ|Prototypage de la e poignée 433MHZ]]
+* [[Prototypage de la e poignée 433MHZ V1|Prototypage de la e poignée 433MHZ V1]]
+* [[Prototypage de la e poignée 433MHZ V2|Prototypage de la e poignée 433MHZ V2]]
+* [[Shield SunShare|Shield SunShare]]
+* [[Compte rendu d'activités de Baptiste Bouriau|Compte rendu d'activités de Baptiste Bouriau]]
