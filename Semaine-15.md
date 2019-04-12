@@ -1,6 +1,6 @@
 * Comprendre les [Microcontroleurs](https://www.coursera.org/learn/microcontroleurs/)
   * Concernant le MOOC: faire en détail les exercices, le câblage sur la breadboard et les quiz.
-* Arduino [Starter Kit](https://store.arduino.cc/genuino-starter-kit
+* Arduino [Starter Kit](https://store.arduino.cc/genuino-starter-kit)
 
 Projet du livre réalisés:
 1. Projet n°2: Journal du vaisseau spatial;
