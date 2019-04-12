@@ -50,6 +50,7 @@ Dans ce projet j'ai réalisé une boule magique, je pose une question ensuite je
 * Installation d'[openscad](http://www.openscad.org/downloads.html)
 * Réaliser en impression 3D la jupe de la e-pognée en modifiant le marquage : 433 est remplacé par wifi
   * Pour l'impression 3D: maîtriser le processus à partir d'openscad, cura et l'imprimante Ultimaker.
+
 L'impression de la jupe n'a pas été faite mais le changement du marquage 433 par wifi a été réalisé.
 
 * Git étapes:
