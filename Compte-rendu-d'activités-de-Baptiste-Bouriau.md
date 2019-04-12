@@ -54,7 +54,7 @@ Si le fihcier ne s'exécute pas:
   * Concernant le MOOC: faire en détail les exercices, le câblage sur la breadboard et les quiz.
 * Arduino [Starter Kit](https://store.arduino.cc/genuino-starter-kit
 
-Projet du livre fournie réalisés:
+Projet du livre réalisés:
 1. Projet n°2: Journal du vaisseau spatial;
 2. Projet n°3: Love-o-Meter;
 3. Projet n°4: Lampe d'ambiance;
