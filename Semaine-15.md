@@ -3,14 +3,50 @@
 * Arduino [Starter Kit](https://store.arduino.cc/genuino-starter-kit)
 
 Projet du livre réalisés:
-1. Projet n°2: Journal du vaisseau spatial;
-2. Projet n°3: Love-o-Meter;
-3. Projet n°4: Lampe d'ambiance;
-4. Projet n°5: Indicateur d'humeur;
-5. Projet n°6: Thérémine lumineux;
-6. Projet n°7: Clavier Musical;
-7. Projet n°8: Sablier numérique;
-8. Projet n°11: Boule de cristal; 
+1. Projet n°2: [Journal du vaisseau spatial](https://bastiaanvanhengel.files.wordpress.com/2016/06/arduino_projects_book.pdf#page=32);
+
+Dans ce projet, j'ai créé mon premier programme Arduino pour contrôler le comportements de quelques LEDs à l'aide d'un interrupteur. J'ai utilisé des variables, une instruction if()... else, et des fonctions pour lire l'état d'une entrée et contrôler des sorties.
+
+---
+
+2. Projet n°3: [Love-o-Meter](https://bastiaanvanhengel.files.wordpress.com/2016/06/arduino_projects_book.pdf#page=42);
+
+Ici j'ai utilisé la fonction analogRead() et le moniteur série pour observer des changements à l'intérieur de L'Arduino.
+
+---
+
+3. Projet n°4: [Lampe d'ambiance](https://bastiaanvanhengel.files.wordpress.com/2016/06/arduino_projects_book.pdf#page=52);
+
+Pour ce projet J'ai utilisé la fonction analogWrite().
+
+---
+
+4. Projet n°5: [Indicateur d'humeur](https://bastiaanvanhengel.files.wordpress.com/2016/06/arduino_projects_book.pdf#page=62);
+
+J'ai utilisé un servomoteur contrôler par Arduino en utilisant une bibliothèque "#include <servo.h>".
+
+---
+
+5. Projet n°6: [Thérémine lumineux](https://bastiaanvanhengel.files.wordpress.com/2016/06/arduino_projects_book.pdf#page=70);
+Dans ce projet j'ai utilisé  la fonction tone() qui ma permis de génrer différentes fréquences à l'activation du haut-parleur.
+
+---
+
+6. Projet n°7: [Clavier Musical](https://bastiaanvanhengel.files.wordpress.com/2016/06/arduino_projects_book.pdf#page=78);
+Pour ce projet je devais faire un clavier musical avec quelques résistances et des boutons. J'ai pu utilisés un tableau pour regrouper les différentes notes.
+
+---
+
+7. Projet n°8: [Sablier numérique](https://bastiaanvanhengel.files.wordpress.com/2016/06/arduino_projects_book.pdf#page=86);
+J'ai réalisé un sablier numérique qui allume une LED toutes les 10 minutes (j'ai modifié la valeur à 10 secondes)
+
+---
+
+8. Projet n°11: [Boule de cristal](https://bastiaanvanhengel.files.wordpress.com/2016/06/arduino_projects_book.pdf#page=114);
+Dans ce projet j'ai réalisé une boule magique, je pose une question ensuite je bascule la breadboard et via un écran LCD s'affiche la réponse à ma question. Les réponses sont pré-enregistré dans le code. Grace à un switch et à la fonction random je l'écran affiche une réponse aléatoire. Le boule magique est donc bien évidemment truquer. 
+
+---
+
 * Installation d'[openscad](http://www.openscad.org/downloads.html)
 * Réaliser en impression 3D la jupe de la e-pognée en modifiant le marquage : 433 est remplacé par wifi
   * Pour l'impression 3D: maîtriser le processus à partir d'openscad, cura et l'imprimante Ultimaker.
