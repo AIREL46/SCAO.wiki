@@ -57,30 +57,39 @@ L'impression de la jupe n'a pas été faite mais le changement du marquage 433 p
 Un fork est une copie d'un répertoire. La création d'un répertoire vous permet d'expérimenter librement des modifications sans affecter le projet d'origine.
 
 1. Fork projet sur GitHub
-2. git config --global user.name "Baptiste Bouriau"
-3. git config --global user.email "bouriau.compte@gmail.com"
-4. git clone https://github.com/BouriauB/SCAO
-5. git remote add upstream https://github.com/AIREL46/SCAO
+
+J'ai exécuter les commandes dans un terminal dans l'ordre suivant:
+
+    git config --global user.name "Baptiste Bouriau"
+    git config --global user.email "bouriau.compte@gmail.com"
+    git clone https://github.com/BouriauB/SCAO
+    git remote add upstream https://github.com/AIREL46/SCAO
 
 ---
 
 Récupération de nouveaux changements via AIREL46/SCAO:
-1. git fetch upstream
-2. git merge upstream/master origin/master #(merge de AIREL46/SCAO vers le repository local)
+
+    git fetch upstream
+    git merge upstream/master origin/master #(merge de AIREL46/SCAO vers le repository local)
 
 Récupération de nouveaux changements via BouriauB/SCAO:
-1. git fetch origin
-2. git merge origin/master
+
+    git fetch origin
+    git merge origin/master
 
 Modification ou création de nouveaux fichiers:
-1. git add fichier/dossier
-2. git commit -a -m "raison du commit"
-3. git push origin master
-4. (pull request sur github)
+
+    git add fichier/dossier
+    git commit -a -m "raison du commit"
+    git push origin master
+
+Faire un pull request sur GitHub
 
 ---
-1. Acceptation du pull request sur GitHub
-2. git fetch origin master
-3. git merge origin/master
+
+Accepter le pull request sur GitHub, ensuite pour récupérer les changement en local (sur son PC), exécuter les commandes dans l'ordre suivant pour les récuperer:
+
+    git fetch origin master
+    git merge origin/master
 
 ![Schéma-git](https://user-images.githubusercontent.com/47318623/56029889-c6a96080-5d1b-11e9-8510-bfcb9a41da8b.png)
