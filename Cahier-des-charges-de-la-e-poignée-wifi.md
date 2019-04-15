@@ -14,10 +14,11 @@ En référence au [Prototypage de la e poignée 433MHZ V2
   * qu’il intègre les fonctions wi-fi et [RTC](https://en.wikipedia.org/wiki/Real-time_clock)
   * que ses tensions d’alimentation soient compatibles aux tensions : Vbat nominal = 3.7V et Vusb nominal = 5V
   * qu’il fournisse une tension de 3.3V – 250 mA
-* qu’à partir du wiki e-p-433-v2 → de créer le wiki e-p-wifi (identifier les fonctions communes et modéliser les fonctions spécifiques), ces fonctions sont mécaniques, électriques et logicielles.
-* réalisation des fonctions communes et spécifiques de la e-p-wifi :
-* modélisation de l’application dédiée à l’IHM,  en anglais [HCI](https://en.wikipedia.org/wiki/Human%E2%80%93computer_interaction) :
-  *  l’ergonomie est abordée par l’[US (user experience)](https://en.wikipedia.org/wiki/User_experience)
+* la création d'un wiki intitulé "Prototypage de la e-poignée wifi" qui identifie les fonctions communes avec la e-p-433-v2 et modélise les fonctions spécifiques), ces fonctions sont mécaniques, électriques et logicielles.
+* la réalisation des fonctions communes et spécifiques de la e-p-wifi :
+* la modélisation et la réalisation d'une application, téléchargeable sur smartphone et iphone, qui comporte 2 fonctions : IHM et communication wifi.
+* la modélisation de l’IHM,  en anglais [HCI](https://en.wikipedia.org/wiki/Human%E2%80%93computer_interaction) :
+  *  l’ergonomie est abordée selon le concept de l’[US (user experience)](https://en.wikipedia.org/wiki/User_experience)
   * les paramètres de cuisson définis par l’appli sont : la Durée de Cuisson (DC) exprimée en mn sur 3 digits ;  le gabarit (G) de cuisson  de type int compris entre 1 et 9, la commande de validation et la commande logique de Start/stop
   * les paramètres de cuisson affichés par l’appli sont : le durée de cuisson restante, la température T1, le coût de la cuisson exprimé en €.
-* la durée itérative, de la boucle principale, effectuée par le micro-contrôleur est de 30 secondes, à l’intérieur de cette durée ou période, le temps de travail est d’environ de 4 secondes, les 26 secondes restantes sont dédiées au mode sleep pour économiser l’énergie de la batterie. Ce mode sleep est contrôlable par une variable logique du même nom normalement à l’état « true ». Cette variable peut être mise à l’état « false » si besoin est.
+* la modélisation de la communication wifi tient compte de la durée itérative, de la boucle principale, effectuée par le micro-contrôleur qui est de 30 secondes, à l’intérieur de cette durée ou période, le temps de travail est d’environ de 4 secondes, les 26 secondes restantes sont dédiées au mode sleep pour économiser l’énergie de la batterie. Ce mode sleep est contrôlable par une variable logique du même nom normalement à l’état « true ». Cette variable peut être mise à l’état « false » si besoin est.
