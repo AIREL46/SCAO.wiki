@@ -1,12 +1,11 @@
-# Cahier des charges de la e-poignée wifi
 * [Définition wikipédia](https://fr.wikipedia.org/wiki/Cahier_des_charges).
-## Documents applicables :
+# Documents applicables :
 * [Brevet](https://github.com/AIREL46/SCAO/blob/master/Brevet/SCAO/Fichier%20pdf%20INPI/FR2979440A1%20Copy.pdf)
 * [SCAO](fablabo.net/wiki/SCAO)
 * [Atelier logiciel](http://fablabo.net/wiki/Atelier_logiciel)
 * [Prototypage de la e poignée 433MHZ V2 (e-p-433-v2)](https://github.com/AIREL46/SCAO/wiki/Prototypage-de-la-e-poign%C3%A9e-433MHZ-V2)
-## Objet
-L’objet de ce cahier des charges est d’énumérer les contraintes techniques avérées relatives à la modélisation et à la réalisation de la e-poignée wifi.
+# Objet
+L’objet de ce cahier des charges est d’énumérer les contraintes techniques avérées relatives à la modélisation et à la réalisation de la e-poignée wifi (**e-p-wifi**).
 ## Contraintes techniques avérées
 En référence au [Prototypage de la e poignée 433MHZ V2
 ](https://github.com/AIREL46/SCAO/wiki/Prototypage-de-la-e-poign%C3%A9e-433MHZ-V2), les contraintes techniques avérées sont :
