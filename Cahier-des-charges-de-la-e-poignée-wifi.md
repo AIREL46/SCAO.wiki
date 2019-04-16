@@ -14,6 +14,6 @@ Les contraintes techniques avérées sont :
   * qu'il comporte un nombre d'entrées/sorties suffisantes à la réalisation des fonctions électriques communes de la e-p-433-v2, en outre des entrées/sorties disponibles pour assurer des besoins futurs (dans la même proportion qu'avec le Teensy 3.2.
 * Réaliser un wiki e-p-wifi, identifier les fonctions communes avec l'e-p-433-v2, modéliser les fonctions spécifiques. Les fonctions sont mécaniques, électriques, logicielles.
 * Modéliser et réaliser l’IHM (HCI en anglais) selon le concept de l’[US (user experience)](https://en.wikipedia.org/wiki/User_experience)
-* la Durée de Cuisson (DC) est exprimée en mn sur 3 digits
-* le gabarit (G) de cuisson est  de type int compris entre 1 et 9.
+* Les paramètres de cuisson choisis par l'utilisateur sont : la Durée de Cuisson (DC) est exprimée en mn sur 3 digits, le gabarit (G) de cuisson est  de type int compris entre 1 et 9. Ces paramètres sont saisis par l'utilisateur lors du déroulement de la fonction setup().
+* Les paramètres de cuisson gérés par le système de cuisson sont : la durée restante jusqu'à la fin de la cuisson, la température T1 mesurée sur le couvercle de la casserole, le coût de la cuisson en €. Ces paramètres sont mis à jour lors du déroulement de la fonction loop().
 * la durée itérative de la boucle principal (loop) est de 30 secondes, à l’intérieur de cette durée ou période, le temps de travail est d’environ 4 secondes, les 26 secondes restantes sont dédiées au mode sleep pour économiser l’énergie de la batterie. Ce mode sleep est contrôlable par une variable logique du même nom normalement à l’état « true ». Cette variable peut être mise à l’état « false » si besoin est.
