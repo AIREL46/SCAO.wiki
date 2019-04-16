@@ -1,13 +1,12 @@
-* [Définition wikipédia](https://fr.wikipedia.org/wiki/Cahier_des_charges).
-# Documents applicables :
-* [Brevet](https://github.com/AIREL46/SCAO/blob/master/Brevet/SCAO/Fichier%20pdf%20INPI/FR2979440A1%20Copy.pdf)
-* [SCAO](fablabo.net/wiki/SCAO)
-* [Atelier logiciel](http://fablabo.net/wiki/Atelier_logiciel)
-* [Prototypage de la e poignée 433MHZ V2 (e-p-433-v2)](https://github.com/AIREL46/SCAO/wiki/Prototypage-de-la-e-poign%C3%A9e-433MHZ-V2)
 # Objet
-L’objet de ce cahier des charges est d’énumérer les contraintes techniques avérées relatives à la modélisation et à la réalisation de la e-poignée wifi (**e-p-wifi**) et de l'application téléchargeable sur smartphone et iphone.
+L’objet de ce cahier des charges du projet wifi est d’énumérer les contraintes techniques avérées relatives à la modélisation et à la réalisation de la e-poignée wifi (**e-p-wifi**) et de l'application téléchargeable sur smartphone et iphone.
 ## Contraintes techniques avérées
-Les contraintes techniques avérées sont :
+Les contraintes techniques avérées sont :+1: 
+* Que les documents applicables au projet sont :
+  * Le [brevet](https://github.com/AIREL46/SCAO/blob/master/Brevet/SCAO/Fichier%20pdf%20INPI/FR2979440A1%20Copy.pdf)
+* Le wiki [SCAO](fablabo.net/wiki/SCAO)
+* Le wiki [atelier logiciel](http://fablabo.net/wiki/Atelier_logiciel)
+* Le wiki [Prototypage de la e poignée 433MHZ V2 (e-p-433-v2)](https://github.com/AIREL46/SCAO/wiki/Prototypage-de-la-e-poign%C3%A9e-433MHZ-V2).
 * Concernant le choix du micro-contrôleur :
   * que ses dimensions soient compatibles aux dimensions de la e-poignée
   * qu’il intègre les fonctions wi-fi et [RTC](https://en.wikipedia.org/wiki/Real-time_clock)
