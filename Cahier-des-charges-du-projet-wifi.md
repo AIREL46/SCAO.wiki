@@ -1,5 +1,5 @@
 # Objet
-L’objet de ce cahier des charges du projet wifi est d’énumérer les contraintes techniques avérées relatives à la modélisation et à la réalisation de la e-poignée wifi (**e-p-wifi**) et de l'application téléchargeable sur smartphone et iphone.
+L’objet de ce [Cahier des charges](https: fr.wikipedia.org wiki Cahier_des_charges) du projet wifi est d’énumérer les contraintes techniques avérées relatives à la modélisation et à la réalisation de la e-poignée wifi (**e-p-wifi**) et de l'application téléchargeable sur smartphone et iphone.
 ## Contraintes techniques avérées
 Les contraintes techniques avérées sont :+1: 
 * Que les documents applicables au projet sont :
