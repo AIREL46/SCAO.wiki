@@ -15,7 +15,7 @@ Les contraintes techniques avérées sont :
   * que sont alimentation en tension continue soit compatible à la tension de la batterie LI-ON (3.7 V nominal) choisie pour alimenter le Teensy 3.2
   * que la tension continue (5V nominal) disponible sur l'embase USB permette l'alimentation du chargeur de la batterie LI-ON
   * que le micro-contrôleur dispose d'une sortie 3.3V pour alimenter les circuits électriques périphériques
-* Que Les fonctions concernées par le projet sont mécaniques, électriques, logicielles.
+* Que la réalisation du projet concerne des fonctions mécaniques, électriques ou logicielles.
 * Que les paramètres de cuisson choisis par l'utilisateur sont : la Durée de Cuisson (DC) exprimée en mn sur 3 digits, le gabarit (G) de cuisson de type int compris entre 1 et 9. Ces paramètres sont saisis par l'utilisateur lors du déroulement de la fonction setup().
 * Que les paramètres de cuisson gérés par le système de cuisson sont : la durée restante jusqu'à la fin de la cuisson exprimée en mn, la température T1 mesurée sur le couvercle de la casserole exprimée en °C, le coût de la cuisson exprimé en €. Ces paramètres sont mis à jour lors du déroulement de la fonction loop().
 * Que la durée itérative de la boucle principal (loop) est de 30 secondes, à l’intérieur de cette durée ou période, le temps de travail est d’environ 4 secondes, les 26 secondes restantes sont dédiées au mode sleep pour économiser l’énergie de la batterie. Ce mode sleep est contrôlable par une variable logique du même nom normalement à l’état « true ». Cette variable peut être mise à l’état « false » si besoin est.
