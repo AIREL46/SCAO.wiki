@@ -11,7 +11,7 @@ Les contraintes techniques avérées sont :
 * Concernant le choix du micro-contrôleur :
   * que ses dimensions soient compatibles aux dimensions de la e-poignée
   * qu’il intègre les fonctions wi-fi et [RTC](https://en.wikipedia.org/wiki/Real-time_clock)
-  * qu'il comporte un nombre d'entrées/sorties suffisantes à la réalisation des fonctions électriques communes de la e-p-433-v2, en outre des entrées/sorties disponibles pour assurer des besoins futurs (dans la même proportion qu'avec le Teensy 3.2.
+  * qu'il comporte un nombre d'entrées/sorties suffisantes à la réalisation des fonctions électriques communes de la e-p-433-v2, en outre des entrées/sorties disponibles pour assurer des besoins futurs (dans la même proportion qu'avec le Teensy 3.2
   * que sont alimentation en tension continue soit compatible à la tension de la batterie LI-ON (3.7 V nominal) choisie pour alimenter le Teensy 3.2
   * que la tension continue (5V nominal) disponible sur l'embase USB permette l'alimentation du chargeur de la batterie LI-ON
   * que le micro-contrôleur dispose d'une sortie 3.3V pour alimenter les circuits électriques périphériques
@@ -24,5 +24,5 @@ Les contraintes techniques avérées sont :
   * Réaliser les fonctions communes
   * Modéliser et réaliser les fonctions spécifiques.
 * Concernant l'appli :
-  * Modéliser et réaliser une application (appli) téléchargeable sur smartphone ou iphone. Cette appli comporte 2 fonctions : l'IHM et la communication wifi avec la e-p-wifi. L’IHM (HCI en anglais) est modélisé selon le concept de l’[US (user experience)](https://en.wikipedia.org/wiki/User_experience)
+  * Modéliser et réaliser une application (appli) téléchargeable sur smartphone ou iphone. Cette appli comporte 2 fonctions : l'IHM et la communication wifi avec la e-p-wifi. L’IHM (HCI en anglais) est modélisé selon le concept de l’[US (user experience)](https://en.wikipedia.org/wiki/User_experience).
 
