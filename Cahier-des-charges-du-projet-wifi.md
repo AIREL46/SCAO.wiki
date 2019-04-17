@@ -14,7 +14,7 @@ Les contraintes techniques avérées sont :
   * qu'il comporte un nombre d'entrées/sorties suffisantes à la réalisation des fonctions électriques communes de la e-p-433-v2, en outre des entrées/sorties disponibles pour assurer des besoins futurs (dans la même proportion qu'avec le Teensy 3.2
   * que sont alimentation en tension continue soit compatible à la tension de la batterie LI-ON (3.7 V nominal) choisie pour alimenter le Teensy 3.2
   * que la tension continue (5V nominal) disponible sur l'embase USB permette l'alimentation du chargeur de la batterie LI-ON
-  * que le micro-contrôleur dispose d'une sortie 3.3V pour alimenter les circuits électriques périphériques
+  * que le micro-contrôleur dispose d'une sortie 3.3V pour alimenter les circuits électriques périphériques.
 * Que la réalisation du projet concerne des fonctions mécaniques, électriques ou logicielles.
 * Que les paramètres de cuisson choisis par l'utilisateur sont : la Durée de Cuisson (DC) exprimée en mn sur 3 digits, le gabarit (G) de cuisson de type int compris entre 1 et 9. Ces paramètres sont saisis par l'utilisateur lors du déroulement de la fonction setup().
 * Que les paramètres de cuisson gérés par le système de cuisson sont : la durée restante jusqu'à la fin de la cuisson exprimée en mn, la température T1 mesurée sur le couvercle de la casserole exprimée en °C, le coût de la cuisson exprimé en €. Ces paramètres sont mis à jour lors du déroulement de la fonction loop().
