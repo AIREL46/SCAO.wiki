@@ -3,7 +3,7 @@ L’objet de ce [Cahier des charges](https://fr.wikipedia.org/wiki/Cahier_des_ch
 Ce projet wifi comporte 2 parties : la e-poignée wifi (**e-p-wifi**) et l'application wifi téléchargeable sur smartphone et iphone.
 ## Contraintes techniques avérées
 Les contraintes techniques avérées sont :
-* Que les documents applicables au projet sont :
+* Que les documents cités ci-dessous sont applicables au projet :
   * Le [brevet](https://github.com/AIREL46/SCAO/blob/master/Brevet/SCAO/Fichier%20pdf%20INPI/FR2979440A1%20Copy.pdf)
   * Le wiki [SCAO](fablabo.net/wiki/SCAO)
   * Le wiki [atelier logiciel](http://fablabo.net/wiki/Atelier_logiciel)
@@ -16,8 +16,8 @@ Les contraintes techniques avérées sont :
   * que la tension continue (5V nominal) disponible sur l'embase USB permette l'alimentation du chargeur de la batterie LI-ON
   * que le micro-contrôleur dispose d'une sortie 3.3V pour alimenter les circuits électriques périphériques
 * Que Les fonctions concernées par le projet sont mécaniques, électriques, logicielles.
-* Que les paramètres de cuisson choisis par l'utilisateur sont : la Durée de Cuisson (DC) est exprimée en mn sur 3 digits, le gabarit (G) de cuisson est  de type int compris entre 1 et 9. Ces paramètres sont saisis par l'utilisateur lors du déroulement de la fonction setup().
-* Que les paramètres de cuisson gérés par le système de cuisson sont : la durée restante jusqu'à la fin de la cuisson, la température T1 mesurée sur le couvercle de la casserole, le coût de la cuisson en €. Ces paramètres sont mis à jour lors du déroulement de la fonction loop().
+* Que les paramètres de cuisson choisis par l'utilisateur sont : la Durée de Cuisson (DC) exprimée en mn sur 3 digits, le gabarit (G) de cuisson de type int compris entre 1 et 9. Ces paramètres sont saisis par l'utilisateur lors du déroulement de la fonction setup().
+* Que les paramètres de cuisson gérés par le système de cuisson sont : la durée restante jusqu'à la fin de la cuisson exprimée en mn, la température T1 mesurée sur le couvercle de la casserole exprimée en °C, le coût de la cuisson exprimé en €. Ces paramètres sont mis à jour lors du déroulement de la fonction loop().
 * Que la durée itérative de la boucle principal (loop) est de 30 secondes, à l’intérieur de cette durée ou période, le temps de travail est d’environ 4 secondes, les 26 secondes restantes sont dédiées au mode sleep pour économiser l’énergie de la batterie. Ce mode sleep est contrôlable par une variable logique du même nom normalement à l’état « true ». Cette variable peut être mise à l’état « false » si besoin est.
 * Réaliser un wiki dédié au projet (e-p-wifi + appli), identifier les fonctions communes avec l'e-p-433-v2, rédiger les fonctions spécifiques.
 * Concernant la e-p-wifi :
