@@ -1,3 +1,5 @@
+* Comprendre les [Microcontroleurs](https://www.coursera.org/learn/microcontroleurs/)
+  * Concernant le MOOC: faire en détail les exercices, le câblage sur la breadboard et les quiz.
 * Impression 3D de la jupe_wifi Ultimaker Cura
 1. Ouvrir Cura;
 2. Importer la pièce (fichier.stl);
