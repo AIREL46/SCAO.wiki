@@ -11,5 +11,7 @@
 
 [[Shield SunShare|Shield SunShare]]
 
+[[Cahier des charges du projet wifi|Cahier des charges du projet wifi]]
+
 ---
 [[Compte rendu d'activités de Baptiste Bouriau|Compte rendu d'activités de Baptiste Bouriau]]
