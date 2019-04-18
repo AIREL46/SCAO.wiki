@@ -11,4 +11,8 @@ pour cela aller dans "Préférences>Configurer Cura..." puis dans sur la page "G
 
 6. Paramétrer l'impression: Hauteur de la couche (2 mm), Remplissage (20%), Support (Extruder 2), Adhérence (Oui);
 7. Ensuite cliquer sur "Découper" en bas à droite de Cura;
-8. //TODO
+8. Pour finir: 
+    *Si l'imprimante n'est pas connecté au réseau:
+        * Cliquer sur "Enregistrer sous fichier" (sur une clé usb) puis brancher la clé usb à l'imprimante;
+    *Si l'imprimante est connecté au réseau:
+        * Cliquer sur "Envoyer sur l'imprimante";
