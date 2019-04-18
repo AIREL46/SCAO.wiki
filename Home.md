@@ -6,6 +6,6 @@ Welcome to the SCAO wiki!
 * [[Prototypage de la e poignée 433MHZ V1|Prototypage de la e poignée 433MHZ V1]]
 * [[Prototypage de la e poignée 433MHZ V2|Prototypage de la e poignée 433MHZ V2]]
 * [[Shield SunShare|Shield SunShare]]
-* [[Cahier des charges|Cahier des charges]]
+* [[Cahier des charges du projet wifi|Cahier des charges du projet wifi]]
 ---
 * [[Compte rendu d'activités de Baptiste Bouriau|Compte rendu d'activités de Baptiste Bouriau]]
