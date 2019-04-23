@@ -43,7 +43,7 @@ et utilisation des microcontrôleurs.
 
 * Comment le cours est-il organisé ?
 
-Il est organisé de la manière suivante:
+Le cours est organisé de la manière suivante:
 
 1. Semaine 1 : [Électronique et logique](https://www.coursera.org/learn/microcontroleurs/home/week/1);
 2. Semaine 2 : [Microcontrôleurs: introduction matérielle et logicielle](https://www.coursera.org/learn/microcontroleurs/home/week/2);
