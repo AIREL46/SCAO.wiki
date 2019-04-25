@@ -1,6 +1,12 @@
-## Description du MOOC "[Comprendre les microcontrôleurs](https://www.coursera.org/learn/microcontroleurs)":
+### IMP3D de l'isolateur et de la plateforme
+#### Impression de la platforme:
+1. Même procédé que pour la jupe (voir [Semaine 16](Semaine 16))
+### Comprendre les Microcontroleurs https://www.coursera.org/learn/microcontroleurs/
 
-### Introduction :
+
+### Description du MOOC "[Comprendre les microcontrôleurs](https://www.coursera.org/learn/microcontroleurs)":
+
+#### Introduction :
 
 * Qu'estce qu'un MOOC ?
 
@@ -39,7 +45,7 @@ Ces cours, dispensés uniquement en ligne, sont accessibles à tous par inscript
 et utilisation des microcontrôleurs.
 
 ---
-### Développement : 
+#### Développement : 
 
 * Comment le cours est-il organisé ?
 
@@ -56,7 +62,7 @@ Le cours est organisé de la manière suivante:
 2. Quel  est son contenu ?
 
 ---
-### Conclusion : 
+#### Conclusion : 
 
 1. Quelle note ai-je obtenue ? 
 
