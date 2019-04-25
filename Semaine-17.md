@@ -2,7 +2,21 @@
 #### Impression de la platforme:
 1. Même procédé que pour la jupe (voir [[Semaine 16|Semaine 16]])
 #### Impression de l'isolateur:
-1. //TODO
+1. Aller sur [eiger.io](https://www.eiger.io/signin) puis se connecter;
+2. Importer la pièce (ici [isolateur-433-v2.stl](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/isolateur-433-v2.stl));
+##### Paramètre(droite de la page):
+3. Material (ici de l' "Onyx")
+4. Reinforcement material (ici "none");
+5. Printer type (Desktop Series(Onyx,Mark Two));
+6. Orientation (default);
+7. Cloud Slicing (true);
+8. Part setting (default);
+9. Material Setting (default);
+10. Cliquer sur "Save" en bas à droite de la page;
+11. A droite dans les paramètres -> Select printer (Markforged MK2) pour les autres paramètres lesser par défaut;
+12. Cliquer sur "Print" en bas à droite la page;
+13. Dans la fenêtre qui s'ouvre cliquer sur "Print Now" pour lancer l'impression.
+
 ### Comprendre [les Microcontrôleurs](https://www.coursera.org/learn/microcontroleurs/)
 
 
@@ -61,7 +75,21 @@ Le cours est organisé de la manière suivante:
 6. Semaine 6 : [Debug et applications (afficheurs, ...)](https://www.coursera.org/learn/microcontroleurs/home/week/6);
 7. Semaine 7 : [Applications (robotique)](https://www.coursera.org/learn/microcontroleurs/home/week/7).
 ---
-2. Quel  est son contenu ?
+* Quel  est son contenu ?
+
+Nous pouvons y retrouver:
+1. Des Leçons vidéos:
+    1. Plusieurs séquences vidéo de 15-20 minutes;
+    2. Des compléments au cours (.pdf).
+2. Des Exercices d’entraînements et d'évaluations
+    1. Quiz;
+    2. Exercices libres;
+    3. Exercices de programmations (notés).
+3. Des outils d'interaction
+    1. Discussion forums;
+    2. Messages;
+    3. Ressources;
+    4. Informations sur le cours.
 
 ---
 #### Conclusion : 
