@@ -3,7 +3,7 @@ L’objet de ce [Cahier des charges](https://fr.wikipedia.org/wiki/Cahier_des_ch
 Ce projet wifi comporte 2 parties : la e-poignée wifi (**e-p-wifi**) et l'application wifi téléchargeable sur smartphone et iphone.
 ## Contraintes techniques avérées
 Les contraintes techniques avérées sont :
-* Que chaque oeuvre créée et diffusée sur Internet fassent l'objet d'une [licence creative commons](https://fr.wikipedia.org/wiki/Licence_Creative_Commons) en relation avec  [les préconisations du projet SCAO](http://fablabo.net/wiki/SCAO#La_protection_des_droits_du_projet_d.27invention_SCAO).
+* Que chaque œuvre créée et diffusée sur Internet fassent l'objet d'une [licence creative commons](https://fr.wikipedia.org/wiki/Licence_Creative_Commons) en relation avec  [les préconisations du projet SCAO](http://fablabo.net/wiki/SCAO#La_protection_des_droits_du_projet_d.27invention_SCAO).
 * Que les documents cités ci-dessous sont applicables au projet :
   * Le [brevet](https://github.com/AIREL46/SCAO/blob/master/Brevet/SCAO/Fichier%20pdf%20INPI/FR2979440A1%20Copy.pdf)
   * Le wiki [SCAO](fablabo.net/wiki/SCAO)
