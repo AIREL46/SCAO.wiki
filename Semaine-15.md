@@ -1,8 +1,8 @@
-* Comprendre les [Microcontroleurs](https://www.coursera.org/learn/microcontroleurs/)
-  * Concernant le MOOC: faire en détail les exercices, le câblage sur la breadboard et les quiz.
-* Arduino [Starter Kit](https://store.arduino.cc/genuino-starter-kit)
+### Comprendre les [Microcontroleurs](https://www.coursera.org/learn/microcontroleurs/)
+1. Concernant le MOOC: faire en détail les exercices, le câblage sur la breadboard et les quiz.
+### Arduino [Starter Kit](https://store.arduino.cc/genuino-starter-kit)
 
-Projet du livre réalisés:
+#### Projet du livre réalisés:
 1. Projet n°2: [Journal du vaisseau spatial](https://bastiaanvanhengel.files.wordpress.com/2016/06/arduino_projects_book.pdf#page=32);
 
 Dans ce projet, j'ai créé mon premier programme Arduino pour contrôler le comportements de quelques LEDs à l'aide d'un interrupteur. J'ai utilisé des variables, une instruction if()... else, et des fonctions pour lire l'état d'une entrée et contrôler des sorties.
@@ -47,14 +47,14 @@ Dans ce projet j'ai réalisé une boule magique, je pose une question ensuite je
 
 ---
 
-* Installation d'[openscad](http://www.openscad.org/downloads.html)
-* Réaliser en impression 3D la jupe de la e-pognée en modifiant le marquage : 433 est remplacé par wifi
-  * Pour l'impression 3D: maîtriser le processus à partir d'openscad, cura et l'imprimante Ultimaker.
+### Installation d'[openscad](http://www.openscad.org/downloads.html)
+### Réaliser en impression 3D la jupe de la e-pognée en modifiant le marquage : 433 est remplacé par wifi
+1. Pour l'impression 3D: maîtriser le processus à partir d'openscad, cura et l'imprimante Ultimaker.
 
 L'impression de la jupe n'a pas été faite mais le changement du marquage 433 par wifi a été réalisé.
 
-* Git étapes:
-  * **Le Fork:**
+### Git (étapes):
+#### Le Fork:
 Un fork est une copie d'un répertoire. La création d'un répertoire vous permet d'expérimenter librement des modifications sans affecter le projet d'origine.
 
 1. Fork projet sur GitHub
