@@ -25,5 +25,5 @@ Les contraintes techniques avérées sont :
   * Réaliser les fonctions communes
   * Modéliser et réaliser les fonctions spécifiques.
 * Concernant l'appli :
-  * Modéliser et réaliser une application (appli) téléchargeable sur smartphone (Smartphone comprends Android/iPhone). Cette appli comporte 2 fonctions : l'IHM et la communication wifi avec la e-p-wifi. L’IHM (HCI en anglais) est modélisé selon le concept de l’[US (user experience)](https://en.wikipedia.org/wiki/User_experience). La communication wifi avec la e-p-wifi est réalisé en HTML/JavaScript/CSS (et si besoin avec Cordova/PhoneGap pour l'utilisation des fonctions natives du smartphone).
+  * Modéliser et réaliser une application (appli) téléchargeable sur smartphone (Smartphone comprends Android/iPhone). Cette appli comporte 2 fonctions : l'IHM et la communication wifi avec la e-p-wifi. L’IHM (HCI en anglais) est modélisé selon le concept de l’[UX (user experience)](https://en.wikipedia.org/wiki/User_experience). La communication wifi avec la e-p-wifi est réalisé en HTML/JavaScript/CSS (et si besoin avec Cordova/PhoneGap pour l'utilisation des fonctions natives du smartphone).
 
