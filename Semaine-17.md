@@ -1,7 +1,9 @@
-### IMP3D de l'isolateur et de la plateforme
+### Impression en 3D de l'isolateur et de la plateforme
 #### Impression de la platforme:
-1. Même procédé que pour la jupe (voir [Semaine 16](Semaine 16))
-### Comprendre les Microcontroleurs https://www.coursera.org/learn/microcontroleurs/
+1. Même procédé que pour la jupe (voir [[Semaine 16|Semaine 16]])
+#### Impression de l'isolateur:
+1. //TODO
+### Comprendre [les Microcontrôleurs](https://www.coursera.org/learn/microcontroleurs/)
 
 
 ### Description du MOOC "[Comprendre les microcontrôleurs](https://www.coursera.org/learn/microcontroleurs)":
