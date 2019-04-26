@@ -24,83 +24,16 @@
 
 #### Introduction :
 
-* Qu'estce qu'un MOOC ?
+Pour commencer un MOOC est l'abréviation de Massive Open Online Course qui signifie "cours ouvert en ligne et massif". 
+Ces cours, dispensés uniquement en ligne, sont accessibles à tous par inscription et gratuits. Le MOOC que j'ai pu suivre ici est organisé par l'université EPFL (École polytechnique fédérale de Lausanne) situé en Suisse et enseigné par deux professeurs, Jean Daniel Nicoud et Pierre-Yves Rochat. Enseigné en français ce MOOC a pour objectifs de donner les bases théoriques et pratiques nécessaires à une bonne compréhension et utilisation des microcontrôleurs. La durée de ce MOOC est estimé à 37 heures.
 
-1. Abréviation de Massive Open Online Course qui signifie "cours ouvert en ligne et massif". 
-Ces cours, dispensés uniquement en ligne, sont accessibles à tous par inscription et gratuits.
 
----
-* Quelle université organise ce MOOC ?
-
-1. Ce MOOC est organisé par l'université EPFL (École polytechnique fédérale de Lausanne).
-
----
-* Où se trouve-t-elle géographiquement ?
-
-1. A Lausanne en Suisse.
-
----
-* Quels sont les noms des professeurs ?
-
-1. Les professeurs sont Jean Daniel Nicoud et Pierre-Yves Rochat.
-
----
-* Quelle est la langue d'enseignement ?
-
-1. La langue d'enseignement  est le français
-
----
-* Combien de temps dure ce MOOC ?
-
-1. Le temps estimé est de 37 heures
-
----
-* Quels sont ses objectifs ?
-
-1. Ce MOOC a pour objectifs de donner les bases théoriques et pratiques nécessaires à une bonne compréhension 
-et utilisation des microcontrôleurs.
-
----
 #### Développement : 
 
-* Comment le cours est-il organisé ?
+Le cours est organisé de manière à ce qu'il y ai un thème à étudié par semaine. On y trouve 7 thèmes donc la durée du MOOC est de 7 semaines. Les thèmes sont présentés dans l'ordre suivant: [Électronique et logique](https://www.coursera.org/learn/microcontroleurs/home/week/1), [Microcontrôleurs: introduction matérielle et logicielle](https://www.coursera.org/learn/microcontroleurs/home/week/2), [Langage C et entrées-sorties](https://www.coursera.org/learn/microcontroleurs/home/week/3), [Programmation et mise au point](https://www.coursera.org/learn/microcontroleurs/home/week/4), [Périphériques internes](https://www.coursera.org/learn/microcontroleurs/home/week/5), [Debug et applications (afficheurs, ...)](https://www.coursera.org/learn/microcontroleurs/home/week/6), [Applications (robotique)](https://www.coursera.org/learn/microcontroleurs/home/week/7). Chaque thèmes est organisés de manières progressive, on y trouve pour commencer des vidéos enseignent les bases du thème abordé, ensuite des compléments au cour sous formats ".pdf" nous sont proposés afin de renforcer ses bases. Une fois la théorie finis, des exercices libres sont mis à disposition pour tester ses connaissances. Pour finir une partie évaluation est à effectuer, elle comprends un Quiz et 1 ou 2 exercices. Le quiz teste les connaissances "théoriques" et le(s) exercice(s) teste les connaissances "pratiques" du candidats.
 
-Le cours est organisé de la manière suivante:
+En cas de problème ou de blocage, des outils d'interactions sont mis à la disposition du candidats. Il peut notamment y trouver 4 rubriques: [Discussion Forums]() où il pourra parler avec les enseignants ou d'autres candidats afin de résoudre le problème rencontré, [Messages]() ici le candidats pourra consulter les dernières notifications comme le message de bienvenue à l'inscription du MOOC, [Ressources]() où il pourra trouver des documents complémentaires, des informations sur les programmes utilisés ou encore des informations sur l'EPFL, [Informations sur le cours]() ici son renseigner les détails spécifiques au cours comme les enseignants, le niveau du cours, sa durée etc.
 
-1. Semaine 1 : [Électronique et logique](https://www.coursera.org/learn/microcontroleurs/home/week/1);
-2. Semaine 2 : [Microcontrôleurs: introduction matérielle et logicielle](https://www.coursera.org/learn/microcontroleurs/home/week/2);
-3. Semaine 3 : [Langage C et entrées-sorties](https://www.coursera.org/learn/microcontroleurs/home/week/3);
-4. Semaine 4 : [Programmation et mise au point](https://www.coursera.org/learn/microcontroleurs/home/week/4);
-5. Semaine 5 : [Périphériques internes](https://www.coursera.org/learn/microcontroleurs/home/week/5);
-6. Semaine 6 : [Debug et applications (afficheurs, ...)](https://www.coursera.org/learn/microcontroleurs/home/week/6);
-7. Semaine 7 : [Applications (robotique)](https://www.coursera.org/learn/microcontroleurs/home/week/7).
----
-* Quel  est son contenu ?
-
-Nous pouvons y retrouver:
-1. Des Leçons vidéos:
-    1. Plusieurs séquences vidéo de 15-20 minutes;
-    2. Des compléments au cours (.pdf).
-2. Des Exercices d’entraînements et d'évaluations
-    1. Quiz;
-    2. Exercices libres;
-    3. Exercices de programmations (notés).
-3. Des outils d'interaction
-    1. Discussion forums;
-    2. Messages;
-    3. Ressources;
-    4. Informations sur le cours.
-
----
 #### Conclusion : 
 
-1. Quelle note ai-je obtenue ? 
-
----
-2. Ce MOOC m'a t'il intéressé ? 
-
----
-3. Correspond-t-il a un objectif de mon projet de stage ? 
-
----
-4. Cette formation est-elle diplômante ?
+J'ai commencé ce MOOC avec des connaissances en programmation mais aucune notion dans le monde des Microcontroleurs. Aujourd'hui ce cours m'a permis d’acquérir certaines bases concernant ce monde. Pour conclure se MOOC fut très enrichissant, il me permet aujourd'hui de répondre aux missions de mon stage dont certaines me demandes d'étudier et de programmer un microcontroleur.
