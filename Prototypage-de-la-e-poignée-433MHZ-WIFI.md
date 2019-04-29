@@ -4,7 +4,9 @@ Ici sera détaillé et explicité toutes les différences par rapport à la [[e-
 
 ### Nomenclature
 
-Fait référence [[Description physique| Prototypage de la e poignée 433MHZ V2]] de la "e-poignée 433MHZ V2"
+Fait référence à la [[Description physique| Prototypage de la e poignée 433MHZ V2]] de la "e-poignée 433MHZ V2".
+
+Seule les pièces changeantes seront répertoriée sur cette page.
 
 Niv|Designation | Founisseur | Type | Reference| Rep | Qty
 ------------|------------|-------------|-------------|-------------|-------------|-------------
