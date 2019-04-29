@@ -4,6 +4,8 @@ Ici sera détaillé et explicité toutes les différences par rapport à la [[e 
 
 ### Nomenclature
 
+Fait référence [[Description physique| Prototypage de la e poignée 433MHZ V2]] de la e poignée 433 MHZ V2
+
 Niv|Designation | Founisseur | Type | Reference| Rep | Qty
 ------------|------------|-------------|-------------|-------------|-------------|-------------
  •| Jupe |[Blue Lab44](https://bluelab44.fr/)| IMP3D | [jupe-433.stl](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/jupe-433.stl) | 8 | 1
