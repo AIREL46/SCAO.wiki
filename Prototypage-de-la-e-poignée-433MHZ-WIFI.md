@@ -8,4 +8,4 @@ Fait référence [[Description physique| Prototypage de la e poignée 433MHZ V2]
 
 Niv|Designation | Founisseur | Type | Reference| Rep | Qty
 ------------|------------|-------------|-------------|-------------|-------------|-------------
- •| Jupe |[Blue Lab44](https://bluelab44.fr/)| IMP3D | [jupe-433.stl](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/jupe-433.stl) | 8 | 1
+ •| Jupe |[Blue Lab44](https://bluelab44.fr/)| IMP3D | [jupe_wifi.stl](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/jupe_wifi.stl) | 8 | 1
