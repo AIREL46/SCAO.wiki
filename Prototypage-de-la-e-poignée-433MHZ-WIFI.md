@@ -2,4 +2,8 @@ La e poignée 433MHZ WIFI est la version sans fil de la [[e poignée 433 MHZ V2|
 
 Ici sera détaillé et explicité toutes les différences par rapport à la [[e poignée 433 MHZ V2| Prototypage de la e poignée 433MHZ V2]].
 
-//TODO
+### Nomenclature
+
+Niv|Designation | Founisseur | Type | Reference| Rep | Qty
+------------|------------|-------------|-------------|-------------|-------------|-------------
+ •| Jupe |[Blue Lab44](https://bluelab44.fr/)| IMP3D | [jupe-433.stl](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/jupe-433.stl) | 8 | 1
