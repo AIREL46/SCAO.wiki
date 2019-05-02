@@ -1,7 +1,6 @@
+Le présent [wiki](https://fr.wikipedia.org/wiki/Wiki) est rédigé par [Régis LERUSTE](http://fablabo.net/wiki/Utilisateur:LERUSTE_REGIS) diffusé sur le site [GitHub](https://fr.wikipedia.org/wiki/GitHub) sous [licence Creative Commons](https://fr.wikipedia.org/wiki/Licence_Creative_Commons) **CC-BY** symbolisé par le symbole ci-dessous :
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/CC-BY_icon.svg/88px-CC-BY_icon.svg.png)
-
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Cc.logo.circle.svg/150px-Cc.logo.circle.svg.png)
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Cc-by_new.svg/40px-Cc-by_new.svg.png)
+**N.B.** (extrait de wikipédia) : Attribution [BY] (Attribution) : l'œuvre peut être librement utilisée, à la condition de l'attribuer à l'auteur en citant son nom. Cela ne signifie pas que l'auteur est en accord avec l'utilisation qui est fait de ses œuvres. 
 # Objet
 L'objet de la e-p-433-v2 est de mesurer périodiquement la température sur le couvercle [19] de la casserole et de la transmettre par radio au e-r-433. 
 # Description physique
