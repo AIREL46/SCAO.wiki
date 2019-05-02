@@ -2,7 +2,7 @@ Le présent [wiki](https://fr.wikipedia.org/wiki/Wiki) rédigé par [Régis LERU
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/CC-BY_icon.svg/88px-CC-BY_icon.svg.png)
 
-**N.B.** (**CC-BY** - extrait de wikipédia) : l'œuvre peut être librement utilisée, à la condition de l'attribuer à l'auteur en citant son nom. Cela ne signifie pas que l'auteur est en accord avec l'utilisation qui est fait de ses œuvres. 
+**N.B.** (**CC-BY** - extrait de wikipédia) : _"l'œuvre peut être librement utilisée, à la condition de l'attribuer à l'auteur en citant son nom. Cela ne signifie pas que l'auteur est en accord avec l'utilisation qui est fait de ses œuvres."_ 
 # Objet
 L'objet de la e-p-433-v2 est de mesurer périodiquement la température sur le couvercle [19] de la casserole et de la transmettre par radio au e-r-433. 
 # Description physique
