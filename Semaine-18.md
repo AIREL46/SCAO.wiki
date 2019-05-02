@@ -1,3 +1,3 @@
-## Création du wiki wifi
+## Création du wiki [[wifi|Prototypage de la e poignée 433MHZ WIFI]]
 ## Organigramme du projet
-https://github.com/AIREL46/SCAO/files/3137937/Organigramme_SCAO.pptx
+![Schéma-git](https://user-images.githubusercontent.com/47318623/57074718-fe854180-6ce4-11e9-8d0a-51c9cd6e34ee.png)
