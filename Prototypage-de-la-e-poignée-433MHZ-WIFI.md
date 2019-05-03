@@ -1,3 +1,9 @@
+Le présent [wiki](https://fr.wikipedia.org/wiki/Wiki) rédigé par Baptiste BOURIAU est publié sur le site [GitHub](https://fr.wikipedia.org/wiki/GitHub) sous [licence Creative Commons](https://fr.wikipedia.org/wiki/Licence_Creative_Commons) **CC-BY** représenté par le symbole ci-dessous :
+
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/CC-BY_icon.svg/88px-CC-BY_icon.svg.png)
+
+**N.B.** (**CC-BY** - extrait de wikipédia) : _"l'œuvre peut être librement utilisée, à la condition de l'attribuer à l'auteur en citant son nom. Cela ne signifie pas que l'auteur est en accord avec l'utilisation qui est fait de ses œuvres."_ 
+
 # Objet
 
 La e poignée 433MHZ WIFI est la version sans fil de la [[e poignée 433MHZ V2| Prototypage de la e poignée 433MHZ V2]] et devra être pilotée via une application mobile. Elle reprend donc les même principes.
