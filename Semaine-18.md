@@ -2,6 +2,7 @@
 ## Organigramme du projet
 ![Schéma-git](https://user-images.githubusercontent.com/47318623/57074718-fe854180-6ce4-11e9-8d0a-51c9cd6e34ee.png)
 ## [DS18b20 thermomètre numérique 1-Wire](https://datasheets.maximintegrated.com/en/ds/DS18B20.pdf)
+
 ### Description générale
 
 Le thermomètre numérique DS18B20 offre 9 bits à 12 bits de mesures de température Celsius et possède une alarme non volatile, programmable par l'utilisateur en fonction des points de déclenchement inférieurs et supérieure. Le DS18B20 communique sur bus 1-Wire qui, par définition, ne nécessite qu'une seule ligne de données (Et la masse) pour une communication avec un microprocesseur central.
