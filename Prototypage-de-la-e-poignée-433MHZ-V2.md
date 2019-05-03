@@ -1,4 +1,4 @@
-Le présent [wiki](https://fr.wikipedia.org/wiki/Wiki) rédigé par [Régis LERUSTE](http://fablabo.net/wiki/Utilisateur:LERUSTE_REGIS) est diffusé sur le site [GitHub](https://fr.wikipedia.org/wiki/GitHub) sous [licence Creative Commons](https://fr.wikipedia.org/wiki/Licence_Creative_Commons) **CC-BY** représenté par le symbole ci-dessous :
+Le présent [wiki](https://fr.wikipedia.org/wiki/Wiki) rédigé par [Régis LERUSTE](http://fablabo.net/wiki/Utilisateur:LERUSTE_REGIS) est publié sur le site [GitHub](https://fr.wikipedia.org/wiki/GitHub) sous [licence Creative Commons](https://fr.wikipedia.org/wiki/Licence_Creative_Commons) **CC-BY** représenté par le symbole ci-dessous :
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/CC-BY_icon.svg/88px-CC-BY_icon.svg.png)
 
