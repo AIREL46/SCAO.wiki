@@ -25,7 +25,7 @@
 #### Introduction :
 
 Un MOOC est l'abréviation de Massive Open Online Course qui signifie "cours ouvert en ligne et massif". 
-Ces cours, dispensés uniquement en ligne, sont accessibles à tous par inscription et gratuits. Le MOOC est organisé par l'université EPFL (École polytechnique fédérale de Lausanne) situé en Suisse et enseigné par deux professeurs, Jean Daniel Nicoud et Pierre-Yves Rochat. Enseigné en français ce MOOC a pour objectifs de donner les bases théoriques et pratiques nécessaires à une bonne compréhension et utilisation des microcontrôleurs. La durée de ce MOOC est estimé à 37 heures.
+Ces cours, dispensés uniquement en ligne, sont accessibles à tous par inscription et gratuits. Le MOOC est organisé par l'université EPFL (École polytechnique fédérale de Lausanne) situé en Suisse et enseigné par deux professeurs, Jean Daniel Nicoud et Pierre-Yves Rochat. Enseigné en français ce MOOC a pour objectifs de donner les bases théoriques et pratiques nécessaires à une bonne compréhension et utilisation des microcontrôleurs. La durée de ce MOOC est estimée à 37 heures.
 
 
 #### Développement : 
