@@ -5,7 +5,7 @@ Revoir la partie "Développement" et la partie "Conclusion".
 
 
 #### Soutenance
-Globalement à l'aise, elle fut un bonne entrainement.
+Globalement à l'aise, elle fut un bon entrainement.
 
 ### Description du principe de mesure de température
 
