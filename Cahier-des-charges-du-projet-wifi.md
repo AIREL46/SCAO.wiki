@@ -10,7 +10,6 @@ Les contraintes techniques avérées sont :
   * Le wiki [atelier logiciel](http://fablabo.net/wiki/Atelier_logiciel)
   * Le wiki [Prototypage de la e poignée 433MHZ V2 (e-p-433-v2)](https://github.com/AIREL46/SCAO/wiki/Prototypage-de-la-e-poign%C3%A9e-433MHZ-V2).
 * Concernant le choix du micro-contrôleur :
-  * que ses dimensions soient compatibles aux dimensions de la e-poignée 
   * que ses dimensions soient compatibles aux dimensions de la e-poignée **(contrainte supprimée)**
   * qu’il intègre les fonctions wi-fi et [RTC](https://en.wikipedia.org/wiki/Real-time_clock)
   * qu'il comporte un nombre d'entrées/sorties suffisantes à la réalisation des fonctions électriques communes de la e-p-433-v2, en outre des entrées/sorties disponibles pour assurer des besoins futurs (dans la même proportion qu'avec le Teensy 3.2
