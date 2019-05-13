@@ -12,7 +12,7 @@ Ici sera détaillé et explicité toutes les différences par rapport à la [[e-
 
 # Description physique
 
-//TODO
+La e-p-433-wifi communique avec le e-rupteur par radio et avec un smartphone par wifi. Elle est équipé de 2 thermomètres digitaux, une batterie LI-ON 1000mA/h, d'un microcontrôleur Arduino MKR wifi 1010 et un émetteur 433 MHZ. Les composants électroniques sont regroupés sur une breadboard Arduino.
 
 # Nomenclature
 
