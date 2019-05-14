@@ -31,40 +31,7 @@ Niv|Designation | Founisseur | Type | Reference| Rep | Qty
 
 # Description matériel
 
-Ce paragraphe traite les sous-ensembles principaux de la e-p-433-v2, il aborde leur modélisation et leur réalisation. 
-
-En fonction de la spécificité de chacun de ces sous-ensembles, la réalisation se concrétise soit :
-* par l'achat
-* par la sous-traitance
-* au [Blue Lab44](https://bluelab44.fr/) de St Nazaire par impression 3D sur des machines comme : 
-  * [Ultimaker 3 Extended](https://ultimaker.com/)
-  * [Utimaker S5](https://ultimaker.com/)
-  * [Mark Forged Mark two](https://markforged.com/) qui utilise les matériaux suivants : onyx, fibre de carbone, fibre de verre, nylon et kevlar.
-* dans l'[atelier salon](http://fablabo.net/wiki/SCAO#Les_ateliers_de_prototypage) de St Molf.
-
-Il est structuré selon les articles de la nomenclature de la e-p-433-v2.
-
-Les articles de visserie repérés [1], [5], [10], [11], [14], [15], [18], ne font pas l'objet de paragraphes spécifiques.
-
-Les autres repérés [3], [4], [7], [8], [12], [16], [17], et [19], font l'objet de paragraphes spécifiques.
-
-## A) Constitution du couvercle [19]
-Similaire à la [[e-poignée 433MHZ V2| Prototypage de la e poignée 433MHZ V2]].
-
-## B) Entretoise de fixation [16]
-Similaire à la [[e-poignée 433MHZ V2| Prototypage de la e poignée 433MHZ V2]].
-
-## C) Thermomètres digitaux [17] et [7]
-Similaire à la [[e-poignée 433MHZ V2| Prototypage de la e poignée 433MHZ V2]].
-
-## D) La jupe [8]
-
-## E) L'isolateur [12]
-Similaire à la [[e-poignée 433MHZ V2| Prototypage de la e poignée 433MHZ V2]].
-
-## F) Batterie LI-ION [4]
-
-## G) Plate-forme d'essais équipée e-p-433-v2 [3]
+//TODO
 
 # Description logicielle
 
