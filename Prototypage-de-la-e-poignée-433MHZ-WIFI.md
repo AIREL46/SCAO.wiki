@@ -49,14 +49,18 @@ Les articles de visserie repérés [1], [5], [10], [11], [14], [15], [18], ne fo
 Les autres repérés [3], [4], [7], [8], [12], [16], [17], et [19], font l'objet de paragraphes spécifiques.
 
 ## A) Constitution du couvercle [19]
+Similaire à la [[e-poignée 433MHZ V2| Prototypage de la e poignée 433MHZ V2]].
 
 ## B) Entretoise de fixation [16]
+Similaire à la [[e-poignée 433MHZ V2| Prototypage de la e poignée 433MHZ V2]].
 
 ## C) Thermomètres digitaux [17] et [7]
+Similaire à la [[e-poignée 433MHZ V2| Prototypage de la e poignée 433MHZ V2]].
 
 ## D) La jupe [8]
 
 ## E) L'isolateur [12]
+Similaire à la [[e-poignée 433MHZ V2| Prototypage de la e poignée 433MHZ V2]].
 
 ## F) Batterie LI-ION [4]
 
