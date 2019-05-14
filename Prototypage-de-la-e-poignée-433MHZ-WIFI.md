@@ -23,6 +23,7 @@ Seule les pièces changeantes seront répertoriée sur cette page.
 Niv|Designation | Founisseur | Type | Reference| Rep | Qty
 ------------|------------|-------------|-------------|-------------|-------------|-------------
  •| Jupe |[Blue Lab44](https://bluelab44.fr/)| IMP3D | [jupe_wifi.stl](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/jupe_wifi.stl) | 8 | 1
+•| Lithium Ion Battery - 1000mAh  | [Sparkfun](https://www.sparkfun.com) |Achat|[PRT-13813](https://www.sparkfun.com/products/13813)|4|1
 
 # Description fonctionnelle
 
