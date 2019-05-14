@@ -58,6 +58,9 @@ Les autres repérés [3], [4], [7], [8], [12], [16], [17], et [19], font l'objet
 
 ## E) L'isolateur [12]
 
+## F) Batterie LI-ION [4]
+
+## G) Plate-forme d'essais équipée e-p-433-v2 [3]
 
 # Description logicielle
 
