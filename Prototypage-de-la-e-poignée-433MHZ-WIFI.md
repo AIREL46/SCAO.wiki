@@ -39,4 +39,4 @@ Niv|Designation | Founisseur | Type | Reference| Rep | Qty
 
 # Mesures
 
-Les mesures reprennent les mêmes procédés que dans la description de la [[e-poignée 433MHZ V2| Prototypage de la e poignée 433MHZ V2]] 
+//TODO
