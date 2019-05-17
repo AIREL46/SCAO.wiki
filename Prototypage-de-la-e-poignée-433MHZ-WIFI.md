@@ -33,9 +33,15 @@ Niv|Designation | Founisseur | Type | Reference| Rep | Qty
 
 ## (A)Arduino MKR WiFi 1010
 
+### Description
+
 Le MKR WiFi 1010 inclut une puissance de calcul de 32 bits et une mémoire flash de 256 Kb. Il possède de nombreuses entrées/sorties mais aussi un réseau WiFi sécurisé.
 
 Son port USB peut être utilisé pour alimenter la carte en 5 Volts. Il possède un circuit de charge Li-Po qui permet à l'Arduino MKR WiFi 1010 de fonctionner avec une alimentation par batterie. Pour recharger la batterie il suffit d'utiliser une alimentation externe de 5 Volts. De plus le passage d'une source à l'autre se fait automatiquement.
+
+Le MKR WiFi 1010 fonctionne à 3,3 Volts. La tension maximale supportés par les entrées/sorties est de 3,3 Volts. Une tension supérieur sur n'importe qu'elle des E/S peut endommager la carte.
+
+### Spécifications importantes
 
 # Description logicielle
 
