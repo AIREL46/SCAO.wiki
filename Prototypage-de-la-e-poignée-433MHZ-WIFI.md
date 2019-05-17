@@ -43,6 +43,18 @@ Le MKR WiFi 1010 fonctionne à 3,3 Volts. La tension maximale supportés par les
 
 ### Spécifications importantes
 
+|  Microcontrôleur| MCU ARM SAMD21 Cortex-M0 + 32 bits basse consommation  |
+|---|---|
+|  Batterie prise en charge (*) | Li-Po Single Cell, 3.7V, 700mAh minimum  |
+|  Tension de fonctionnement du circuit | 3,3V  |
+|  Broches d'E / S numériques | 8  |
+|  Pins PWM | 12 (0, 1, 2, 3, 4, 5, 6, 7, 8, 10, A3 - ou 18 -, A4 ou 19)  |
+|  Connectivité | Wifi  |
+|  Broches d'entrée analogiques | 7 (ADC 8/10/12 bit)  |
+|  Mémoire flash | 	256 Ko  |
+|  SRAM | 32 Ko  |
+|  Vitesse de l'horloge | 	32,768 kHz (RTC), 48 MHz  |
+
 # Description logicielle
 
 //TODO
