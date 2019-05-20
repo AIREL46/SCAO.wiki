@@ -55,6 +55,13 @@ Le MKR WiFi 1010 fonctionne à 3,3 Volts. La tension maximale supportés par les
 |  SRAM | 32 Ko  |
 |  Vitesse de l'horloge | 	32,768 kHz (RTC), 48 MHz  |
 
+## B) Batterie LiPo
+
+## C) Plate-forme d'essais équipée e-p-433-v2
+
+#### Modélisation 2D
+![Modélisation 2D](https://github.com/AIREL46/SCAO/blob/master/Ping/LibreCAD/plateforme-essais-wifi.png)
+
 # Description logicielle
 
 //TODO
