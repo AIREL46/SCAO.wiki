@@ -29,6 +29,8 @@ Niv|Designation | Founisseur | Type | Reference| Rep | Qty
 
 ![Schéma fonctionnel de la e-p-433-v2](https://user-images.githubusercontent.com/47318623/58015548-d6c31580-7afb-11e9-99f9-0b7af4d59a8d.png)
 
+La e-p-433-wifi reprend la fonction de base de la e-p-433-v2 avec une fonction wifi en plus, le but étant d'améliorer l'IHM et de communiquer avec la poignée sans être restreint par un câble.
+
 # Description matériel
 
 ## (A)Arduino [MKR WiFi 1010](https://store.arduino.cc/mkr-wifi-1010)
