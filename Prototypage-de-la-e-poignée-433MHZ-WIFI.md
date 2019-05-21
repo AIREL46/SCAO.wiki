@@ -61,6 +61,9 @@ Le MKR WiFi 1010 fonctionne à 3,3 Volts. La tension maximale supportés par les
 
 ## C) Plate-forme d'essais équipée e-p-433-v2
 
+### Objet
+Afin de répondre aux besoins de la e-p-433-wifi la plate-forme d'essai à subit quelques modifications. La batterie ne pouvant se loger au m^me endroit que sur la e-p-433-v2 et le microcontrôleur étant plus conséquent, la plate-forme d'essai à donc été agrandi afin d'accueillir la batterie et la plate-form d'essai en plus de la breadboard.  
+
 #### Modélisation 2D
 ![Modélisation 2D](https://github.com/AIREL46/SCAO/blob/master/Ping/LibreCAD/plateforme-essais-wifi.png)
 
