@@ -24,7 +24,7 @@ Seule les pièces changeantes seront répertoriée sur cette page.
 Niv|Designation | Founisseur | Type | Reference| Rep | Qty
 ------------|------------|-------------|-------------|-------------|-------------|-------------
  •| Jupe |[Blue Lab44](https://bluelab44.fr/)| IMP3D | [jupe_wifi.stl](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/jupe_wifi.stl) | 8 | 1
-•| Lithium Ion Battery - 1000mAh  | [Sparkfun](https://www.sparkfun.com) |Achat|[209254](https://www.conrad.fr/p/pack-daccus-de-modelisme-lipo-37-v-1000-mah-conrad-energy-209254-10-c-fiche-bec-femelle-209254?searchSuggest=product&searchTerm=209254&searchType=suggest)|4|1
+•| LiPo 3.7 V 1000 mAh   | [Conrad](https://www.conrad.fr/) |Achat|[209254](https://www.conrad.fr/p/pack-daccus-de-modelisme-lipo-37-v-1000-mah-conrad-energy-209254-10-c-fiche-bec-femelle-209254?searchSuggest=product&searchTerm=209254&searchType=suggest)|4|1
 
 # Description fonctionnelle
 
