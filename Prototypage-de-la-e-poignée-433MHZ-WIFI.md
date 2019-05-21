@@ -6,7 +6,8 @@ Le présent [wiki](https://fr.wikipedia.org/wiki/Wiki) rédigé par [Baptiste BO
 
 # Objet
 
-La e poignée 433MHZ WIFI est la version sans fil de la [[e poignée 433MHZ V2| Prototypage de la e poignée 433MHZ V2]] et devra être pilotée via une application mobile. Elle reprend donc les même principes.
+La e poignée 433MHZ WIFI est la version sans fil de la [[e poignée 433MHZ V2| Prototypage de la e poignée 433MHZ V2]]. Elle reprend les même principes et est pilotée via une application mobile.
+ 
 
 Ici sera détaillé et explicité toutes les différences par rapport à la [[e-poignée 433MHZ V2| Prototypage de la e poignée 433MHZ V2]].
 
