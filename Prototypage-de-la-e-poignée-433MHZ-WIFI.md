@@ -28,7 +28,7 @@ Niv|Designation | Founisseur | Type | Reference| Rep | Qty
 
 # Description fonctionnelle
 
-![Schéma fonctionnel de la e-p-433-v2](https://user-images.githubusercontent.com/47318623/58015548-d6c31580-7afb-11e9-99f9-0b7af4d59a8d.png)
+![Schéma fonctionnel de la e-p-433-v2](https://user-images.githubusercontent.com/47318623/58105843-6db8cc00-7be7-11e9-9362-dc0e7aaf3d63.png)
 
 La e-p-433-wifi reprend la fonction de base de la e-p-433-v2 avec, en plus, une fonction wifi, le but étant d'améliorer l'IHM et de communiquer avec la poignée à distance grâce à son smartphone.
 
