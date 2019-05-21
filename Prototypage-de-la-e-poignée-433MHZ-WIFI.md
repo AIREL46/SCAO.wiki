@@ -67,6 +67,9 @@ Afin de répondre aux besoins de la e-p-433-wifi la plate-forme d'essai à subit
 #### Modélisation 2D
 ![Modélisation 2D](https://github.com/AIREL46/SCAO/blob/master/Ping/LibreCAD/plateforme-essais-wifi.png)
 
+#### Modélisation 3D
+![Modélisation 3D](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/plateforme-essais-wifi.png)
+
 # Description logicielle
 
 //TODO
