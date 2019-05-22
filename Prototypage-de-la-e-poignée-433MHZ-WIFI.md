@@ -64,13 +64,15 @@ Afin de répondre aux spécificités de la e-p-433-wifi la plate-forme d'essai e
 
 ### Introduction
 
+Le MKR WIFI 1010 est une amélioration significative du MKR 1000 WIFI. Il est équipé d'un module ESP32 fabriqué par U-BLOX. Cette carte a pour objectif d’accélérer et de simplifier le prototypage des applications IoT basées sur le WiFi grâce à la flexibilité du module ESP32 et à sa faible consommation d’énergie.
+
 ![mkr_wifi_1010](https://user-images.githubusercontent.com/47318623/58162742-05b7c380-7c83-11e9-8fae-fd9d87af9af2.png)
 
 ### Description
 
 Le MKR WiFi 1010 inclut une puissance de calcul de 32 bits et une mémoire flash de 256 Kb. Il possède de nombreuses entrées/sorties mais aussi un réseau WiFi sécurisé.
 
-Son port USB peut être utilisé pour alimenter la carte en 5 Volts. Il possède un circuit de charge Li-Po qui permet à l'Arduino MKR WiFi 1010 de fonctionner avec une alimentation par batterie. Pour recharger la batterie il suffit d'utiliser une alimentation externe de 5 Volts. De plus le passage d'une source à l'autre se fait automatiquement.
+Son port USB est utilisé pour alimenter la carte. Il possède un circuit de charge Li-Po qui permet à l'Arduino MKR WiFi 1010 de fonctionner avec une alimentation par batterie. Pour recharger la batterie il suffit d'utiliser une alimentation de 5 Volts. De plus le passage d'une source à l'autre est automatiquement gérer par le microcontrôleur.
 
 Le MKR WiFi 1010 fonctionne à 3,3 Volts. La tension maximale supportés par les entrées/sorties est de 3,3 Volts. Une tension supérieur sur n'importe qu'elle des E/S peut endommager la carte.
 
