@@ -44,6 +44,9 @@ La e-p-433-wifi reprend la fonction de base de la e-p-433-v2 avec, en plus, une 
 ## C) [Thermomètres digitaux [17] et [7]](https://github.com/AIREL46/SCAO/wiki/Prototypage-de-la-e-poignée-433MHZ-V2)
 
 ## D) La jupe
+#### Modélisation 3D
+
+![Modélisation 3D](https://user-images.githubusercontent.com/47318623/58181634-70c9c000-7cac-11e9-9ef9-1d51465d173d.png)
 
 ## E) [L'isolateur [12]](https://github.com/AIREL46/SCAO/wiki/Prototypage-de-la-e-poignée-433MHZ-V2)
 
