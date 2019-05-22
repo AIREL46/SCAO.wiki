@@ -1,6 +1,6 @@
 # Préliminaire
 
-Le présent [wiki](https://fr.wikipedia.org/wiki/Wiki) rédigé par [Baptiste BOURIAU](https://www.baptistebouriau.fr/) est rédigé et vérifié par [Régis LERUSTE](http://fablabo.net/wiki/Utilisateur:LERUSTE_REGIS). Il est publié sur le site [GitHub](https://fr.wikipedia.org/wiki/GitHub) sous [licence Creative Commons](https://fr.wikipedia.org/wiki/Licence_Creative_Commons) **CC-BY** représenté par le symbole ci-dessous :
+Le présent [wiki](https://fr.wikipedia.org/wiki/Wiki) est rédigé par [Baptiste BOURIAU](https://www.baptistebouriau.fr/) et vérifié par [Régis LERUSTE](http://fablabo.net/wiki/Utilisateur:LERUSTE_REGIS). Il est publié sur le site [GitHub](https://fr.wikipedia.org/wiki/GitHub) sous [licence Creative Commons](https://fr.wikipedia.org/wiki/Licence_Creative_Commons) **CC-BY** représenté par le symbole ci-dessous :
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/CC-BY_icon.svg/88px-CC-BY_icon.svg.png)
 
