@@ -37,7 +37,30 @@ La e-p-433-wifi reprend la fonction de base de la e-p-433-v2 avec, en plus, une 
 
 # Description matériel
 
-## (A)Arduino [MKR WiFi 1010](https://store.arduino.cc/mkr-wifi-1010)
+## A) [Constitution du couvercle [19]](https://github.com/AIREL46/SCAO/wiki/Prototypage-de-la-e-poignée-433MHZ-V2)
+
+## B) [Entretoise de fixation [16]](https://github.com/AIREL46/SCAO/wiki/Prototypage-de-la-e-poignée-433MHZ-V2)
+
+## C) [Thermomètres digitaux [17] et [7]](https://github.com/AIREL46/SCAO/wiki/Prototypage-de-la-e-poignée-433MHZ-V2)
+
+## D) La jupe
+
+## E) [L'isolateur [12]](https://github.com/AIREL46/SCAO/wiki/Prototypage-de-la-e-poignée-433MHZ-V2)
+
+## F) Batterie LiPo
+
+## G) Plate-forme d'essais équipée e-p-433-v2
+
+### Objet
+Afin de répondre aux spécificités de la e-p-433-wifi la plate-forme d'essai est modifiée. La batterie ne pouvant se loger au même endroit que sur la e-p-433-v2 et le microcontrôleur étant plus conséquent, la plate-forme d'essai à donc été agrandi afin d'accueillir la batterie et la plate-form d'essai en plus de la breadboard.  
+
+#### Modélisation 2D
+![Modélisation 2D](https://github.com/AIREL46/SCAO/blob/master/Ping/LibreCAD/plateforme-essais-wifi.png)
+
+#### Modélisation 3D
+![Modélisation 3D](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/plateforme-essais-wifi.png)
+
+## H) Arduino [MKR WiFi 1010](https://store.arduino.cc/mkr-wifi-1010)
 
 ### Description
 
@@ -61,20 +84,9 @@ Le MKR WiFi 1010 fonctionne à 3,3 Volts. La tension maximale supportés par les
 |  SRAM | 32 Ko  |
 |  Vitesse de l'horloge | 	32,768 kHz (RTC), 48 MHz  |
 
+### [PinOut](https://www.henschke-geraetebau.de/dr/pic/MKR_WiFi_1010_Pinout.jpg)
+
 ![Schéma fonctionnel de la e-p-433-v2](https://user-images.githubusercontent.com/47318623/58159942-c6d33f00-7c7d-11e9-9275-698b8d6d5943.png)
-
-## B) Batterie LiPo
-
-## C) Plate-forme d'essais équipée e-p-433-v2
-
-### Objet
-Afin de répondre aux besoins de la e-p-433-wifi la plate-forme d'essai à subit quelques modifications. La batterie ne pouvant se loger au même endroit que sur la e-p-433-v2 et le microcontrôleur étant plus conséquent, la plate-forme d'essai à donc été agrandi afin d'accueillir la batterie et la plate-form d'essai en plus de la breadboard.  
-
-#### Modélisation 2D
-![Modélisation 2D](https://github.com/AIREL46/SCAO/blob/master/Ping/LibreCAD/plateforme-essais-wifi.png)
-
-#### Modélisation 3D
-![Modélisation 3D](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/plateforme-essais-wifi.png)
 
 # Description logicielle
 
