@@ -1,19 +1,20 @@
+# Préliminaire
+
 Le présent [wiki](https://fr.wikipedia.org/wiki/Wiki) rédigé par [Baptiste BOURIAU](https://www.baptistebouriau.fr/) est publié sur le site [GitHub](https://fr.wikipedia.org/wiki/GitHub) et est vérifié par [Régis LERUSTE](http://fablabo.net/wiki/Utilisateur:LERUSTE_REGIS) sous [licence Creative Commons](https://fr.wikipedia.org/wiki/Licence_Creative_Commons) **CC-BY** représenté par le symbole ci-dessous :
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/CC-BY_icon.svg/88px-CC-BY_icon.svg.png)
 
 **N.B.** (**CC-BY** - extrait de wikipédia) : _"l'œuvre peut être librement utilisée, à la condition de l'attribuer à l'auteur en citant son nom. Cela ne signifie pas que l'auteur est en accord avec l'utilisation qui est fait de ses œuvres."_ 
 
+Ici sera détaillé et explicité toutes les différences par rapport à la [[e-poignée 433MHZ V2| Prototypage de la e poignée 433MHZ V2]].
+
 # Objet
 
 La e poignée 433MHZ WIFI est la version sans fil de la [[e poignée 433MHZ V2| Prototypage de la e poignée 433MHZ V2]]. Elle reprend les même principes et est pilotée via une application mobile.
- 
-
-Ici sera détaillé et explicité toutes les différences par rapport à la [[e-poignée 433MHZ V2| Prototypage de la e poignée 433MHZ V2]].
 
 # Description physique
 
-La e-p-433-wifi communique avec le e-rupteur par radio et avec un smartphone par wifi. Elle est équipé de 2 thermomètres digitaux, une batterie LI-ON 1000mA/h, d'un microcontrôleur Arduino MKR wifi 1010 et un émetteur 433 MHZ. Les composants électroniques sont regroupés sur une breadboard Arduino.
+La e-p-433-wifi communique avec le e-rupteur par radio et avec un smartphone par wifi. Elle est équipé de 2 thermomètres digitaux, une batterie Li-Po 1000mA/h, d'un microcontrôleur Arduino MKR wifi 1010 et un émetteur 433 MHZ. Les composants électroniques sont regroupés sur une breadboard Arduino.
 
 # Nomenclature
 
@@ -59,6 +60,8 @@ Le MKR WiFi 1010 fonctionne à 3,3 Volts. La tension maximale supportés par les
 |  Mémoire flash | 	256 Ko  |
 |  SRAM | 32 Ko  |
 |  Vitesse de l'horloge | 	32,768 kHz (RTC), 48 MHz  |
+
+![Schéma fonctionnel de la e-p-433-v2](https://user-images.githubusercontent.com/47318623/58159942-c6d33f00-7c7d-11e9-9275-698b8d6d5943.png)
 
 ## B) Batterie LiPo
 
