@@ -62,6 +62,10 @@ Afin de répondre aux spécificités de la e-p-433-wifi la plate-forme d'essai e
 
 ## H) Arduino [MKR WiFi 1010](https://store.arduino.cc/mkr-wifi-1010)
 
+### Introduction
+
+![mkr_wifi_1010](https://user-images.githubusercontent.com/47318623/58162742-05b7c380-7c83-11e9-8fae-fd9d87af9af2.png)
+
 ### Description
 
 Le MKR WiFi 1010 inclut une puissance de calcul de 32 bits et une mémoire flash de 256 Kb. Il possède de nombreuses entrées/sorties mais aussi un réseau WiFi sécurisé.
