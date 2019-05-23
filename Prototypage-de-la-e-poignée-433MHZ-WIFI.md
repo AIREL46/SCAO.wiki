@@ -66,6 +66,8 @@ Son utilisation nécessite  un chargeur adapté comme sur le [MKR WiFi 1010](htt
 Afin de répondre aux spécificités de la e-p-433-wifi la plate-forme d'essai est modifiée. La batterie ne pouvant se loger au même endroit que sur la e-p-433-v2 et le microcontrôleur étant plus conséquent, la plate-forme d'essai à donc été agrandi afin d'accueillir la batterie et la plate-form d'essai en plus de la breadboard.  
 
 #### Modélisation 2D
+Le cadre bleu désigne l'emplacement de la breadboard, le vert celui du MKR WiFi 1010 et le rouge l'emplacement de la batterie.
+
 ![Modélisation 2D](https://github.com/AIREL46/SCAO/blob/master/Ping/LibreCAD/plateforme-essais-wifi.png)
 
 #### Modélisation 3D
