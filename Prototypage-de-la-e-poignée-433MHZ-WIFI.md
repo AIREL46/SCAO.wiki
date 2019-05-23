@@ -50,7 +50,15 @@ La e-p-433-wifi reprend la fonction de base de la e-p-433-v2 avec, en plus, une 
 
 ## E) [L'isolateur [12]](https://github.com/AIREL46/SCAO/wiki/Prototypage-de-la-e-poignée-433MHZ-V2)
 
-## F) Batterie LiPo
+## F) Batterie Li-Po
+
+#### Objet
+La batterie [Accu lipo 3.7/100mAh 10C](https://www.conrad.fr/p/pack-daccus-de-modelisme-lipo-37-v-1000-mah-conrad-energy-209254-10-c-softcase-fiche-bec-femelle-209254?searchSuggest=product&searchTerm=209254&searchType=suggest) répond au principe de [Lithium polymer battery](https://en.wikipedia.org/wiki/Lithium_polymer_battery) en français [Accumulateur lithium-ion polymère](https://fr.wikipedia.org/wiki/Accumulateur_lithium) décrit sur le site Wikipédia
+
+Son utilisation nécessite  un chargeur adapté comme sur le [MKR WiFi 1010](https://store.arduino.cc/mkr-wifi-1010).
+
+![battery_lipo](https://user-images.githubusercontent.com/47318623/58240607-a2459880-7d4b-11e9-88f1-d9e3d41ec7d3.png)
+
 
 ## G) Plate-forme d'essais équipée e-p-433-v2
 
