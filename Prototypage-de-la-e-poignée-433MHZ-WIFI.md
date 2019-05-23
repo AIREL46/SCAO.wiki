@@ -53,7 +53,7 @@ La e-p-433-wifi reprend la fonction de base de la e-p-433-v2 avec, en plus, une 
 ## F) Batterie Li-Po
 
 #### Objet
-La batterie [Accu lipo 3.7/100mAh 10C](https://www.conrad.fr/p/pack-daccus-de-modelisme-lipo-37-v-1000-mah-conrad-energy-209254-10-c-softcase-fiche-bec-femelle-209254?searchSuggest=product&searchTerm=209254&searchType=suggest) répond au principe de "[Lithium polymer battery](https://en.wikipedia.org/wiki/Lithium_polymer_battery)" en français "[Accumulateur lithium-ion polymère](https://fr.wikipedia.org/wiki/Accumulateur_lithium)" décrit sur le site Wikipédia
+La batterie [Accu lipo 3.7/1000mAh 10C](https://www.conrad.fr/p/pack-daccus-de-modelisme-lipo-37-v-1000-mah-conrad-energy-209254-10-c-softcase-fiche-bec-femelle-209254?searchSuggest=product&searchTerm=209254&searchType=suggest) répond au principe de "[Lithium polymer battery](https://en.wikipedia.org/wiki/Lithium_polymer_battery)" en français "[Accumulateur lithium-ion polymère](https://fr.wikipedia.org/wiki/Accumulateur_lithium)" décrit sur le site Wikipédia
 
 Son utilisation nécessite  un chargeur adapté comme sur le [MKR WiFi 1010](https://store.arduino.cc/mkr-wifi-1010).
 
