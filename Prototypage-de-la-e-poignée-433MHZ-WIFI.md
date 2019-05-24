@@ -60,7 +60,7 @@ Son utilisation nécessite  un chargeur adapté comme sur le [MKR WiFi 1010](htt
 ![battery_lipo](https://user-images.githubusercontent.com/47318623/58240607-a2459880-7d4b-11e9-88f1-d9e3d41ec7d3.png)
 
 
-## G) Plate-forme d'essais équipée e-p-433-v2
+## G) Plate-forme d'essais équipée e-p-433-wifi
 
 ### Objet
 Afin de répondre aux spécificités de la e-p-433-wifi la plate-forme d'essai est modifiée. La batterie ne pouvant se loger au même endroit que sur la e-p-433-v2 et le microcontrôleur étant plus conséquent, la plate-forme d'essai à donc été agrandi afin d'accueillir la batterie et la plate-form d'essai en plus de la breadboard.  
