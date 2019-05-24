@@ -2,7 +2,7 @@
 
 ## Description fonctionnelle
 
-Réalisation du schéma fonctionnelle et descriptions des fonctions
+Réalisation du schéma fonctionnelle et descriptions des fonctions.
 
 ## Description matériel
 
