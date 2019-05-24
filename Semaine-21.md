@@ -1,1 +1,1 @@
-//TODO
+# Rédaction du wiki [WiFi](https://github.com/AIREL46/SCAO/wiki/Prototypage-de-la-e-poign%C3%A9e-433MHZ-WIFI)
