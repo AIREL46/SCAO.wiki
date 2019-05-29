@@ -76,6 +76,10 @@ Le cadre bleu désigne l'emplacement de la breadboard, le vert celui du MKR WiFi
 #### Réalisation
 La plate-forme est d'abord dimensionner et dessiné sur papier ensuite l'on vient la réaliser un plan en 2D de la pièce sur LibreCAD. La réalisation 3D se fait sur OpenSCAD qui par sur la base du fichier 2D. Pour l'impression l'on récupère le fichier .stl généré par OpenSCAD pour l'ouvrir dans CURA et lancer l'impression.
 
+### Schéma électrique
+
+![schéma électrique e-p-433-wifi](https://user-images.githubusercontent.com/47318623/58564239-e09bf580-822c-11e9-9341-390bf398517b.png)
+
 ## H) Arduino [MKR WiFi 1010](https://store.arduino.cc/mkr-wifi-1010)
 
 ### Introduction
