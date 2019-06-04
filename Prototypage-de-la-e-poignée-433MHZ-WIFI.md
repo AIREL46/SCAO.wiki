@@ -116,7 +116,7 @@ Le MKR WiFi 1010 fonctionne à 3,3 Volts. La tension maximale supportés par les
 
 ### Schéma fonctionnel
 
-![Schéma fonctionnel du MKR WiFi 1010](https://user-images.githubusercontent.com/47318623/58866229-6cdc6b80-86b8-11e9-9d78-30300348dd31.png)
+![Schéma fonctionnel du MKR WiFi 1010](https://user-images.githubusercontent.com/47318623/58889662-9661bb00-86e9-11e9-91f6-233d69d097d0.png)
 
 Si l'on prends le schéma fonctionnel, le MKR WiFi 1010 est composé de 3 parties principales. Une partie Wifi, le microcontrôleur et une partie alimentation.
 
