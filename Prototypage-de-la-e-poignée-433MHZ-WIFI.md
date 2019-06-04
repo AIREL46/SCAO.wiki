@@ -112,7 +112,19 @@ Le MKR WiFi 1010 fonctionne à 3,3 Volts. La tension maximale supportés par les
 
 ### [PinOut](https://www.henschke-geraetebau.de/dr/pic/MKR_WiFi_1010_Pinout.jpg)
 
-![Schéma fonctionnel de la e-p-433-v2](https://user-images.githubusercontent.com/47318623/58159942-c6d33f00-7c7d-11e9-9275-698b8d6d5943.png)
+![PinOut du MKR WiFi 1010](https://user-images.githubusercontent.com/47318623/58159942-c6d33f00-7c7d-11e9-9275-698b8d6d5943.png)
+
+### Schéma fonctionnel
+
+![Schéma fonctionnel du MKR WiFi 1010](https://user-images.githubusercontent.com/47318623/58866229-6cdc6b80-86b8-11e9-9d78-30300348dd31.png)
+
+Si l'on prends le schéma fonctionnel, le MKR WiFi 1010 est composé de 3 parties principales. Une partie Wifi, le microcontrôleur et une partie alimentation.
+
+Pour la partie WiFi le MKR WiFi 1010 est équipé du module [NINA-W102](https://www.u-blox.com/en/product/nina-w10-series) de chez [u-blox](https://www.u-blox.com/en). Il prend en charge le WiFi, est conforme à la norme IEEE 802.11 b/g/n et fonctionnent sur une bande unique de 2,4 GHz.
+
+Pour le microcontrôleur le MKR WiFi 1010 est équipé du [ATSAMD21G18](https://www.microchip.com/wwwproducts/en/ATsamd21g18#additional-features) de chez [Atmel](https://en.wikipedia.org/wiki/Atmel). Il possède un processeur allant jusqu'à 48 MHz, une SRAM de 32 Kb et une mémoire flash de 256 K. Il fonctionne avec une alimentation de 1,62V à 3,63V.
+
+Pour la partie alimentation le MKR WiFi 1010 possède un port micro USB supportant une alimentation de 5V et un port afin de brancher une batterie Li-Po de 3.7V (700 mAh minimum). Il possède aussi un charger de batterie [BQ24195C](http://www.ti.com/product/BQ24195L/technicaldocuments) de chez [Texas Instrument](http://www.ti.com/). Il va récupérer le 5V de l'USB afin de l'adapter et de charger la batterie.
 
 # Description logicielle
 
