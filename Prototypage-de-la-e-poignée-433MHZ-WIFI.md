@@ -66,14 +66,14 @@ Elle est réalisée à partir d'un fichier .stl disponible dans la nomenclature,
 
 ## E) [L'isolateur [12]](https://github.com/AIREL46/SCAO/wiki/Prototypage-de-la-e-poignée-433MHZ-V2)
 
-## F) Batterie Li-Po
+## F) Batterie Li-ion
 
 #### Objet
-La batterie [Accu lipo 3.7/1000mAh 10C](https://www.conrad.fr/p/pack-daccus-de-modelisme-lipo-37-v-1000-mah-conrad-energy-209254-10-c-softcase-fiche-bec-femelle-209254?searchSuggest=product&searchTerm=209254&searchType=suggest) répond au principe de "[Lithium polymer battery](https://en.wikipedia.org/wiki/Lithium_polymer_battery)" en français "[Accumulateur lithium-ion polymère](https://fr.wikipedia.org/wiki/Accumulateur_lithium)" décrit sur le site Wikipédia
+La batterie [B00J2QET64](https://www.conrad.fr/p/pack-daccus-de-modelisme-lipo-37-v-1000-mah-conrad-energy-209254-10-c-softcase-fiche-bec-femelle-209254?searchSuggest=product&searchTerm=209254&searchType=suggest) répond au principe de "[Lithium-ion battery](https://en.wikipedia.org/wiki/Lithium-ion_battery)" en français "[Accumulateur lithium-ion](https://fr.wikipedia.org/wiki/Accumulateur_lithium-ion)" décrit sur le site Wikipédia
 
 Son utilisation nécessite  un chargeur adapté comme sur le [MKR WiFi 1010](https://store.arduino.cc/mkr-wifi-1010).
 
-![battery_lipo](https://user-images.githubusercontent.com/47318623/58240607-a2459880-7d4b-11e9-88f1-d9e3d41ec7d3.png)
+![batterie_li-ion](https://user-images.githubusercontent.com/47318623/59257576-82144580-8c36-11e9-9b31-a2e7cfc0a8f7.png)
 
 
 ## G) Plate-forme d'essais équipée e-p-433-wifi
