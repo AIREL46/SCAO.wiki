@@ -47,9 +47,22 @@ La masse de l'entretoise ne peut se fixer dans l'emplacement prévu. Elle est do
 ## C) [Thermomètres digitaux [17] et [7]](https://github.com/AIREL46/SCAO/wiki/Prototypage-de-la-e-poignée-433MHZ-V2)
 
 ## D) La jupe
+
+#### Objet
+
+La jupe habille la partie inférieur de ma e-p-433-wifi. Elle garde les mêmes caractéristiques que celle de la e-p-433-v2.
+
+#### Spécificité
+
+La jupe n’accueille pas la batterie sur son niveau supérieur. La batterie se trouve sur la plate-forme d'essai, de plus l'inscription "433"a été modifié par "WIFI".
+
 #### Modélisation 3D
 
 ![Modélisation 3D](https://user-images.githubusercontent.com/47318623/58181634-70c9c000-7cac-11e9-9ef9-1d51465d173d.png)
+
+#### Réalisation
+
+Elle est réalisée à partir d'un fichier .stl disponible dans la nomenclature, en impression 3D au [BlueLab44](https://github.com/AIREL46/SCAO/blob/master/wifi/kicad/schema_electrique_e-p-433-wifi.png)
 
 ## E) [L'isolateur [12]](https://github.com/AIREL46/SCAO/wiki/Prototypage-de-la-e-poignée-433MHZ-V2)
 
