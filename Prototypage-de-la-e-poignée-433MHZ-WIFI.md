@@ -86,7 +86,7 @@ La plate-forme est d'abord dimensionner et dessiné sur papier ensuite l'on vien
 
 Le MKR WIFI 1010 est une amélioration significative du MKR 1000 WIFI. Il est équipé d'un module ESP32 fabriqué par U-BLOX. Cette carte a pour objectif d’accélérer et de simplifier le prototypage des applications IoT basées sur le WiFi grâce à la flexibilité du module ESP32 et à sa faible consommation d’énergie.
 
-![mkr_wifi_1010](https://user-images.githubusercontent.com/47318623/58162742-05b7c380-7c83-11e9-8fae-fd9d87af9af2.png)
+![mkr_wifi_1010](https://github.com/AIREL46/SCAO/blob/master/wifi/inkscape/mkr_wifi_1010_inkscape.png)
 
 ### Description
 
