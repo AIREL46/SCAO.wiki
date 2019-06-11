@@ -41,6 +41,9 @@ La e-p-433-wifi reprend la fonction de base de la e-p-433-v2 avec, en plus, une 
 
 ## B) [Entretoise de fixation [16]](https://github.com/AIREL46/SCAO/wiki/Prototypage-de-la-e-poignée-433MHZ-V2)
 
+#### Spécification de la e-p-433-wifi
+La masse de l'entretoise ne peut se fixer dans l'emplacement prévu. Elle est donc fixé avec le thermomètre [17].
+
 ## C) [Thermomètres digitaux [17] et [7]](https://github.com/AIREL46/SCAO/wiki/Prototypage-de-la-e-poignée-433MHZ-V2)
 
 ## D) La jupe
