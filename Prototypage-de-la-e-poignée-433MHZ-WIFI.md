@@ -69,7 +69,7 @@ Elle est réalisée à partir d'un fichier .stl disponible dans la nomenclature,
 ## F) Batterie Li-ion
 
 #### Objet
-La batterie [B00J2QET64](https://www.conrad.fr/p/pack-daccus-de-modelisme-lipo-37-v-1000-mah-conrad-energy-209254-10-c-softcase-fiche-bec-femelle-209254?searchSuggest=product&searchTerm=209254&searchType=suggest) répond au principe de "[Lithium-ion battery](https://en.wikipedia.org/wiki/Lithium-ion_battery)" en français "[Accumulateur lithium-ion](https://fr.wikipedia.org/wiki/Accumulateur_lithium-ion)" décrit sur le site Wikipédia
+La batterie [B00J2QET64](https://www.amazon.com/Battery-Packs-Lithium-Polymer-1200mAh/dp/B00J2QET64) répond au principe de "[Lithium-ion battery](https://en.wikipedia.org/wiki/Lithium_polymer_battery)" en français "[accumulateurs lithium-ion-polymère](https://fr.wikipedia.org/wiki/Accumulateur_lithium#Accumulateur_lithium-ion_polym%C3%A8re_(Li-Po))" décrit sur le site Wikipédia
 
 Son utilisation nécessite  un chargeur adapté comme sur le [MKR WiFi 1010](https://store.arduino.cc/mkr-wifi-1010).
 
