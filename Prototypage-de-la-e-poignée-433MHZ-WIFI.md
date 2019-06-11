@@ -134,13 +134,15 @@ Le MKR WiFi 1010 fonctionne à 3,3 Volts. La tension maximale supportés par les
 
 ![mkr_wifi_1010_inkscape](https://user-images.githubusercontent.com/47318623/59258684-b6890100-8c38-11e9-81ef-2eee389197ec.png)
 
-Si l'on prends le schéma fonctionnel, le MKR WiFi 1010 est composé de 3 parties principales. Une partie Wifi, le microcontrôleur et une partie alimentation.
+Le MKR WiFi 1010 regroupe un certain nombre de fonction. Si l'on décompose la plate-forme, on y trouve un microcontrôleur, un module WiFi, une partie alimentation avec plusieurs éléments, un système de sécurité et une partie Reset avec un bouton poussoir.
 
-Pour la partie WiFi le MKR WiFi 1010 est équipé du module [NINA-W102](https://www.u-blox.com/en/product/nina-w10-series) de chez [u-blox](https://www.u-blox.com/en). Il prend en charge le WiFi, est conforme à la norme IEEE 802.11 b/g/n et fonctionnent sur une bande unique de 2,4 GHz.
+Le microcontrôleur de MKR WiFi 1010 est un [D21G18](https://www.microchip.com/wwwproducts/en/ATsamd21g18) de chez [Atmel](https://fr.wikipedia.org/wiki/Atmel). Il possède un processeur allant jusqu'à 48 MHz, une SRAM de 32 Kb et une mémoire flash de 256 Kb. Il fonctionne avec une alimentation de 1.63 V à 3.63 V.
 
-Pour le microcontrôleur le MKR WiFi 1010 est équipé du [ATSAMD21G18](https://www.microchip.com/wwwproducts/en/ATsamd21g18#additional-features) de chez [Atmel](https://en.wikipedia.org/wiki/Atmel). Il possède un processeur allant jusqu'à 48 MHz, une SRAM de 32 Kb et une mémoire flash de 256 K. Il fonctionne avec une alimentation de 1,62V à 3,63V.
+Pour le WiFi le MKR WiFi 1010 est équipé du modèle [NINA-W102](https://www.u-blox.com/en/product/nina-w10-series) de chez [u-blox](https://www.u-blox.com/en). Il prend en charge le wifi, il est conforme à la norme IEEE 802.11 b/g/n et fonctionnent sur une bande unique de 2.4 GHz.
 
-Pour la partie alimentation le MKR WiFi 1010 possède un port micro USB supportant une alimentation de 5V et un port afin de brancher une batterie Li-Po de 3.7V (700 mAh minimum). Il possède aussi un charger de batterie [BQ24195C](http://www.ti.com/product/BQ24195L/technicaldocuments) de chez [Texas Instrument](http://www.ti.com/). Il va récupérer le 5V de l'USB afin de l'adapter et de charger la batterie.
+Pour la partie alimentation le MKR WiFi 1010 possède un port USB supportant une alimentation de 5 Volts et port permettant d'accueillir une batterie Li-Po de 3.7V de 700 mAh minimum. Il possède aussi un charger de batterie [BQ24195C](http://www.ti.com/product/BQ24195?keyMatch=BQ24195C&tisearch=Search-EN-Everything) de chez [Texas Instrument](http://www.ti.com/).
+
+Le MKR WiFi 1010 est aussi équipée d'une puce [ECC508](https://www.microchip.com/wwwproducts/en/ATECC508A). Elle intègre le protocole de sécurité ECDH (Elliptic Curve Diffie Hellman), une méthode ultra-sécurisée pour fournir un accord de clé pour le cryptage / décryptage, ainsi que l'authentification par signature ECDSA pour le marché de l'Internet des objets (IoT). 
 
 # Description logicielle
 
