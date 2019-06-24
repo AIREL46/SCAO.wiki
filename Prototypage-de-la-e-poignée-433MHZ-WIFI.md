@@ -30,24 +30,25 @@ Niv|Designation | Founisseur | Type | Reference| Rep | Qty
 •| MKR WiFi 1010 | [Arduino](https://store.arduino.cc/) |Achat|[Arduino MKR WiFi 1010](https://store.arduino.cc/mkr-wifi-1010)| 3a | 1 |
 •| Breadboard   | []() |Achat|[]()| 3b | 1 |
 ••|Plate-forme d'essais wifi|[Blue Lab44](https://bluelab44.fr/)|IMP3D|[plateforme-essais-wifi.stl](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/plateforme-essais-wifi.stl)|  3c  |  1 |
-•| vis   | []() |Achat|[]()| 3d | 4 |
-•| entretoise   | []() |Achat|[]()| 3e | 4 |
-•| écrou   | []() |Achat|[]()| 3f | 4 |
+•| Vis à tête Hexagonale M2x20  | []() |Achat|[]()| 3d | 4 |
+•| Entretoise plastique 10mm   | []() |Magasin|[]()| 3e | 4 |
+•| Écrou plastique 4mm   | []() |Achat|[]()| 3f | 4 |
 •| LiPo 3.7 V 1000 mAh   | [Conrad](https://www.conrad.fr/) |Achat|[209254](https://www.conrad.fr/p/pack-daccus-de-modelisme-lipo-37-v-1000-mah-conrad-energy-209254-10-c-fiche-bec-femelle-209254?searchSuggest=product&searchTerm=209254&searchType=suggest)| 4 | 1 |
-•| entretoise  | []() |Achat|[]()| 5 | 4 |
+•| Entretoise hexagonale M3X10 | [Bricovis](https://www.bricovis.fr/std/accueil.php) | Achat |  | 5 | 4 |
 •| Thermomètre digital   | []() |Achat|[DS18B20]()| 7 | 1 |
 •| Jupe |[Blue Lab44](https://bluelab44.fr/)| IMP3D | [jupe_wifi.stl](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/jupe_wifi.stl) | 8 | 1 |
-•| entretoise  | []() |Achat|[]()| 9 | 4 |
-•| vis   | []() |Achat|[]()| 10 | 4 |
-•| isolante  | []() |Achat|[]()| 11 | 4 |
-•| entretoise  | []() |Achat|[]()| 12 | 4 |
-•| vis  | []() |Achat|[]()| 14 | 4 |
-•| entretoise  | []() |Achat|[]()| 15 | 4 |
-•| Entretoise de fixation  | []() |Achat|[]()| 16 | 1 |
-•| Thermomètre digital   | []() |Achat|[DS18B20]()| 17 | 1 |
-•| vis  | []() |Achat|[]()| 18 | 1 |
-•| Câble de masse  | []() |Achat|[]()| 19 | 1 |
-•| vis  | []() |Achat|[]()| 20 | 1 |
+ •| Entretoise M3X4.9-8-prof=4.6 | [Bricovis](https://www.bricovis.fr/std/accueil.php) | Achat |  | 9 | 4 |
+ •| Vis à tête ronde fendue  M3-6 | [Bricovis](https://www.bricovis.fr/std/accueil.php) | Achat |  | 10 | 4 |
+ •| Rondelle d=3 ep=0.5 | [Bricovis](https://www.bricovis.fr/std/accueil.php)| Achat |  | 11 | 4 |
+ •| Isolateur ep=2 | [Blue Lab44](https://bluelab44.fr/)| IMP3D | [isolateur-433-v2.stl](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/isolateur-433-v2.stl) | 12 | 1 |
+ •| Libre||  |  | 13 | |
+ •| Vis à tête ronde fendue M3X6 | [Bricovis](https://www.bricovis.fr/std/accueil.php) | Achat |  | 14 | 4 |
+ •| Entretoise M3X4.9-8-prof=4.6 | [Bricovis](https://www.bricovis.fr/std/accueil.php) | Achat |  | 15 | 4 |
+ •| Entretoise de fixation ep=10| [Olivier](http://fablabo.net/wiki/Cahier_de_recettes) | [Usinage](http://fablabo.net/wiki/SCAO#Les_ateliers_de_prototypage) | [ent-fixation.dxf](https://github.com/AIREL46/SCAO/blob/master/Ping/LibreCAD/ent-fixation.dxf) | 16 | 1 |
+ •| thermomètre digital DS 18B 2O| [Conrad](http://www.conrad.fr) | Achat | [1123323 - 62](http://www.conrad.fr/ce/fr/product/1123323/CI-linaire-Capteur-de-temprature-Maxim-Integrated-DS18B20-Numrique-local-1-Wire-TO-92-3-1-pcs?queryFromSuggest=true) | 17 | 1 |
+ •| Vis à tête hexagonale creuse M4 - 4 (thermomètre digital) | [Bricovis](https://www.bricovis.fr/std/accueil.php)| Achat | [STHCPLA04/004NO](https://www.bricovis.fr/std/vis-sans-tete-empreinte-hexagonale-creuse-1.php#Grille) | 18 | 1 |
+ •| Connexion "masse mécanique" | Magasin|  |  | 19 | 1 |
+ •| Vis à tête hexagonale creuse M4 - 4 (masse mécanique) | [Bricovis](https://www.bricovis.fr/std/accueil.php) | Achat | [STHCPLA04/004NO](https://www.bricovis.fr/std/vis-sans-tete-empreinte-hexagonale-creuse-1.php#Grille) | 20 | 1 |
  •| Couvercle |  | Achat |  | 21 | 1 |
 
 
