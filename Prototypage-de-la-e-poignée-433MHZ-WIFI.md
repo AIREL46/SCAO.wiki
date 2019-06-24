@@ -14,6 +14,7 @@ La e poignée 433MHZ WIFI est la version sans fil de la [[e poignée 433MHZ V2| 
 
 # Description physique
 
+![Assemblage de la e-p-433-wifi](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/Assemblage_f.png)
 
 La e-p-433-wifi communique avec le e-rupteur par radio et avec un smartphone par wifi. Elle est équipé de 2 thermomètres digitaux, une batterie Li-ion 1200mA/h, d'un microcontrôleur Arduino MKR wifi 1010 et un émetteur 433 MHZ. Les composants électroniques sont regroupés sur une breadboard Arduino.
 
@@ -25,14 +26,34 @@ Seule les pièces changeantes seront répertoriée sur cette page.
 
 Niv|Designation | Founisseur | Type | Reference| Rep | Qty
 ------------|------------|-------------|-------------|-------------|-------------|-------------
-••|Plate-forme d'essais wifi|[Blue Lab44](https://bluelab44.fr/)|IMP3D|[plateforme-essais-wifi.stl](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/plateforme-essais-wifi.stl)|  3g  |  1 |
-•| Jupe |[Blue Lab44](https://bluelab44.fr/)| IMP3D | [jupe_wifi.stl](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/jupe_wifi.stl) | 8 | 1 |
+•| vis  | []() |Achat|[]()| 1 | 4 |
+•| MKR WiFi 1010 | []() |Achat|[]()| 3a | 1 |
+•| Breadboard   | []() |Achat|[]()| 3b | 1 |
+••|Plate-forme d'essais wifi|[Blue Lab44](https://bluelab44.fr/)|IMP3D|[plateforme-essais-wifi.stl](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/plateforme-essais-wifi.stl)|  3c  |  1 |
+•| vis   | []() |Achat|[]()| 3d | 4 |
+•| entretoise   | []() |Achat|[]()| 3e | 4 |
+•| écrou   | []() |Achat|[]()| 3f | 4 |
 •| LiPo 3.7 V 1000 mAh   | [Conrad](https://www.conrad.fr/) |Achat|[209254](https://www.conrad.fr/p/pack-daccus-de-modelisme-lipo-37-v-1000-mah-conrad-energy-209254-10-c-fiche-bec-femelle-209254?searchSuggest=product&searchTerm=209254&searchType=suggest)| 4 | 1 |
+•| entretoise  | []() |Achat|[]()| 5 | 4 |
+•| Thermomètre digital   | []() |Achat|[DS18B20]()| 7 | 1 |
+•| Jupe |[Blue Lab44](https://bluelab44.fr/)| IMP3D | [jupe_wifi.stl](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/jupe_wifi.stl) | 8 | 1 |
+•| entretoise  | []() |Achat|[]()| 9 | 4 |
+•| vis   | []() |Achat|[]()| 10 | 4 |
+•| isolante  | []() |Achat|[]()| 11 | 4 |
+•| entretoise  | []() |Achat|[]()| 12 | 4 |
+•| vis  | []() |Achat|[]()| 14 | 4 |
+•| entretoise  | []() |Achat|[]()| 15 | 4 |
+•| Entretoise de fixation  | []() |Achat|[]()| 16 | 1 |
+•| Thermomètre digital   | []() |Achat|[DS18B20]()| 17 | 1 |
+•| vis  | []() |Achat|[]()| 18 | 1 |
+•| Câble de masse  | []() |Achat|[]()| 19 | 1 |
+•| vis  | []() |Achat|[]()| 20 | 1 |
+
 
 
 # Description fonctionnelle
 
-![Schéma fonctionnel de la e-p-433-v2](https://github.com/AIREL46/SCAO/blob/master/wifi/inkscape/e-p-433-wifi.png)
+![Schéma fonctionnel de la e-p-433-wifi](https://github.com/AIREL46/SCAO/blob/master/wifi/inkscape/e-p-433-wifi.png)
 
 La e-p-433-wifi reprend la fonction de base de la e-p-433-v2 avec, en plus, une fonction wifi, le but étant d'améliorer l'IHM et de communiquer avec la poignée à distance grâce à son smartphone.
 
