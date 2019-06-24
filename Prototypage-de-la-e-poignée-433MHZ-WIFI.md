@@ -26,8 +26,8 @@ Seule les pièces changeantes seront répertoriée sur cette page.
 
 Niv|Designation | Founisseur | Type | Reference| Rep | Qty
 ------------|------------|-------------|-------------|-------------|-------------|-------------
-•| vis  | []() |Achat|[]()| 1 | 4 |
-•| MKR WiFi 1010 | []() |Achat|[]()| 3a | 1 |
+•| Vis à tête hexagonale M3 X 6 | [Bricovis](https://www.bricovis.fr/std/accueil.php) | Achat | [TH03/006A2](https://www.bricovis.fr/std/vis-tete-cylindrique-7.php#Grille) | 1 | 4 |
+•| MKR WiFi 1010 | [Arduino](https://store.arduino.cc/) |Achat|[Arduino MKR WiFi 1010](https://store.arduino.cc/mkr-wifi-1010)| 3a | 1 |
 •| Breadboard   | []() |Achat|[]()| 3b | 1 |
 ••|Plate-forme d'essais wifi|[Blue Lab44](https://bluelab44.fr/)|IMP3D|[plateforme-essais-wifi.stl](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/plateforme-essais-wifi.stl)|  3c  |  1 |
 •| vis   | []() |Achat|[]()| 3d | 4 |
@@ -48,6 +48,7 @@ Niv|Designation | Founisseur | Type | Reference| Rep | Qty
 •| vis  | []() |Achat|[]()| 18 | 1 |
 •| Câble de masse  | []() |Achat|[]()| 19 | 1 |
 •| vis  | []() |Achat|[]()| 20 | 1 |
+ •| Couvercle |  | Achat |  | 21 | 1 |
 
 
 
