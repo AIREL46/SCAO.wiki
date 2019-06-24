@@ -14,7 +14,7 @@ La e poignée 433MHZ WIFI est la version sans fil de la [[e poignée 433MHZ V2| 
 
 # Description physique
 
-![Assemblage de la e-p-433-wifi](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/Assemblage_f.png)
+![Assemblage de la e-p-433-wifi](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/Assemblage_f_wifi.png)
 
 La e-p-433-wifi communique avec le e-rupteur par radio et avec un smartphone par wifi. Elle est équipé de 2 thermomètres digitaux, une batterie Li-ion 1200mA/h, d'un microcontrôleur Arduino MKR wifi 1010 et un émetteur 433 MHZ. Les composants électroniques sont regroupés sur une breadboard Arduino.
 
