@@ -6,7 +6,7 @@ Le présent [wiki](https://fr.wikipedia.org/wiki/Wiki) rédigé par [Régis LERU
 # Objet
 L'objet de la e-p-433-v2 est de mesurer périodiquement la température sur le couvercle [19] de la casserole et de la transmettre par radio au e-r-433. 
 # Description physique
-![Assemblage de la e-p-433-v2](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/Assemblage_f_wifi.png)
+![Assemblage de la e-p-433-v2](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/Assemblage_f.png)
 
 La e-p-433-v2 communique avec le e-rupteur par radio.
 Elle est équipé de 2 thermomètres digitaux [17] et [7], une batterie LI-ION [4], un chargeur de batterie [3d], d'un microcontrôleur Teensy 3.2 et un émetteur 433 MHZ. Les composants électroniques sont regroupés sur une breadboard Arduino (3b].
