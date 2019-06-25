@@ -20,10 +20,6 @@ La e-p-433-wifi communique avec le e-rupteur par radio et avec un smartphone par
 
 # Nomenclature
 
-Fait référence à la [[Description physique| Prototypage de la e poignée 433MHZ V2]] de la "e-poignée 433MHZ V2".
-
-Seule les pièces changeantes seront répertoriée sur cette page.
-
 Niv|Designation | Founisseur | Type | Reference| Rep | Qty
 ------------|------------|-------------|-------------|-------------|-------------|-------------
 •| Vis à tête hexagonale M3 X 6 | [Bricovis](https://www.bricovis.fr/std/accueil.php) | Achat | [TH03/006A2](https://www.bricovis.fr/std/vis-tete-cylindrique-7.php#Grille) | 1 | 4 |
