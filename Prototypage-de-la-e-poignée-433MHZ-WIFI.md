@@ -29,7 +29,7 @@ Niv|Designation | Founisseur | Type | Reference| Rep | Qty
 •| Vis à tête Hexagonale M2x20  | []() |Achat|[]()| 3d | 4 |
 •| Entretoise plastique 10mm   | []() |Magasin|[]()| 3e | 4 |
 •| Écrou plastique 4mm   | []() |Achat|[]()| 3f | 4 |
-•| LiPo 3.7 V 1000 mAh   | [Conrad](https://www.conrad.fr/) |Achat|[209254](https://www.conrad.fr/p/pack-daccus-de-modelisme-lipo-37-v-1000-mah-conrad-energy-209254-10-c-fiche-bec-femelle-209254?searchSuggest=product&searchTerm=209254&searchType=suggest)| 4 | 1 |
+•| LiPo 3.7 V 2000 mAh   | []() |Achat|[]()| 4 | 1 |
 •| Entretoise hexagonale M3X10 | [Bricovis](https://www.bricovis.fr/std/accueil.php) | Achat |  | 5 | 4 |
 •| Thermomètre digital   | []() |Achat|[DS18B20]()| 7 | 1 |
 •| Jupe |[Blue Lab44](https://bluelab44.fr/)| IMP3D | [jupe_wifi.stl](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/jupe_wifi.stl) | 8 | 1 |
