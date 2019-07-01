@@ -1,6 +1,6 @@
 ## Création du wiki [[wifi|Prototypage de la e poignée 433MHZ WIFI]]
 ## Organigramme du projet
-![Schéma-git](https://user-images.githubusercontent.com/47318623/57074718-fe854180-6ce4-11e9-8d0a-51c9cd6e34ee.png)
+![Schéma-git](https://user-images.githubusercontent.com/47318623/60419300-39bcc780-9be5-11e9-93fa-bf4a7e4fec5d.png)
 ## [DS18b20 thermomètre numérique 1-Wire](https://datasheets.maximintegrated.com/en/ds/DS18B20.pdf)
 
 ### Description générale
