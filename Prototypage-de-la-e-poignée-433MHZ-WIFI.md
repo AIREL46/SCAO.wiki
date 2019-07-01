@@ -83,15 +83,7 @@ Elle est réalisée à partir d'un fichier .stl disponible dans la nomenclature,
 
 ## E) [L'isolateur [12]](https://github.com/AIREL46/SCAO/wiki/Prototypage-de-la-e-poignée-433MHZ-V2)
 
-## F) Batterie Li-ion
-
-#### Objet
-La batterie [B00J2QET64](https://www.amazon.com/Battery-Packs-Lithium-Polymer-1200mAh/dp/B00J2QET64) répond au principe de "[Lithium-ion battery](https://en.wikipedia.org/wiki/Lithium_polymer_battery)" en français "[accumulateurs lithium-ion-polymère](https://fr.wikipedia.org/wiki/Accumulateur_lithium#Accumulateur_lithium-ion_polym%C3%A8re_(Li-Po))" décrit sur le site Wikipédia
-
-Son utilisation nécessite  un chargeur adapté comme sur le [MKR WiFi 1010](https://store.arduino.cc/mkr-wifi-1010).
-
-![batterie_li-ion](https://user-images.githubusercontent.com/47318623/59257576-82144580-8c36-11e9-9b31-a2e7cfc0a8f7.png)
-
+## F) Batterie
 
 ## G) Plate-forme d'essais équipée e-p-433-wifi [3]
 
