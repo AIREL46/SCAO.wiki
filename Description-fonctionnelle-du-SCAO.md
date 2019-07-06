@@ -20,7 +20,7 @@ L'apparition des thermomètres digitaux apporte une organisation différente des
 ![Définitions préliminaires du SCAO](https://github.com/AIREL46/SCAO/blob/master/wiki/definition_preliminaire.png)
 ![Dich](https://github.com/AIREL46/SCAO/blob/master/wiki/Dich.png)
 ![Auto compensateur](https://github.com/AIREL46/SCAO/blob/master/wiki/auto-compensateur.png)
-![Principe de fonctionnement](https://github.com/AIREL46/SCAO/blob/master/Brevet/SCAO/'Power point'/Schema fonctionnel.png')
+![Principe de fonctionnement](https://github.com/AIREL46/SCAO/blob/master/Brevet/SCAO/Power%20point/Schema%20fonctionnel.png)
 ![Réglage du flux thermique](https://github.com/AIREL46/SCAO/blob/master/Brevet/SCAO/'Power point'/'reglage du fux thermique.png')
 En référence à l'[extrait du brevet](https://github.com/AIREL46/SCAO/blob/master/Brevet/SCAO/word/extrait-brevet.odt), la modélisation culinaire repose sur une régulation qui fait appel à une [commande prédictive (définition wikipédia)](https://fr.wikipedia.org/wiki/Commande_pr%C3%A9dictive).
 
