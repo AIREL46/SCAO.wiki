@@ -17,6 +17,7 @@ La mesure de la température fait traditionnellement l'objet de 3 sous fonctions
 L'apparition des thermomètres digitaux apporte une organisation différente des 3 sous-fonctions décrites ci-dessus. Un exemple de thermomètre digital est le [DS18B20](https://datasheets.maximintegrated.com/en/ds/DS18B20.pdf) fabriqué par [Maxim integrated](https://www.maximintegrated.com/en.html).
 
 # Modélisation culinaire
+![Définitions préliminaires du SCAO](https://github.com/AIREL46/SCAO/blob/master/wiki/definition_preliminaire.png)
 En référence à l'[extrait du brevet](https://github.com/AIREL46/SCAO/blob/master/Brevet/SCAO/word/extrait-brevet.odt), la modélisation culinaire repose sur une régulation qui fait appel à une [commande prédictive (définition wikipédia)](https://fr.wikipedia.org/wiki/Commande_pr%C3%A9dictive).
 
 En référence au site wikipédia, le principe de cette technique est d'utiliser un modèle dynamique du processus à l'intérieur du contrôleur en temps réel afin d'anticiper le futur comportement du procédé.
