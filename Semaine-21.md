@@ -4,7 +4,7 @@
 
 Réalisation de la description et du schéma fonctionnelle.
 
-## Description matériel
+## Description matérielle
 
 Description de la batterie [Accu lipo 3.7/1000mAh 10C](https://www.conrad.fr/p/pack-daccus-de-modelisme-lipo-37-v-1000-mah-conrad-energy-209254-10-c-softcase-fiche-bec-femelle-209254?searchSuggest=product&searchTerm=209254&searchType=suggest), de la [Plate-forme d'essais équipée e-p-433-wifi](https://github.com/AIREL46/SCAO/wiki/Prototypage-de-la-e-poign%C3%A9e-433MHZ-WIFI) et de l'Arduino [MKR WiFi 1010](https://store.arduino.cc/mkr-wifi-1010).
 
