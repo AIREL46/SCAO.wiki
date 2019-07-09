@@ -67,7 +67,7 @@ La e-p-433-wifi reprend la fonction de base de la e-p-433-v2 avec, en plus, une 
 
 #### Objet
 
-La jupe habille la partie inférieur de ma e-p-433-wifi. Elle garde les mêmes caractéristiques que celle de la e-p-433-v2.
+La jupe habille la partie inférieur de la e-p-433-wifi. Elle garde les mêmes caractéristiques que celle de la e-p-433-v2.
 
 #### Spécificité
 
