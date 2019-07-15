@@ -1,7 +1,13 @@
 Plateforme Vidéo Rapsberry pi
 
 ## Objet
-L'objet de la plateforme Vidéo Rapsberry pi est la réalisation des fonctions vidéos à partir d'une carte Rapsberry équipé d'un shield TV
+L'objet de la plateforme Vidéo Rapsberry pi est la réalisation des fonctions vidéos à partir d'une carte Rapsberry équipé d'un shield TV.
+## Description
+La réalisation de cette plateforme fait appel à :
+* pour le matériel, d'une carte Raspberry Pi3 model B+ complétée d'une carte micro SD et d'un tuner TV DVB TV microHAT monté en shield sur le connecteur GPIO
+* pour les OS, RAPSBIAN et LIBRELEC
+* pour les applications, TVHEADEND et Kodi.
+L'application TVHEADEND est installée dans l'environnement RASBIAN
 ## [Tutoriel "Premiere utilisation Raspberry Pi"](https://www.raspberrypi-france.fr/premiere-utilisation-raspberry-pi/)
 ## [how-to-stream-digital-tv-with-the-raspberry-pi-tv-hat](https://thepihut.com/blogs/raspberry-pi-tutorials/how-to-stream-digital-tv-with-the-raspberry-pi-tv-hat)
 * New Out Of Box Software (NOOBS) is an easy operating system installation manager for the Raspberry Pi [NOOBS](https://www.raspberrypi.org/downloads/noobs/)
