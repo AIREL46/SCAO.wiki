@@ -18,19 +18,19 @@ Ce wiki à pour objet l'établissement de l'état des lieux du projet [Prototypa
 * arduino_secrets.h
 * RTCZero : allows to use the RTC functionalities for MKR1000.
 ## Tableau comparatif
-Niv|Designation de la fonction | e-p-433-v2.ino | e-p-wifi-v2.ino | Lib1| Lib2 | Lib3
-------------|------------|-------------|-------------|-------------|-------------|-------------
-a|IHM wifi |vide|vide|||
-b | IHM clavier|OK|modifié ||| 
-c|Acquisition des températures T1 et T2 |OK| OK |    |   |
-d|Mesures des tensions et calcul de ibat|OK|OK|   |    | 
-e|Built In Test Equipment (BITE)|OK|OK|   |   | 
-f|Transmission|OK| OK  |    |  |
-g| Horodatage et chronomètre| ||   |  |
-g-a|Horodatage|OK| Inhibé  |   |  |
-g-b|chronomètre|OK|  OK |   |  |
-h|Bilan énergétique de la batterie|OK|  OK  |  ||
-i| Calcul |Vide| Vide |  |  | 
-j|Visualisation du contenu des échantillons|OK| Modifié  |    |  |
-k| Mode sleep  | OK|Modifié|||
+Niv|Designation de la fonction | e-p-433-v2.ino | e-p-wifi-v2.ino | Lib1
+------------|------------|-------------|-------------|-------------
+a|IHM wifi |vide|vide|
+b | IHM clavier|OK|modifié | 
+c|Acquisition des températures T1 et T2 |OK| OK |    
+d|Mesures des tensions et calcul de ibat|OK|OK|    
+e|Built In Test Equipment (BITE)|OK|OK|    
+f|Transmission|OK| OK  |    
+g| Horodatage et chronomètre| ||   
+g-a|Horodatage|OK| Inhibé  |   
+g-b|chronomètre|OK|  OK |   
+h|Bilan énergétique de la batterie|OK|  OK  |  
+i| Calcul |Vide| Vide |   
+j|Visualisation du contenu des échantillons|OK| Modifié  |    
+k| Mode sleep  | OK|Modifié|
 
