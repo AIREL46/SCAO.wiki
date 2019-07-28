@@ -12,5 +12,6 @@ Ce programme est une copie partielle du programme [e-p-433-v2.ino](https://githu
 [3] [IHM-wifi-serv.ino.ino](https://github.com/AIREL46/SCAO/blob/master/wifi/arduino/e-p-wifi-v2/IHM-wifi/IHM-wifi-serv.ino/IHM-wifi-serv.ino.ino)
 
 Ce programme est une adaptation de l’exemple arduino : [« wifi web server LED blink »](https://www.arduino.cc/en/Tutorial/Wifi101SimpleWebServerWiFi).
-Saisie de DC, choix du gabarit, stsp
+
+Il est complété de la saisie de DC, du choix du gabarit et de stsp.
 Ajout de la bibliothèque <RTCZero.h>
