@@ -10,4 +10,5 @@ Ce wiki à pour objet l'établissement de l'état des lieux du projet [Prototypa
 [3] [IHM-wifi-serv.ino.ino](https://github.com/AIREL46/SCAO/blob/master/wifi/arduino/e-p-wifi-v2/IHM-wifi/IHM-wifi-serv.ino/IHM-wifi-serv.ino.ino) :
 * Ce programme est une adaptation de l’exemple arduino : [« wifi web server LED blink »](https://www.arduino.cc/en/Tutorial/Wifi101SimpleWebServerWiFi).
 * La bibliothèque <RTCZero.h> est ajoutée
-* Il est complété de la saisie de DC, du choix du gabarit et de stsp.
+* Il est complété de la saisie de DC, du choix du gabarit et de stsp
+* il ne contient pas les fonctions de l'[e-p-433-v2.ino](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-433-v2/e-p-433-v2.ino).
