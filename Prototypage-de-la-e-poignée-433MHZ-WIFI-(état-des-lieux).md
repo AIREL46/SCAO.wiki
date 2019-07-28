@@ -2,14 +2,15 @@ Ce wiki à pour objet l'établissement de l'état des lieux du projet [Prototypa
 
 ## Identification des fichiers.ino
 [1] [e-p-wifi-v2.ino](https://github.com/AIREL46/SCAO/blob/master/wifi/arduino/e-p-wifi-v2/e-p-wifi-v2.ino)
-Adaptation du programme e-p-433-v2.ino
-ne contient aucun élément de la fonction IHM wifi
+
+Ce programme est une adaptation du programme [e-p-433-v2.ino](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-433-v2/e-p-433-v2.ino) il ne contient pas élément de la fonction IHM wifi.
 
 [2] [IHM-wifi.ino](https://github.com/AIREL46/SCAO/blob/master/wifi/arduino/e-p-wifi-v2/IHM-wifi/IHM-wifi.ino)
-copie partielle de e-p-433-v2.ino
-ne contient aucun élément de la fonction IHM wifi
+
+Ce programme est une copie partielle du programme [e-p-433-v2.ino](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-433-v2/e-p-433-v2.ino), il ne contient pas d'élément de la fonction IHM wifi
 
 [3] [IHM-wifi-serv.ino.ino](https://github.com/AIREL46/SCAO/blob/master/wifi/arduino/e-p-wifi-v2/IHM-wifi/IHM-wifi-serv.ino/IHM-wifi-serv.ino.ino)
-Adaptation de l’exemple arduino : « wifi web server LED blink »
+
+Ce programme est une adaptation de l’exemple arduino : [« wifi web server LED blink »](https://www.arduino.cc/en/Tutorial/Wifi101SimpleWebServerWiFi).
 Saisie de DC, choix du gabarit, stsp
 Ajout de la bibliothèque <RTCZero.h>
