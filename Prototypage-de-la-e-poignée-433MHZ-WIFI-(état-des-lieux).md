@@ -18,7 +18,7 @@ Ce wiki à pour objet l'établissement de l'état des lieux du projet [Prototypa
 * arduino_secrets.h
 * RTCZero : allows to use the RTC functionalities for MKR1000.
 ## Tableau comparatif
-Niv|Designation de la fonction | e-p-433-v2.ino | e-p-wifi-v2.ino | Lib1
+Niv|Designation de la fonction | e-p-433-v2.ino | e-p-wifi-v2.ino | Remarque
 ------------|------------|-------------|-------------|-------------
 a|IHM wifi |vide|vide|
 b | IHM clavier|OK|modifié | 
