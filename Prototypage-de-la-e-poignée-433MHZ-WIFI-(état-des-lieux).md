@@ -1,17 +1,13 @@
 Ce wiki à pour objet l'établissement de l'état des lieux du projet [Prototypage de la e poignée 433MHZ WIFI](https://github.com/AIREL46/SCAO/wiki/Prototypage-de-la-e-poign%C3%A9e-433MHZ-WIFI) conduit par [Baptiste Bouriau](https://www.baptistebouriau.fr/).
 
 ## Identification des fichiers.ino
-[1] [e-p-wifi-v2.ino](https://github.com/AIREL46/SCAO/blob/master/wifi/arduino/e-p-wifi-v2/e-p-wifi-v2.ino)
+[1] [e-p-wifi-v2.ino](https://github.com/AIREL46/SCAO/blob/master/wifi/arduino/e-p-wifi-v2/e-p-wifi-v2.ino) :
+* Ce programme est une adaptation du programme [e-p-433-v2.ino](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-433-v2/e-p-433-v2.ino) il ne contient pas élément de la fonction IHM wifi.
 
-Ce programme est une adaptation du programme [e-p-433-v2.ino](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-433-v2/e-p-433-v2.ino) il ne contient pas élément de la fonction IHM wifi.
+[2] [IHM-wifi.ino](https://github.com/AIREL46/SCAO/blob/master/wifi/arduino/e-p-wifi-v2/IHM-wifi/IHM-wifi.ino) :
+* Ce programme est une copie partielle du programme [e-p-433-v2.ino](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-433-v2/e-p-433-v2.ino), il ne contient pas d'élément de la fonction IHM wifi
 
-[2] [IHM-wifi.ino](https://github.com/AIREL46/SCAO/blob/master/wifi/arduino/e-p-wifi-v2/IHM-wifi/IHM-wifi.ino)
-
-Ce programme est une copie partielle du programme [e-p-433-v2.ino](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-433-v2/e-p-433-v2.ino), il ne contient pas d'élément de la fonction IHM wifi
-
-[3] [IHM-wifi-serv.ino.ino](https://github.com/AIREL46/SCAO/blob/master/wifi/arduino/e-p-wifi-v2/IHM-wifi/IHM-wifi-serv.ino/IHM-wifi-serv.ino.ino)
-
-Ce programme est une adaptation de l’exemple arduino : [« wifi web server LED blink »](https://www.arduino.cc/en/Tutorial/Wifi101SimpleWebServerWiFi).
-
-Il est complété de la saisie de DC, du choix du gabarit et de stsp.
-Ajout de la bibliothèque <RTCZero.h>
+[3] [IHM-wifi-serv.ino.ino](https://github.com/AIREL46/SCAO/blob/master/wifi/arduino/e-p-wifi-v2/IHM-wifi/IHM-wifi-serv.ino/IHM-wifi-serv.ino.ino) :
+* Ce programme est une adaptation de l’exemple arduino : [« wifi web server LED blink »](https://www.arduino.cc/en/Tutorial/Wifi101SimpleWebServerWiFi).
+* La bibliothèque <RTCZero.h> est ajoutée
+* Il est complété de la saisie de DC, du choix du gabarit et de stsp.
