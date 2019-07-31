@@ -13,10 +13,16 @@ Ce wiki à pour objet l'établissement de l'état des lieux du projet [Prototypa
 * Il est complété de la saisie de DC, du choix du gabarit et de stsp
 * il ne contient pas les fonctions de l'[e-p-433-v2.ino](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-433-v2/e-p-433-v2.ino).
 ## Les bibliothèques logicielles : 
-* SPI : this library allows you to communicate with SPI (Serial Peripheral Interface) devices, with the Arduino as the master device. 
-* WiFiNINA : this library allows you to use the Arduino MKR 1010 capabilities. 
+* ArduinoLowPower
 * arduino_secrets.h
-* RTCZero : allows to use the RTC functionalities for MKR1000.
+* Chrono
+* digitalWriteFast
+* OneWire
+* RTCZero : allows to use the RTC functionalities for MKR1000
+* Time (TimeLib.h)
+* SPI : this library allows you to communicate with SPI (Serial Peripheral Interface) devices, with the Arduino as the master device.
+* VirtualWire
+* WiFiNINA : this library allows you to use the Arduino MKR 1010 capabilities.
 ## Tableau comparatif
 Niv|Designation de la fonction | e-p-433-v2.ino | e-p-wifi-v2.ino | Remarque
 ------------|------------|-------------|-------------|-------------
