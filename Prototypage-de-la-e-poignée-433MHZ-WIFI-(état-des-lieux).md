@@ -17,7 +17,10 @@ Les bibliothèques logicielles doivent être compatibles au monde de l'Arduino. 
 * ArduinoLowPower
 * arduino_secrets.h
 * Chrono
-* digitalWriteFast
+* digitalWriteFast :
+  * https://github.com/watterott/Arduino-Libs.git
+  * ce clonage va installer plusieures bibliothèques logicielles sous le répertoire Arduino-Libs
+  * il convient de créer un répertoire digitalWriteFast puis avec la commande mv de déplacer le contenu de Arduino-Libs/digitalWriteFast
 * OneWire
 * RTCZero : allows to use the RTC functionalities for MKR1000
 * Time (TimeLib.h)
