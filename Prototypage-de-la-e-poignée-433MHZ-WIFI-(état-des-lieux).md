@@ -14,7 +14,7 @@ Ce wiki à pour objet l'établissement de l'état des lieux du projet [Prototypa
 * il ne contient pas les fonctions de l'[e-p-433-v2.ino](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-433-v2/e-p-433-v2.ino).
 ## Les bibliothèques logicielles : 
 Les bibliothèques logicielles doivent être compatibles au monde de l'Arduino. Il convient de faire attention car sous le même nom, il en existe plusieures. Si une bibliothèque n'est pas la bonne, lors de la phase de vérification, le compilateur génère une erreur.
-* ArduinoLowPower
+* ArduinoLowPower https://github.com/arduino-libraries/ArduinoLowPower.git
 * arduino_secrets.h
 * Chrono
 * digitalWriteFast :
