@@ -47,4 +47,4 @@ j|Visualisation du contenu des échantillons|OK| Modifié  |
 k| Mode sleep  | OK|Modifié|
 
 ## Battery LI-ON vide
-[Batterie LI-ON vide](https://github.com/AIREL46/SCAO/blob/master/wiki/bat-LI-ION-vide.png)
+![Batterie LI-ON vide](https://github.com/AIREL46/SCAO/blob/master/wiki/bat-LI-ION-vide.png)
