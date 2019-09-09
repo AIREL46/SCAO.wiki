@@ -51,7 +51,7 @@ Dans le but de mesurer le courant ibat, le schéma électrique initial prévoit 
 
 L'inconvénient de ce mauvais montage est que la batterie n'a fait que se décharger jusqu'à passer en dessous de la tension de cut-off. Une mesure avec le multimètre affiche une tension nulle.
 
-Conclusion, après avoir supprimé la résistance, le chargeur n'a pas fonctionné car il n'est pas prévu pour gérer cette situation. [En effet ce type de batterie ne tolère pas la décharge compléte](https://www.masolise.com/PBFAQ.asp?Question=J%27ai+compl%E8tement+vid%E9+ma+batterie+moto+en+ayant+laiss%E9+allum%E9+mes+feux+est%2Delle+morte+%3F&ItmID=215220). Voici
+Conclusion, après avoir supprimé la résistance, le chargeur n'a pas fonctionné car il n'est pas prévu pour gérer ce genre de situation. [En effet ce type de batterie ne tolère pas la décharge compléte](https://www.masolise.com/PBFAQ.asp?Question=J%27ai+compl%E8tement+vid%E9+ma+batterie+moto+en+ayant+laiss%E9+allum%E9+mes+feux+est%2Delle+morte+%3F&ItmID=215220). Voici
 [une ébauche de solution](https://www.masolise.com/PBFAQ.asp?Question=J%27ai+compl%E8tement+vid%E9+ma+batterie+moto+en+ayant+laiss%E9+allum%E9+mes+feux+est%2Delle+morte+%3F&ItmID=215220), mais par précaution, je m'oriente vers une charge lente selon le schéma ci-dessous :
 ![Batterie LI-ON vide](https://github.com/AIREL46/SCAO/blob/master/wiki/bat-LI-ION-vide.png)
 Ce montage utilise un chargeur de marque Apple, une résistance de 10 Ohms et un multimètre qui réalise la mesure de la tension continue aux bornes de la batterie. La résistance permet de limiter le courant, elle est calculée avec l'hypotèse que la batterie est en court-circuit (le pire des cas) et en respectant le courant maximal que le chargeur peut débité, ce qui donne :
