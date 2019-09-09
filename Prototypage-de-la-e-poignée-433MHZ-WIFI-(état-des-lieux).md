@@ -57,6 +57,7 @@ Conclusion, après avoir supprimé la résistance, le chargeur n'a pas fonctionn
 Ce montage utilise un chargeur de marque Apple, une résistance de 10 Ohms et un multimètre qui réalise la mesure de la tension continue aux bornes de la batterie. La résistance permet de limiter le courant, elle est calculée avec l'hypotèse que la batterie est en court-circuit (le pire des cas) et en respectant le courant maximal que le chargeur peut débité, ce qui donne :
 
 <code>ibat = 5/0.5 = 10 Ohms</code>
+
 Deux minutes après la mise sous tension, la valeur de Vbat atteint 3.232 Volts, 30 minutes plus tard, elle est de 3.417 Volts.
 
 Ensuite, la batterie est reconnectée au microcontrôleur et le chargeur de ce dernier continue la charge normalement.
