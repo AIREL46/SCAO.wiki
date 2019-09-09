@@ -47,4 +47,7 @@ j|Visualisation du contenu des échantillons|OK| Modifié  |
 k| Mode sleep  | OK|Modifié|
 
 ## Battery LI-ON vide
+Dans le but de mesurer le courant ibat, le schéma électrique initial prévoit une résistance de 1 Ohm montée en série entre le + de batterie et l'entrée sur l'embase du microcontrôleur MKR wifi 1010. Hors l'expérience a montré que la présence de cette résistance est incompatible avec le fonctionnement du chargeur (BQ24195L) embarqué dans le microcontrôleur. De ce fait cette résistance est supprimée.
+L'inconvénient de ce mauvais montage est que la batterie n'a fait que se décharger jusqu'à passer en dessous de la tension de cut-off. Une mesure avec le multimètre affiche une tension nulle. Conclusion, après avoir supprimé la résistance, le chargeur n'a pas fonctionné. [En effet ce type de batterie ne tolère pas la décharge compléte](https://www.masolise.com/PBFAQ.asp?Question=J%27ai+compl%E8tement+vid%E9+ma+batterie+moto+en+ayant+laiss%E9+allum%E9+mes+feux+est%2Delle+morte+%3F&ItmID=215220).
+[Une ébauche de solution](https://www.masolise.com/PBFAQ.asp?Question=J%27ai+compl%E8tement+vid%E9+ma+batterie+moto+en+ayant+laiss%E9+allum%E9+mes+feux+est%2Delle+morte+%3F&ItmID=215220), mais par précaution, je m'oriente vers une charge lente selon le schéma ci-dessous :
 ![Batterie LI-ON vide](https://github.com/AIREL46/SCAO/blob/master/wiki/bat-LI-ION-vide.png)
