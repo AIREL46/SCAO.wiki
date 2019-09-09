@@ -55,4 +55,7 @@ Conclusion, après avoir supprimé la résistance, le chargeur n'a pas fonctionn
 [une ébauche de solution](https://www.masolise.com/PBFAQ.asp?Question=J%27ai+compl%E8tement+vid%E9+ma+batterie+moto+en+ayant+laiss%E9+allum%E9+mes+feux+est%2Delle+morte+%3F&ItmID=215220), mais par précaution, je m'oriente vers une charge lente selon le schéma ci-dessous :
 ![Batterie LI-ON vide](https://github.com/AIREL46/SCAO/blob/master/wiki/bat-LI-ION-vide.png)
 Ce montage utilise un chargeur de marque Apple, une résistance de 10 Ohms et un multimètre qui réalise la mesure de la tension continue aux bornes de la batterie. La résistance permet de limiter le courant, elle est calculé avec l'hypotèse que la batterie est en court-circuit (le pire des cas) et en respectant le courant maximal que le chargeur peut débité, ce qui donne :
-<center><code>ibat = 5/0.5 = 10 Ohms</code></center>
+<code>ibat = 5/0.5 = 10 Ohms</code>
+Deux minutes après la mise sous tension, la valeur de Vbat atteint 3.232 Volts, 30 minutes plus tard, elle est de 3.417 Volts.
+
+Ensuite, la batterie est reconnectée au microcontrôleur et le chargeur de ce dernier continue la charge normalement.
