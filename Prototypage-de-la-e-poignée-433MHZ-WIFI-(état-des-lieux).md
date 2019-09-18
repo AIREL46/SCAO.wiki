@@ -61,3 +61,5 @@ Ce montage utilise un chargeur de marque Apple, une résistance de 10 Ohms et un
 Deux minutes après la mise sous tension, la valeur de Vbat atteint 3.232 Volts, 30 minutes plus tard, elle est de 3.417 Volts.
 
 Ensuite, la batterie est reconnectée au microcontrôleur et le chargeur de ce dernier continue la charge normalement.
+## Câblage sur la breadboard
+![breadboard](https://github.com/AIREL46/SCAO/blob/master/Ping/LibreCAD/breadboard.png)
