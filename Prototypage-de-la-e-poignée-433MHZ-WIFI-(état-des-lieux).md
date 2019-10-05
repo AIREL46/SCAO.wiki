@@ -64,4 +64,4 @@ Ensuite, la batterie est reconnectée au microcontrôleur et le chargeur de ce d
 ## Câblage sur la breadboard
 ![breadboard](https://github.com/AIREL46/SCAO/blob/master/Ping/LibreCAD/breadboard.png)
 ## SCI
-![SCI](wiki/sci.png)
+![SCI]()
