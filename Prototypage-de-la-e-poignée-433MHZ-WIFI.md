@@ -10,13 +10,13 @@ Ici sera détaillé et explicité toutes les différences par rapport à la [[e-
 
 # Objet
 
-La e poignée 433MHZ WIFI est la version sans fil de la [[e poignée 433MHZ V2| Prototypage de la e poignée 433MHZ V2]]. Elle reprend les même principes et est pilotée via une application mobile.
+La e poignée WIFI est la version sans fil de la [[e poignée 433MHZ V2| Prototypage de la e poignée 433MHZ V2]]. Elle reprend les même principes et est pilotée via une application mobile.
 
 # Description physique
 
-![Assemblage de la e-p-433-wifi](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/Assemblage_f_wifi.png)
+![Assemblage de la e-p-wifi](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/Assemblage_f_wifi.png)
 
-La e-p-433-wifi communique avec le e-rupteur par radio et avec un smartphone par wifi. Elle est équipé de 2 thermomètres digitaux, une batterie Li-ion 1200mA/h, d'un microcontrôleur Arduino MKR wifi 1010 et un émetteur 433 MHZ. Les composants électroniques sont regroupés sur une breadboard Arduino.
+La e-p-wifi communique avec un smartphone par wifi. Elle est équipé de 2 thermomètres digitaux, une batterie Li-ion 1200mA/h, d'un microcontrôleur Arduino MKR wifi 1010. Les composants électroniques sont regroupés sur une breadboard Arduino.
 
 # Nomenclature
 
@@ -51,7 +51,7 @@ Niv|Designation | Founisseur | Type | Reference| Rep | Qty
 
 # Description fonctionnelle
 
-![Schéma fonctionnel de la e-p-433-wifi](https://github.com/AIREL46/SCAO/blob/master/wifi/inkscape/e-p-433-wifi.png)
+![Schéma fonctionnel de la e-p-wifi](https://github.com/AIREL46/SCAO/blob/master/wifi/inkscape/e-p-433-wifi.png)
 
 La e-p-433-wifi reprend la fonction de base de la e-p-433-v2 avec, en plus, une fonction wifi, le but étant d'améliorer l'IHM et de communiquer avec la poignée à distance grâce à son smartphone.
 
