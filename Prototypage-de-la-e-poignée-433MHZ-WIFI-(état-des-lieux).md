@@ -65,3 +65,8 @@ Ensuite, la batterie est reconnectée au microcontrôleur et le chargeur de ce d
 ![breadboard](https://github.com/AIREL46/SCAO/blob/master/Ping/LibreCAD/breadboard.png)
 ## SCI
 ![SCI](https://github.com/AIREL46/SCAO/blob/master/wiki/sci.png)
+## MKR WIFI 1010
+### Modélisation 2D
+![MKR wifi 1010 2D](https://github.com/AIREL46/SCAO/blob/master/Ping/LibreCAD/MKR1010.png)
+### Modélisation 3D
+![MKR wifi 1010 3D](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/MKR1010.png)
