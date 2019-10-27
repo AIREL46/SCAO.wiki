@@ -48,3 +48,10 @@ La modélisation 2D est réalisée sous [Librecad](https://librecad.org/) le fic
 ### Modélisation 3D
 La modélisation 3D est réalisée sous [openscad](https://www.openscad.org/) à partir du fichier [Librecad](https://librecad.org/) [MKR1010.dxf](https://github.com/AIREL46/SCAO/blob/master/Ping/LibreCAD/MKR1010.dxf), le fichier est [MKR1010.scad](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/MKR1010.scad). En final le dessin est exporté en un fichier [MKR1010.png](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/MKR1010.png) qui est celui représenté ci-dessous :
 ![MKR wifi 1010 3D](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/MKR1010.png)
+## Shield MKR WIFI 1010
+### Modélisation 2D
+La modélisation 2D est réalisée sous [Librecad](https://librecad.org/) le fichier correspondant est [MKR1010.dxf](https://github.com/AIREL46/SCAO/blob/master/Ping/LibreCAD/MKR1010-shield.dxf). Une exportation permet de générer un premier fichier [MKR1010-shield.pdf](https://github.com/AIREL46/SCAO/blob/master/Ping/LibreCAD/MKR1010-shield.pdf). Ensuite sous le logiciel [inkscape](https://inkscape.org/fr/) des légendes sont ajoutées. En final le dessin est exporté en un fichier [MKR1010-shield.png](https://github.com/AIREL46/SCAO/blob/master/Ping/LibreCAD/MKR1010-shield.png) qui est celui représenté ci-dessous :
+![MKR wifi 1010 2D](https://github.com/AIREL46/SCAO/blob/master/Ping/LibreCAD/MKR1010-shield.png)
+### Modélisation 3D
+La modélisation 3D est réalisée sous [openscad](https://www.openscad.org/) à partir du fichier [Librecad](https://librecad.org/) [MKR1010-shield.dxf](https://github.com/AIREL46/SCAO/blob/master/Ping/LibreCAD/MKR1010-shield.dxf), le fichier est [MKR1010-shield.scad](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/MKR1010-shield.scad). En final le dessin est exporté en un fichier [MKR1010-shield.png](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/MKR1010-shield.png) qui est celui représenté ci-dessous :
+![MKR wifi 1010 3D](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/MKR1010.png)
