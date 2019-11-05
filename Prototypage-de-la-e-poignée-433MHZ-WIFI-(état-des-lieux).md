@@ -56,4 +56,4 @@ La modélisation 2D est réalisée sous [Librecad](https://librecad.org/) le fic
 La modélisation 3D est réalisée sous [openscad](https://www.openscad.org/) à partir du fichier [Librecad](https://librecad.org/) [MKR1010-shield.dxf](https://github.com/AIREL46/SCAO/blob/master/Ping/LibreCAD/MKR1010-shield.dxf), le fichier est [MKR1010-shield.scad](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/MKR1010-shield.scad). En final le dessin est exporté en un fichier [MKR1010-shield.png](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/MKR1010-shield.png) qui est celui représenté ci-dessous :
 ![MKR wifi 1010 3D](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/MKR1010-shield.png)
 ### Assemblage de la e-p-wifi
-![Assemblage e-p-wifi](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/Assemblage_f.png)
+![Assemblage e-p-wifi](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/Assemblage_g.png)
