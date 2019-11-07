@@ -57,3 +57,5 @@ La modélisation 3D est réalisée sous [openscad](https://www.openscad.org/) à
 ![MKR wifi 1010 3D](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/MKR1010-shield.png)
 ### Assemblage de la e-p-wifi
 ![Assemblage e-p-wifi](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/Assemblage_g.png)
+### Schéma électrique du shield MKR wifi 1010
+![Shield MKR 1010](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-wifi-shield/e-p-wifi.png)
