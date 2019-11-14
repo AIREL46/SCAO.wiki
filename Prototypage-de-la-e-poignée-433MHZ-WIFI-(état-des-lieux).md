@@ -61,11 +61,11 @@ La modélisation 3D est réalisée sous [openscad](https://www.openscad.org/) à
 ![Shield MKR 1010](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-wifi-shield/e-p-wifi.png)
 ### Mesures
 #### Mesures des tensions continues
-Les mesures des tensions continues sont réalisées selon les étapes suivantes :
+Les mesures des tensions continues sont réalisées, pour chacune, selon les étapes suivantes :
 * la tension analogique à mesurer est divisée par deux à l'aide d'un pont diviseur dont les 2 résistances sont d'égales valeurs
 * cette valeur moitié est appliquée sur une entrée analogique du microcontrôleur MKR wifi 1010 qui effectue successivement :
-** la conversion analogique digitale sur 12 bits
-** le changement d'échelle à l'aide de la fonction map() qui définit la 1/2 valeur
-** la multiplication par 2.
+*  la conversion analogique digitale sur 12 bits
+*  le changement d'échelle à l'aide de la fonction map() qui définit la 1/2 valeur
+*  la multiplication par 2.
 * 
 ![map](https://github.com/AIREL46/SCAO/blob/master/wiki/map.png)
