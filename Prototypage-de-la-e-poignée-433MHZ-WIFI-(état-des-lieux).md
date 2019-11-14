@@ -67,6 +67,8 @@ Les mesures des tensions continues sont réalisées, pour chacune, selon les ét
   * la conversion analogique digitale sur 12 bits
   * le changement d'échelle à l'aide de la fonction map() qui définit la 1/2 valeur
   * la multiplication par 2.
-La figure ci-dessous illustre les étames décrites ci-dessus.
+
+La figure ci-dessous illustre les étapes décrites ci-dessus.
+
 La précision de la mesure est donnée par le bit de poids faible soit 3300/4095 = 0.8 mV
 ![map](https://github.com/AIREL46/SCAO/blob/master/wiki/map.png)
