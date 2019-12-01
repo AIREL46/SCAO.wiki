@@ -1,6 +1,6 @@
 Pour construire un [ordinateur personnel](https://fr.wikipedia.org/wiki/Ordinateur_personnel), il est nécessaire d'en comprendre le fonctionnement global.
 ## Schéma synoptique d'un PC
-![Schéma synoptique d'un PC](https://www.google.com/imgres?imgurl=http%3A%2F%2Fwww.electronique-et-informatique.fr%2FElectronique-et-Informatique%2FDigit%2FProc_ordi%2FImages%2FSchema_synoptique_d_un_Micro_ordinateur.GIF&imgrefurl=http%3A%2F%2Fwww.electronique-et-informatique.fr%2FElectronique-et-Informatique%2FDigit%2FProc_ordi%2FPratiques_Ordinateurs%2FMicro_ordinateurs.php&docid=aS7lsTaTm4UgiM&tbnid=IDiLPacMiR-EFM%3A&vet=10ahUKEwjj2o35jJXmAhWwzoUKHXHBDRAQMwhQKAAwAA..i&w=589&h=691&client=ubuntu&bih=629&biw=1229&q=Sch%C3%A9ma%20synoptique%20PC&ved=0ahUKEwjj2o35jJXmAhWwzoUKHXHBDRAQMwhQKAAwAA&iact=mrc&uact=8)
+![Schéma synoptique d'un PC](https://www.google.com/search?hs=jOX&channel=fs&q=Sch%C3%A9ma+synoptique+PC&tbm=isch&source=univ&client=ubuntu&sa=X&ved=2ahUKEwiK9-jijJXmAhWEyIUKHeRuC4oQ4216BAgJECM&biw=1229&bih=629#imgrc=_)
 ## Schéma synoptique de la carte mère
 ![Synoptique de la carte mère](https://langlade.pagesperso-orange.fr/presenter/technics/images/synoptic1.gif)
 ## L'achat des composants
