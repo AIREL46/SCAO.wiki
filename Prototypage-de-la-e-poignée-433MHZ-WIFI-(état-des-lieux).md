@@ -72,3 +72,4 @@ La figure ci-dessous illustre les étapes décrites ci-dessus.
 
 La précision de la mesure est donnée par le bit de poids faible soit 3300/4095 = 0.8 mV
 ![map](https://github.com/AIREL46/SCAO/blob/master/wiki/map.png)
+![](https://langlade.pagesperso-orange.fr/presenter/technics/images/synoptic1.gif)
