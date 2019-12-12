@@ -4,6 +4,10 @@ Pour construire un [ordinateur personnel](https://fr.wikipedia.org/wiki/Ordinate
 ## Schéma synoptique de la carte mère
 ![Synoptique de la carte mère](https://langlade.pagesperso-orange.fr/presenter/technics/images/synoptic1.gif)
 ## L'achat des composants
+### Materiels.net
+[Materiel.net](https://secure.materiel.net/Cart)
+### Conrad
+[Conrad](https://www.conrad.fr/panier)
 ## Guide d'installation
 Le [Guide de montage PC, Monter soi-même son PC](https://www.config-gamer.fr/les-guides/guide-installation/guide-de-montage-pc-monter-soi-meme-son-pc.html)
 ## Comment monter votre propre PC
