@@ -13,6 +13,8 @@ Pour construire un [ordinateur personnel](https://fr.wikipedia.org/wiki/Ordinate
 ### Front panel connectors
 [Nanoxia Front-Panel Extension, 30 cm, Single Sleeves](https://www.quietpc.com/na-front-panel-ss)
 
+[Lien fablabo](https://fablabo.net/wiki/Atelier_logiciel#How_to_connect_Front_Panel_Connectors_to_the_Motherboard)
+
 ## Guide d'installation
 Le [Guide de montage PC, Monter soi-même son PC](https://www.config-gamer.fr/les-guides/guide-installation/guide-de-montage-pc-monter-soi-meme-son-pc.html)
 ## Comment monter votre propre PC
