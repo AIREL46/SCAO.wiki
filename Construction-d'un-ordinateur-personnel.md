@@ -27,14 +27,14 @@ Cette fonction "front panel" se concrétise par des sous-ensembles séparés :
 Ces sous-ensembles sont connectés à des embases spécifiques de la carte mère. Il est donc essentiel de vérifier au préalable la compatibilté de leur connectique.
 ### Front panel connectors
 Pour réaliser cette fonction la compatibilité de la connectique des connecteurs vis à vis de l'embase de la carte mère est essentiel. Pour cette raison l'approvisionnement du câble ci-dessous me semble adéquat :
+
 [Nanoxia Front-Panel Extension, 30 cm, Single Sleeves](https://www.quietpc.com/na-front-panel-ss)
 
 Par contre :
-* la nature des câbles n'est pas critique puiqu'ils ne véhiculent que des courants continus.
-* l'approvisionnement des composants (boutons poussoir, leds) peut se faire librement en prêtant attention au courant traversé par les leds.
-
-[Lien fablabo](https://fablabo.net/wiki/Atelier_logiciel#How_to_connect_Front_Panel_Connectors_to_the_Motherboard)
+* la nature des câbles supplémentaires (vers le pupitre) n'est pas critique puisqu'ils ne véhiculent que des courants continus.
+* l'approvisionnement des composants (boutons poussoir, leds) peut se faire librement en prêtant attention au courant traversé par les leds.( voir le lien [Lien fablabo](https://fablabo.net/wiki/Atelier_logiciel#How_to_connect_Front_Panel_Connectors_to_the_Motherboard)).
 ### Front panel USB ports
+Dans ce cas la connectique et la nature du câble sont essentiels car le flux d'informations circule à grande vitesse.
 [Front panel USB ports](https://i-tec.cz/fr/produkt/u3extend-4/#detail)
 ## Guide d'installation
 Le [Guide de montage PC, Monter soi-même son PC](https://www.config-gamer.fr/les-guides/guide-installation/guide-de-montage-pc-monter-soi-meme-son-pc.html)
