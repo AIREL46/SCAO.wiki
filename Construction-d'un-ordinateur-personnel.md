@@ -11,7 +11,19 @@ Pour construire un [ordinateur personnel](https://fr.wikipedia.org/wiki/Ordinate
 
 [Documentation Digitus](https://www.digitus.info/en/products/network-and-server-racks/wall-mount-cabinets/mounted-wall-mouting-cabinets/dn-19-12-u/)
 ### Front panel
-Le front panel a pour objet de mettre à disposition de l'utilisateur : 2 boutons poussoir (ON/OFF et reset), 2 leds (témoin de mise sous tension et accès au disque dur), 2 embases USB complémentaires, 1 embase firewire, et des connecteurs audio. Ces accessoires sont généralement compris avec la fourniture du boîtier, par exemple [Antec-sonata-solo-white](http://www.manualsdir.com/manuals/46555/antec-sonata-solo-white.html?page=3).
+Le front panel a pour objet de mettre à disposition de l'utilisateur : 
+* 2 boutons poussoir (ON/OFF et reset), 2 leds (témoin de mise sous tension et accès au disque dur) inclus dans le "front panel connectors"
+* 2 embases USB complémentaires inclus dans le "front panel USB ports"
+* 1 embase firewire
+* des connecteurs audio.
+
+ Ces accessoires sont généralement compris avec la fourniture du boîtier, par exemple [Antec-sonata-solo-white](http://www.manualsdir.com/manuals/46555/antec-sonata-solo-white.html?page=3).
+
+Cette fonction "front panel" se concrétise par des sous-ensembles séparés :
+* Front panel connectors
+* Front panel USB ports
+* et autres front panel pour le fire wire, audio, etc...
+Ces sous-ensembles sont connectés à des embases spécifiques de la carte mère. Il est donc essentiel de de vérifier au préalable la compatibilté de la connectique du sous-ensemble.
 ### Front panel connectors
 [Nanoxia Front-Panel Extension, 30 cm, Single Sleeves](https://www.quietpc.com/na-front-panel-ss)
 
