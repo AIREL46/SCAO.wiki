@@ -23,9 +23,15 @@ Cette fonction "front panel" se concrétise par des sous-ensembles séparés :
 * Front panel connectors
 * Front panel USB ports
 * et autres front panel pour le fire wire, audio, etc...
-Ces sous-ensembles sont connectés à des embases spécifiques de la carte mère. Il est donc essentiel de de vérifier au préalable la compatibilté de la connectique du sous-ensemble.
+
+Ces sous-ensembles sont connectés à des embases spécifiques de la carte mère. Il est donc essentiel de vérifier au préalable la compatibilté de leur connectique.
 ### Front panel connectors
+Pour réaliser cette fonction la compatibilité de la connectique des connecteurs vis à vis de l'embase de la carte mère est essentiel. Pour cette raison l'approvisionnement du câble ci-dessous me semble adéquat :
 [Nanoxia Front-Panel Extension, 30 cm, Single Sleeves](https://www.quietpc.com/na-front-panel-ss)
+
+Par contre :
+* la nature des câbles n'est pas critique puiqu'ils ne véhiculent que des courants continus.
+* l'approvisionnement des composants (boutons poussoir, leds) peut se faire librement en prêtant attention au courant traversé par les leds.
 
 [Lien fablabo](https://fablabo.net/wiki/Atelier_logiciel#How_to_connect_Front_Panel_Connectors_to_the_Motherboard)
 ### Front panel USB ports
