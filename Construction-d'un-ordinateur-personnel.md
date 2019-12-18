@@ -10,11 +10,14 @@ Pour construire un [ordinateur personnel](https://fr.wikipedia.org/wiki/Ordinate
 [Conrad](https://www.conrad.fr/panier)
 
 [Documentation Digitus](https://www.digitus.info/en/products/network-and-server-racks/wall-mount-cabinets/mounted-wall-mouting-cabinets/dn-19-12-u/)
+### Front panel
+Le front panel a pour objet de mettre à disposition de l'utilisateur : 2 boutons poussoir (ON/OFF et reset), 2 leds (témoin de mise sous tension et accès au disque dur), 2 embases USB complémentaires, 1 embase firewire, et des connecteurs audio. Ces accessoires sont généralement compris avec la fourniture du boîtier, par exemple [Antec-sonata-solo-white](http://www.manualsdir.com/manuals/46555/antec-sonata-solo-white.html?page=3).
 ### Front panel connectors
 [Nanoxia Front-Panel Extension, 30 cm, Single Sleeves](https://www.quietpc.com/na-front-panel-ss)
 
 [Lien fablabo](https://fablabo.net/wiki/Atelier_logiciel#How_to_connect_Front_Panel_Connectors_to_the_Motherboard)
-
+### Front panel USB ports
+[Front panel USB ports](https://i-tec.cz/fr/produkt/u3extend-4/#detail)
 ## Guide d'installation
 Le [Guide de montage PC, Monter soi-même son PC](https://www.config-gamer.fr/les-guides/guide-installation/guide-de-montage-pc-monter-soi-meme-son-pc.html)
 ## Comment monter votre propre PC
