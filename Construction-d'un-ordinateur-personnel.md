@@ -12,6 +12,7 @@ Pour construire un [ordinateur personnel](https://fr.wikipedia.org/wiki/Ordinate
 [Conrad](https://www.conrad.fr/panier)
 
 [Documentation Digitus](https://www.digitus.info/en/products/network-and-server-racks/wall-mount-cabinets/mounted-wall-mouting-cabinets/dn-19-12-u/)
+[intellinetsolutions.com](https://intellinetsolutions.com/racks-cabinets-and-accessories.html)
 ### Front panel
 Le front panel a pour objet de mettre à disposition de l'utilisateur : 
 * 2 boutons poussoir (ON/OFF et reset), 2 leds (témoin de mise sous tension et accès au disque dur) inclus dans le "front panel connectors"
