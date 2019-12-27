@@ -10,6 +10,7 @@ Pour construire un [ordinateur personnel](https://fr.wikipedia.org/wiki/Ordinate
 [Manuel d'utilisation de la carte mère Asus PRIME_H270-PLUS ](https://dlcdnets.asus.com/pub/ASUS/mb/LGA1151/PRIME_H270-PLUS/F12007_PRIME_H270-PLUS_UM_WEB.pdf)
 ### Conrad
 [Conrad](https://www.conrad.fr/panier)
+
 Questions envoyées chez Conrad :
 * 1) Les tablettes (plaques de sol) Intellinet sont montées et fixées en face avant. Sont-elles maintenues latéralement ? Quels sont les accessoires fournis ?
 * 2) Concernant le boîtier mural 19" Digitus, quel est le contenu du kit d'installation ? et existe-t-il un guide utilisateur ?
