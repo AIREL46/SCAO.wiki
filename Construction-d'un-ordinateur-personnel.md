@@ -3,8 +3,10 @@ Pour construire un [ordinateur personnel](https://fr.wikipedia.org/wiki/Ordinate
 ![Schéma synoptique d'un PC](http://www.electronique-et-informatique.fr/Electronique-et-Informatique/Digit/Proc_ordi/Images/Schema_synoptique_d_un_Micro_ordinateur.GIF)
 ## Schéma synoptique de la carte mère
 ![Synoptique de la carte mère](https://langlade.pagesperso-orange.fr/presenter/technics/images/synoptic1.gif)
+
 ## Réparation de l'ordinateur ASUS
 [Carte mère ASUS](https://www.asus.com/Motherboards/P5Q/)
+
 [Guide d’installation de la carte mère](https://www.asus.com/Motherboards/P5Q/HelpDesk_Manual/)
 
 
