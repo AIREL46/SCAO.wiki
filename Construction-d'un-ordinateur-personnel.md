@@ -25,6 +25,7 @@ Pour construire un [ordinateur personnel](https://fr.wikipedia.org/wiki/Ordinate
 [Baie informatique pour serveur](https://fr.rs-online.com/web/p/baies-informatiques-pour-serveur/8020336/)
 ### Conrad
 [Conrad](https://www.conrad.fr/panier)
+### [Gigamedia](https://www.gigamedia.net/#)
 
 Questions envoyées chez Conrad :
 * 1) Les tablettes (plaques de sol) Intellinet sont montées et fixées en face avant. Sont-elles maintenues latéralement ? Quels sont les accessoires fournis ?
