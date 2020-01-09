@@ -7,7 +7,7 @@ Pour construire un [ordinateur personnel](https://fr.wikipedia.org/wiki/Ordinate
 ## Réparation de l'ordinateur ASUS
 [Carte mère ASUS](https://www.asus.com/Motherboards/P5Q/)
 
-[Acheter la carte mère P5Q](https://www.cdiscount.com/informatique/r-carte+mere+asus+p5q.html#_his_)
+[Acheter la carte mère P5Q](https://www.ebay.fr/itm/ASUS-P5Q-Pro-Intel-P45-Mainboard-ATX-Sockel-775-6618/113167561891?hash=item1a594ff4a3:g:D5YAAOSwv5Nc3orS)
 
 [Guide d’installation de la carte mère](https://www.asus.com/Motherboards/P5Q/HelpDesk_Manual/)
 
