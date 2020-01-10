@@ -6,11 +6,13 @@ Pour construire un [ordinateur personnel](https://fr.wikipedia.org/wiki/Ordinate
 
 ## Réparation de l'ordinateur ASUS
 ![Carte mère P5Q installée dans l'ordinateur ASUS](https://github.com/AIREL46/SCAO/blob/master/wiki/p5q.JPG)
-
+### Comparaison entre la P5Q et la P5Q Pro
 [Carte mère ASUS P5Q](https://www.asus.com/Motherboards/P5Q/)
 
 [Carte mère ASUS P5Q Pro](https://www.asus.com/fr/Motherboards/P5Q_PRO/)
-
+La comparaison des spécifications des 2 cartes mères :
+* les 2 cartes semblent compatibles
+* les 2 cartes ont des dimensions différentes (facteur de forme), en pouces : 12X8.8 (P5Q) et 12X9.6 (P5Q Pro).
 [Acheter la carte mère P5Q](https://www.ebay.fr/itm/ASUS-P5Q-Pro-Intel-P45-Mainboard-ATX-Sockel-775-6618/113167561891?hash=item1a594ff4a3:g:D5YAAOSwv5Nc3orS)
 
 [Guide d’installation de la carte mère](https://www.asus.com/Motherboards/P5Q/HelpDesk_Manual/)
