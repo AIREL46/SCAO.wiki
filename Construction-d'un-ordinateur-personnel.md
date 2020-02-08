@@ -20,6 +20,9 @@ La comparaison des spécifications des 2 cartes mères :
 
 [Guide d’installation de la carte mère](https://www.asus.com/Motherboards/P5Q/HelpDesk_Manual/)
 
+Finalement la carte mère P5Q est remplacée par la PTS73
+
+[CARTE MERE IMEDIA PTS73 + INTEL CORE 2 QUAD Q6600 @ 4 X 2,40 GHZ + 4 GO DDR2](https://www.ebay.fr/itm/CARTE-MERE-IMEDIA-PTS73-INTEL-CORE-2-QUAD-Q6600-4-X-2-40-GHZ-4-GO-DDR2-/153649343875)
 
 ## L'achat des composants
 ### Materiels.net
