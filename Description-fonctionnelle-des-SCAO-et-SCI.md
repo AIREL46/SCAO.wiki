@@ -1,4 +1,4 @@
-Les fonctionnalités du [Système de Cuisson Assistée par Ordinateur (**SCAO**)](http://fablabo.net/wiki/SCAO) sont la mesure de la température sur le couvercle de la casserole, la modélisation culinaire et le réglage du flux thermique. La modélisation culinaire prend en compte les choix de l'utilisateur et la température mesurée. Elle façonne la trajectoire de température et réalise son suivi.
+Les fonctionnalités du [Système de Cuisson Assistée par Ordinateur (**SCAO**)](http://fablabo.net/wiki/SCAO) et du Système de Cuisson Intelligent (**SCI**)sont la mesure de la température sur le couvercle de la casserole, la modélisation culinaire et le réglage du flux thermique. La modélisation culinaire prend en compte les choix de l'utilisateur et la température mesurée. Elle façonne la trajectoire de température et réalise son suivi.
 
 Ces trois fonctionnalités sont complétées d'une fonction d'[IHM](https://fr.wikipedia.org/wiki/Interactions_homme-machine).
 # Mesure de la température
