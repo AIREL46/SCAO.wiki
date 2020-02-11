@@ -1,4 +1,4 @@
-Les fonctionnalités des systèmes de cuisson automatisée [**SCAO**](http://fablabo.net/wiki/SCAO) et **SCI** sont la mesure de la température sur le couvercle de la casserole, la régulation automatique de la température et le réglage du flux thermique. La régulation automatique de la température prend en compte les choix de l'utilisateur et la température mesurée. Elle façonne la trajectoire de température et réalise son suivi.
+Les fonctionnalités des systèmes de cuisson automatisée ([SCAO](http://fablabo.net/wiki/SCAO) et SCI) sont la mesure de la température sur le couvercle de la casserole, la régulation automatique de la température et le réglage du flux thermique. La régulation automatique de la température prend en compte les choix de l'utilisateur et la température mesurée. Elle façonne l'évolution de la température.
 
 Ces trois fonctionnalités sont complétées d'une fonction d'[IHM](https://fr.wikipedia.org/wiki/Interactions_homme-machine).
 # Mesure de la température
