@@ -1,4 +1,4 @@
-Les fonctionnalités du [Système de Cuisson Assistée par Ordinateur (**SCAO**)](http://fablabo.net/wiki/SCAO) et du Système de Cuisson Intelligent (**SCI**)sont la mesure de la température sur le couvercle de la casserole, la modélisation culinaire et le réglage du flux thermique. La modélisation culinaire prend en compte les choix de l'utilisateur et la température mesurée. Elle façonne la trajectoire de température et réalise son suivi.
+Les fonctionnalités des systèmes de cuisson automatisée [**SCAO**](http://fablabo.net/wiki/SCAO) et **SCI** sont la mesure de la température sur le couvercle de la casserole, la régulation automatique de la température et le réglage du flux thermique. La régulation automatique de la température prend en compte les choix de l'utilisateur et la température mesurée. Elle façonne la trajectoire de température et réalise son suivi.
 
 Ces trois fonctionnalités sont complétées d'une fonction d'[IHM](https://fr.wikipedia.org/wiki/Interactions_homme-machine).
 # Mesure de la température
@@ -16,7 +16,7 @@ La mesure de la température fait traditionnellement l'objet de 3 sous fonctions
 
 L'apparition des thermomètres digitaux apporte une organisation différente des 3 sous-fonctions décrites ci-dessus. Un exemple de thermomètre digital est le [DS18B20](https://datasheets.maximintegrated.com/en/ds/DS18B20.pdf) fabriqué par [Maxim integrated](https://www.maximintegrated.com/en.html).
 
-# Modélisation culinaire
+# Régulation automatique de la température
 L’IHM permet, avant le lancement du processus, de choisir à l’aide du sélecteur SEL un gabarit de cuisson parmi les 9 disponibles, de fixer la durée de chauffe DC1, après le lancement du processus, de connaître la durée restante jusqu’à la fin de chauffe et d’interrompre le déroulement du processus en utilisant le bouton poussoir ON/OFF en cas d’anomalie.
 
 Fig. 30![Définitions préliminaires du SCAO](https://github.com/AIREL46/SCAO/blob/master/wiki/definition_preliminaire.png)
@@ -35,7 +35,7 @@ Fig. 8![Auto compensateur](https://github.com/AIREL46/SCAO/blob/master/wiki/auto
 Fig. 15![Principe de fonctionnement](https://github.com/AIREL46/SCAO/blob/master/Brevet/SCAO/Power-point/Schema-fonctionnel.png)
 
 Fig. 6![Réglage du flux thermique](https://github.com/AIREL46/SCAO/blob/master/Brevet/SCAO/Power-point/Reglage-du-flux-thermique.png)
-En référence à l'[extrait du brevet](https://github.com/AIREL46/SCAO/blob/master/Brevet/SCAO/word/extrait-brevet.odt), la modélisation culinaire repose sur une régulation qui fait appel à une [commande prédictive (définition wikipédia)](https://fr.wikipedia.org/wiki/Commande_pr%C3%A9dictive).
+En référence à l'[extrait du brevet](https://github.com/AIREL46/SCAO/blob/master/Brevet/SCAO/word/extrait-brevet.odt), la régulation automatique de la température fait appel à une [commande prédictive (définition wikipédia)](https://fr.wikipedia.org/wiki/Commande_pr%C3%A9dictive).
 
 En référence au site wikipédia, le principe de cette technique est d'utiliser un modèle dynamique du processus à l'intérieur du contrôleur en temps réel afin d'anticiper le futur comportement du procédé.
 
