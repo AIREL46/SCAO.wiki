@@ -43,8 +43,9 @@ Ces paramètres sont mémorisés sous la forme d'un tableau dans le programme in
 ### La trajectoire de cuisson
 Fig. 4 - Gabarit **SEL**ecté = 5![Trajectoire](https://github.com/AIREL46/SCAO/blob/master/wiki/trajectoire.png)
 La courbe de la figure ci-dessus représente la trajectoire de température en fonction du temps. Elle est composée de deux segments :
-* le premier (phase 1) est une droite dont la pente est (T10%-Ti)/Tm
+* le premier (phase 1) est une droite dont la pente est **(T10%-Ti)/Tm**
 * le second (phase 2 et 3) est une courbe dont l'équation est :
+
 **Tc23 = T10% + (Tu - T10%).(1 – e – t/tau)**.
 
 ### Les trajectoires de cuisson
