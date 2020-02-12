@@ -1,4 +1,4 @@
-Les fonctionnalités des systèmes de cuisson automatisée ([SCAO](http://fablabo.net/wiki/SCAO) et SCI) sont la mesure de la température sur le couvercle de la casserole, la régulation automatique de la température et le réglage du flux thermique. La régulation automatique de la température prend en compte les choix de l'utilisateur et la température mesurée. Elle façonne l'évolution de la température.
+Les fonctionnalités des systèmes de cuisson automatisée ([SCAO](http://fablabo.net/wiki/SCAO) et SCI) sont la mesure de la température sur le couvercle de la casserole, la [régulation automatique](https://fr.wikipedia.org/wiki/R%C3%A9gulation_automatique) de la température et le réglage du flux thermique. La régulation automatique de la température prend en compte les choix de l'utilisateur et la température mesurée. Elle façonne l'évolution de la température.
 
 Ces trois fonctionnalités sont complétées d'une fonction d'[IHM](https://fr.wikipedia.org/wiki/Interactions_homme-machine).
 # IHM
@@ -21,23 +21,21 @@ L'apparition des thermomètres digitaux apporte une organisation différente des
 # Régulation automatique de la température
 En référence à l'[extrait du brevet](https://github.com/AIREL46/SCAO/blob/master/Brevet/SCAO/word/extrait-brevet.odt), la régulation automatique de la température fait appel à une [commande prédictive (définition wikipédia)](https://fr.wikipedia.org/wiki/Commande_pr%C3%A9dictive). Le principe de cette technique est d'utiliser un modèle dynamique du processus à l'intérieur du contrôleur en temps réel afin d'anticiper le futur comportement du procédé.
 ## Définitions préliminaires
+### La courbe T=f(t)
 Fig. 30![Définitions préliminaires du SCAO](https://github.com/AIREL46/SCAO/blob/master/wiki/definition_preliminaire.png)
 En référence à la figure ci-dessus, les définitions préliminaires sont établies à l’aide de la courbe T=f(t), selon l’axe des abscisses t, le déroulement du processus de cuisson est décomposé en quatre phases successives : la phase 1 dite inertielle, la phase 2 dite ascendante, la phase 3 dite de maintien, la phase 4  dite de post cuisson. L’axe des ordonnées T est jalonné de points caractéristiques, la température initiale Ti, quatre températures intermédiaires : T10%, T63%, T85%, T98% et la température imposée par l’utilisateur Tu. De ces premières définitions découlent implicitement celles du début et de la fin de chacune des quatre phases, de la durée de chauffe DC1, de la fin de chauffe FC1, de la durée de cuisson DC2 et de la fin de cuisson FC2. Ces définitions permettent la mise en place d’une organisation structurelle. Dans les faits, elles sont adaptées ou simplifiées au fur et à mesure de la réalisation de l’invention.
-
+### Les gabarits de cuisson
 Fig. 31![Tableau des gabarits](https://github.com/AIREL46/SCAO/blob/master/wiki/tablo-gabarits.png)
-
+### Les trajectoires de cuisson
 Fig. 4![Trajectoire](https://github.com/AIREL46/SCAO/blob/master/wiki/trajectoire.png)
 
 Fig. 12![Trajectoires](https://github.com/AIREL46/SCAO/blob/master/wiki/trajectoires.png)
-
+### Durée itérative de chauffe
 Fig. 6![Dich](https://github.com/AIREL46/SCAO/blob/master/wiki/Dich.png)
-
+### L'auto compensateur
 Fig. 8![Auto compensateur](https://github.com/AIREL46/SCAO/blob/master/wiki/auto-compensateur.png)
-
+## Principe de fonctionnement
 Fig. 15![Principe de fonctionnement](https://github.com/AIREL46/SCAO/blob/master/Brevet/SCAO/Power-point/Schema-fonctionnel.png)
-
-Fig. 6![Réglage du flux thermique](https://github.com/AIREL46/SCAO/blob/master/Brevet/SCAO/Power-point/Reglage-du-flux-thermique.png)
-
 Dans notre cas le modèle dynamique du processus est l'évolution de la température mesurée.
 En référence au brevet, pour calculer la température future Tf, comparons l’évolution dans le temps des variations de la température mesurée au déplacement d’une automobile, pour connaître par anticipation sa position future, en connaissant à l’instant t=0 sa position x0, sa vitesse V0 et son accélération A, il suffit d’appliquer la formule du Mouvement Rectiligne Uniformément Accéléré (MRUA) :
 
@@ -56,4 +54,4 @@ Où Vm est la vitesse de variation de la température mesurée obtenue en calcul
 où p est la période (durée d'une itération).
 
 # Réglage du flux thermique
-(à rédiger)
+Fig. 6![Réglage du flux thermique](https://github.com/AIREL46/SCAO/blob/master/Brevet/SCAO/Power-point/Reglage-du-flux-thermique.png)
