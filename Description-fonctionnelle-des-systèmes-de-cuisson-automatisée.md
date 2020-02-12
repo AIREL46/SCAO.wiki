@@ -41,10 +41,10 @@ Pour chaque valeur de gabarit **SEL**ectionnée, le tableau ci-dessous donne les
 Fig. 31![Tableau des gabarits](https://github.com/AIREL46/SCAO/blob/master/wiki/tablo-gabarits.png)
 Ces paramètres sont mémorisé sous forme de tableau dans le programme informatique de l'application. L'avantage de cette organisation est de pouvoir les modifier facilement lors de l'expérimentation.
 ### La trajectoire de cuisson
-Fig. 4![Trajectoire](https://github.com/AIREL46/SCAO/blob/master/wiki/trajectoire.png)
-La courbe de la figure ci-dessus représente la trajectoire de température en fonction du temps. Cette trajectoire doit être suivi par le système de cuisson. Elle est composée de deux segments :
-* le premier est une droite dont la pente est (T10%-Ti)/Tm
-* le second est une courbe dont l'équation est 
+Fig. 4 - Gabarit **SEL**ecté = 5![Trajectoire](https://github.com/AIREL46/SCAO/blob/master/wiki/trajectoire.png)
+La courbe de la figure ci-dessus représente la trajectoire de température en fonction du temps. Elle est composée de deux segments :
+* le premier (phase 1) est une droite dont la pente est (T10%-Ti)/Tm
+* le second (phase 2 et 3) est une courbe dont l'équation est **Tc23 = T10% + (Tu - T10%).(1 – e – t/tau)**.
 ### Les trajectoires de cuisson
 Fig. 12![Trajectoires](https://github.com/AIREL46/SCAO/blob/master/wiki/trajectoires.png)
 ### Durée itérative de chauffe
