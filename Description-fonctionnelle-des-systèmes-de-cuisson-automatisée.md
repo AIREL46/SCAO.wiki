@@ -53,8 +53,12 @@ La courbe de la figure ci-dessus représente la trajectoire de température en f
 
 ### Les trajectoires de cuisson
 Fig. 12![Trajectoires](https://github.com/AIREL46/SCAO/blob/master/wiki/trajectoires.png)
+Les courbes de la figure ci-dessus représentent les 9 trajectoires de température.
 ### Durée itérative de chauffe
-Fig. 6![Dich](https://github.com/AIREL46/SCAO/blob/master/wiki/Dich.png)
+Fig. 6 Gabarit SELecté=5![Dich](https://github.com/AIREL46/SCAO/blob/master/wiki/Dich.png)
+En référence à la figure ci-dessus, la **D**urée **i**térative de **ch**auffe (**Dich**) est une valeur calculée par le processeur à chaque itération selon la formule indiquée.
+
+Ici, SEL=5, p=30s, I=0,275, G=0,4, e=1 -> Dich=3,3s
 ### L'auto compensateur
 Fig. 8![Auto compensateur](https://github.com/AIREL46/SCAO/blob/master/wiki/auto-compensateur.png)
 ## Principe de fonctionnement
