@@ -1,7 +1,8 @@
-La description fonctionnelle des systèmes de cuisson automatisée ([SCAO](http://fablabo.net/wiki/SCAO) et SCI) décline 3 fontions distinctes :
+La description fonctionnelle des systèmes de cuisson automatisée ([SCAO](http://fablabo.net/wiki/SCAO) et SCI) décline 3 fonctions distinctes :
 * la mesure de la température sur le couvercle de la casserole
 * la [régulation automatique](https://fr.wikipedia.org/wiki/R%C3%A9gulation_automatique) de la température
 * le réglage du flux thermique. 
+
 Ces trois fonctions sont complétées d'une fonction d'[IHM](https://fr.wikipedia.org/wiki/Interactions_homme-machine).
 # IHM
 L’IHM permet, avant le lancement du processus, de choisir un gabarit de cuisson parmi les 9 disponibles, de fixer la durée de chauffe DC1, après le lancement du processus, de connaître la durée restante jusqu’à la fin de chauffe et d’interrompre le déroulement du processus en utilisant le bouton poussoir ON/OFF en cas d’anomalie.
