@@ -56,9 +56,13 @@ Fig. 12![Trajectoires](https://github.com/AIREL46/SCAO/blob/master/wiki/trajecto
 Les courbes de la figure ci-dessus représentent les 9 trajectoires de température.
 ### Durée itérative de chauffe
 Fig. 6 Gabarit SELecté=5![Dich](https://github.com/AIREL46/SCAO/blob/master/wiki/Dich.png)
-En référence à la figure ci-dessus, la **D**urée **i**térative de **ch**auffe (**Dich**) est une valeur calculée par le processeur à chaque itération selon la formule indiquée.
+En référence à la figure ci-dessus, la **D**urée **i**térative de **ch**auffe (**Dich**) est une valeur calculée par le processeur à chaque itération selon la formule indiquée, où :
+* **p** est la **p**ériode ou la durée de l'itération, paramètre issu du gabarit
+* **I** est l'**I**ntenstité, paramètre issu du gabarit
+* **G** est le **G**ain, paramètre issu du gabarit
+* **e** est l'**e**rreur, valeur calculée par l'autocompensateur
 
-Ici, SEL=5, p=30s, I=0,275, G=0,4, e=1 -> Dich=3,3s
+Ici, SEL=5, p=30s, I=0,275, G=0,4, G.e=0,3 -> Dich=2.475s
 ### L'auto compensateur
 Fig. 8![Auto compensateur](https://github.com/AIREL46/SCAO/blob/master/wiki/auto-compensateur.png)
 ## Principe de fonctionnement
