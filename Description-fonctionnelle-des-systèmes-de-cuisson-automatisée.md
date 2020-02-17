@@ -24,9 +24,6 @@ L'apparition des thermomètres digitaux apporte une organisation différente des
 # Régulation automatique de la température
 En référence à l'[extrait du brevet](https://github.com/AIREL46/SCAO/blob/master/Brevet/SCAO/word/extrait-brevet.odt), la régulation automatique de la température fait appel à une [commande prédictive (définition wikipédia)](https://fr.wikipedia.org/wiki/Commande_pr%C3%A9dictive). Le principe de cette technique est d'utiliser un modèle dynamique du processus à l'intérieur du contrôleur en temps réel afin d'anticiper le futur comportement du procédé.
 ## Définitions préliminaires
-### La trajectoire réelle T=f(t)
-Fig. 30![Définitions préliminaires du SCAO](https://github.com/AIREL46/SCAO/blob/master/wiki/definition_preliminaire.png)
-En référence à la figure ci-dessus, les définitions préliminaires sont établies à l’aide de la trajectoire réelle T=f(t), selon l’axe des abscisses t, le déroulement du processus de cuisson est décomposé en quatre phases successives : la phase 1 dite inertielle, la phase 2 dite ascendante, la phase 3 dite de maintien, la phase 4  dite de post cuisson. L’axe des ordonnées T est jalonné de points caractéristiques, la température initiale Ti, quatre températures intermédiaires : T10%, T63%, T85%, T98% et la température imposée par l’utilisateur Tu. De ces premières définitions découlent implicitement celles du début et de la fin de chacune des quatre phases, de la durée de chauffe DC1, de la fin de chauffe FC1, de la durée de cuisson DC2 et de la fin de cuisson FC2. Ces définitions permettent la mise en place d’une organisation structurelle. Dans les faits, elles sont adaptées ou simplifiées au fur et à mesure de la réalisation de l’invention.
 ### Les gabarits de cuisson
 Neuf gabarits de cuisson sont à la disposition de l'utilisateur. Ils sont repérés de 1 à 9 à l'image de la graduation d'un bouton de réglage d'une table de cuisson traditionnelle. A chaque numéro de gabarit **SEL**ecté (1 à 9) correspond 9 paramères :
 * **p** : la **p**ériode ou durée de l'itération exprimée en seconde
@@ -40,9 +37,10 @@ Neuf gabarits de cuisson sont à la disposition de l'utilisateur. Ils sont repé
 * **ta** : le nombre d'i**t**érations **a**nticipées.
 
 Pour chaque valeur de gabarit **SEL**ectionnée, le tableau ci-dessous donne les valeurs correspondantes des 9 paramètres.
-est
 Fig. 31![Tableau des gabarits](https://github.com/AIREL46/SCAO/blob/master/wiki/tablo-gabarits.png)
 Ces paramètres sont mémorisés sous la forme d'un tableau dans le programme informatique de l'application. L'avantage de cette organisation est de pouvoir les modifier facilement lors de l'expérimentation.
+### La durée de cuisson
+La durée de cuisson est saisie par l'utilisateur (voir la fonction IHM).
 ### La trajectoire de référence
 Fig. 4 - Gabarit **SEL**ecté = 5![Trajectoire](https://github.com/AIREL46/SCAO/blob/master/wiki/trajectoire.png)
 La courbe de la figure ci-dessus représente la trajectoire de température en fonction du temps. Elle est composée de deux segments :
@@ -54,6 +52,14 @@ La courbe de la figure ci-dessus représente la trajectoire de température en f
 ### Les trajectoires de référence
 Fig. 12![Trajectoires](https://github.com/AIREL46/SCAO/blob/master/wiki/trajectoires.png)
 Les courbes de la figure ci-dessus représentent les 9 trajectoires de température.
+
+### La trajectoire réelle T=f(t)
+Fig. 30![Définitions préliminaires du SCAO](https://github.com/AIREL46/SCAO/blob/master/wiki/definition_preliminaire.png)
+En référence à la figure ci-dessus, les définitions préliminaires sont établies à l’aide de la trajectoire réelle T=f(t), selon l’axe des abscisses t, le déroulement du processus de cuisson est décomposé en quatre phases successives : la phase 1 dite inertielle, la phase 2 dite ascendante, la phase 3 dite de maintien, la phase 4  dite de post cuisson. L’axe des ordonnées T est jalonné de points caractéristiques, la température initiale Ti, quatre températures intermédiaires : T10%, T63%, T85%, T98% et la température imposée par l’utilisateur Tu. De ces premières définitions découlent implicitement celles du début et de la fin de chacune des quatre phases, de la durée de chauffe DC1, de la fin de chauffe FC1, de la durée de cuisson DC2 et de la fin de cuisson FC2. Ces définitions permettent la mise en place d’une organisation structurelle. Dans les faits, elles sont adaptées ou simplifiées au fur et à mesure de la réalisation de l’invention.
+### L'auto compensateur
+L'auto compensateur consiste à calculer l'écart e, appliqué au correcteur, entre la rajectoire de référence et la trajectoire réelle.
+Fig. 8![Auto compensateur](https://github.com/AIREL46/SCAO/blob/master/wiki/auto-compensateur.png)
+
 ### Durée itérative de chauffe
 Fig. 6 Gabarit SELecté=5![Dich](https://github.com/AIREL46/SCAO/blob/master/wiki/Dich.png)
 En référence à la figure ci-dessus, la **D**urée **i**térative de **ch**auffe (**Dich**) est une valeur calculée par le processeur à chaque itération selon la formule indiquée, où :
@@ -65,9 +71,7 @@ En référence à la figure ci-dessus, la **D**urée **i**térative de **ch**auf
 Pour le gabarit **SEL**ecté égal à **5**, les valeurs que peut prendre **Dich** sont comprises entre :
 * **zéro**
 * et au maximun quand le produit **G.e** est supérieur à 1, soit Dich=P.I=30X0.275=**8.25 secondes**.
-### L'auto compensateur
-L'auto compensateur consiste à calculer l'écart e, appliqué au correcteur, entre la rajectoire de référence et la trajectoire réelle.
-Fig. 8![Auto compensateur](https://github.com/AIREL46/SCAO/blob/master/wiki/auto-compensateur.png)
+### Réglage du flux thermique
 ## Principe de fonctionnement
 Fig. 15![Principe de fonctionnement](https://github.com/AIREL46/SCAO/blob/master/Brevet/SCAO/Power-point/Schema-fonctionnel.png)
 Dans notre cas le modèle dynamique du processus est l'évolution de la température mesurée.
