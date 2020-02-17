@@ -1,4 +1,4 @@
-La description fonctionnelle des systèmes de cuisson automatisée ([SCAO](http://fablabo.net/wiki/SCAO) et SCI) décline 3 fonctions distinctes :
+La description fonctionnelle des systèmes de cuisson automatisée ([SCAO](http://fablabo.net/wiki/SCC) et [SCI](http://fablabo.net/wiki/SCC)) décline 3 fonctions distinctes :
 * la mesure de la température sur le couvercle de la casserole
 * la [régulation automatique](https://fr.wikipedia.org/wiki/R%C3%A9gulation_automatique) de la température
 * le réglage du flux thermique. 
@@ -30,8 +30,8 @@ En référence à la figure ci-dessus, les définitions préliminaires sont éta
 ### Les gabarits de cuisson
 Neuf gabarits de cuisson sont à la disposition de l'utilisateur. Ils sont repérés de 1 à 9 à l'image de la graduation d'un bouton de réglage d'une table de cuisson traditionnelle. A chaque numéro de gabarit **SEL**ecté (1 à 9) correspond 9 paramères :
 * **p** : la **p**ériode ou durée de l'itération exprimée en seconde
-* **G** : le **G**ain exprimé sans unité
-* **I** : l'**I**ntensité exprimé sans unité
+* **G** : le **G**ain exprimé sans unité (G<1)
+* **I** : l'**I**ntensité exprimé sans unité (I<1)
 * **Tu** : **T**empérature d'**u**tilisation exprimée en degrés Celsius (°C)
 * **Tm** : le **T**emps de **m**ontée exprimé en minute (mn)
 * **Tau** : lettre grecque exprimée en minute (mn)
@@ -60,9 +60,9 @@ En référence à la figure ci-dessus, la **D**urée **i**térative de **ch**auf
 * **p** est la **p**ériode ou la durée de l'itération, paramètre issu du gabarit
 * **I** est l'**I**ntenstité, paramètre issu du gabarit
 * **G** est le **G**ain, paramètre issu du gabarit
-* **e** est l'**e**rreur, valeur calculée par l'autocompensateur
+* **e** est l'**é**cart, valeur calculée par l'autocompensateur
 
-Ici, SEL=5, p=30s, I=0,275, G=0,4, G.e=0,3 -> Dich=2.475s
+Pour le gabarit **SEL**ecté égal 5, la valeur maximale que peut prendre **Dich** est quand G.e=1 30X0.275 soit 8.25 secondes.
 ### L'auto compensateur
 Fig. 8![Auto compensateur](https://github.com/AIREL46/SCAO/blob/master/wiki/auto-compensateur.png)
 ## Principe de fonctionnement
