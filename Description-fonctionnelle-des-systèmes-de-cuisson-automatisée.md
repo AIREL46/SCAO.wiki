@@ -71,7 +71,10 @@ En référence à la figure ci-dessus, la **D**urée **i**térative de **ch**auf
 Pour le gabarit **SEL**ecté égal à **5**, les valeurs que peut prendre **Dich** sont comprises entre :
 * **zéro**
 * et au maximun quand le produit **G.e** est supérieur à 1, soit Dich=P.I=30X0.275=**8.25 secondes**.
+### Autorisation de chauffe
+L'**A**utorisation de **ch**auffe **Ach** 
 ### Réglage du flux thermique
+Le réglage du flux thermique **Rfth** élabore la commande du relais statique qui va commuté l'alimentation en 230V de la table de cuisson. Cette commande est élaboré à partir de la Dich et de l'Ach.
 ## Principe de fonctionnement
 Fig. 15![Principe de fonctionnement](https://github.com/AIREL46/SCAO/blob/master/Brevet/SCAO/Power-point/Schema-fonctionnel.png)
 Dans notre cas le modèle dynamique du processus est l'évolution de la température mesurée.
