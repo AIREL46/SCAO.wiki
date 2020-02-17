@@ -64,8 +64,8 @@ En référence à la figure ci-dessus, la **D**urée **i**térative de **ch**auf
 
 Pour le gabarit **SEL**ecté égal 5, :
 * les valeurs que peut prendre **Dich** sont comprises :
-*  zéro
-*  et au maximun quand le produit G.e=1, soit Dich=30X0.275 = 8.25 secondes.
+**  zéro
+**  et au maximun quand le produit G.e=1, soit Dich=30X0.275 = 8.25 secondes.
 ### L'auto compensateur
 Fig. 8![Auto compensateur](https://github.com/AIREL46/SCAO/blob/master/wiki/auto-compensateur.png)
 ## Principe de fonctionnement
