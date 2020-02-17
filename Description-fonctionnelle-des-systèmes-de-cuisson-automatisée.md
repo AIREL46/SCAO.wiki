@@ -72,7 +72,11 @@ Pour le gabarit **SEL**ecté égal à **5**, les valeurs que peut prendre **Dich
 * **zéro**
 * et au maximun quand le produit **G.e** est supérieur à 1, soit Dich=P.I=30X0.275=**8.25 secondes**.
 ### Autorisation de chauffe
-L'**A**utorisation de **ch**auffe **Ach** 
+L'**A**utorisation de **ch**auffe **Ach** est un variable booléenne qui prend la valeur vraie si les 4 conditions suivantes sont remplies :
+* la Correction C>=0 avec C=e.G
+* la Vitesse future Vf<Vc
+* l'Accélération mesurée Am<=Ac
+* l'ébulition n'est pas détectée.
 ### Réglage du flux thermique
 Le réglage du flux thermique **Rfth** élabore la commande du relais statique qui va commuté l'alimentation en 230V de la table de cuisson. Cette commande est élaboré à partir de la Dich et de l'Ach.
 ## Principe de fonctionnement
