@@ -40,7 +40,7 @@ Neuf gabarits de cuisson sont à la disposition de l'utilisateur. Ils sont repé
 * **ta** : le nombre d'i**t**érations **a**nticipées.
 
 Pour chaque valeur de gabarit **SEL**ectionnée, le tableau ci-dessous donne les valeurs correspondantes des 9 paramètres.
-
+est
 Fig. 31![Tableau des gabarits](https://github.com/AIREL46/SCAO/blob/master/wiki/tablo-gabarits.png)
 Ces paramètres sont mémorisés sous la forme d'un tableau dans le programme informatique de l'application. L'avantage de cette organisation est de pouvoir les modifier facilement lors de l'expérimentation.
 ### La trajectoire de cuisson
@@ -62,10 +62,9 @@ En référence à la figure ci-dessus, la **D**urée **i**térative de **ch**auf
 * **G** est le **G**ain, paramètre issu du gabarit
 * **e** est l'**é**cart, valeur calculée par l'autocompensateur
 
-Pour le gabarit **SEL**ecté égal 5, :
-* les valeurs que peut prendre **Dich** sont comprises :
-**  zéro
-**  et au maximun quand le produit G.e=1, soit Dich=30X0.275 = 8.25 secondes.
+Pour le gabarit **SEL**ecté est égal à **5**, les valeurs que peut prendre **Dich** sont comprises entre :
+* **zéro**
+* et au maximun quand le produit **G.e** est supérieur à 1, soit Dich=P.I=30X0.275=**8.25 secondes**.
 ### L'auto compensateur
 Fig. 8![Auto compensateur](https://github.com/AIREL46/SCAO/blob/master/wiki/auto-compensateur.png)
 ## Principe de fonctionnement
