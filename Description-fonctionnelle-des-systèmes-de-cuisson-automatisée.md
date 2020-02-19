@@ -5,7 +5,7 @@ La description fonctionnelle des systèmes de cuisson automatisée ([SCAO](http:
 
 Ces trois fonctions sont complétées d'une fonction d'[IHM](https://fr.wikipedia.org/wiki/Interactions_homme-machine).
 
-N.B. : les abréviations utilisées se réfèrent à la [liste des abréviations](https://github.com/AIREL46/SCAO/blob/master/Brevet/SCAO/Gestion_des_figures/Liste_des_abreviations.ods).
+N.B. : les abréviations utilisées se réfèrent à la [liste des abréviations](https://github.com/AIREL46/SCAO/blob/master/Brevet/SCAO/Gestion_des_figures/Reperes_des_figures.ods).
 # IHM
 L’IHM permet, avant le lancement du processus, de choisir un gabarit de cuisson parmi les 9 disponibles, de fixer la durée de chauffe DC1, après le lancement du processus, de connaître la durée restante jusqu’à la fin de chauffe et d’interrompre le déroulement du processus en utilisant le bouton poussoir ON/OFF en cas d’anomalie.
 # Mesure de la température
