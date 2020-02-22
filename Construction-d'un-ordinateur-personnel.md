@@ -23,7 +23,8 @@ La comparaison des spécifications des 2 cartes mères :
 Finalement la carte mère P5Q est remplacée par la PTS73
 
 [CARTE MERE IMEDIA PTS73 + INTEL CORE 2 QUAD Q6600 @ 4 X 2,40 GHZ + 4 GO DDR2](https://www.ebay.fr/itm/CARTE-MERE-IMEDIA-PTS73-INTEL-CORE-2-QUAD-Q6600-4-X-2-40-GHZ-4-GO-DDR2-/153649343875)
-
+### Installer Windows XP sur un disque dur Sata
+[installer-windows-xp](https://lecrabeinfo.net/comment-installer-windows-xp-cd-cle-usb-disque-sata-ahci.html#installer-windows-xp-avec-le-mode-ahci)
 ## L'achat des composants
 ### Materiels.net
 [Materiel.net](https://secure.materiel.net/Cart)
