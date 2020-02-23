@@ -9,19 +9,16 @@ Solution : changement de la carte mère P5Q par une PTS73.
 
 ![Carte mère ASUS P5Q](https://www.asus.com/media/global/products/BxdaHYTJECBvPJ3k/P_setting_fff_1_90_end_500.png)
 
+PTS73 :
 ![CARTE MERE IMEDIA PTS73 + INTEL CORE 2 QUAD Q6600 @ 4 X 2,40 GHZ + 4 GO DDR2](https://i.ebayimg.com/images/g/Vl4AAOSwgpJdg4LS/s-l1600.jpg)
 
 ### Installer Windows XP sur un disque dur Sata
 [installer-windows-xp](https://lecrabeinfo.net/comment-installer-windows-xp-cd-cle-usb-disque-sata-ahci.html#installer-windows-xp-avec-le-mode-ahci)
-#### Activer le mode AHCI
+#### Activer le mode IDE
 * Appuyer sur le bouton poussoir de mise en route de l'ordinateur
 * Appuyer sur la touche **F2 **pour entrer dans le **BIOS**
 * Se déplacer sur Integrated peripherals et valider
 * Choisir MCP storage configuration [Press enter]
-* Choisir SATA Operation Mode [AHCI].
-#### Installer Windows XP avec le mode AHCI
-* Intégrer les drivers SATA dans Windows XP
-* Extraire l’ISO ou le CD de Windows XP
-Créer un nouveau répertoire winxp et copier dedans le contenu du CDROM.
-* Télécharger les drivers SATA
-Asus PTS73 Packard Bell Stingray Socket LGA775 Core 2 Quad Motherboard
+* Choisir SATA Operation Mode [IDE].
+#### Installer Windows XP avec le mode IDE
+* booter sur le CDROM Windows XP et suivre les indications.
