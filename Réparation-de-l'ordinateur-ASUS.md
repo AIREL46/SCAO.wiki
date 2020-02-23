@@ -18,6 +18,7 @@ Solution : changement de la carte mère **P5Q** par une **PTS73**.
 ![Carte mère ASUS P5Q](https://www.asus.com/media/global/products/BxdaHYTJECBvPJ3k/yN6UXtBkmWwlAxWF_500.jpg)
 
 **PTS73 :**
+
 ![CARTE MERE IMEDIA PTS73 + INTEL CORE 2 QUAD Q6600 @ 4 X 2,40 GHZ + 4 GO DDR2](https://i.ebayimg.com/images/g/Vl4AAOSwgpJdg4LS/s-l1600.jpg)
 
 ### Installer Windows XP sur un disque dur Sata
