@@ -1,4 +1,10 @@
 ## Réparation de l'ordinateur ASUS
+Durant la réparation les disques opérationnels 150MO et 500MO sont installés sur l'ordinateur COMPAQ.
+
+Deux disques de 500MO équipent l'ordinateur ASUS, les OS intallés sont :
+* Ubuntu sur le premier
+* Windows XP sur le deuxième (voir ci-dessous).
+
 [La configuration de l'ordinateur ASUS](https://fablabo.net/wiki/Atelier_logiciel#ASUS)
 ![Carte mère P5Q installée dans l'ordinateur ASUS](https://github.com/AIREL46/SCAO/blob/master/wiki/p5q.JPG)
 Le diagnostic de la panne aléatoire est : plantage lors du déroulement du BIOS.
