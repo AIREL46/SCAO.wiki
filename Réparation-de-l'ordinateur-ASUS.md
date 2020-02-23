@@ -26,6 +26,8 @@ Solution : changement de la carte mère **P5Q** par une **PTS73**.
 ### Installer Windows XP sur un disque dur Sata
 [installer-windows-xp](https://lecrabeinfo.net/comment-installer-windows-xp-cd-cle-usb-disque-sata-ahci.html#installer-windows-xp-avec-le-mode-ahci)
 #### Activer le mode IDE
+N.B. : Le mode AHCI ne convient pas car il implique de créer un ISO de Windows XP qui contienne les drivers SATA correspondant à la carte mère PTS73. Hors ces drivers sont introuvables sur Internet.
+
 * Appuyer sur le bouton poussoir de mise en route de l'ordinateur
 * Appuyer sur la touche **F2 **pour entrer dans le **BIOS**
 * Se déplacer sur Integrated peripherals et valider
