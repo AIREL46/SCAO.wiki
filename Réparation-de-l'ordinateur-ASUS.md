@@ -1,21 +1,11 @@
 ## Réparation de l'ordinateur ASUS
+[La configuration de l'ordinateur ASUS](https://fablabo.net/wiki/Atelier_logiciel#ASUS)
 ![Carte mère P5Q installée dans l'ordinateur ASUS](https://github.com/AIREL46/SCAO/blob/master/wiki/p5q.JPG)
-### Comparaison entre la P5Q et la P5Q Pro
+Le diagnostic de la panne aléatoire est : plantage lors du déroulement du BIOS.
+L'écran reste noir. Il y a donc aucun moyen d'investigation, pas même l'entrée dans le menu du BIOS.
+Cette panne est apparue au fil du temps, parfois le démarrage était possible et parfois le plantage. La proportion entre démarrage et plantage était de plus en plus favorable au plantage.
+Solution : changement de la carte mère P5Q par une PTS73.
 [Carte mère ASUS P5Q](https://www.asus.com/Motherboards/P5Q/)
-
-[Carte mère ASUS P5Q Pro](https://www.asus.com/fr/Motherboards/P5Q_PRO/)
-
-La comparaison des spécifications des 2 cartes mères :
-* les radiateurs qui équipent les circuits périphériques sont de conception différente
-* les 2 cartes semblent compatibles sur le plan fonctionnel
-* les 2 cartes ont des dimensions différentes (facteur de forme), en pouces : 12X8.8 (P5Q) et 12X9.6 (P5Q Pro).
-
-[Acheter la carte mère P5Q](https://www.ebay.fr/itm/ASUS-P5Q-Pro-Intel-P45-Mainboard-ATX-Sockel-775-6618/113167561891?hash=item1a594ff4a3:g:D5YAAOSwv5Nc3orS)
-
-[Guide d’installation de la carte mère](https://www.asus.com/Motherboards/P5Q/HelpDesk_Manual/)
-
-Finalement la carte mère P5Q est remplacée par la PTS73
-
 [CARTE MERE IMEDIA PTS73 + INTEL CORE 2 QUAD Q6600 @ 4 X 2,40 GHZ + 4 GO DDR2](https://www.ebay.fr/itm/CARTE-MERE-IMEDIA-PTS73-INTEL-CORE-2-QUAD-Q6600-4-X-2-40-GHZ-4-GO-DDR2-/153649343875)
 ### Installer Windows XP sur un disque dur Sata
 [installer-windows-xp](https://lecrabeinfo.net/comment-installer-windows-xp-cd-cle-usb-disque-sata-ahci.html#installer-windows-xp-avec-le-mode-ahci)
