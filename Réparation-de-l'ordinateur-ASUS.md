@@ -3,10 +3,14 @@
 ![Carte mère P5Q installée dans l'ordinateur ASUS](https://github.com/AIREL46/SCAO/blob/master/wiki/p5q.JPG)
 Le diagnostic de la panne aléatoire est : plantage lors du déroulement du BIOS.
 L'écran reste noir. Il y a donc aucun moyen d'investigation, pas même l'entrée dans le menu du BIOS.
-Cette panne est apparue au fil du temps, parfois le démarrage était possible et parfois le plantage. La proportion entre démarrage et plantage était de plus en plus favorable au plantage.
+Cette panne est apparue au fil du temps, parfois le démarrage était possible et parfois c'était le plantage. La proportion entre démarrage et plantage était de plus en plus favorable au plantage.
+
 Solution : changement de la carte mère P5Q par une PTS73.
+
 [Carte mère ASUS P5Q](https://www.asus.com/Motherboards/P5Q/)
+
 [CARTE MERE IMEDIA PTS73 + INTEL CORE 2 QUAD Q6600 @ 4 X 2,40 GHZ + 4 GO DDR2](https://www.ebay.fr/itm/CARTE-MERE-IMEDIA-PTS73-INTEL-CORE-2-QUAD-Q6600-4-X-2-40-GHZ-4-GO-DDR2-/153649343875)
+
 ### Installer Windows XP sur un disque dur Sata
 [installer-windows-xp](https://lecrabeinfo.net/comment-installer-windows-xp-cd-cle-usb-disque-sata-ahci.html#installer-windows-xp-avec-le-mode-ahci)
 #### Activer le mode AHCI
