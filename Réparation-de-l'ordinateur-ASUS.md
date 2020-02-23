@@ -14,6 +14,7 @@ Cette panne est apparue au fil du temps, parfois le démarrage était possible e
 Solution : changement de la carte mère **P5Q** par une **PTS73**.
 
 **P5Q :**
+
 ![Carte mère ASUS P5Q](https://www.asus.com/media/global/products/BxdaHYTJECBvPJ3k/yN6UXtBkmWwlAxWF_500.jpg)
 
 **PTS73 :**
