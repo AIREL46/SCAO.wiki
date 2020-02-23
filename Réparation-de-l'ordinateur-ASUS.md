@@ -11,7 +11,7 @@ Le diagnostic de la panne aléatoire est : plantage lors du déroulement du BIOS
 L'écran reste noir. Il y a donc aucun moyen d'investigation, pas même l'entrée dans le menu du BIOS.
 Cette panne est apparue au fil du temps, parfois le démarrage était possible et parfois c'était le plantage. La proportion entre démarrage et plantage était de plus en plus favorable au plantage.
 
-Solution : changement de la carte mère P5Q par une PTS73.
+Solution : changement de la carte mère **P5Q** par une **PTS73**.
 
 **P5Q :**
 ![Carte mère ASUS P5Q](https://www.asus.com/media/global/products/BxdaHYTJECBvPJ3k/yN6UXtBkmWwlAxWF_500.jpg)
