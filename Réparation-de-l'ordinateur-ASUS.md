@@ -7,7 +7,7 @@ Cette panne est apparue au fil du temps, parfois le démarrage était possible e
 
 Solution : changement de la carte mère P5Q par une PTS73.
 
-[Carte mère ASUS P5Q](https://www.asus.com/Motherboards/P5Q/)
+[Carte mère ASUS P5Q](https://www.asus.com/media/global/products/BxdaHYTJECBvPJ3k/P_setting_fff_1_90_end_500.png)
 
 [CARTE MERE IMEDIA PTS73 + INTEL CORE 2 QUAD Q6600 @ 4 X 2,40 GHZ + 4 GO DDR2](https://www.ebay.fr/itm/CARTE-MERE-IMEDIA-PTS73-INTEL-CORE-2-QUAD-Q6600-4-X-2-40-GHZ-4-GO-DDR2-/153649343875)
 
