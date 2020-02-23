@@ -4,6 +4,7 @@ Durant la réparation les disques opérationnels 150MO et 500MO sont installés 
 Deux disques de 500MO équipent l'ordinateur ASUS, les OS intallés sont :
 * Ubuntu sur le premier
 * Windows XP sur le deuxième (voir ci-dessous).
+Lors du démarrage de l'ordinateur, pour choisir entre Ubuntu et Windows XP, presser **F8** pour entrer dans le Boot Menu "Select a boot first device , se positionner sur hard disk, valider et choisir le disque adequat.
 
 [La configuration de l'ordinateur ASUS](https://fablabo.net/wiki/Atelier_logiciel#ASUS)
 ![Carte mère P5Q installée dans l'ordinateur ASUS](https://github.com/AIREL46/SCAO/blob/master/wiki/p5q.JPG)
