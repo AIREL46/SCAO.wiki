@@ -17,16 +17,7 @@ Pour construire un [ordinateur personnel](https://fr.wikipedia.org/wiki/Ordinate
 [Baie informatique pour serveur](https://fr.rs-online.com/web/p/baies-informatiques-pour-serveur/8020336/)
 ### Conrad
 [Conrad](https://www.conrad.fr/panier)
-### [Gigamedia](https://www.gigamedia.net/#)
-
-Questions envoyées chez Conrad :
-* 1) Les tablettes (plaques de sol) Intellinet sont montées et fixées en face avant. Sont-elles maintenues latéralement ? Quels sont les accessoires fournis ?
-* 2) Concernant le boîtier mural 19" Digitus, quel est le contenu du kit d'installation ? et existe-t-il un guide utilisateur ?
-* 3) Est-il possible d'être contacté par un technicien ?
-
-[Documentation Digitus](https://www.digitus.info/en/products/network-and-server-racks/wall-mount-cabinets/mounted-wall-mouting-cabinets/dn-19-12-u/)
-
-[intellinetsolutions.com](https://intellinetsolutions.com/racks-cabinets-and-accessories.html)
+Pour le montage des ventilateurs voir la [Datasheet Digitus](https://github.com/AIREL46/SCAO/blob/master/wiki/DN-1912-U-EC_datasheet.pdf)
 ### Front panel
 Le front panel a pour objet de mettre à disposition de l'utilisateur : 
 * 2 boutons poussoir (ON/OFF et reset), 2 leds (témoin de mise sous tension et accès au disque dur) inclus dans le "front panel connectors"
