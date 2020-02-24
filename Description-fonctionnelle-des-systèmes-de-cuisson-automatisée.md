@@ -29,8 +29,8 @@ En référence à l'[extrait du brevet](https://github.com/AIREL46/SCAO/blob/mas
 ### Les gabarits de cuisson
 Neuf gabarits de cuisson sont à la disposition de l'utilisateur. Ils sont repérés de 1 à 9 à l'image de la graduation d'un bouton de réglage d'une table de cuisson traditionnelle. A chaque numéro de gabarit **SEL**ecté (1 à 9) correspond 9 paramères :
 * **p** : la **p**ériode ou durée de l'itération exprimée en seconde
-* **G** : le **G**ain exprimé sans unité (G<1)
-* **I** : l'**I**ntensité exprimé sans unité (I<1)
+* **G** : le **G**ain exprimé sans unité (0<G<1)
+* **I** : l'**I**ntensité exprimé sans unité (0<I<1)
 * **Tu** : **T**empérature d'**u**tilisation exprimée en degrés Celsius (°C)
 * **Tm** : le **T**emps de **m**ontée exprimé en minute (mn)
 * **Tau** : lettre grecque exprimée en minute (mn)
@@ -41,8 +41,12 @@ Neuf gabarits de cuisson sont à la disposition de l'utilisateur. Ils sont repé
 Pour chaque valeur de gabarit **SEL**ectionnée, le tableau ci-dessous donne les valeurs correspondantes des 9 paramètres.
 Fig. 31![Tableau des gabarits](https://github.com/AIREL46/SCAO/blob/master/wiki/tablo-gabarits.png)
 Ces paramètres sont mémorisés sous la forme d'un tableau dans le programme informatique de l'application. L'avantage de cette organisation est de pouvoir les modifier facilement lors de l'expérimentation.
-### La durée de cuisson
-La durée de cuisson est saisie par l'utilisateur (voir la fonction IHM).
+### Les durées
+a) **DC1** la **D**urée de **C**uisson est saisie par l'utilisateur (voir la fonction IHM) :
+* à partir du point D, elle est décrémentée à chaque itération
+* quand elle est égale à zéro, elle déclenche FC1.
+b) **DC2** la **D**urée de **C**uisson globale, elle est la somme de DC1 et de la durée de la post cuisson.
+c) La **durée restante**, elle correspond au démarrage à la durée des phases 1, 2 et 3.  
 ### La trajectoire de référence
 Fig. 4 - Gabarit **SEL**ecté = 5![Trajectoire](https://github.com/AIREL46/SCAO/blob/master/wiki/trajectoire.png)
 La courbe de la figure ci-dessus représente la trajectoire de température en fonction du temps. Elle est composée de deux segments :
