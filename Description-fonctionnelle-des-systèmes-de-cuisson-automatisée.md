@@ -92,7 +92,7 @@ L'**A**utorisation de **ch**auffe **Ach** est un variable booléenne qui prend l
 * l'ébulition n'est pas détectée.
 ### Réglage du flux thermique
 Le réglage du flux thermique **Rfth** élabore la commande du relais statique qui va commuté l'alimentation en 230V de la table de cuisson. Cette commande est élaboré à partir de la Dich et de l'Ach.
-### Les phasess
+### Les phases
 ### Les points
 ### Les vitesses
 ### Les accélérations
