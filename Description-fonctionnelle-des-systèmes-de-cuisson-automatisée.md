@@ -42,13 +42,13 @@ Pour chaque valeur de gabarit **SEL**ectionnée, le tableau ci-dessous donne les
 Fig. 31![Tableau des gabarits](https://github.com/AIREL46/SCAO/blob/master/wiki/tablo-gabarits.png)
 Ces paramètres sont mémorisés sous la forme d'un tableau dans le programme informatique de l'application. L'avantage de cette organisation est de pouvoir les modifier facilement lors de l'expérimentation.
 ### Les durées
-a) **DC1** la **D**urée de **C**uisson est saisie par l'utilisateur (voir la fonction IHM) :
+**a)** **DC1** la **D**urée de **C**uisson est saisie par l'utilisateur (voir la fonction IHM) :
 * à partir du point D, elle est décrémentée à chaque itération
 * quand elle est égale à zéro, elle déclenche FC1.
 
-b) **DC2** la **D**urée de **C**uisson globale, elle est la somme de DC1 et de la durée de la post cuisson.
+**b)** **DC2** la **D**urée de **C**uisson globale, elle est la somme de DC1 et de la durée de la post cuisson.
 
-c) La **durée restante**, elle correspond au démarrage à la durée des phases 1, 2 et 3.  
+**c)** La **durée restante**, elle correspond au démarrage à la durée des phases 1, 2 et 3, elle est ensuite décrémentée à chaque itération, c'est elle qui est aaffichée à l'usage de l'utilisateur.  
 ### La trajectoire de référence
 Fig. 4 - Gabarit **SEL**ecté = 5![Trajectoire](https://github.com/AIREL46/SCAO/blob/master/wiki/trajectoire.png)
 La courbe de la figure ci-dessus représente la trajectoire de température en fonction du temps. Elle est composée de deux segments :
