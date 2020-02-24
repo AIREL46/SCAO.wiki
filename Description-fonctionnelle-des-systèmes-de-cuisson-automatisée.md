@@ -45,7 +45,9 @@ Ces paramètres sont mémorisés sous la forme d'un tableau dans le programme in
 a) **DC1** la **D**urée de **C**uisson est saisie par l'utilisateur (voir la fonction IHM) :
 * à partir du point D, elle est décrémentée à chaque itération
 * quand elle est égale à zéro, elle déclenche FC1.
+
 b) **DC2** la **D**urée de **C**uisson globale, elle est la somme de DC1 et de la durée de la post cuisson.
+
 c) La **durée restante**, elle correspond au démarrage à la durée des phases 1, 2 et 3.  
 ### La trajectoire de référence
 Fig. 4 - Gabarit **SEL**ecté = 5![Trajectoire](https://github.com/AIREL46/SCAO/blob/master/wiki/trajectoire.png)
