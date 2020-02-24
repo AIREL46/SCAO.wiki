@@ -52,6 +52,7 @@ Ces paramètres sont mémorisés sous la forme d'un tableau dans le programme in
 ### Les trajectoires
 
 **a) La trajectoire de référence**
+
 Fig. 4 - Gabarit **SEL**ecté = 5![Trajectoire](https://github.com/AIREL46/SCAO/blob/master/wiki/trajectoire.png)
 La courbe de la figure ci-dessus représente la trajectoire de température en fonction du temps. Elle est composée de deux segments :
 * le premier (phase 1) est une droite dont la pente est **(T10%-Ti)/Tm**
@@ -60,10 +61,12 @@ La courbe de la figure ci-dessus représente la trajectoire de température en f
 **Tc23 = T10% + (Tu - T10%).(1 – e – t/tau)**.
 
 **b) Les trajectoires de référence**
+
 Fig. 12![Trajectoires](https://github.com/AIREL46/SCAO/blob/master/wiki/trajectoires.png)
 Les courbes de la figure ci-dessus représentent les 9 trajectoires de température.
 
 **c) La trajectoire réelle T=f(t)**
+
 Fig. 30![Définitions préliminaires du SCAO](https://github.com/AIREL46/SCAO/blob/master/wiki/definition_preliminaire.png)
 En référence à la figure ci-dessus, les définitions préliminaires sont établies à l’aide de la trajectoire réelle T=f(t), selon l’axe des abscisses t, le déroulement du processus de cuisson est décomposé en quatre phases successives : la phase 1 dite inertielle, la phase 2 dite ascendante, la phase 3 dite de maintien, la phase 4  dite de post cuisson. L’axe des ordonnées T est jalonné de points caractéristiques, la température initiale Ti, quatre températures intermédiaires : T10%, T63%, T85%, T98% et la température imposée par l’utilisateur Tu. De ces premières définitions découlent implicitement celles du début et de la fin de chacune des quatre phases, de la durée de chauffe DC1, de la fin de chauffe FC1, de la durée de cuisson DC2 et de la fin de cuisson FC2. Ces définitions permettent la mise en place d’une organisation structurelle. Dans les faits, elles sont adaptées ou simplifiées au fur et à mesure de la réalisation de l’invention.
 ### L'auto compensateur
