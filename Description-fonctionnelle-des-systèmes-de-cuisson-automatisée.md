@@ -92,6 +92,10 @@ L'**A**utorisation de **ch**auffe **Ach** est un variable booléenne qui prend l
 * l'ébulition n'est pas détectée.
 ### Réglage du flux thermique
 Le réglage du flux thermique **Rfth** élabore la commande du relais statique qui va commuté l'alimentation en 230V de la table de cuisson. Cette commande est élaboré à partir de la Dich et de l'Ach.
+### Les phasess
+### Les points
+### Les vitesses
+### Les accélérations
 ## Principe de fonctionnement
 Fig. 15![Principe de fonctionnement](https://github.com/AIREL46/SCAO/blob/master/Brevet/SCAO/Power-point/Schema-fonctionnel.png)
 Dans notre cas le modèle dynamique du processus est l'évolution de la température mesurée.
