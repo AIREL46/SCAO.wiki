@@ -93,9 +93,26 @@ L'**A**utorisation de **ch**auffe **Ach** est un variable booléenne qui prend l
 ### Réglage du flux thermique
 Le réglage du flux thermique **Rfth** élabore la commande du relais statique qui va commuté l'alimentation en 230V de la table de cuisson. Cette commande est élaboré à partir de la Dich et de l'Ach.
 ### Les phases
-### Les points
+Le déroulement du processus de cuisson est décomposé en quatre phases successives : 
+* la phase 1 (ph1) dite inertielle, la trajectoire de référence est une droite dont la pente est faible.
+* la phase 2 (ph2) dite ascendante, la trajectoire de référence est d'abord énergique puis s'infléchie progressivement, la phase 2 se termine quand la température T atteint T98%
+* la phase 3 (ph3) dite de maintien, la trajectoire de référence est progressivement assymptotique par rapport à Tu, la phase 3 se termine quand la FC1 est effective
+* la phase 4 (ph4)  dite de post cuisson, la source de chaleur n'est plus sollicitée, le température T va décroitre progressiment jusquà atteindre T85% qui déclenche FC2.
+### Les points caractéristiques
+Sur l'axe des ordonnées jalonné par :
+* La température initiale Ti
+* la température T10% qui déclenche la fin de la phase 1
+* la température T63% (T65% ? à vérifier) corespondant à la contante de temps tau
+* la température T85% correspondant point D (démarrage de la cuisson)
+* la température T98% correspondant à la fin d la phase 2
+Sur la courbe T=f(t) :
+* D correspond au démarrage de la cuisson.
 ### Les vitesses
+* Vm est la vitesse de variation de la température mesurée obtenue en calculant la dérivée première de la fonction T=f(t), 
+* Vc est la vitesse de consigne à ne pas dépassée, elle est issue du gabarit SELectionné par l'utilisateur.
 ### Les accélérations
+* Am l’accélération est obtenue en calculant la dérivée de la fonction Vm=f(t)
+* Ac est l'accélération de consigne à ne pas dépassée, elle est issue du gabarit SELectionné par l'utilisateur.
 ## Principe de fonctionnement
 Fig. 15![Principe de fonctionnement](https://github.com/AIREL46/SCAO/blob/master/Brevet/SCAO/Power-point/Schema-fonctionnel.png)
 Dans notre cas le modèle dynamique du processus est l'évolution de la température mesurée.
