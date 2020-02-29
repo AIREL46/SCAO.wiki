@@ -33,6 +33,8 @@ N.B. : Le mode AHCI ne convient pas car il implique de créer un ISO de Windows 
 * Se déplacer sur Integrated peripherals et valider
 * Choisir MCP storage configuration [Press enter]
 * Choisir SATA Operation Mode [IDE].
+#### Installer Windows XP avec le mode IDE
+* booter sur le CDROM Windows XP et suivre les indications.
 ### Intallation de la carte graphique
 * Mettre sous tension l'ordinateur
 * entrer dans le BIOS en appuyant sur la touche F2
@@ -41,5 +43,4 @@ N.B. : Le mode AHCI ne convient pas car il implique de créer un ISO de Windows 
 * deux choix : Enable if no Ext GPU - Always enable
 * cocher **Always enable** et valider en appuyant sur la touche Entrée
 * sortir du BIOS en appuyant sur F10 (Save).
-#### Installer Windows XP avec le mode IDE
-* booter sur le CDROM Windows XP et suivre les indications.
+
