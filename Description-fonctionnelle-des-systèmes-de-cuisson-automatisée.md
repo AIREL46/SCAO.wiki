@@ -75,7 +75,7 @@ Fig. 8![Auto compensateur](https://github.com/AIREL46/SCAO/blob/master/wiki/auto
 
 ### Le correcteur
 Fig. 6 Gabarit SELecté=5![Dich](https://github.com/AIREL46/SCAO/blob/master/wiki/Dich.png)
-En référence à la figure ci-dessus, le correcteur, à patir de l'écart e fourni par l'auto-compensateur, calcule à chaque itération, la **D**urée **i**térative de **ch**auffe (**Dich**) selon la formule indiquée sur la figure, où :
+En référence à la figure ci-dessus, le correcteur, à partir de l'écart e fourni par l'auto-compensateur, calcule à chaque itération, la correction (C=G.e), et la **D**urée **i**térative de **ch**auffe (**Dich**) selon la formule indiquée sur la figure, où :
 * **p** est la **p**ériode ou la durée de l'itération, paramètre issu du gabarit
 * **I** est l'**I**ntenstité, paramètre issu du gabarit
 * **G** est le **G**ain, paramètre issu du gabarit
