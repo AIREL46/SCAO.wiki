@@ -12,4 +12,4 @@ Le constat concernant la gaine verte est qu'elle est constituée de 2 tronçons 
 # La réparation
 La réparation est réalisée par Olivier Marais :
 * localiser l'endroit : creuser une tranchée parallèle à la porte du garage de la gauche vers la droite jusqu'à trouver l'emplacement situé sur l'extrème droite
-* agrandir le trou, dégagé une partie la paroi au marteau piqueur, dégagé le ciment à l'intérieur de la gain avec une perceuse à percussion.
+* agrandir le trou, dégagé une partie de la paroi au marteau piqueur, dégagé le ciment à l'intérieur de la gain avec une perceuse à percussion.
