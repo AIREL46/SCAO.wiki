@@ -102,9 +102,8 @@ Le déroulement du processus de cuisson est décomposé en quatre phases success
 Sur l'axe des ordonnées jalonné par :
 * La température initiale Ti
 * la température T10% qui déclenche la fin de la phase 1
-* la température T63% corespondant à la contante de temps tau
-* la température T85% correspondant point D (démarrage de la cuisson)
-* la température T98% correspondant à la fin d la phase 2
+* la température T=55°C correspondant au point D (démarrage de la cuisson)
+* la température T90% correspondant à la fin d la phase 2
 Sur la courbe T=f(t) :
 * D correspond au démarrage de la cuisson.
 ### Les vitesses
