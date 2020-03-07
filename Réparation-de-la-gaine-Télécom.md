@@ -6,10 +6,10 @@
 * la gaine orange de droite abrite la connection de la terre vers le piquet de terre
 * la gaine verte est l'une des 2 gaines Télécom (la seconde n'a pas été localisée).
 
-Le constat concernant la gaine verte est qu'elle est constituée de 2 tronçons de qualité différentes :
+Le constat concernant la gaine verte est qu'elle est constituée de 2 tronçons de qualités différentes :
 * le tronçon interne à la maison a été bouchée avec du ciment (non visible sur la photo)
 * le tronçon externe n'est pas endommagé mais une aiguille est restée dedans lors d'une intervention ultérieure de Christophe Mousset.
 # La réparation
 La réparation est réalisée par Olivier Marais :
 * localiser l'endroit : creuser une tranchée parallèle à la porte du garage de la gauche vers la droite jusqu'à trouver l'emplacement situé sur l'extrème droite
-* agrandir le trou, dégagé une partie de la paroi au marteau piqueur, dégagé le ciment à l'intérieur de la gain avec une perceuse à percussion.
+* agrandir le trou, dégagé une partie de la paroi au marteau piqueur, dégagé le ciment à l'intérieur de la gaine avec une perceuse à percussion.
