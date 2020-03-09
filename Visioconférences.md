@@ -14,3 +14,5 @@
 6) Mickaël et Willy -> [A3C Presqu'île](https://fablabo.net/wiki/SCC#A3C_Presqu.27.C3.AEle)
 
 7) La e-poignée![Assemblage de la e-p-wifi](https://raw.githubusercontent.com/willypmt/SCI/master/Images/Nomenclature1.png)
+
+8) [Wiki et Procédure de récupération de la trame depuis Ubuntu](https://github.com/ClementOrtiz/meross-mkr1010/wiki)
