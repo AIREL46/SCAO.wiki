@@ -3,6 +3,8 @@
 
 2) [Présentation du site internet](http://quiet-cook.com)
 
+[Convention de mécénat de compétences](https://kolabee.eversign.com/document/dc9f29631b03484697e76f7d6d438df2-d6d861ac028b48309bb9ac2a208bbdcf/status)
+
 3) SCC![Système de Cuisson Culinaire](https://github.com/AIREL46/SCAO/blob/master/wiki/SCC.png)
 
 4) SCA![Système de Cuisson Automatisée](https://github.com/AIREL46/SCAO/blob/master/wiki/SCA.png)
