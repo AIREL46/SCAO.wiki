@@ -16,3 +16,7 @@
 7) La e-poignée![Assemblage de la e-p-wifi](https://raw.githubusercontent.com/willypmt/SCI/master/Images/Nomenclature1.png)
 
 8) [Wiki et Procédure de récupération de la trame depuis Ubuntu](https://github.com/ClementOrtiz/meross-mkr1010/wiki)
+# Visioconférence du 16 mars 2020
+1) Compte rendu hebdomadaire
+2) ![](https://github.com/AIREL46/SCAO/blob/master/Ping/LibreCAD/regulation_automatique.png)
+3) [Tasks board](https://kolabee.eu.teamwork.com/#/projects/485617/tasks/board)
