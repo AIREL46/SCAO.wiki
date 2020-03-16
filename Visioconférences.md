@@ -18,7 +18,13 @@
 8) [Wiki et Procédure de récupération de la trame depuis Ubuntu](https://github.com/ClementOrtiz/meross-mkr1010/wiki)
 # Visioconférence du 16 mars 2020
 
+0) Impacts du coronavirus dans la vie quotidienne
+
 1) Compte rendu hebdomadaire
+* CR du 16 au 20/03/2020
+* les faits marquants
+* les liens vers wiki, tasks board,...
+* nouvelles orientations, stratégie, points bloquants,...
 
 2) Régulation automatique
 ![](https://github.com/AIREL46/SCAO/blob/master/Ping/LibreCAD/regulation_automatique.png)
