@@ -27,11 +27,12 @@ En référence à Wikipédia, la [régulation automatique](https://fr.wikipedia.
 
 ![](https://github.com/AIREL46/SCAO/blob/master/Ping/LibreCAD/regulation_automatique.png)
 Le schéma simplifié de la régulation automatique ci-dessus donne un premier aperçu du fonctionnement de cet asservissement en boucle fermée. La variable utilisée est le temps de chauffe.
-La boucle se répéte toutes les 30 secondes et effectue pricipalement les tâches suivantes :
-* mesure de la température (e-poignée) sur le couvercle de la casserole
+La boucle se répéte selon des itérations dont la durée est contante et égale à 30 secondes. Lors du déroulement de chaque itération les tâches suivantes sont exécutées :
+* mesure de la température sur le couvercle de la casserole
 * calcul de la Durée Itérative de chauffe
 * actionner le relai pour appliquer la phase au début de la Dich
 * relacher le relai pour déconnecter la phase à la fin de la Dich.
+N.B. : Les valeurs de la Dich vont varier d'une itération sur l'autre et ce sont ces variations qui vont permettre la régulation de température.
 ## Définitions préliminaires
 ### Les gabarits de cuisson
 Neuf gabarits de cuisson sont à la disposition de l'utilisateur. Ils sont repérés de 1 à 9 à l'image de la graduation d'un bouton de réglage d'une table de cuisson traditionnelle. A chaque numéro de gabarit **SEL**ecté (1 à 9) correspond 9 paramères :
