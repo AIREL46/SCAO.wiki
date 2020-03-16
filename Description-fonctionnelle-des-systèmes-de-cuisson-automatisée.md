@@ -23,16 +23,16 @@ La mesure de la température fait traditionnellement l'objet de 3 sous fonctions
 
 L'apparition des thermomètres digitaux apporte une organisation différente des 3 sous-fonctions décrites ci-dessus. Un exemple de thermomètre digital est le [DS18B20](https://datasheets.maximintegrated.com/en/ds/DS18B20.pdf) fabriqué par [Maxim integrated](https://www.maximintegrated.com/en.html).
 # Régulation automatique de la température
-En référence à Wikipédia, la [régulation automatique](https://fr.wikipedia.org/wiki/R%C3%A9gulation_automatique) est l'ensemble des techniques qui permettent de contrôler une grandeur physique (ex. : **température**, vitesse, pression), sans intervention humaine, pour la maintenir à une valeur donnée, appelée consigne. C'est une branche de l'[automatique](https://fr.wikipedia.org/wiki/Automatique) qui, dans le contexte de notre application, fait appel à l'[asservissement en boucle fermée](https://fr.wikipedia.org/wiki/Automatique#Asservissement) selon le schéma synoptique suivant :
+En référence à Wikipédia, la [régulation automatique](https://fr.wikipedia.org/wiki/R%C3%A9gulation_automatique) est l'ensemble des techniques qui permettent de contrôler une grandeur physique (ex. : **température**, vitesse, pression), sans intervention humaine, pour la maintenir à une valeur donnée, appelée consigne. C'est une branche de l'[automatique](https://fr.wikipedia.org/wiki/Automatique) qui, dans le contexte de notre application, fait appel à un [asservissement en boucle fermée](https://fr.wikipedia.org/wiki/Automatique#Asservissement) selon le schéma synoptique suivant :
 
 ![Schéma synoptique](https://upload.wikimedia.org/wikipedia/commons/5/57/Schema_boucle_regulation_correcteur.JPG)
 
 Pour lequel :
 * la consigne de température est donnée par la trajectoire de référence corrigée par calcul pour tenir compte de l'anticipation dans le futur
-* la mesure de la températureest celle mesurée sur le couvercle de la casserole pui corrigée par calcul pour tenir compte de l'anticipation dans le futur
-* l'erreur (ou écart) est la différence entre la consigne et la mesure
+* la mesure de la température est celle mesurée sur le couvercle de la casserole puis corrigée par calcul pour tenir compte de l'anticipation dans le futur
+* l'erreur (ou écart) est la différence de température entre les 2 valeus ci-dessus
 * le correcteur calcule la Durée Itérative de chauffe (Dich)
-* la commande, parmi les [différentes techniques](https://fr.wikipedia.org/wiki/Automatique#Les_diff%C3%A9rentes_techniques) existantes, la [commande prédictive](https://fr.wikipedia.org/wiki/Commande_pr%C3%A9dictive) est retenue. Elle se basent sur l'utilisation d'un modèle dynamique du système pour anticiper son comportement futur.
+* la commande, parmi les [différentes techniques](https://fr.wikipedia.org/wiki/Automatique#Les_diff%C3%A9rentes_techniques) existantes, la [commande prédictive](https://fr.wikipedia.org/wiki/Commande_pr%C3%A9dictive) est retenue ; elle se basent sur l'utilisation d'un modèle dynamique du système pour anticiper son comportement futur.
 * la fonction de transfert du procédé concrétise le Réglage du flux thermique (Rfth).
 ## Définitions préliminaires
 ### Les gabarits de cuisson
