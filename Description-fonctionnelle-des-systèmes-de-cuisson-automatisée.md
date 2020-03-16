@@ -23,17 +23,9 @@ La mesure de la température fait traditionnellement l'objet de 3 sous fonctions
 
 L'apparition des thermomètres digitaux apporte une organisation différente des 3 sous-fonctions décrites ci-dessus. Un exemple de thermomètre digital est le [DS18B20](https://datasheets.maximintegrated.com/en/ds/DS18B20.pdf) fabriqué par [Maxim integrated](https://www.maximintegrated.com/en.html).
 # Régulation automatique de la température
-En référence à Wikipédia, la [régulation automatique](https://fr.wikipedia.org/wiki/R%C3%A9gulation_automatique) est l'ensemble des techniques qui permettent de contrôler une grandeur physique (ex. : **température**, vitesse, pression), sans intervention humaine, pour la maintenir à une valeur donnée, appelée consigne. C'est une branche de l'[automatique](https://fr.wikipedia.org/wiki/Automatique) qui, dans le contexte de notre application, fait appel à un [asservissement en boucle fermée](https://fr.wikipedia.org/wiki/Automatique#Asservissement) selon le schéma synoptique suivant :
+En référence à Wikipédia, la [régulation automatique](https://fr.wikipedia.org/wiki/R%C3%A9gulation_automatique) est l'ensemble des techniques qui permettent de contrôler une grandeur physique (ex. : **température**, vitesse, pression), sans intervention humaine, pour la maintenir à une valeur donnée, appelée consigne. C'est une branche de l'[automatique](https://fr.wikipedia.org/wiki/Automatique) qui, dans le contexte de notre application, fait appel à un [asservissement en boucle fermée](https://fr.wikipedia.org/wiki/Automatique#Asservissement).
 
-![Schéma synoptique](https://upload.wikimedia.org/wikipedia/commons/5/57/Schema_boucle_regulation_correcteur.JPG)
-
-Pour lequel :
-* la consigne de température est donnée par la trajectoire de référence corrigée par calcul pour tenir compte de l'anticipation dans le futur
-* la mesure de la température est celle mesurée sur le couvercle de la casserole puis corrigée par calcul pour tenir compte de l'anticipation dans le futur
-* l'erreur (ou écart) est la différence de température entre les 2 valeus ci-dessus
-* le correcteur calcule la Durée Itérative de chauffe (Dich)
-* la commande, parmi les [différentes techniques](https://fr.wikipedia.org/wiki/Automatique#Les_diff%C3%A9rentes_techniques) existantes, la [commande prédictive](https://fr.wikipedia.org/wiki/Commande_pr%C3%A9dictive) est retenue ; elle se basent sur l'utilisation d'un modèle dynamique du système pour anticiper son comportement futur.
-* la fonction de transfert du procédé concrétise le Réglage du flux thermique (Rfth).
+![](https://github.com/AIREL46/SCAO/blob/master/Ping/LibreCAD/regulation_automatique.png)
 ## Définitions préliminaires
 ### Les gabarits de cuisson
 Neuf gabarits de cuisson sont à la disposition de l'utilisateur. Ils sont repérés de 1 à 9 à l'image de la graduation d'un bouton de réglage d'une table de cuisson traditionnelle. A chaque numéro de gabarit **SEL**ecté (1 à 9) correspond 9 paramères :
@@ -122,6 +114,17 @@ Sur la courbe T=f(t) :
 * Am l’accélération est obtenue en calculant la dérivée de la fonction Vm=f(t)
 * Ac est l'accélération de consigne à ne pas dépassée, elle est issue du gabarit SELectionné par l'utilisateur.
 ## Principe de fonctionnement
+ selon le schéma synoptique suivant :
+
+![Schéma synoptique](https://upload.wikimedia.org/wikipedia/commons/5/57/Schema_boucle_regulation_correcteur.JPG)
+
+Pour lequel :
+* la consigne de température est donnée par la trajectoire de référence corrigée par calcul pour tenir compte de l'anticipation dans le futur
+* la mesure de la température est celle mesurée sur le couvercle de la casserole puis corrigée par calcul pour tenir compte de l'anticipation dans le futur
+* l'erreur (ou écart) est la différence de température entre les 2 valeus ci-dessus
+* le correcteur calcule la Durée Itérative de chauffe (Dich)
+* la commande, parmi les [différentes techniques](https://fr.wikipedia.org/wiki/Automatique#Les_diff%C3%A9rentes_techniques) existantes, la [commande prédictive](https://fr.wikipedia.org/wiki/Commande_pr%C3%A9dictive) est celle retenue ; elle se basent sur l'utilisation d'un modèle dynamique du système pour anticiper son comportement futur.
+* la fonction de transfert du procédé concrétise le Réglage du flux thermique (Rfth).
 Fig. 15![Principe de fonctionnement](https://github.com/AIREL46/SCAO/blob/master/Brevet/SCAO/Power-point/Schema-fonctionnel.png)
 Dans notre cas le modèle dynamique du processus est l'évolution de la température mesurée.
 En référence au brevet, pour calculer la température future Tf, comparons l’évolution dans le temps des variations de la température mesurée au déplacement d’une automobile, pour connaître par anticipation sa position future, en connaissant à l’instant t=0 sa position x0, sa vitesse V0 et son accélération A, il suffit d’appliquer la formule du Mouvement Rectiligne Uniformément Accéléré (MRUA) :
