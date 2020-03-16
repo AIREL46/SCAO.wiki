@@ -23,12 +23,8 @@ La mesure de la température fait traditionnellement l'objet de 3 sous fonctions
 
 L'apparition des thermomètres digitaux apporte une organisation différente des 3 sous-fonctions décrites ci-dessus. Un exemple de thermomètre digital est le [DS18B20](https://datasheets.maximintegrated.com/en/ds/DS18B20.pdf) fabriqué par [Maxim integrated](https://www.maximintegrated.com/en.html).
 # Régulation automatique de la température
-![regulation_automatique](https://github.com/AIREL46/SCAO/blob/master/Ping/LibreCAD/regulation_automatique.png)
-En référence à la figure ci-dessus, la régulation automatique de la température se base sur le principe de la [rétroaction](https://fr.wikipedia.org/wiki/R%C3%A9troaction#R%C3%A9gulation).
-
-![rétroaction](https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/General_closed_loop_feedback_system.svg/220px-General_closed_loop_feedback_system.svg.png)
-
-En référence à l'[extrait du brevet](https://github.com/AIREL46/SCAO/blob/master/Brevet/SCAO/word/extrait-brevet.odt), la régulation automatique de la température fait appel à une [commande prédictive (définition wikipédia)](https://fr.wikipedia.org/wiki/Commande_pr%C3%A9dictive). Le principe de cette technique est d'utiliser un modèle dynamique du processus à l'intérieur du contrôleur en temps réel afin d'anticiper le futur comportement du procédé.
+En référence à Wikipédia, la [régulation automatique](https://fr.wikipedia.org/wiki/R%C3%A9gulation_automatique) est l'ensemble des techniques qui permettent de contrôler une grandeur physique (ex. : température, vitesse, pression), sans intervention humaine, pour la maintenir à une valeur donnée, appelée consigne. C'est une branche de l'[automatique](https://fr.wikipedia.org/wiki/Automatique) et en particulier l'[asservissement en boucle fermée](https://fr.wikipedia.org/wiki/Automatique#Asservissement) selon le schéma synoptique suivant :
+[Schéma synoptique](https://upload.wikimedia.org/wikipedia/commons/5/57/Schema_boucle_regulation_correcteur.JPG)
 ## Définitions préliminaires
 ### Les gabarits de cuisson
 Neuf gabarits de cuisson sont à la disposition de l'utilisateur. Ils sont repérés de 1 à 9 à l'image de la graduation d'un bouton de réglage d'une table de cuisson traditionnelle. A chaque numéro de gabarit **SEL**ecté (1 à 9) correspond 9 paramères :
