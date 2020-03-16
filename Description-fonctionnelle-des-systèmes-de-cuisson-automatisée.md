@@ -26,7 +26,14 @@ L'apparition des thermomètres digitaux apporte une organisation différente des
 En référence à Wikipédia, la [régulation automatique](https://fr.wikipedia.org/wiki/R%C3%A9gulation_automatique) est l'ensemble des techniques qui permettent de contrôler une grandeur physique (ex. : **température**, vitesse, pression), sans intervention humaine, pour la maintenir à une valeur donnée, appelée consigne. C'est une branche de l'[automatique](https://fr.wikipedia.org/wiki/Automatique) qui, dans le contexte de notre application, fait appel à l'[asservissement en boucle fermée](https://fr.wikipedia.org/wiki/Automatique#Asservissement) selon le schéma synoptique suivant :
 
 ![Schéma synoptique](https://upload.wikimedia.org/wikipedia/commons/5/57/Schema_boucle_regulation_correcteur.JPG)
-Concernant la commande, parmi les [différentes techniques](https://fr.wikipedia.org/wiki/Automatique#Les_diff%C3%A9rentes_techniques) existantes, la [commande prédictive](https://fr.wikipedia.org/wiki/Commande_pr%C3%A9dictive) est retenue. Elle se basent sur l'utilisation d'un modèle dynamique du système pour anticiper son comportement futur.
+
+Pour lequel :
+* la consigne de température est donnée par la trajectoire de référence corrigée par calcul pour tenir compte de l'anticipation dans le futur
+* la mesure de la températureest celle mesurée sur le couvercle de la casserole pui corrigée par calcul pour tenir compte de l'anticipation dans le futur
+* l'erreur (ou écart) est la différence entre la consigne et la mesure
+* le correcteur calcule la Durée Itérative de chauffe (Dich)
+* la commande, parmi les [différentes techniques](https://fr.wikipedia.org/wiki/Automatique#Les_diff%C3%A9rentes_techniques) existantes, la [commande prédictive](https://fr.wikipedia.org/wiki/Commande_pr%C3%A9dictive) est retenue. Elle se basent sur l'utilisation d'un modèle dynamique du système pour anticiper son comportement futur.
+* la fonction de transfert du procédé concrétise le Réglage du flux thermique (Rfth).
 ## Définitions préliminaires
 ### Les gabarits de cuisson
 Neuf gabarits de cuisson sont à la disposition de l'utilisateur. Ils sont repérés de 1 à 9 à l'image de la graduation d'un bouton de réglage d'une table de cuisson traditionnelle. A chaque numéro de gabarit **SEL**ecté (1 à 9) correspond 9 paramères :
