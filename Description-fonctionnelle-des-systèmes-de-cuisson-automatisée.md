@@ -23,15 +23,16 @@ La mesure de la température fait traditionnellement l'objet de 3 sous fonctions
 
 L'apparition des thermomètres digitaux apporte une organisation différente des 3 sous-fonctions décrites ci-dessus. Un exemple de thermomètre digital est le [DS18B20](https://datasheets.maximintegrated.com/en/ds/DS18B20.pdf) fabriqué par [Maxim integrated](https://www.maximintegrated.com/en.html).
 # Régulation automatique de la température
-En référence à Wikipédia, la [régulation automatique](https://fr.wikipedia.org/wiki/R%C3%A9gulation_automatique) est l'ensemble des techniques qui permettent de contrôler une grandeur physique (ex. : **température**, vitesse, pression), sans intervention humaine, pour la maintenir à une valeur donnée, appelée consigne. C'est une branche de l'[automatique](https://fr.wikipedia.org/wiki/Automatique) qui, dans le contexte de notre application, fait appel à un [asservissement en boucle fermée](https://fr.wikipedia.org/wiki/Automatique#Asservissement).
+En référence à Wikipédia, _la [régulation automatique](https://fr.wikipedia.org/wiki/R%C3%A9gulation_automatique) est l'ensemble des techniques qui permettent de contrôler une grandeur physique (ex. : **température**, vitesse, pression), sans intervention humaine, pour la maintenir à une valeur donnée, appelée consigne. C'est une branche de l'[automatique](https://fr.wikipedia.org/wiki/Automatique) qui,_ dans le contexte de notre application, fait appel à un _[asservissement en boucle fermée](https://fr.wikipedia.org/wiki/Automatique#Asservissement)._
 
 ![](https://github.com/AIREL46/SCAO/blob/master/Ping/LibreCAD/regulation_automatique.png)
-Le schéma simplifié de la régulation automatique ci-dessus donne un premier aperçu du fonctionnement de cet asservissement en boucle fermée. La variable utilisée est le temps de chauffe.
+Le schéma simplifié de la régulation automatique ci-dessus donne un premier aperçu du fonctionnement de cet asservissement en boucle fermée. La variable utilisée est la durée de chauffe.
 La boucle se répéte selon des itérations dont la durée est contante et égale à 30 secondes. Lors du déroulement de chaque itération les tâches suivantes sont exécutées :
 * mesure de la température sur le couvercle de la casserole
-* calcul de la Durée Itérative de chauffe
+* calcul de la **D**urée **I**térative de **ch**auffe (**Dich**)
 * actionner le relai pour appliquer la phase au début de la Dich
 * relacher le relai pour déconnecter la phase à la fin de la Dich.
+
 N.B. : Les valeurs de la Dich vont varier d'une itération sur l'autre et ce sont ces variations qui vont permettre la régulation de température.
 ## Définitions préliminaires
 ### Les gabarits de cuisson
