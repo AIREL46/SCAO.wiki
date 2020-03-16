@@ -122,7 +122,7 @@ Sur la courbe T=f(t) :
 * Am l’accélération est obtenue en calculant la dérivée de la fonction Vm=f(t)
 * Ac est l'accélération de consigne à ne pas dépassée, elle est issue du gabarit SELectionné par l'utilisateur.
 ## Principe de fonctionnement
- selon le schéma synoptique suivant :
+Le principe de fonctionnement de la régulation en température est basé un asservissement en boucle fermée selon le schéma synoptique suivant :
 
 ![Schéma synoptique](https://upload.wikimedia.org/wikipedia/commons/5/57/Schema_boucle_regulation_correcteur.JPG)
 
