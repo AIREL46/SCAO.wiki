@@ -42,7 +42,7 @@ Neuf gabarits de cuisson sont à la disposition de l'utilisateur. Ils sont repé
 * **I** : l'**I**ntensité exprimé sans unité (0<I<1)
 * **Tu** : **T**empérature d'**u**tilisation exprimée en degrés Celsius (°C)
 * **Tm** : le **T**emps de **m**ontée exprimé en minute (mn)
-* **Tau** : lettre grecque exprimée en minute (mn)
+* **Tau** : lettre grecque qui exprime la constante de temps en minute (mn)
 * **Vc** : la **V**itesse de **c**onsigne exprimée en degrés Celsius par minute (°C/mn)
 * **Ac** : l'**A**ccélération de **c**onsigne exprimée en degrés Celsius par minute au carré (°C/mn2)
 * **ta** : le nombre d'i**t**érations **a**nticipées.
@@ -52,14 +52,17 @@ Fig. 31![Tableau des gabarits](https://github.com/AIREL46/SCAO/blob/master/wiki/
 Ces paramètres sont mémorisés sous la forme d'un tableau dans le programme informatique de l'application. L'avantage de cette organisation est de pouvoir les modifier facilement lors de l'expérimentation.
 ### Les durées
 **a)** **DC1** la **D**urée de **C**uisson est saisie par l'utilisateur (voir la fonction IHM) :
-* à partir du point D, elle est décrémentée à chaque itération
+* elle est prise en compte à partir du point D, elle est ensuite décrémentée à chaque itération
 * quand elle est égale à zéro, elle déclenche FC1.
 
 **b)** **DC2** la **D**urée de **C**uisson globale, elle est la somme de DC1 et de la durée de la post cuisson.
 
 **c)** La **durée restante**, elle correspond au démarrage à la durée cumulée des phases 1, 2 et 3, elle est ensuite décrémentée à chaque itération, c'est elle qui est affichée à l'usage de l'utilisateur. Elle tient compte des laps de temps où la température est encore trop faible pour assurer une cuisson effective. 
 ### Les trajectoires
-
+La trajectoire est des une [fonction (mathematiques)](https://fr.wikipedia.org/wiki/Fonction_(math%C3%A9matiques)) qui expriment la température en fonction du temps.
+On distingue 2 types de trajectoire :
+* la trajectoire de référence exprimée par une relation mathémathique qui associe la température et le temps
+* la trajectoire réelle qui résulte de la mesure de la température au fil du temps.
 **a) La trajectoire de référence**
 
 Fig. 4 - Gabarit **SEL**ecté = 5![Trajectoire](https://github.com/AIREL46/SCAO/blob/master/wiki/trajectoire.png)
