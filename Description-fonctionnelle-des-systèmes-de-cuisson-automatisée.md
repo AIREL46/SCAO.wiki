@@ -59,10 +59,10 @@ Ces paramètres sont mémorisés sous la forme d'un tableau dans le programme in
 
 **c)** La **durée restante**, elle correspond au démarrage à la durée cumulée des phases 1, 2 et 3, elle est ensuite décrémentée à chaque itération, c'est elle qui est affichée à l'usage de l'utilisateur. Elle tient compte des laps de temps où la température est encore trop faible pour assurer une cuisson effective. 
 ### Les trajectoires
-La [trajectoire](https://fr.wikipedia.org/wiki/Trajectoire#Math%C3%A9matiques) est définie par une [fonction (mathematiques)](https://fr.wikipedia.org/wiki/Fonction_(math%C3%A9matiques)) qui associe la température au temps.
-Il y a 2 types de trajectoire qui se distiguent par la méthode utilisée pour associer la température et le temps, pour :
+La [trajectoire](https://fr.wikipedia.org/wiki/Trajectoire#Math%C3%A9matiques) est définie par une [fonction (mathematiques)](https://fr.wikipedia.org/wiki/Fonction_(math%C3%A9matiques)) qui associe la température et le temps.
+Il y a 2 types de trajectoire qui se distiguent par la méthode utilisée pour définir cette association, pour :
 * la trajectoire de référence, avec une relation mathémathique
-* la trajectoire réelle, avec la mesure physique de la température.
+* la trajectoire réelle, avec la mesure périodique de la température.
 
 **a) La trajectoire de référence**
 
