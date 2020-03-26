@@ -30,5 +30,14 @@
 ![](https://github.com/AIREL46/SCAO/blob/master/Ping/LibreCAD/regulation_automatique.png)
 
 3) [Tasks board](https://kolabee.eu.teamwork.com/#/projects/485617/tasks/board)
-
 4) [Wiki](https://github.com/ClementOrtiz/meross-mkr1010/wiki)
+# Visioconférence du 27 mars 2020
+1) Coronavirus
+
+2) Schéma électrique du shield
+![Schéma électrique](https://github.com/AIREL46/SCAO/raw/master/kicad/e-p-wifi-shield/e-p-wifi.png)
+Le code SCS.ino doit être compatible à ce schéma.
+
+3) Organisation des librairies :
+* Les librairies communes sont déclarées par #include <_"nom de la librairie commune"_>, elles sont localisées dans le répertoire **/root/Arduino/libraries**
+* les librairies locales sont déclarées par #include "_"nom de la librairie locale"_", elles sont localisées dans le même répertoire que le fichier code **.ino**.
