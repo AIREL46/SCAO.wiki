@@ -39,6 +39,7 @@
 * Harmoniser le texte par rapport au nouveau schéma 
 * Ettercap : modifier le cadre rouge pour le centrer sur Unified et non sur Bridged sniffing
 * Select your network : indiquer qu'il ne s'agit pas forcément de eth0
+* tcpdump --nn : supprimer le premier tiret de l'option
 * Record frames : expliquer comment on récupère la trame et comment on l'insère dans le programme SCS.ino.
 
 2) Schéma électrique du shield
