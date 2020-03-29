@@ -31,8 +31,15 @@
 
 3) [Tasks board](https://kolabee.eu.teamwork.com/#/projects/485617/tasks/board)
 4) [Wiki](https://github.com/ClementOrtiz/meross-mkr1010/wiki)
-# Visioconférence du 27 mars 2020
-1) Coronavirus
+# Visioconférence du 30 mars 2020
+0) Coronavirus
+
+1) Modifications du tutoriel :
+* Personnaliser le schéma MITM avec la prise meross et la box
+* Harmoniser le texte par rapport au nouveau schéma 
+* Ettercap : modifier le cadre rouge pour le centrer sur Unified et non sur Bridged sniffing
+* Select your network : indiquer qu'il ne s'agit pas forcément de eth0
+* Record frames : expliquer comment on récupère la trame et comment on l'insère dans le programme SCS.ino.
 
 2) Schéma électrique du shield
 ![Schéma électrique](https://github.com/AIREL46/SCAO/raw/master/kicad/e-p-wifi-shield/e-p-wifi.png)
