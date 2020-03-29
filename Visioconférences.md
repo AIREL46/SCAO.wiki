@@ -34,7 +34,7 @@
 # Visioconférence du 30 mars 2020
 0) Coronavirus
 
-1) Modifications du tutoriel :
+1) Modifications du tutoriel : [Wiki](https://github.com/ClementOrtiz/meross-mkr1010/wiki)
 * Personnaliser le schéma MITM avec la prise meross et la box
 * Harmoniser le texte par rapport au nouveau schéma 
 * Ettercap : modifier le cadre rouge pour le centrer sur Unified et non sur Bridged sniffing
