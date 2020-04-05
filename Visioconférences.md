@@ -54,3 +54,17 @@ Le code SCS.ino doit être compatible à ce schéma.
 Cette organisation pose problème :
 
 ![organisation_librairies_locales](https://github.com/AIREL46/SCAO/blob/master/wiki/organisation_librairies_locales.png)
+# Visioconférence du 6 avril 2020
+
+0) Impacts du coronavirus dans la vie quotidienne
+
+1) Optimisation du nombre d'heures hebdomadaire + récapitulatif depuis le début de la mission
+
+2) Compte-rendu hebdomadaire
+[CR](https://github.com/AIREL46/SCAO/blob/master/association/decasoft/cr_clement.pdf)
+
+3) Task board :
+* EDI
+* Shield
+* Sniffer
+* Anti-rebond
