@@ -13,6 +13,11 @@ Le constat est le suivant :
 * la fenêtre de passage du  câble du thermomètre T1 est trop petite
 * le pitch du SW4 est de 0.2 pouce et non 0.1 pouce
 * l'emplacement choisi des connecteurs des thermomètres digitaux J3 et J4 n'est pas viable (accès difficile).
-La modification :
+
+La modification consiste :
+* agrandir de 0.3 pouce la dimension du shield
+* agrandir la fenêtre de passage du  câble du thermomètre T1 de 0.1 à 0.2 pouce
+* déplacer les connecteurs J3 et J4
+* faire le routage de SW4.
 ![Modif](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-wifi-shield/modif.png)
 ![BOM](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-wifi-shield/bom1.png)
