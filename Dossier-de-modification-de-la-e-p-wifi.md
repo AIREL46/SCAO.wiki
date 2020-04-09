@@ -4,7 +4,7 @@ Voici ci-dessous, la réalisation du circuit imprimé :
 * Le routage en double face a été réalisé par Mickaël
 * la fabrication sans les vias du CI a été sous-traitée à Util-pocket
 * le montage partiel des composants a été réalisé par Régis.
-![Shield MKR wifi 1010](https://github.com/AIREL46/SCAO/blob/master/wiki/shield.png)
+![Shield MKR wifi 1010](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-wifi-shield/shield.png)
 Le constat est le suivant :
 * les diamètres des trous de perçage réalisé par Util-pocket (environ 0.4 mm) sont insuffisants, ils ont été agrandis :
   * connecteurs J4 et J6 à 0.5 mm
