@@ -21,3 +21,6 @@ La modification consiste :
 * faire le routage de SW4.
 ![Modif](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-wifi-shield/modif.png)
 ![BOM](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-wifi-shield/bom1.png)
+
+Schéma électrique modifié
+![Schéma électrique](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-wifi-shield/e-p-wifi.png)
