@@ -6,10 +6,11 @@ Voici ci-dessous, la réalisation du circuit imprimé :
 * le montage partiel des composants a été réalisé par Régis.
 ![Shield MKR wifi 1010](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-wifi-shield/shield.png)
 Le constat est le suivant :
-* les diamètres des trous de perçage réalisé par Util-pocket (environ 0.4 mm) sont insuffisants, ils ont été agrandis :
-  * connecteurs J4 et J6 à 0.5 mm
+* les diamètres des trous de perçage réalisés par Util-pocket (environ 0.4 mm) sont insuffisants, ils ont été agrandis dans les cas suivants :
+  * connecteurs pin stackable header J4 et J6 à 0.5 mm 
   * Leds à 0.5 mm
   * borniers à vis à 0.8 mm
+  * switch ON/OFF SW3 à 1 mm
 * la fenêtre de passage du  câble du thermomètre T1 est trop petite
 * le pitch du SW4 est de 0.2 pouce et non 0.1 pouce
 * l'emplacement choisi des connecteurs des thermomètres digitaux J3 et J4 n'est pas viable (accès difficile).
