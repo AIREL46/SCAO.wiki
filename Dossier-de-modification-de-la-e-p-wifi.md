@@ -9,6 +9,7 @@ Voici ci-dessous, la réalisation du circuit imprimé :
 * la fabrication sans les vias du CI a été sous-traitée à Util-pocket
 * le montage partiel des composants a été réalisé par Régis.
 
+**Photo du shield :**
 ![Shield MKR wifi 1010](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-wifi-shield/shield.png)
 
 Le constat est le suivant :
@@ -26,10 +27,12 @@ La modification consiste :
 * agrandir la fenêtre de passage du  câble du thermomètre T1 de 0.1 à 0.2 pouce
 * déplacer les connecteurs J3 et J4
 * faire le routage de SW4.
+
+**Schéma d'implantation modifié :**
 ![Modif](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-wifi-shield/modif.png)
 
-Schéma électrique modifié
+**Schéma électrique modifié :**
 ![Schéma électrique](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-wifi-shield/e-p-wifi.png)
 
-BOM :
+**BOM :**
 ![BOM](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-wifi-shield/bom1.png)
