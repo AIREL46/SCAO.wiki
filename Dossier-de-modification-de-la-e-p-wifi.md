@@ -31,5 +31,5 @@ La modification consiste :
 Schéma électrique modifié
 ![Schéma électrique](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-wifi-shield/e-p-wifi.png)
 
-
+BOM :
 ![BOM](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-wifi-shield/bom1.png)
