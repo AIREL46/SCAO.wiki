@@ -68,3 +68,11 @@ Cette organisation pose problème :
 * Shield
 * Sniffer
 * Anti-rebond
+# Visioconférence du 15 avril 2020
+0) Impacts du coronavirus dans la vie quotidienne
+
+1) [CR (ajouter les liens) + pointage horaire](https://github.com/AIREL46/SCAO/blob/master/association/decasoft/cr_pointage.pdf)
+
+2) Task board :
+
+3) [Modification du shield MKR wifi 1010](https://github.com/AIREL46/SCAO/wiki/Dossier-de-modification-de-la-e-p-wifi)
