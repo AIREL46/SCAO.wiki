@@ -1,6 +1,8 @@
 # Modification de l'assemblage
 # Modification du shield MKR wifi 1010
-Pour accéder aux fichiers du shield MKR wifi 1010, il convient de lancer kicad avec le fichier [e-p-wifi-shield/e-p-wifi.pro](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-wifi-shield/e-p-wifi.pro).
+Pour accéder aux fichiers du shield MKR wifi 1010, il convient de :
+* cloner le "repo" [e-p-wifi-shield](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-wifi-shield)
+* lancer kicad avec le fichier [e-p-wifi-shield/e-p-wifi.pro](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-wifi-shield/e-p-wifi.pro).
 
 Voici ci-dessous, la réalisation du circuit imprimé :
 * Le routage en double face a été réalisé par Mickaël
