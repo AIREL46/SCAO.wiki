@@ -22,11 +22,12 @@ Le constat est le suivant :
 * le pitch du SW4 est de 0.2 pouce et non 0.1 pouce, les 2 pins de masse n'ont pas été connectés à GND.
 * l'emplacement choisi des connecteurs des thermomètres digitaux J3 et J4 n'est pas viable (accès difficile).
 
-La modification consiste :
+La modification consiste (voir le schéma d'implantation modifié) :
 * agrandir de 0.3 pouce la dimension du shield
 * agrandir la fenêtre de passage du  câble du thermomètre T1 de 0.1 à 0.2 pouce
 * déplacer les connecteurs J3 et J4
-* faire le routage de SW4.
+* faire le routage de SW4
+* détourer les trous prévus pour la visserie (vis et entretoises) pour assurer l'isolation électrique.
 
 **Schéma d'implantation modifié :**
 ![Modif](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-wifi-shield/modif.png)
