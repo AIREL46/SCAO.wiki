@@ -1,4 +1,6 @@
 # Modification de l'assemblage
+![Assemblage](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/Assemblage_h.png)
+![Nomenclature](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/nomenclature.png)
 # Modification du shield MKR wifi 1010
 Pour accéder aux fichiers du shield MKR wifi 1010, il convient de :
 * effectuer la mise à jour du répertoire [https://github.com/**AIREL46**/SCAO/blob/master/kicad/e-p-wifi-shield](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-wifi-shield)
