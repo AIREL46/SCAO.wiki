@@ -83,4 +83,4 @@ Cette organisation pose problème :
 
 2) Task board :
 
-3) [Modification du shield MKR wifi 1010](https://github.com/AIREL46/SCAO/wiki/Dossier-de-modification-de-la-e-p-wifi)
+3) [Dossier de modification de la e-p-wifi](https://github.com/AIREL46/SCAO/wiki/Dossier-de-modification-de-la-e-p-wifi)
