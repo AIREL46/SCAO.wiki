@@ -1,6 +1,13 @@
 # Modification de l'assemblage
 ![Assemblage](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/Assemblage_h.png)
+L'assemblage de la e-p-wifi est représenté par la figure ci-dessus :
+* la modélisation a été réalisée par Willy
+* les annotations sont d'Olivier.
 ![Nomenclature](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/nomenclature.png)
+La nomenclature ci-dessus utilise un jeu de couleurs :
+* Citron vert 4 pour les lignes non modifiées
+* Jaune clair 4 pour les lignes ajoutées par Olivier
+* Rouge clair 4 pour les lignes modifiées.
 # Modification du shield MKR wifi 1010
 Pour accéder aux fichiers du shield MKR wifi 1010, il convient de :
 * effectuer la mise à jour du répertoire [https://github.com/**AIREL46**/SCAO/blob/master/kicad/e-p-wifi-shield](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-wifi-shield)
