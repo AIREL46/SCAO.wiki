@@ -8,6 +8,8 @@ La nomenclature ci-dessus utilise un jeu de couleurs :
 * Citron vert 4 pour les lignes non modifiées
 * Jaune clair 4 pour les lignes ajoutées par Olivier
 * Rouge clair 4 pour les lignes modifiées.
+Les modifications sont les suivantes :
+* sur le schéma de l'assemblage : ajouter les repères
 # Modification du shield MKR wifi 1010
 Pour accéder aux fichiers du shield MKR wifi 1010, il convient de :
 * effectuer la mise à jour du répertoire [https://github.com/**AIREL46**/SCAO/blob/master/kicad/e-p-wifi-shield](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-wifi-shield)
