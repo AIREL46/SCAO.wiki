@@ -10,7 +10,8 @@ La nomenclature ci-dessus utilise un jeu de couleurs :
 * Rouge clair 4 pour les lignes modifiées.
 
 Les modifications sont les suivantes :
-* pour le schéma de l'assemblage : refaire l'assemblage en vue éclatée et ajouter les repères mentionnés sur la figure ci-dessus
+* pour le schéma de l'assemblage : refaire l'assemblage en vue éclatée, prévoir une rotation de 180° et ajouter les repères mentionnés sur la figure ci-dessus
+* modifier le shield [2] (voir paragraphe ci-dessous)
 * pour le le top [6] :
   * les trous de fixation initialement prévu au diamètre 3.2mm doivent être maintenant réduit à 2.2mm
   * revoir l'emboîtement avec le logo [7]
