@@ -1,3 +1,9 @@
+Le dossier de modification est structuré en 2 parties distinctes :
+* l'assemblage
+* le shield MKR wifi 1010.
+L'approvisionnement des pièces complémentaires ou manquantes est prévu chez Conrad.
+Les références sont mentionnées dans la nomenclature pour l'assemblage et dans la BOM pour le shield.
+En supplément prévoir un assortiment de fils de câblage 0.14mm2 Conrad  2201409.
 # Modification de l'assemblage
 ![Assemblage](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/Assemblage_h.png)
 L'assemblage de la e-p-wifi est représenté par la figure ci-dessus :
