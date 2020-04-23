@@ -8,7 +8,7 @@ Les références sont mentionnées dans la nomenclature pour l'assemblage et dan
 
 En supplément prévoir
 * un assortiment de fils de câblage 0.14mm2 Conrad  2201409.
-* 4 batterie Energizer rechargeable AA 2300 mAh.
+* 4 batterie Energizer rechargeable AA 2300 mAh - Conrad 1439150.
 # Modification de l'assemblage
 ![Assemblage](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/Assemblage_h.png)
 L'assemblage de la e-p-wifi est représenté par la figure ci-dessus :
