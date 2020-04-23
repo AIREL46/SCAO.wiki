@@ -20,6 +20,10 @@ La nomenclature ci-dessus utilise un jeu de couleurs :
 * Jaune clair 4 pour les lignes ajoutées par Olivier
 * Rouge clair 4 pour les lignes modifiées.
 
+La réalisation de l'assemblage est documentée ci-dessous :
+![e-p-wifi-a](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/e-p-wifi-a.png)
+![e-p-wifi-b](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/e-p-wifi-b.png)
+![e-p-wifi-c](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/e-p-wifi-c.png)
 Les modifications sont les suivantes :
 * pour le schéma de l'assemblage : refaire l'assemblage en vue éclatée, prévoir une rotation de 180° et ajouter les repères mentionnés sur la figure ci-dessus
 * modifier le shield [2] (voir paragraphe ci-dessous)
