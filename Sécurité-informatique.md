@@ -5,6 +5,8 @@ En référence à Wikipédia.fr le [Firewall](https://fr.wikipedia.org/wiki/Pare
 Source :
 
 https://upload.wikimedia.org/wikipedia/commons/3/38/Firewall_%28networking%29.png
+
+En référence à la revue _Planète Linux N°114_, à son article intitulé _"Le VPN pour protéger ses communications"_. Le paragraphe intitulé _"Les avantages du Firewall"_ préconise l'utilisation de l'outil gufw, l'interface graphique du pare-feu UFW. Il permet de manipuler le par feu "netfilter" du noyau. Cet outil est documenté sur le wiki [Ubuntu.fr](https://doc.ubuntu-fr.org/gufw). _"Gufw est livré avec trois profil (Homme, Public et Office), deux contrôles pour les paquets entrants/sortants et un grand interrupteur marche/arrêt."_ Après installation et lancement de gufw
 # Virtual Private Network (VPN) #
 En référence à Wikipédia, du site français, un [VPN](https://fr.wikipedia.org/wiki/R%C3%A9seau_priv%C3%A9_virtuel), est un système permettant de créer un lien direct entre des ordinateurs distants, qui isole leurs échanges du reste du trafic se déroulant sur des réseaux de télécommunication publics. 
 ![VPN](https://upload.wikimedia.org/wikipedia/commons/0/0f/VPN_site-to-site.jpg)
