@@ -87,12 +87,14 @@ Cette organisation pose problème :
 # Visioconférence du 27 avril 2020
 0) Impacts du coronavirus dans la vie quotidienne
 
-1) [Sécurité informatique](https://github.com/AIREL46/SCAO/wiki/S%C3%A9curit%C3%A9-informatique)
+1) [Reçu au titre des dons](https://kolabee.eversign.com/document/80048c48b6204eb6ae6556adfacc6e8c-5a4b2e5d68b44eb1bfad45df90296397/status) Numéro d'ordre du reçu ?
 
-2) [CR](https://github.com/AIREL46/SCAO/blob/master/association/decasoft/cr_s_20_24_avril.pdf)
+2) [Sécurité informatique](https://github.com/AIREL46/SCAO/wiki/S%C3%A9curit%C3%A9-informatique)
 
-3) [tasks](https://kolabee.eu.teamwork.com/#/projects/485617/tasks)
+3) [CR](https://github.com/AIREL46/SCAO/blob/master/association/decasoft/cr_s_20_24_avril.pdf)
 
-4) [wiki](https://github.com/ClementOrtiz/meross-mkr1010/wiki)
+4) [tasks](https://kolabee.eu.teamwork.com/#/projects/485617/tasks)
 
-2) Task board :
+5) [wiki](https://github.com/ClementOrtiz/meross-mkr1010/wiki)
+
+
