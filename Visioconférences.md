@@ -84,3 +84,15 @@ Cette organisation pose problème :
 2) Task board :
 
 3) [Dossier de modification de la e-p-wifi](https://github.com/AIREL46/SCAO/wiki/Dossier-de-modification-de-la-e-p-wifi)
+# Visioconférence du 27 avril 2020
+0) Impacts du coronavirus dans la vie quotidienne
+
+1) [Sécurité informatique](https://github.com/AIREL46/SCAO/wiki/S%C3%A9curit%C3%A9-informatique)
+
+2) [CR](https://github.com/AIREL46/SCAO/blob/master/association/decasoft/cr_s_20_24_avril.pdf)
+
+3) [tasks](https://kolabee.eu.teamwork.com/#/projects/485617/tasks)
+
+4) [wiki](https://github.com/ClementOrtiz/meross-mkr1010/wiki)
+
+2) Task board :
