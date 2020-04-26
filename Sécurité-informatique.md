@@ -11,6 +11,6 @@ En référence à Wikipédia, du site français, un [VPN](https://fr.wikipedia.o
 Source : https://upload.wikimedia.org/wikipedia/commons/0/0f/VPN_site-to-site.jpg
 
 En référence à Wikipédia, du site anglais, un [VPN](https://en.wikipedia.org/wiki/Virtual_private_network) extends a private network across a public network and enables users to send and receive data across shared or public networks as if their computing devices were directly connected to the private network.
-[](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/VPN_overview-en.svg/1920px-VPN_overview-en.svg.png)
+![VPN](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/VPN_overview-en.svg/1920px-VPN_overview-en.svg.png)
 Source :
 https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/VPN_overview-en.svg/1920px-VPN_overview-en.svg.png
