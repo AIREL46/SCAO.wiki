@@ -23,4 +23,6 @@ En référence à Wikipédia, du site anglais, un [VPN](https://en.wikipedia.org
 Source :
 https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/VPN_overview-en.svg/1920px-VPN_overview-en.svg.png
 
+En référence à la revue _Planète Linux N°114_, à son article intitulé _"Le VPN pour protéger ses communications"_ permet d'aborder, de comprendre les VPN et en final d'en choisir un.
+
 Pour concrétiser ce VPN, j'ai contacté 1&1 Ionos, il propose pour 6€ par mois (2020) un **serveur** de 60 GO équipé de 512 MO de RAM. Sur ce serveur, il convient d'installer **OpenVPN** (ou un autre VPN), la même installation est à prévoir sur le PC concerné. Cette offre fait l'objet d'un contrat séparé qui s'additionne au contrat actuel **starter mutualisé** qui coûte 3.59 € par mois. Ce même serveur peut bien sûr être mis à contribution pour réaliser d'autres fonctionnalités comme le sauvegardes quotidiennes.
