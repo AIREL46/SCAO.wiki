@@ -1,3 +1,16 @@
+En référence à Wikipédia, _la [sécurité informatique](https://fr.wikipedia.org/wiki/S%C3%A9curit%C3%A9_des_syst%C3%A8mes_d%27information), est l’ensemble des moyens techniques, organisationnels, juridiques et humains nécessaires à la mise en place de moyens visant à empêcher l'utilisation non autorisée, le mauvais usage, la modification ou le détournement du système d'information._
+
+_De nombreux moyens techniques peuvent être mis en œuvre pour assurer la sécurité informatique._
+
+Dans notre cas, il s'agit d'assurer la sécurité informatique de PC dont le système d'exploitation est Linux Ubuntu.
+
+Les moyens développés dans les paragraphes qui suivent sont principalement :
+* Firewall
+* Navigateur
+* Messagerie
+* anti-virus
+* chiffrement
+* VPN.
 # Firewall #
 En référence à Wikipédia.fr le [Firewall](https://fr.wikipedia.org/wiki/Pare-feu_(informatique)) est un logiciel permettant de faire respecter la politique de sécurité du réseau.
 
