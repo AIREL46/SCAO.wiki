@@ -11,7 +11,16 @@ Les moyens développés dans les paragraphes qui suivent sont principalement :
 * anti-virus
 * chiffrement
 * VPN.
+
 La rédaction de cet article s'appuie sur ceux de la revue [Planète Linux](https://www.journaux.fr/planete-linux_linux_informatique_89471.html) rédigé principalement par [Arnaud Faque](https://www.eyrolles.com/Accueil/Auteur/arnaud-faque-113997/) et Laurent Roux.
+# Le navigateur Firefox #
+En référence à la revue [Planète linux](https://www.journaux.fr/planete-linux_linux_informatique_89471.html), plusieurs articles sont consacrés à [firefox](https://fr.wikipedia.org/wiki/Mozilla_Firefox), le n°109 en particulier. Cet article est intitulé "''Verrouiller Firefox''" explique comment configurer ce navigateur pour un meilleur respect de la vie privée en ligne. Dans le n°102, un autre article intitulé "''Les bons réflexes pour se rendre moins visible''" complète cette approche.
+
+En résumé, les paramètres de cette configuration sont accessibles par 2 moyens :
+* Menu - Préférences
+* Saisir dans la zone URL : <code>about:config</code>.
+Il est conseillé d'être prudent en modifiant ces paramètres, surtout avec le 2ème moyen qui donne accès à une liste impressionnante.
+
 # Firewall #
 En référence à Wikipédia.fr le [Firewall](https://fr.wikipedia.org/wiki/Pare-feu_(informatique)) est un logiciel permettant de faire respecter la politique de sécurité du réseau.
 
