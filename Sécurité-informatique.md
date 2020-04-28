@@ -5,8 +5,8 @@ _De nombreux moyens techniques peuvent être mis en œuvre pour assurer cette s�
 Dans notre cas, il s'agit d'assurer la sécurité informatique d'ordinateurs de type PC dont le système d'exploitation est Linux Ubuntu.
 
 Les moyens développés dans les paragraphes qui suivent sont principalement :
-* Firewall
 * Navigateur
+* Firewall
 * Messagerie
 * anti-virus
 * chiffrement
