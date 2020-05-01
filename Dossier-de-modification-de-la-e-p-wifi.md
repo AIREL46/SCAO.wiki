@@ -20,10 +20,18 @@ La nomenclature ci-dessus utilise un jeu de couleurs :
 * Jaune clair 4 pour les lignes ajoutées par Olivier
 * Rouge clair 4 pour les lignes modifiées.
 
-La réalisation de l'assemblage est documentée ci-dessous :
+La réalisation de l'assemblage est documentée ci-dessous à l'aide d'un jeu de photos complétées de légendes.
+
+* Cette première photos (vie de dessus) laisse apparître le top, la plateforme MKR wifi 1010 simulée par un rectangle de PVC, le shield non câblé. Le logo n'est  pas placé, toutes les pièces sous le shield sont présentes mais masquées par le shield lui-même.
 ![e-p-wifi-a](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/e-p-wifi-a.png)
+
+* La photo suivante laisse apparaître l'assemblage constitué de la jupe, l'isolateur et l'entretoise de fixation. Elle met en évidence l'assymétrie de la visserie de l'assemblage : fixation par 4 vis entre la jupe et l'isolateur, sur 3 entretoises disposées selon un triangle sont prévues pour fixer le shield.
 ![e-p-wifi-b](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/e-p-wifi-b.png)
+
+* La photo suivante laisse apparaître l'assemblage constitué de l'isolateur et de l'entretoise de fixation. Elle met en évidence l'assymétie de la visserie de l'assemblage : 2 entretoises femmelles (à gauche), 2 entretoises mâles.
+
 ![e-p-wifi-c](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/e-p-wifi-c.png)
+
 ![e-p-wifi-d](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/e-p-wifi-d.png)
 
 Les modifications sont les suivantes :
