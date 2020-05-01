@@ -26,12 +26,12 @@ La réalisation de l'assemblage est documentée ci-dessous à l'aide d'un jeu de
 
 ![e-p-wifi-a](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/e-p-wifi-a.png)
 
-* La photo suivante laisse apparaître l'assemblage constitué par la jupe, l'isolateur et l'entretoise de fixation. Elle met en évidence l'**assymétrie** de la visserie de l'assemblage : 4 vis fixent la jupe sur l'isolateur et 3 entretoises femelles disposées selon un triangle sont disponibles pour fixer le shield.
-![e-p-wifi-b](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/e-p-wifi-b.png)
 
-* La photo suivante laisse apparaître l'assemblage constitué par l'isolateur et l'entretoise de fixation. Elle met en évidence l'**assymétie** de la visserie d'assemblage : 2 entretoises femelles (à gauche), 2 entretoises mâles (à droite).
-
+* La photo suivante laisse apparaître l'assemblage constitué par l'isolateur et l'entretoise de fixation. Elle met en évidence l'**assymétrie** de la visserie d'assemblage : 2 entretoises femelles (à gauche), 2 entretoises mâles (à droite).
 ![e-p-wifi-c](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/e-p-wifi-c.png)
+
+* La photo suivante laisse apparaître l'assemblage constitué par la jupe, l'isolateur et l'entretoise de fixation. Elle met en évidence l'**assymétrie** de la visserie d'assemblage : 4 vis (dont 2 entretoises mâle) fixent la jupe sur l'isolateur et 3 entretoises femelles disposées selon un triangle sont disponibles pour fixer le shield.
+![e-p-wifi-b](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/e-p-wifi-b.png)
 
 ![e-p-wifi-d](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/e-p-wifi-d.png)
 
