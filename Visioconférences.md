@@ -112,7 +112,9 @@ c) Intégration dans le programme e-p-wifi.ino (514 lignes) d'un programme.ino (
 
 pose problème en terme de quantité de lignes à intégrer.
 
-![](http://www.didel.com/C/FichiersImportes.pdf)
+Une solution est proposée par l'[EPFL](http://www.didel.com/C/FichiersImportes.pdf).
+
+Cette solution est-elle applicable ?
 
 d) [tasks](https://kolabee.eu.teamwork.com/#/projects/485617/tasks)
 
