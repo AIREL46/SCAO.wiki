@@ -35,7 +35,7 @@ La réalisation de l'assemblage est documentée ci-dessous à l'aide d'un jeu de
 
 ![e-p-wifi-b](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/e-p-wifi-b.png)
 
-Cette dernière photo laisse apparaître, en vue dessous, l'assemblage constitué par l'entretoise de fixation et de l'isolateur. Elle met en évidence : les 2 vis de serrage [18] du thermomètre digital et du fils de masse.
+Cette dernière photo laisse apparaître, en vue de dessous, l'assemblage constitué par l'entretoise de fixation et de l'isolateur. Elle met en évidence : les 2 vis de serrage [18] du thermomètre digital et du fils de masse.
 ![e-p-wifi-d](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/e-p-wifi-d.png)
 
 Les modifications sont les suivantes :
@@ -84,3 +84,5 @@ La modification consiste (voir le schéma d'implantation modifié) :
 
 **BOM :**
 ![BOM](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-wifi-shield/bom1.png)
+# Devis et commande de la réalisation chez Eurocircuits
+* [Devis Eurocircuits](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-wifi-shield/devis-eurocircuits.pdf)
