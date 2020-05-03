@@ -98,12 +98,12 @@ Cette organisation pose problème :
 5) [wiki](https://github.com/ClementOrtiz/meross-mkr1010/wiki)
 
 # Visioconférence du 04 mai 2020
-0) Impacts du coronavirus dans la vie quotidienne
+a) Impacts du coronavirus dans la vie quotidienne
 
 
-3) [CR](https://github.com/AIREL46/SCAO/blob/master/association/decasoft/cr_s_27_30_avril.pdf)
+b) [CR](https://github.com/AIREL46/SCAO/blob/master/association/decasoft/cr_s_27_30_avril.pdf)
 
-* Intégration dans le programme e-p-wifi.ino (514 lignes) d'un programme.ino (SCS.ino - 210 lignes) dévelloppé par une tiers personne (Clément), dans l'exemple de SCS.ino, la répartition de ces lignes dans les chapitres  :
+c) Intégration dans le programme e-p-wifi.ino (514 lignes) d'un programme.ino (SCS.ino - 210 lignes) dévelloppé par une tiers personne (Clément), dans l'exemple de SCS.ino, la répartition de ces lignes dans les chapitres  :
  * 1 - Introduction (header)
  * 2 - Initialisation des paramètres (global declarations)
  * 3 - Fonctions spécifiques
@@ -112,6 +112,6 @@ Cette organisation pose problème :
 
 pose problème en terme de quantité de lignes à intégrer.
 
-4) [tasks](https://kolabee.eu.teamwork.com/#/projects/485617/tasks)
+d) [tasks](https://kolabee.eu.teamwork.com/#/projects/485617/tasks)
 
-5) [wiki](https://github.com/ClementOrtiz/meross-mkr1010/wiki)
+e) [wiki](https://github.com/ClementOrtiz/meross-mkr1010/wiki)
