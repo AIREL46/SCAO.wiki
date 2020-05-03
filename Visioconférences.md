@@ -112,6 +112,8 @@ c) Intégration dans le programme e-p-wifi.ino (514 lignes) d'un programme.ino (
 
 pose problème en terme de quantité de lignes à intégrer.
 
+![](http://www.didel.com/C/FichiersImportes.pdf)
+
 d) [tasks](https://kolabee.eu.teamwork.com/#/projects/485617/tasks)
 
 e) [wiki](https://github.com/ClementOrtiz/meross-mkr1010/wiki)
