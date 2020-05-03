@@ -97,4 +97,12 @@ Cette organisation pose problème :
 
 5) [wiki](https://github.com/ClementOrtiz/meross-mkr1010/wiki)
 
+# Visioconférence du 04 mai 2020
+0) Impacts du coronavirus dans la vie quotidienne
 
+
+3) [CR](https://github.com/AIREL46/SCAO/blob/master/association/decasoft/cr_s_27_30_avril.pdf)
+
+4) [tasks](https://kolabee.eu.teamwork.com/#/projects/485617/tasks)
+
+5) [wiki](https://github.com/ClementOrtiz/meross-mkr1010/wiki)
