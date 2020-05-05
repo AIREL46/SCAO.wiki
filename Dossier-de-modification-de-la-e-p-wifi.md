@@ -47,6 +47,10 @@ Les modifications sont les suivantes :
 * pour le logo [7] : revoir l'emboîtement avec le top [6]
 * pour la rondelle 9a : l'approvisionner.
 ## Modification du top
+La modification du top est effectuée sous openscad, elle consiste en :
+* la modification du fichier [top.scad](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/willy/top.scad)
+* suivi de la génération du fichier [top.scad](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/willy/top.stl)
+* et de l'impression 3D au BlueLab.
 ![](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/willy/top.png)
 # Modification du shield MKR wifi 1010
 Pour accéder aux fichiers du shield MKR wifi 1010, il convient de :
