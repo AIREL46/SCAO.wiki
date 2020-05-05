@@ -46,6 +46,8 @@ Les modifications sont les suivantes :
   * revoir l'emboîtement avec le logo [7]
 * pour le logo [7] : revoir l'emboîtement avec le top [6]
 * pour la rondelle 9a : l'approvisionner.
+## Modification du top
+![](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/willy/top.png)
 # Modification du shield MKR wifi 1010
 Pour accéder aux fichiers du shield MKR wifi 1010, il convient de :
 * effectuer la mise à jour du répertoire [https://github.com/**AIREL46**/SCAO/blob/master/kicad/e-p-wifi-shield](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-wifi-shield)
