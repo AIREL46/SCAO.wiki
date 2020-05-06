@@ -123,7 +123,7 @@ e) [wiki](https://github.com/ClementOrtiz/meross-mkr1010/wiki)
 # Visioconférence du 06 mai 2020
 a) Impacts du coronavirus dans la vie quotidienne
 
-b) Réponse de Marie-Sarah Laroche (Master 1 de droit privé à Paris) (chômage partiel) : 
+b) Réponse (chômage partiel) de **Marie-Sarah Laroche** (Master 1 de droit privé à Paris) : 
 "Il me semble en effet que le **préavis de 48h prévu par le n°2 de l’article 3 de la Convention de Mécénat n’a pas été respecté par Décasoft lorsque celle-ci a interrompu la mission par la mise au chômage partiel de Monsieur Ortiz.** La situation est exceptionnelle, en témoigne les décrets publiés les 16 et 25 mars sur l’activité partielle.
 
 Outre ces mesures exceptionnelles j’ai également remarqué à l’article 6 de la Convention de mécénat (Obligation des parties), que les parties se sont engagées expressément (au numéro 3) à une obligation de moyen. L’article 1137 du code civil la définit comme l’obligation juridique en vertu de laquelle la partie s'engage à fournir tous les efforts nécessaires pour essayer d'atteindre l'objectif fixé. Par conséquent, le fait de ne pas atteindre un résultat précis n'engagera pas automatiquement la responsabilité du débiteur d'une obligation de moyen. **J’ai peur que cette mention d’obligation de moyen ne joue en la faveur de l’entreprise.**
