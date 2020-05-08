@@ -16,6 +16,7 @@ Pour construire un [ordinateur personnel](https://fr.wikipedia.org/wiki/Ordinate
 ### Conrad
 [Conrad](https://www.conrad.fr/panier)
 
+![Ordinateur du garage](https://github.com/AIREL46/SCAO/blob/master/wiki/ordinateur_garage.png)
 Pour le montage des ventilateurs voir la [Datasheet Digitus](https://github.com/AIREL46/SCAO/blob/master/wiki/DN-1912-U-EC_datasheet.pdf)
 ### Front panel
 Le front panel a pour objet de mettre à disposition de l'utilisateur : 
