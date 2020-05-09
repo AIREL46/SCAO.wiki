@@ -52,11 +52,11 @@ La modification du top est effectuée sous openscad, elle consiste en :
 * suivi de la génération du fichier [top.stl](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/willy/top.stl)
 * et de l'impression 3D au BlueLab.
 ![](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/willy/top.png)
-# Modification du shield MKR wifi 1010
+# Shield MKR wifi 1010
 ## Anomalies constatées et solutions
 * Kicad : le fichier netlist établit la communication entre eschema et pcbnew. Mais il faut faire attention car par exemple un footprint modifié sous eschema n'est pas pris en compte sous pcbnew. Dans cette situation, sous pcbnew, sélectionné le footprint, puis choisir update footprint et appliquer.
 * Décharge de la batterie : la mesure de la tension vbat1 à l'aide d'un pont diviseur (2X4.7K) nécessite un courant de 0.37 mA. Il en résulte que même hors fonctionnement cette consommation reste effective et finie par décharger complétement la batterie. Solution : ne pas câbler la résistance R9.
-
+## Modification du shield MKR wifi 1010
 Pour accéder aux fichiers du shield MKR wifi 1010, il convient de :
 * effectuer la mise à jour du répertoire [https://github.com/**AIREL46**/SCAO/blob/master/kicad/e-p-wifi-shield](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-wifi-shield)
 * lancer kicad avec le fichier [e-p-wifi-shield/e-p-wifi.pro](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-wifi-shield/e-p-wifi.pro).
