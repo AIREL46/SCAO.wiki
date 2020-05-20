@@ -100,3 +100,5 @@ La modification consiste (voir le schéma d'implantation modifié) :
 ![Shield](https://github.com/AIREL46/SCAO/raw/master/kicad/e-p-wifi-shield/shield_a.JPG)
 ## Procédure de test
 ![Procédure de test](https://github.com/AIREL46/SCAO/raw/master/kicad/e-p-wifi-shield/procedure_test.png)
+
+N.B : le swith SW2 StSp a été câblé à l'envers, sur le dessus du swith,la flèche est représenté comme celle-ci **<-** tandis qu'elle devrait être comme celle-la  **->**.
