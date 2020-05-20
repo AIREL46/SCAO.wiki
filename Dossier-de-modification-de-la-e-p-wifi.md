@@ -94,7 +94,9 @@ La modification consiste (voir le schéma d'implantation modifié) :
 
 **BOM :**
 ![BOM](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-wifi-shield/bom1.png)
-# Devis et commande de la réalisation chez Eurocircuits
+## Devis et commande de la réalisation chez Eurocircuits
 * [Devis Eurocircuits](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-wifi-shield/devis-eurocircuits.pdf)
-# Réalisation du shield
+## Réalisation du shield
 ![Shield](https://github.com/AIREL46/SCAO/raw/master/kicad/e-p-wifi-shield/shield_a.JPG)
+## Procédure de test
+![Procédure de test](https://github.com/AIREL46/SCAO/raw/master/kicad/e-p-wifi-shield/procedure_test.png)
