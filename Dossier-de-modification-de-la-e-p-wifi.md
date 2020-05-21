@@ -102,3 +102,8 @@ La modification consiste (voir le schéma d'implantation modifié) :
 ![Procédure de test](https://github.com/AIREL46/SCAO/raw/master/kicad/e-p-wifi-shield/procedure_test.png)
 
 N.B : le switch **SW2 StSp** (voir cellules rouges claires de la procédure de test) a été câblé à l'envers, sur le dessus du switch, la flèche est représentée comme celle-ci **<-** tandis qu'elle devrait être comme celle-la  **->**.
+
+## Mesure du courant
+La mesure du courant à l'aide d'une résistance de 1 Ohm n'est pas supporté par le chargeur du MKR wifi 1010.
+
+En conséquence, il faut insérer dans le circuit de charge/décharge une résistance la plus faible possible et faire appel à un amplificateur tel que le MAX4173 ([MAX4173 Datasheet](https://datasheets.maximintegrated.com/en/ds/MAX4173-MAX4173T.pdf)).
