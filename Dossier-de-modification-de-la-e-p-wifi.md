@@ -111,5 +111,5 @@ En conséquence, il faut insérer dans le circuit de charge/décharge une résis
 Une mesure de courant sur la ligne d'alimentation donne : **26mA**.
 
 La formule mathématique donnée par la datasheet est :
-* **Vout = Gain*Rsense*Iload**
-* **Rsense = 3.3/0.026*50 = 2.5 Ohms**
+* **Vout = GainxRsensexIload**
+* **Rsense = 3.3/0.026x50 = 2.5 Ohms**
