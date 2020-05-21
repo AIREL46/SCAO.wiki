@@ -107,3 +107,9 @@ N.B : le switch **SW2 StSp** (voir cellules rouges claires de la procédure de t
 La mesure du courant à l'aide d'une résistance de 1 Ohm n'est pas supporté par le chargeur du MKR wifi 1010.
 
 En conséquence, il faut insérer dans le circuit de charge/décharge une résistance la plus faible possible et faire appel à un amplificateur tel que le MAX4173 ([MAX4173 Datasheet](https://datasheets.maximintegrated.com/en/ds/MAX4173-MAX4173T.pdf)).
+
+Une mesure de courant sur la ligne d'alimentation donne : **26mA**.
+
+La formule mathématique donnée par la datasheet est :
+* **Vout = Gain*Rsense*Iload**
+* **Rsense = 3.3/0.026*50 = 2.5 Ohms**
