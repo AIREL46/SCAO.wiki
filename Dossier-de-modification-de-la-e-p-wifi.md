@@ -113,3 +113,5 @@ Une mesure de courant sur la ligne d'alimentation donne : **26mA**.
 La formule mathématique donnée par la datasheet est :
 * **Vout = GainxRsensexIload**
 * **Rsense = 3.3/0.026x50 = 2.5 Ohms**
+## Fonction horodatage
+[horodatage](https://www.arduino.cc/en/Tutorial/WiFiRTC)
