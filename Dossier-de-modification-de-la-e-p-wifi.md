@@ -115,3 +115,6 @@ La formule mathématique donnée par la datasheet est :
 * **Rsense = 3.3/0.026x50 = 2.5 Ohms**
 ## Fonction horodatage
 [horodatage](https://www.arduino.cc/en/Tutorial/WiFiRTC)
+
+La connexion réseau est utilisée pour accéder à un "Time Server" sur Internet et pour en obtenir l'heure correcte, en utilisant le "Network Time Protocol" ([NTP](https://fr.wikipedia.org/wiki/Network_Time_Protocol)) intégré dans le module WiFi utilisé. L'heure est ensuite utilisée pour configurer le RTC interne (format UTC) de la carte MKR wifi 1010 en utilisant le format [linux epoch](https://fr.wikipedia.org/wiki/Epoch). 
+
