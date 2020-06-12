@@ -17,13 +17,15 @@ Cyril m'indique qu'il connait plusieurs cas où l'onduleur est cause de problèm
 De retour à St Molf, je remets l'ordinateur sous tension sans l'onduleur, le fonctionnement est correct.
 ## Analyse
 Je me penche sur le problème de l'onduleur EATON Ellipse ECO 650 :
+* Je mesure la tension avant l'onduleur : 238VAC, après l'onduleur : 238VAC.
 * date d'achat 06/07/2016 (à ce jour approximativement 4 ans)
 * la notice indique, Average battery life: 4 years typical, depending on temperature and amount of discharge cycles.
 * visiblement la batterie est en fin de vie, par contre, aucune indication d'un mauvais fonctionnement, en face avant, la led verte est allumée et indique OK.
 * En cas de mauvais fonctionnement, une led rouge doit clignoter pour indiquer que la batterie doit être remplacée.
 * J'ai essayé d'ouvrir le compartiment batterie, impossible ! La notice indique que la batterie doit être changée par un professionnel.
 ## Solution
-* Changer la batterie
+* Changer la batterie.
+* J'ai envoyé un message chez Conrad pour leur demander comment faut-il procéder ?
 # Fiche d'anomalie N°31 - BIOS - UEFI
 ## Matériel concerné : Ordinateur portable [LDLC](https://fablabo.net/wiki/Atelier_logiciel#LDLC)
 ## Constat
