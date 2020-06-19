@@ -29,5 +29,8 @@ Je me penche sur le problème de l'onduleur EATON Ellipse ECO 650 :
 # Fiche d'anomalie N°31 - BIOS - UEFI
 ## Matériel concerné : Ordinateur portable [LDLC](https://fablabo.net/wiki/Atelier_logiciel#LDLC)
 ## Constat
+L'ordinateur ne boot pas.
 ## Analyse
+L'entrée dans le [BIOS setup utility](https://en.wikipedia.org/wiki/BIOS#Setup_utility) est possible par l'appui sur F2.
 ## Solution
+Tout à fait par hasard, dans le [BIOS setup utility](https://en.wikipedia.org/wiki/BIOS#Setup_utility), à l'onglet boot, j'ai opté pour UEFI Boot Enabled. Sans que je comprenne pourquoi, le choix de cette fonction a permis de débloquer la situation. Ensuite, automatiquement, l'option est redevenue : UEFI Boot Disabled.
