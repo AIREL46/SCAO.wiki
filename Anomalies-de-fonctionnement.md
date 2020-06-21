@@ -5,7 +5,7 @@ Les fiches d'anomalies (N°1 à 29) traitées depuis le 26/09/2012 se trouvent d
 Après en moyenne 15mn de fonctionnement, l'ordinateur est brutalement mis en état de "**shutdown**".
 Indifféremment, cette anomalie apparaît sous Ubuntu 18.04 ou sous Windows XP.
 
-## Diagnostic pendant 1h
+## Diagnostic
 Je fais appel à PAN (Presqu'île Assistance Numérique - Cyril Lefur)
 * SpeedFan 4.52
 * Specy
@@ -15,6 +15,8 @@ Je précise à Cyril que l'ordinateur est connecter à un onduleur.
 Cyril m'indique qu'il connait plusieurs cas où l'onduleur est cause de problème et qu'il a été amené à les supprimer.
 
 De retour à St Molf, je remets l'ordinateur sous tension sans l'onduleur, le fonctionnement est correct.
+
+15 jours plus tard, l'ordinateur est toujours sous tension sans l'onduleur, le problème réapparait.
 ## Analyse
 Je me penche sur le problème de l'onduleur EATON Ellipse ECO 650 :
 * Je mesure la tension avant l'onduleur : 238VAC, après l'onduleur : 238VAC.
