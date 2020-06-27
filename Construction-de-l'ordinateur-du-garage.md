@@ -8,7 +8,7 @@ Pour construire un [ordinateur personnel](https://fr.wikipedia.org/wiki/Ordinate
 ### Materiels.net
 [Materiel.net](https://secure.materiel.net/Cart)
 
-[Manuel d'utilisation de la carte mère Asus PRIME_H270-PLUS ](https://dlcdnets.asus.com/pub/ASUS/mb/LGA1151/PRIME_H270-PLUS/F12007_PRIME_H270-PLUS_UM_WEB.pdf)
+[Manuel d'utilisation de la carte mère Asus PRIME H310M-R R2.0](https://dlcdnets.asus.com/pub/ASUS/mb/LGA1151/PRIME_H310M-A_R2.0/F15471_PRIME_H310M-A_R2.0_UM_V2_WEB.pdf)
 ### 19-inch rack
 [19-inch rack](https://en.wikipedia.org/wiki/19-inch_rack)
 
