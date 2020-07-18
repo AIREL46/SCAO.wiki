@@ -25,16 +25,19 @@ Je me penche sur le problème de l'onduleur EATON Ellipse ECO 650 :
 * visiblement la batterie est en fin de vie, par contre, aucune indication d'un mauvais fonctionnement, en face avant, la led verte est allumée et indique OK.
 * En cas de mauvais fonctionnement, une led rouge doit clignoter pour indiquer que la batterie doit être remplacée.
 * J'ai essayé d'ouvrir le compartiment batterie, impossible ! La notice indique que la batterie doit être changée par un professionnel.
-## Solution
+## Solution 1
 * Changer la batterie.
 * J'ai envoyé un message chez Conrad pour leur demander comment faut-il procéder ?
 * le problème de l'onduleur reste à régler.
-## Solution
+## Solution 2
 * changement de :
   * l'alimentation par [SEASONIC CORE GOLD GC 500 80+ GOLD](https://www.materiel.net/produit/201905270029.html)
   * la carte mère par [ASUS PRIME H310M-R](https://www.materiel.net/produit/201906210065.html)
-  * de la barrette mémoire par [GSKILL DDR4 16GB F4-2400C15S-16GIS](https://www.materiel.net/recherche/GSKILL%20DDR4%2016GB%20F4-2400C15S-16GIS/).
-  * du processeur par [Intel Core i5 8400](https://www.materiel.net/produit/201708180033.html)
+  * de la barrette mémoire par [GSKILL DDR4 16GB F4-2400C15S-16GIS](https://www.materiel.net/recherche/GSKILL%20DDR4%2016GB%20F4-2400C15S-16GIS/)
+  * du processeur par [Intel Core i5 8400](https://www.materiel.net/produit/201708180033.html).
+## Conclusions
+* l'onduleur n'est pas la cause de la panne, sa batterie est à changer
+* l'ordinateur fonctionne correctement mais il reste un doute (cause de la panne) entre l'alimentation et la carte mère équipée. la présomption est plus forte sur la carte mère que sur l'alimentation.
 # Fiche d'anomalie N°31 - BIOS - UEFI
 ## Matériel concerné : Ordinateur portable [LDLC](https://fablabo.net/wiki/Atelier_logiciel#LDLC)
 ## Constat
