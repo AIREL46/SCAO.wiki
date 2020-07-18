@@ -28,6 +28,13 @@ Je me penche sur le problème de l'onduleur EATON Ellipse ECO 650 :
 ## Solution
 * Changer la batterie.
 * J'ai envoyé un message chez Conrad pour leur demander comment faut-il procéder ?
+* le problème de l'onduleur reste à régler.
+## Solution
+* changement de :
+  * l'alimentation par [SEASONIC CORE GOLD GC 500 80+ GOLD](https://www.materiel.net/produit/201905270029.html)
+  * la carte mère par [ASUS PRIME H310M-R](https://www.materiel.net/produit/201906210065.html)
+  * de la barrette mémoire par [GSKILL DDR4 16GB F4-2400C15S-16GIS](https://www.materiel.net/recherche/GSKILL%20DDR4%2016GB%20F4-2400C15S-16GIS/).
+  * du processeur par [Intel Core i5 8400](https://www.materiel.net/produit/201708180033.html)
 # Fiche d'anomalie N°31 - BIOS - UEFI
 ## Matériel concerné : Ordinateur portable [LDLC](https://fablabo.net/wiki/Atelier_logiciel#LDLC)
 ## Constat
@@ -43,3 +50,4 @@ L'entrée dans le [BIOS setup utility](https://en.wikipedia.org/wiki/BIOS#Setup_
 * formater le disque HDD et le désigner pour la sauvegarde
 * le problème résiduel est que ce disque n'est pas monté automatiquement
 * la sauvegarde automatique n'est pas opérationnelle.
+3) L'ordinateur fonctionne correctement. Le problème était donc uniquement lié au logiciel.
