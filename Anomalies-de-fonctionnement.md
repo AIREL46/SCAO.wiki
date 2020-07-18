@@ -11,7 +11,7 @@ Je fais appel à PAN (Presqu'île Assistance Numérique - Cyril Lefur)
 * Specy
 
 Constat : tout est Ok.
-Je précise à Cyril que l'ordinateur est connecter à un onduleur.
+Je précise à Cyril que l'ordinateur est connecté à un onduleur.
 Cyril m'indique qu'il connait plusieurs cas où l'onduleur est cause de problème et qu'il a été amené à les supprimer.
 
 De retour à St Molf, je remets l'ordinateur sous tension sans l'onduleur, le fonctionnement est correct.
@@ -37,7 +37,7 @@ Je me penche sur le problème de l'onduleur EATON Ellipse ECO 650 :
   * du processeur par [Intel Core i5 8400](https://www.materiel.net/produit/201708180033.html).
 ## Conclusions
 * l'onduleur n'est pas la cause de la panne, sa batterie est à changer
-* l'ordinateur fonctionne correctement mais il reste un doute (cause de la panne) entre l'alimentation et la carte mère équipée. la présomption est plus forte sur la carte mère que sur l'alimentation.
+* l'ordinateur fonctionne correctement mais il reste un doute (cause de la panne) entre l'alimentation et la carte mère équipée. La présomption est plus forte sur la carte mère que sur l'alimentation.
 # Fiche d'anomalie N°31 - BIOS - UEFI
 ## Matériel concerné : Ordinateur portable [LDLC](https://fablabo.net/wiki/Atelier_logiciel#LDLC)
 ## Constat
@@ -47,7 +47,7 @@ L'entrée dans le [BIOS setup utility](https://en.wikipedia.org/wiki/BIOS#Setup_
 ## Solution
 1) Tout à fait par hasard, dans le [BIOS setup utility](https://en.wikipedia.org/wiki/BIOS#Setup_utility), à l'onglet boot, j'ai opté pour UEFI Boot Enabled. Sans que je comprenne pourquoi, le choix de cette fonction a permis de débloquer la situation. Ensuite, automatiquement, l'option est redevenue : UEFI Boot Disabled.
 
-2) Le problème étant réapparu :
+2) Le problème étant réapparu j'ai :
 * retirer le disque HDD
 * installer Ubuntu 20.04 LTS sur le disque SSD
 * formater le disque HDD et le désigner pour la sauvegarde
