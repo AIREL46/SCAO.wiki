@@ -1,0 +1,2 @@
+* [technic-achat](https://www.technic-achat.com/relais-statique-de-puissance,fr,4,RST_1P.cfm)
+* [Relais_statique_monophase](https://document.inorea.fr/solution_gestion_processus/Relais_statique_monophase.pdf)
