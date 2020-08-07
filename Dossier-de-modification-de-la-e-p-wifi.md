@@ -117,4 +117,10 @@ La formule mathématique donnée par la datasheet est :
 [horodatage](https://www.arduino.cc/en/Tutorial/WiFiRTC)
 
 La connexion réseau est utilisée pour accéder à un "Time Server" sur Internet et pour en obtenir l'heure correcte, en utilisant le "Network Time Protocol" ([NTP](https://fr.wikipedia.org/wiki/Network_Time_Protocol)) intégré dans le module WiFi utilisé. L'heure est ensuite utilisée pour configurer le RTC interne (format UTC) de la carte MKR wifi 1010 en utilisant le format [linux epoch](https://fr.wikipedia.org/wiki/Epoch). 
+## Mini speaker
+* [Mini Speaker - PC Mount 12mm 2.048kHz](https://www.sparkfun.com/products/7950)
+* [Arduino UNO Tutorial 7 - Piezo Beep](https://www.hobbytronics.co.uk/arduino-tutorial7-piezo-beep)
+* [arduino-mkr-wifi-1010](https://store.arduino.cc/arduino-mkr-wifi-1010)
+* PWM Pins 	13 (0 .. 8, 10, 12, 18 / A3, 19 / A4)
+* 
 
