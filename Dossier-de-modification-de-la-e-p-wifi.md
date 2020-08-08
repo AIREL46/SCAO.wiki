@@ -125,5 +125,6 @@ La connexion réseau est utilisée pour accéder à un "Time Server" sur Interne
   * DC Current per I/O Pin 	7 mA
   * Speaker 42 Ohms -> 78.5 mA sous 3.3 V
   * Insérer un transistor 2N2222A
-  * [Calcul](http://xizard.chez.com/Cours/transistor_amplificateur.htm). 
+  * [Calcul](http://xizard.chez.com/Cours/transistor_amplificateur.htm)
+  * [Commutation](https://fastoche.pagesperso-orange.fr/Transistors/Transistorencommutation.htm). 
 
