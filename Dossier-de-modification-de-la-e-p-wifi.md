@@ -124,5 +124,6 @@ La connexion réseau est utilisée pour accéder à un "Time Server" sur Interne
   * PWM Pins 	13 (0 .. 8, **10**, 12, 18 / A3, 19 / A4)
   * DC Current per I/O Pin 	7 mA
   * Speaker 42 Ohms -> 78.5 mA sous 3.3 V
-  * Insérer un transistor 2N2222A. 
+  * Insérer un transistor 2N2222A
+  * [Calcul](http://xizard.chez.com/Cours/transistor_amplificateur.htm). 
 
