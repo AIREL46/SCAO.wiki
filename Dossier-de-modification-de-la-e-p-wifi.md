@@ -121,5 +121,8 @@ La connexion réseau est utilisée pour accéder à un "Time Server" sur Interne
 * [Mini Speaker - PC Mount 12mm 2.048kHz](https://www.sparkfun.com/products/7950)
 * [Arduino UNO Tutorial 7 - Piezo Beep](https://www.hobbytronics.co.uk/arduino-tutorial7-piezo-beep)
 * [arduino-mkr-wifi-1010](https://store.arduino.cc/arduino-mkr-wifi-1010)
-* PWM Pins 	13 (0 .. 8, **10**, 12, 18 / A3, 19 / A4). 
+  * PWM Pins 	13 (0 .. 8, **10**, 12, 18 / A3, 19 / A4)
+  * DC Current per I/O Pin 	7 mA
+  * Speaker 42 Ohms -> 78.5 mA sous 3.3 V
+  * Insérer un transistor 2N2222A. 
 
