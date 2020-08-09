@@ -128,5 +128,17 @@ La connexion réseau est utilisée pour accéder à un "Time Server" sur Interne
 * Insérer un transistor 2N2222A
 * [Calcul](http://xizard.chez.com/Cours/transistor_amplificateur.htm)
 * [Commutation](https://fastoche.pagesperso-orange.fr/Transistors/Transistorencommutation.htm). 
-
+### Réalisation
 ![Speaker.png](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-wifi/b_speaker.png)
+
+L'interface speaker est réalisée selon le schéma ci-dessus :
+* La sortie 10 du MKR 1010 est utilisé en mode PWM
+* le transistor 2N2222A fonctionne en mode bloqué/saturé
+* le calcul de la résistance :
+  * quand le transistor est saturé la tension Vce est proche de zéro
+  * la résistance de la bobine du Mini speaker est de 42 Ohms
+  * le courant ic en mA est donc : 3300/42 = 78.58 mA
+  * le gain du transistor en mode saturé est de 40
+  * la tension Vbe en mode saturé est 1.2 V
+  * ib = 78/40 soit environ 2 mA
+  * 
