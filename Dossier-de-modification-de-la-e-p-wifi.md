@@ -123,8 +123,9 @@ La connexion réseau est utilisée pour accéder à un "Time Server" sur Interne
 * [arduino-mkr-wifi-1010](https://store.arduino.cc/arduino-mkr-wifi-1010)
   * PWM Pins 	13 (0 .. 8, **10**, 12, 18 / A3, 19 / A4)
   * DC Current per I/O Pin 	7 mA
-  * Speaker 42 Ohms -> 78.5 mA sous 3.3 V
-  * Insérer un transistor 2N2222A
-  * [Calcul](http://xizard.chez.com/Cours/transistor_amplificateur.htm)
-  * [Commutation](https://fastoche.pagesperso-orange.fr/Transistors/Transistorencommutation.htm). 
+  * [AP2112K - 600mA](https://www.datasheet.live/index.php?title=Special:PdfViewer&url=https%3A%2F%2Fpdf.datasheet.live%2F2554eeff%2Fbcdsemi.com%2FAP2112K-2.8TRG1.pdf)
+* Speaker 42 Ohms -> 78.5 mA sous 3.3 V
+* Insérer un transistor 2N2222A
+* [Calcul](http://xizard.chez.com/Cours/transistor_amplificateur.htm)
+* [Commutation](https://fastoche.pagesperso-orange.fr/Transistors/Transistorencommutation.htm). 
 
