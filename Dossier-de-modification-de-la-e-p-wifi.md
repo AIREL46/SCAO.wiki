@@ -129,3 +129,4 @@ La connexion réseau est utilisée pour accéder à un "Time Server" sur Interne
 * [Calcul](http://xizard.chez.com/Cours/transistor_amplificateur.htm)
 * [Commutation](https://fastoche.pagesperso-orange.fr/Transistors/Transistorencommutation.htm). 
 
+!(https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-wifi/b_speaker.png)
