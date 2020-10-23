@@ -6,12 +6,15 @@ L'objet de l'interface Celduc est l'adaptation électrique du signal généré p
 La spécification technique du microcontrôleur est :
 * Circuit Operating Voltage 	3.3V
 * DC Current per I/O Pin 	7 mA.
+
 La spécification technique de l'entrée de commande du relais statique Celduc SUL 842070 est :
 * tesion de commande : 3V minimum
 * courant minimun : 10 mA.
+
 Des essais ont montré que :
 * 3.3V est insuffisant
 * pour le courant, il vaut mieux prévoir environ 15 mA.
+
 Le schéma ci-dessous répond à ces exigences.
 
 ![Interface Celduc](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-r-wifi/int_celduc.png)
