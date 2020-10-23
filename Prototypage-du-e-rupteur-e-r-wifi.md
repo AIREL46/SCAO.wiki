@@ -18,3 +18,4 @@ Des essais ont montré que :
 Le schéma ci-dessous répond à ces exigences.
 
 ![Interface Celduc](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-r-wifi/int_celduc.png)
+Quand le transistor est saturé, la tension  est d'environ 4,7 Volts et le courant est au environ des 15 mA.
