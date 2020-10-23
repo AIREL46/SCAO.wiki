@@ -8,7 +8,7 @@ La spécification technique du microcontrôleur est :
 * DC Current per I/O Pin 	7 mA.
 
 La spécification technique de l'entrée de commande du relais statique Celduc SUL 842070 est :
-* tesion de commande : 3V minimum
+* tension de commande : 3V minimum
 * courant minimun : 10 mA.
 
 Des essais ont montré que :
