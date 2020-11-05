@@ -21,6 +21,12 @@ Le schéma ci-dessous répond à ces exigences.
 Quand le transistor est saturé, la tension  est d'environ 4,7 Volts et le courant est au environ des 15 mA.
 # Interface P230V
 ![Interface P230V](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-r-wifi/interface_P230V.JPG)
+L'objet de l'interface P230V est de transmettre au MKR wifi 1010 l'information de présence (ou d'abscence) de l'alimentation 230 Volts de la table de cuisson.
+
+Un chargeur 5 Volts connecté sur la même ligne que la table de cuisson fournit :
+* 5 Volts si la ligne est alimentée
+* 0 Volts lors d'une coupure secteur.
+Un essai de connection directe de la sortie 3.3V du e-rupteur (Arduino Uno) a montré que le MKR wifi 1010 n'accepté pas la connection d'une deuxième source d'alimentation. Pour régler ce problème, un optocoupleur assure l'isolation galvanique.
 ![Interface P230V](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-r-wifi/interface_P230V.png)
 
 
