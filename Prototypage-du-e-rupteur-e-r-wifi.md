@@ -3,7 +3,6 @@ Le présent wiki rédigé par Régis LERUSTE est publié sur le site GitHub sous
 N.B. (CC-BY - extrait de wikipédia) : "l'œuvre peut être librement utilisée, à la condition de l'attribuer à l'auteur en citant son nom. Cela ne signifie pas que l'auteur est en accord avec l'utilisation qui est fait de ses œuvres."
 # Choix d'un relais statique pour circuit imprimé
 Le relais statique [SKL10120](https://www.e-catalogue.celduc-relais.com/fr/index.php?controller=attachment&id_attachment=42) est fabriqué selon une nouvelle technologie **DCB** (**D**irect **C**opper **B**onding) qui offre l'avantage d'un meilleur refroidissement.
-![](https://www.e-catalogue.celduc-relais.com/fr/index.php?controller=attachment&id_attachment=78&reference=SKL10220)
 # Interface Celduc
 L'objet de l'interface Celduc est l'adaptation électrique du signal généré par le microcontrôleur Arduino MKR wifi 1010 et le circuit de commande du relais statique Celduc SUL 842070.
 La spécification technique du microcontrôleur est :
