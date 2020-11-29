@@ -98,9 +98,14 @@ Ces 3 interfaces ont été installées pour limiter le courant sur les entrées/
 * insérer un milliampéremètre entre le collecteur du transistor et le 3.3V
 * simuler le signal avec le 3.3V et mesurer le courant = 59 mA
 * un léger grésillement est entendu en provenance du speaker
-* l'interface est OK
+* l'interface est OK.
 ### Interface Celduc
 ![Interface Celduc le 23/10/2020](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-r-wifi/int_celduc.png)
+* Déconnecter la sortie D18 du microcontrôleur (extrémité de la résistance de 4.7 KOhms)
+* simuler le signal avec le 3.3V et insérer un milliampéremètre
+* vérifier l'excitation du relais Celduc (led jaune du relais allumée)
+* mesurer le courant = 0.00 mA (bizare !)
+* l'interface est OK.
 ### Interface P230V
 ![Interface P230V le 05/11/2020](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-r-wifi/interface_P230V.png).
 
