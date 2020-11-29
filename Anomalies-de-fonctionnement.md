@@ -54,7 +54,7 @@ L'entrée dans le [BIOS setup utility](https://en.wikipedia.org/wiki/BIOS#Setup_
 * le problème résiduel est que ce disque n'est pas monté automatiquement
 * la sauvegarde automatique n'est pas opérationnelle.
 3) L'ordinateur fonctionne correctement. Le problème était donc uniquement lié au logiciel.
-# Microconrôleur MKR wifi 1010
+# Fiche d'anomalie N°32 - Microconrôleur MKR wifi 1010
 ## Matériel concerné
 2 X plateforme MKR wifi 1010
 ## Constat
@@ -73,4 +73,8 @@ Bus 001 Device 009: ID 2341:0054 Arduino SA
 * ls -l /dev/ttyACM0
 
 crw-rw---- 1 airel dialout 166, 0 nov.  29 12:14 /dev/ttyACM0
+* arduino-cli upload -p /dev/ttyACM0 --fqbn arduino:samd:mkrwifi1010 SCAO/Arduino/e-p-wifi
+
+No new serial port detected.
+
 ## Solution
