@@ -54,3 +54,9 @@ L'entrée dans le [BIOS setup utility](https://en.wikipedia.org/wiki/BIOS#Setup_
 * le problème résiduel est que ce disque n'est pas monté automatiquement
 * la sauvegarde automatique n'est pas opérationnelle.
 3) L'ordinateur fonctionne correctement. Le problème était donc uniquement lié au logiciel.
+# Microconrôleur MKR wifi 1010
+## Matériel concerné
+2 X plateforme MKR wifi 1010
+## Constat
+Les 2 MKR wifi 1010 sont hors service.
+## Diagnostic
