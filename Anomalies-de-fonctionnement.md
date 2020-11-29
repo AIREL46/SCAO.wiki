@@ -90,6 +90,6 @@ La panne est apparue à la suite de l'installation de 3 interfaces, chronologiqu
 * [Interface Celduc le 23/10/2020](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-r-wifi/int_celduc.png)
 * [Interface P230V le 05/11/2020](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-r-wifi/interface_P230V.png).
 
-Ces 3 interfaces ont été installées pour limiter le courant sur les sorties du MKR wifi 1010, ce courant ne doit pas dépasser 7 mA
+Ces 3 interfaces ont été installées pour limiter le courant sur des entrées/sorties du MKR wifi 1010, ce courant ne doit pas dépasser 7 mA
 ## Solution
 * remplacer les transistors par des optocoupleurs.
