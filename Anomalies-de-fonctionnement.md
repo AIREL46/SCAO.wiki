@@ -59,4 +59,18 @@ L'entrée dans le [BIOS setup utility](https://en.wikipedia.org/wiki/BIOS#Setup_
 2 X plateforme MKR wifi 1010
 ## Constat
 Les 2 MKR wifi 1010 sont hors service.
-## Diagnostic
+La led verte est allumée normalement.
+Les 2 leds jaunes s'allument faiblement et simulent un phénomène de pompage.
+## Analyse
+### Mesures des tensions continues
+* Vusb = 4.88 V stable
+* Vbat = 3.963 V stable
+* V33 = 3.274 V stable
+### Commandes via la console
+* lsusb
+
+Bus 001 Device 009: ID 2341:0054 Arduino SA 
+* ls -l /dev/ttyACM0
+
+crw-rw---- 1 airel dialout 166, 0 nov.  29 12:14 /dev/ttyACM0
+## Solution
