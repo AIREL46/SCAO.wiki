@@ -72,17 +72,24 @@ L'entrée dans le [BIOS setup utility](https://en.wikipedia.org/wiki/BIOS#Setup_
 * lsusb
 
 Bus 001 Device 009: ID 2341:0054 Arduino SA 
+
+**La commande détecte correctement le MKR wifi 1010.**
 * ls -l /dev/ttyACM0
 
 crw-rw---- 1 airel dialout 166, 0 nov.  29 12:14 /dev/ttyACM0
+
+**La commande détecte correctement le port utilisé par le MKR wifi 1010.**
 * arduino-cli upload -p /dev/ttyACM0 --fqbn arduino:samd:mkrwifi1010 SCAO/Arduino/e-p-wifi
 
 No new serial port detected.
+
+**La commande ne permet pas le téléversement d'un nouveau firmware.**
 ### Historique de la panne
 La panne est apparue à la suite de l'installation de 3 interfaces, chronologiquement :
 * [Interface speaker le 09/08/2020](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-wifi/b_speaker.png)
 * [Interface Celduc le 23/10/2020](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-r-wifi/int_celduc.png)
 * [Interface P230V le 05/11/2020](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-r-wifi/interface_P230V.png).
-Ces interfaces ont été installées pour limiter le courant sur les sorties du MKR wifi 1010, ce courant ne doit pas dépasser 7 mA
+
+Ces 3 interfaces ont été installées pour limiter le courant sur les sorties du MKR wifi 1010, ce courant ne doit pas dépasser 7 mA
 ## Solution
 * remplacer les transistors par des optocoupleurs.
