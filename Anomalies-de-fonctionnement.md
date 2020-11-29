@@ -61,7 +61,8 @@ L'entrée dans le [BIOS setup utility](https://en.wikipedia.org/wiki/BIOS#Setup_
 * Les 2 MKR wifi 1010 sont hors service.
 * La led verte est allumée normalement.
 * Les 2 leds jaunes s'allument faiblement et simulent un phénomène de pompage.
-* Téléverser un nouveau firmware est devenu impossible.
+* Téléverser un nouveau firmware est devenu impossible
+* avec le 2ème MKR wifi 1010, le niveau sonore du bip est très faible.
 ## Analyse
 ### Mesures des tensions continues
 * Vusb = 4.88 V stable
@@ -81,5 +82,7 @@ No new serial port detected.
 La panne est apparue à la suite de l'installation de 3 interfaces, chronologiquement :
 * [Interface speaker le 09/08/2020](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-wifi/b_speaker.png)
 * [Interface Celduc le 23/10/2020](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-r-wifi/int_celduc.png)
-* [Interface P230V](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-r-wifi/interface_P230V.png).
+* [Interface P230V le 05/11/2020](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-r-wifi/interface_P230V.png).
+Ces interfaces ont été installées pour limiter le courant sur les sorties du MKR wifi 1010, ce courant ne doit pas dépasser 7 mA
 ## Solution
+* remplacer les transistors par des optocoupleurs.
