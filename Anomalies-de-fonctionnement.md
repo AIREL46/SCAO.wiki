@@ -109,9 +109,9 @@ Ces 3 interfaces ont été installées pour limiter le courant sur les entrées/
 ### Interface P230V
 ![Interface P230V le 05/11/2020](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-r-wifi/interface_P230V.png).
 * Isolation galvanique (Ohmètre:
-** + par rapport à la phase et par rapport au neutre -> les deux OK 
-** - par rapport à la phase et par rapport au neutre -> les deux OK
-** vérification du câblage : 
+ * + par rapport à la phase et par rapport au neutre -> les deux OK 
+ * - par rapport à la phase et par rapport au neutre -> les deux OK
+* vérification du câblage : 
 * vérification du câblage
 * essais et mesures
 ## Solution
