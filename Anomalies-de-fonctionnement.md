@@ -108,9 +108,11 @@ Ces 3 interfaces ont été installées pour limiter le courant sur les entrées/
 * l'interface est OK.
 ### Interface P230V
 ![Interface P230V le 05/11/2020](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-r-wifi/interface_P230V.png).
-* Isolation galvanique (Ohmètre:
-  * + par rapport à la phase et par rapport au neutre -> les deux OK 
-  * - par rapport à la phase et par rapport au neutre -> les deux OK
+* Isolation galvanique (Ohmètre) :
+ * sortie chargeur + par rapport à la phase et par rapport au neutre -> les deux OK 
+ * sortie chargeur - par rapport à la phase et par rapport au neutre -> les deux OK
+ * sortie chargeur + par rapport aux 3 points du connecteur de sortie 3.3V, P230V et GND les 3 OK
+ * sortie chargeur - par rapport aux 3 points du connecteur de sortie 3.3V, P230V et GND les 3 OK
 * vérification du câblage : 
 * essais et mesures
 ## Solution
