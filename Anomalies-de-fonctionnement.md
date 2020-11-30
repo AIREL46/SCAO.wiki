@@ -121,7 +121,8 @@ Ces 3 interfaces ont été installées pour limiter le courant sur les entrées/
 * courant débité par le chargeur : 18.46 mA
 * tension V33 : 3.275
 * courant V33 (chargeur connecté) : 1.39 mA
-* courant V33 (chargeur connecté) : 0.03 mA.
+* courant V33 (chargeur déconnecté) : 0.03 mA
+* tension P230V D11 déconnecté (chargeur connecté et ) : 
 
 ## Solution
 * remplacer les transistors par des optocoupleurs.
