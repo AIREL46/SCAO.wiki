@@ -133,5 +133,7 @@ b) mesures en sortie de l'optocoupleur :
 * tension sur le collecteur du transistor avec le chargeur connecté :
   * P230V non appliqué sur D11 : 0.066 V
   * P230V appliqué sur D11 : 0.079 V.
+
+4) conclusion : la présence de la tension 230 volts (P230V) est exprimée en logique négative par une tension proche de zéro.
 ## Solution
 * remplacer les transistors par des optocoupleurs.
