@@ -117,12 +117,21 @@ Ces 3 interfaces ont été installées pour limiter le courant sur les entrées/
 2) vérification du câblage : OK
 
 3) essais et mesures :
+
+a) mesures à l'entrée de l'optocoupleur :
 * tension sortie chargeur : 5.34 V
 * courant débité par le chargeur : 18.46 mA
+* tension aux bornes de la diode de l'optocoupleur : 1.202 V
+
+b) mesures en sortie de l'optocoupleur :
 * tension V33 : 3.275
 * courant V33 (chargeur connecté) : 1.39 mA
 * courant V33 (chargeur déconnecté) : 0.03 mA
-* tension P230V D11 déconnecté (chargeur connecté et ) : 
-
+* tension sur le collecteur du transistor avec le chargeur non connecté :
+  * P230V non appliqué sur D11 : 1.606 V
+  * P230V appliqué sur D11 : 2.628 V
+* tension sur le collecteur du transistor avec le chargeur connecté :
+  * P230V non appliqué sur D11 : 0.066 V
+  * P230V appliqué sur D11 : 0.079 V.
 ## Solution
 * remplacer les transistors par des optocoupleurs.
