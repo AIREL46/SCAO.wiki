@@ -55,6 +55,7 @@ L'entrée dans le [BIOS setup utility](https://en.wikipedia.org/wiki/BIOS#Setup_
 * la sauvegarde automatique n'est pas opérationnelle.
 3) L'ordinateur fonctionne correctement. Le problème était donc uniquement lié au logiciel.
 # Fiche d'anomalie N°32 - Microconrôleur MKR wifi 1010
+[voir tuto](https://forum.arduino.cc/index.php?topic=574627.0)
 ## Matériel concerné
 2 X plateforme MKR wifi 1010
 ## Constat
@@ -75,6 +76,15 @@ The MKR wifi 1010 platform no longer executes its firmware program. Additionally
 * lsusb
 
 Bus 001 Device 009: ID 2341:0054 Arduino SA 
+
+**La commande détecte correctement le MKR wifi 1010.**
+* dmesg
+
+[ 2631.860787] usb 1-3: new full-speed USB device number 7 using xhci_hcd
+[ 2632.010014] usb 1-3: New USB device found, idVendor=2341, idProduct=0054
+[ 2632.010018] usb 1-3: New USB device strings: Mfr=1, Product=2, SerialNumber=0
+[ 2632.010022] usb 1-3: Product: Arduino MKR WiFi 1010
+[ 2632.010025] usb 1-3: Manufacturer: Arduino LLC
 
 **La commande détecte correctement le MKR wifi 1010.**
 * ls -l /dev/ttyACM0
