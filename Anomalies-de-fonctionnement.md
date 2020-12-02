@@ -58,6 +58,8 @@ L'entrée dans le [BIOS setup utility](https://en.wikipedia.org/wiki/BIOS#Setup_
 ## Matériel concerné
 2 X plateforme MKR wifi 1010
 ## Constat
+La plateforme MKR wifi 1010 n'exécute plus le programme de son firmware. En outre, le téléversement d'un nouveau programme fait l'objet d'une erreur : "No new serial port detected".
+The MKR wifi 1010 platform no longer executes its firmware program. Additionally, there is an error when uploading a new program: "No new serial port detected".
 * Les 2 MKR wifi 1010 sont hors service.
 * La led verte est allumée normalement.
 * Les 2 leds jaunes s'allument faiblement et simulent un phénomène de pompage.
