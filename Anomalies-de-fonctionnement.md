@@ -56,6 +56,7 @@ L'entrée dans le [BIOS setup utility](https://en.wikipedia.org/wiki/BIOS#Setup_
 3) L'ordinateur fonctionne correctement. Le problème était donc uniquement lié au logiciel.
 # Fiche d'anomalie N°32 - Microconrôleur MKR wifi 1010
 [voir tuto](https://forum.arduino.cc/index.php?topic=574627.0)
+
 [voir SPI](https://www.arduino.cc/en/reference/SPI)
 ## Matériel concerné
 2 X plateforme MKR wifi 1010
