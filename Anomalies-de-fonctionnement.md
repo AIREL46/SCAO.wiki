@@ -58,6 +58,8 @@ L'entrée dans le [BIOS setup utility](https://en.wikipedia.org/wiki/BIOS#Setup_
 [voir tuto](https://forum.arduino.cc/index.php?topic=574627.0)
 
 [voir SPI](https://www.arduino.cc/en/reference/SPI)
+
+[Arduino 101](https://www.arduino.cc/en/guide/arduino101)
 ## Matériel concerné
 2 X plateforme MKR wifi 1010
 ## Constat
