@@ -71,6 +71,7 @@ The MKR wifi 1010 platform no longer executes its firmware program. Additionally
 * Les 2 leds jaunes s'allument faiblement et simulent un phénomène de pompage.
 * Téléverser un nouveau firmware est devenu impossible
 * avec le 2ème MKR wifi 1010, le niveau sonore du bip est très faible.
+## In-circuit Serial Programmer (ISP)
 ## Analyse
 ### Mesures des tensions continues
 * Vusb = 4.88 V stable
