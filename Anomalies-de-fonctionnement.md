@@ -72,6 +72,8 @@ The MKR wifi 1010 platform no longer executes its firmware program. Additionally
 * Téléverser un nouveau firmware est devenu impossible
 * avec le 2ème MKR wifi 1010, le niveau sonore du bip est très faible.
 ## In-circuit Serial Programmer (ISP)
+L'ISP permet de téléverser un nouveau bootloader dans la plateforme MKR wifi 1010.
+Pour se faire, il faut réaliser le montage ci-dessous st de suivre le [tuto Arduino](https://www.arduino.cc/en/Tutorial/BuiltInExamples/ArduinoISP)
 ![ISP](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-wifi/isp.JPG)
 ![ISP](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-wifi/isp.png)
 
