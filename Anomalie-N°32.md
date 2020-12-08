@@ -16,10 +16,11 @@ The MKR wifi 1010 platform no longer executes its firmware program. Additionally
 * Téléverser un nouveau firmware est devenu impossible
 * avec le 2ème MKR wifi 1010, le niveau sonore du bip est très faible.
 ## In-circuit Serial Programmer (ISP)
-L'ISP est constitué selon le câblage du schéma ci-dessous :
-* une plateforme Arduino 101 dans laquelle est téléversée le sketch ArduinoISP
+L'ISP est constitué, selon le câblage du schéma ci-dessous, des éléments suivants :
+* une plateforme Arduino 101 (dans laquelle est téléversée le sketch ArduinoISP) raccordée à l'ordinateur par un câble USB
 * la plateforme MKR wifi 1010 dont le bootloader a été effacé
 * dans le menu outil, la commande "graver la séquence d'initialisation" (bootloader).
+
 Le détail de la procédure est donné parle [tuto ArduinoISP](https://www.arduino.cc/en/Tutorial/BuiltInExamples/ArduinoISP).
 
 ![ISP](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-wifi/isp.JPG)
