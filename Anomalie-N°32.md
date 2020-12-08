@@ -42,6 +42,12 @@ La procédure aboutit avec succès, par contre le bootloader chargé est celui d
 
 Conclusion : la tentative a échoué.
 
+N.B. :
+
+un paragraphe du tuto semble ambigu :
+
+_"If all the wires are set, you need to switch to the board type you want to program with the bootloader. This step is mandatory to select the proper bootloader code and the fuses configurations. The programming procedure checks the signature of the microcontroller before any writing action is taken, but many boards share the same microcontroller and each board has its own bootloader. The port remains the one of the ArduinoISP."_
+
 ## Analyse
 ### Mesures des tensions continues
 * Vusb = 4.88 V stable
