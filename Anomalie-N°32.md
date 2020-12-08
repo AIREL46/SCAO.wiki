@@ -26,6 +26,22 @@ Le détail de la procédure est donné parle [tuto ArduinoISP](https://www.ardui
 ![ISP](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-wifi/isp.JPG)
 ![ISP](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-wifi/isp.png)
 
+Le déroulement de la procédure donne le résultat suivant :
+* Starting download script...
+Flashing is taking longer than expected
+Try pressing MASTER_RESET button
+ATTENTION: **BLE firmware** is being flashed
+DO NOT DISCONNECT THE BOARD
+. . . . . . . . . . . . . . 
+ATTENTION: RTOS firmware is being flashed
+DO NOT DISCONNECT THE BOARD
+. 
+SUCCESS: Upload completed
+
+La procédure aboutit avec succès, par contre le bootloader chargé est celui dédié à une plateforme BLE (Bluetooth Low Energie - Arduino 101) et non à une plateforme MKR wifi 1010.
+
+Conclusion : la tentative a échoué.
+
 ## Analyse
 ### Mesures des tensions continues
 * Vusb = 4.88 V stable
