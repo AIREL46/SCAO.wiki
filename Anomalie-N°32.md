@@ -4,6 +4,9 @@
 [voir SPI](https://www.arduino.cc/en/reference/SPI)
 
 [Arduino 101](https://www.arduino.cc/en/guide/arduino101)
+## SWD
+### SD Card Module with Arduino
+[SD Card Module with Arduino](https://create.arduino.cc/projecthub/electropeak/sd-card-module-with-arduino-how-to-read-write-data-37f390)
 ## Matériel concerné
 2 X plateforme MKR wifi 1010
 ## Constat
