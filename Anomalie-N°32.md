@@ -1,4 +1,7 @@
 # Fiche d'anomalie N°32 - Microconrôleur MKR wifi 1010
+## Solution
+[Forum Arduino](https://forum.arduino.cc/index.php?topic=718128.0)
+## Liens
 [voir tuto](https://forum.arduino.cc/index.php?topic=574627.0)
 
 [voir SPI](https://www.arduino.cc/en/reference/SPI)
