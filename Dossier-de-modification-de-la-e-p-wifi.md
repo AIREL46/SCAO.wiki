@@ -142,3 +142,5 @@ L'interface speaker est réalisée selon le schéma ci-dessus :
   * la tension Vbe en mode saturé est 1.2 V
   * ib = 78/40 soit environ 2 mA
   * 
+## Mesure du courant de la batterie
+[Mesure de courant faible](https://www.robot-maker.com/forum/topic/8767-mesure-dun-faible-courant/)
