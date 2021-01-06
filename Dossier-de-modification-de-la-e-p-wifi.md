@@ -104,6 +104,7 @@ La modification consiste (voir le schéma d'implantation modifié) :
 N.B : le switch **SW1 StSp** (voir cellules rouges claires de la procédure de test) a été câblé à l'envers, sur le dessus du switch, la flèche est représentée comme celle-ci **<-** tandis qu'elle devrait être comme celle-la  **->**.
 
 ## Mesure du courant
+[Mesure de courant faible](https://www.robot-maker.com/forum/topic/8767-mesure-dun-faible-courant/)
 La mesure du courant à l'aide d'une résistance de 1 Ohm n'est pas supporté par le chargeur du MKR wifi 1010.
 
 En conséquence, il faut insérer dans le circuit de charge/décharge une résistance la plus faible possible et faire appel à un amplificateur tel que le MAX4173 ([MAX4173 Datasheet](https://datasheets.maximintegrated.com/en/ds/MAX4173-MAX4173T.pdf)).
@@ -142,5 +143,4 @@ L'interface speaker est réalisée selon le schéma ci-dessus :
   * la tension Vbe en mode saturé est 1.2 V
   * ib = 78/40 soit environ 2 mA
   * 
-## Mesure du courant de la batterie
-[Mesure de courant faible](https://www.robot-maker.com/forum/topic/8767-mesure-dun-faible-courant/)
+
