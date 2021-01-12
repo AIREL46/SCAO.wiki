@@ -105,7 +105,7 @@ N.B : le switch **SW1 StSp** (voir cellules rouges claires de la procédure de t
 
 ## Mesures du courant
 ### Mesure du courant consommé par la table de cuisson
-Le circuit ACS712
+[Voir le wiki du e-rupteur](https://github.com/AIREL46/SCAO/wiki/Prototypage-du-e-rupteur-e-r-wifi)
 ### Mesure du courant consommé par la batterie
 [Mesure de courant faible](https://www.robot-maker.com/forum/topic/8767-mesure-dun-faible-courant/)
 La mesure du courant à l'aide d'une résistance de 1 Ohm n'est pas supporté par le chargeur du MKR wifi 1010.
