@@ -2,6 +2,7 @@ Le présent wiki rédigé par Régis LERUSTE est publié sur le site GitHub sous
 
 N.B. (CC-BY - extrait de wikipédia) : "l'œuvre peut être librement utilisée, à la condition de l'attribuer à l'auteur en citant son nom. Cela ne signifie pas que l'auteur est en accord avec l'utilisation qui est fait de ses œuvres."
 # Mesure du courant consommé par la table de cuisson
+[datasheet du ASC712](https://pdf1.alldatasheet.com/datasheet-pdf/view/168326/ALLEGRO/ACS712.html)
 # Choix d'un relais statique pour circuit imprimé
 Le relais statique CELDUC [SKL10120](https://www.e-catalogue.celduc-relais.com/fr/index.php?controller=attachment&id_attachment=42) est fabriqué selon une nouvelle technologie **DCB** (**D**irect **C**opper **B**onding) qui offre l'avantage d'un meilleur refroidissement.
 # Interface Celduc
