@@ -107,16 +107,23 @@ N.B : le switch **SW1 StSp** (voir cellules rouges claires de la procédure de t
 ### Mesure du courant consommé par la table de cuisson
 [Voir le wiki du e-rupteur](https://github.com/AIREL46/SCAO/wiki/Prototypage-du-e-rupteur-e-r-wifi)
 ### Mesure du courant consommé par la batterie
-[Mesure de courant faible](https://www.robot-maker.com/forum/topic/8767-mesure-dun-faible-courant/)
 La mesure du courant à l'aide d'une résistance de 1 Ohm n'est pas supporté par le chargeur du MKR wifi 1010.
 
-En conséquence, il faut insérer dans le circuit de charge/décharge une résistance la plus faible possible et faire appel à un amplificateur tel que le MAX4173 ([MAX4173 Datasheet](https://datasheets.maximintegrated.com/en/ds/MAX4173-MAX4173T.pdf)).
+Une mesure de courant sur la ligne d'alimentation donne : 26mA.
 
-Une mesure de courant sur la ligne d'alimentation donne : **26mA**.
+En conséquence, il faut une résistance faible (0.1 Ohm) et un amplificateur qui est un gain important de l'ordre de 1000
+[Mesure de courant faible](https://www.robot-maker.com/forum/topic/8767-mesure-dun-faible-courant/)
 
-La formule mathématique donnée par la datasheet est :
-* **Vout = GainxRsensexIload**
-* **Rsense = 3.3/0.026x50 = 2.5 Ohms**
+* tension Vin = 26 X 10-3 X 0.1 = 2.6 mV
+* tension Vout = 2.6 X 10-3 X 1000 = 2.6 V
+
+L'amplificateur est de la famille INA28X, INA285 pour gain de 1000 disponible chez [digikey](https://www.digikey.com/ordering/shoppingcart)
+
+La [datasheet](https://www.ti.com/lit/ds/symlink/ina286.pdf?ts=1611206536009).
+
+
+
+
 ## Fonction horodatage
 [horodatage](https://www.arduino.cc/en/Tutorial/WiFiRTC)
 
