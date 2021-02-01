@@ -154,3 +154,6 @@ L'interface speaker est réalisée selon le schéma ci-dessus :
   * ib = 78/40 soit environ 2 mA
   * 
 
+## Sleep mode
+[guide-to-arduino-sleep-mode](https://thekurks.net/blog/2018/1/24/guide-to-arduino-sleep-mode)
+[Arduino LowPowerSleep](https://www.arduino.cc/en/Reference/LowPowerSleep)
