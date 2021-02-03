@@ -6,7 +6,7 @@ Le circuit [ASC712](https://pdf1.alldatasheet.com/datasheet-pdf/view/168326/ALLE
 une entrée analogique du microcontrôleur. Ce circuit fait partie d'une famille qui se décline en 3 circuits différents (5, 20, 30A).
 # Relais statique CELDUC pour circuit imprimé SKL10120
 Le relais statique CELDUC [SKL10120](https://www.e-catalogue.celduc-relais.com/fr/index.php?controller=attachment&id_attachment=42) est fabriqué selon une nouvelle technologie **DCB** (**D**irect **C**opper **B**onding) qui offre l'avantage d'un meilleur refroidissement.
-
+![Photos relais Celduc](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-r-wifi/photos_relais_celduc.png)
 ![mesure_temp_relais_celduc](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-r-wifi/mesure_temp_relais_celduc.png)
 # Interface Celduc
 L'objet de l'interface Celduc est l'adaptation électrique du signal généré par le microcontrôleur Arduino MKR wifi 1010 et le circuit de commande du relais statique Celduc SUL 842070.
