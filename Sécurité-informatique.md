@@ -5,6 +5,7 @@ _De nombreux moyens techniques peuvent être mis en œuvre pour assurer cette s�
 Dans notre cas, il s'agit d'assurer la sécurité informatique d'ordinateurs de type PC dont le système d'exploitation est Linux Ubuntu.
 
 Les moyens développés dans les paragraphes qui suivent sont principalement :
+* Le site Cybernews
 * Navigateur
 * Firewall
 * Messagerie
@@ -12,7 +13,12 @@ Les moyens développés dans les paragraphes qui suivent sont principalement :
 * chiffrement
 * VPN.
 
-La rédaction de cet article s'appuie sur ceux de la revue [Planète Linux](https://www.journaux.fr/planete-linux_linux_informatique_89471.html) rédigé principalement par [Arnaud Faque](https://www.eyrolles.com/Accueil/Auteur/arnaud-faque-113997/) et Laurent Roux.
+La rédaction de cet article s'appuie sur ceux de la revue [Planète Linux](https://www.journaux.fr/planete-linux_linux_informatique_89471.html) rédigé principalement par [Arnaud Faque](https://www.eyrolles.com/Accueil/Auteur/arnaud-faque-113997/) et Laurent Roux ainsi que d'un article Ouest France _"Si mon mail a été piraté que faire ?"_ du 15/02/2021.
+# Le site Cybernews #
+Le site Cybernews permet de vérifier si son adresse e-mail a été corrompu, selon la procédure suivante :
+* accéder au site à l'aide du lien [Cybernews](https://cybernews.com/personal-data-leak-check/)
+* taper l'adresse e-mail.
+![Cybernews](https://github.com/AIREL46/SCAO/blob/master/wiki/cybernews.png)
 # Le navigateur Firefox #
 En référence à la revue [Planète linux](https://www.journaux.fr/planete-linux_linux_informatique_89471.html), plusieurs articles sont consacrés à [firefox](https://fr.wikipedia.org/wiki/Mozilla_Firefox), le n°109 en particulier. Cet article est intitulé "''Verrouiller Firefox''" explique comment configurer ce navigateur pour un meilleur respect de la vie privée en ligne. Dans le n°102, un autre article intitulé "''Les bons réflexes pour se rendre moins visible''" complète cette approche.
 
