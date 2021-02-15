@@ -15,7 +15,7 @@ Les moyens développés dans les paragraphes qui suivent sont principalement :
 
 La rédaction de cet article s'appuie sur ceux de la revue [Planète Linux](https://www.journaux.fr/planete-linux_linux_informatique_89471.html) rédigé principalement par [Arnaud Faque](https://www.eyrolles.com/Accueil/Auteur/arnaud-faque-113997/) et Laurent Roux ainsi que d'un article Ouest France _"Si mon mail a été piraté que faire ?"_ du 15/02/2021.
 # Le site Cybernews #
-Le site Cybernews permet de vérifier si son adresse e-mail a été corrompu, selon la procédure suivante :
+Le site Cybernews permet de vérifier si son adresse e-mail a été corrompue, selon la procédure suivante :
 * accéder au site à l'aide du lien [Cybernews](https://cybernews.com/personal-data-leak-check/)
 * taper l'adresse e-mail.
 ![Cybernews](https://github.com/AIREL46/SCAO/blob/master/wiki/cybernews.png)
