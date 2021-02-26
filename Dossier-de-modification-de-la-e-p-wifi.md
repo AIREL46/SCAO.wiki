@@ -157,6 +157,7 @@ L'interface speaker est réalisée selon le schéma ci-dessus :
 ## Sleep mode
 * [WiFiNINA library](https://www.arduino.cc/en/Reference/WiFiNINA)
 * [WiFiNINALowPowerMode](https://www.arduino.cc/en/Reference/WiFiNINALowPowerMode)
+* [WiFiNINANoLowPowerMode](https://www.arduino.cc/en/Reference/WiFiNINANoLowPowerMode)
 * [guide-to-arduino-sleep-mode](https://thekurks.net/blog/2018/1/24/guide-to-arduino-sleep-mode)
 * [Arduino LowPowerSleep](https://www.arduino.cc/en/Reference/LowPowerSleep)
 * [ArduinoBLE library](https://www.arduino.cc/en/Reference/ArduinoBLE)
