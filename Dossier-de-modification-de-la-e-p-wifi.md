@@ -157,7 +157,7 @@ L'interface speaker est réalisée selon le schéma ci-dessus :
 ## Sleep mode
 * [guide-to-arduino-sleep-mode](https://thekurks.net/blog/2018/1/24/guide-to-arduino-sleep-mode)
 * [Arduino LowPowerSleep](https://www.arduino.cc/en/Reference/LowPowerSleep)
-* [ArduinoBLE](https://www.arduino.cc/en/Reference/ArduinoBLE)
+* [ArduinoBLE library](https://www.arduino.cc/en/Reference/ArduinoBLE)
 
 Architecture :
 * Atmel AVR
