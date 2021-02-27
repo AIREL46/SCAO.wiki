@@ -156,7 +156,7 @@ L'interface speaker est réalisée selon le schéma ci-dessus :
 
 ## Sleep mode
 * [WiFiNINA library](https://www.arduino.cc/en/Reference/WiFiNINA)
-* [WiFiNINALowPowerMode](https://www.arduino.cc/en/Reference/WiFiNINALowPowerMode)
+* [WiFiNINALowPowerMode](https://www.arduino.cc/en/Reference/WiFiNINALowPowerMode) _Il s’agit d’un mode géré automatiquement où le module WiFi NINA réduit sa consommation d’énergie, ce qui porte la consommation globale à 30mA. Toutes les données entrantes sont reçues et l’appareil envoie régulièrement le signal de balise chaque 100ms pour maintenir la connexion AP en vie._ L'essai de cette fonction, en mesurant le courant consommé par le circuit batterie, sans cette fonction il est de 30 mA, avec la fonction, il est de 45 mA. En conclusion le courant est plus important, l'utilisation de cette fonction n'est pas envisageable.
 * [WiFiNINANoLowPowerMode](https://www.arduino.cc/en/Reference/WiFiNINANoLowPowerMode)
 * [guide-to-arduino-sleep-mode](https://thekurks.net/blog/2018/1/24/guide-to-arduino-sleep-mode)
 * [Arduino LowPowerSleep](https://www.arduino.cc/en/Reference/LowPowerSleep)
