@@ -4,6 +4,10 @@ N.B. (CC-BY - extrait de wikipédia) : "l'œuvre peut être librement utilisée,
 # Mesure du courant consommé par la table de cuisson
 Le circuit [ASC712](https://pdf1.alldatasheet.com/datasheet-pdf/view/168326/ALLEGRO/ACS712.html) est prévu pour mesurer les courants continu et alternatif. Le courant à mesurer traverse une résistance de 1.2 mohm inclus dans le boîtier. Cette résistance baigne dans un champ magnétique qui engendre une tension perpendiculaire à ce dernier. Il s'agit de l'[effet Hall](https://fr.wikipedia.org/wiki/Effet_Hall). Cette tension est amplifiée et disponible en sortie du circuit. Cette tension est proportionnelle au courant qui traverse la résistance. Dans notre cas le courant à mesurer est alternatif, il faut donc prévoir de redresser (voir application 4 de la [datasheet](https://pdf1.alldatasheet.com/datasheet-pdf/view/168326/ALLEGRO/ACS712.html)) le signal avant d'envoyer la tension continue résultante sur 
 une entrée analogique du microcontrôleur. Ce circuit fait partie d'une famille qui se décline en 3 circuits différents (5, 20, 30A).
+
+Le courant consommé par la table de cuisson est au préalable mesuré par un multimètre :
+* <code>4.7 A (foyer intérieur)</code>
+* 9.8 A (foyers intérieur et extérieur)
 # Relais statique CELDUC pour circuit imprimé SKL10120
 Le relais statique CELDUC [SKL10120](https://www.e-catalogue.celduc-relais.com/fr/index.php?controller=attachment&id_attachment=42) est fabriqué selon une nouvelle technologie **DCB** (**D**irect **C**opper **B**onding) qui offre l'avantage d'un meilleur refroidissement.
 ![Photos relais Celduc](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-r-wifi/photos_relais_celduc.png)
