@@ -9,6 +9,8 @@ Le courant consommé par la table de cuisson est au préalable mesuré par un mu
 * <code>**4.7 A (foyer intérieur)**</code>
 * <code>**9.8 A (foyers intérieur et extérieur).**</code>
 
+![Application 4](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-r-wifi/ACS712_appli4.png)
+
 L'approvisionnement des composants est effectué chez digikey :
 * L'[ACS712ELCTR-20A-T](https://www.digikey.com/en/products/detail/allegro-microsystems/ACS712ELCTR-20A-T/1284594?s=N4IgjCBcpmCsBmKoDGUBmBDANgZwKYA0IA9lANrgAsATAAxUCcIAusQA4AuUIAypwCcAlgDsA5iAC%2Bk4jQogAggGFeAdjByWkoA) dont le pitch est 0.05 pouce
 * Le [SOCKET ADAPTER SOIC TO 8DIP](https://www.digikey.com/en/products/detail/aries-electronics/lcqt-soic8-8/4754588) permet l'adaptation du pitch de 0.05 à 0.1 pouce, cette adaptation facilite l'essai du circuit sur la breadboard Arduino.
