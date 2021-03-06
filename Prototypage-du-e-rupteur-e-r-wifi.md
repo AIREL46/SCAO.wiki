@@ -6,8 +6,8 @@ Le circuit [ASC712](https://pdf1.alldatasheet.com/datasheet-pdf/view/168326/ALLE
 une entrée analogique du microcontrôleur. Ce circuit fait partie d'une famille qui se décline en 3 circuits différents (5, 20, 30A).
 
 Le courant consommé par la table de cuisson est au préalable mesuré par un multimètre :
-* <code>4.7 A (foyer intérieur)</code>
-* 9.8 A (foyers intérieur et extérieur)
+* <code>**4.7 A (foyer intérieur)**</code>
+* <code>**9.8 A (foyers intérieur et extérieur)**</code>
 # Relais statique CELDUC pour circuit imprimé SKL10120
 Le relais statique CELDUC [SKL10120](https://www.e-catalogue.celduc-relais.com/fr/index.php?controller=attachment&id_attachment=42) est fabriqué selon une nouvelle technologie **DCB** (**D**irect **C**opper **B**onding) qui offre l'avantage d'un meilleur refroidissement.
 ![Photos relais Celduc](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-r-wifi/photos_relais_celduc.png)
