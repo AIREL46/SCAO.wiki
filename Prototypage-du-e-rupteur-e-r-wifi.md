@@ -15,7 +15,8 @@ L'approvisionnement des composants est effectué chez digikey :
 
 Le schéma électrique réalisé sur la breadboard est celui de l'application 4 de la [datasheet](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-r-wifi/ACS712_appli4.png)
 ![Application 4](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-r-wifi/ACS712_appli4.png)
-Le câblage sur la breadboard est donné par la photo ci-dessous :
+Le câblage de cette application 4 sur la breadboard est donné par la photo ci-dessous :
+
 ![Câblage sur la breadboard](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-r-wifi/ACS712_cablage.JPG)
 
 # Relais statique CELDUC pour circuit imprimé SKL10120
