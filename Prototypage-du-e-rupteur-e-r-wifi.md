@@ -18,6 +18,10 @@ Le schéma électrique réalisé sur la breadboard est celui de l'application 4 
 Le câblage de cette application 4 sur la breadboard est donné par la photo ci-dessous :
 
 ![Câblage sur la breadboard](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-r-wifi/ACS712_cablage.JPG)
+## Mesures
+* Mesures de la tension continue (5V) et du courant consommé par le circuit ACS712 et comparaison avec les valeurs données par la datasheet:
+  * <code>**4.98 V**</code>
+  * <code>**9.68 mA**</code>
 
 # Relais statique CELDUC pour circuit imprimé SKL10120
 Le relais statique CELDUC [SKL10120](https://www.e-catalogue.celduc-relais.com/fr/index.php?controller=attachment&id_attachment=42) est fabriqué selon une nouvelle technologie **DCB** (**D**irect **C**opper **B**onding) qui offre l'avantage d'un meilleur refroidissement.
