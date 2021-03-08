@@ -19,9 +19,17 @@ Le câblage de cette application 4 sur la breadboard est donné par la photo ci-
 
 ![Câblage sur la breadboard](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-r-wifi/ACS712_cablage.JPG)
 ## Mesures
-* Mesures de la tension continue (5V) et du courant consommé par le circuit ACS712 et comparaison avec les valeurs données par la datasheet:
+* Mesures de la tension continue (5V) et du courant consommé par le circuit ACS712 et comparaison avec les valeurs données par la datasheet :
   * <code>**4.98 V**</code>
-  * <code>**9.68 mA**</code>
+  * <code>**9.68 mA**</code>, valeur cohérente avec Min.=6, Typ.=8, Max.=11 mA.
+* Mesure de la tension continue Vout (pin7) sans courant traversant la résistance de 1.2 mOhm et interprétation par rapport à la valeur annoncée par la datasheet :
+  * <code>**-1.383 V**</code> (tension pas stable et en diminution progressive), la datasheet indique 2.5 V ?!...
+* Mesure de la tension alternative Vout sans courant traversant la résistance de 1.2 mOhm, puis avec courant (4.7 A) :
+  * 1.340 V
+  * 1.890 V
+  * soit une différence de **0.550 V**, compte tenu de la sensibilité de 100 mV/A donne 4.7 X 0.1 = **0.470 V**
+* Mesure de la tension continue après la cellule de filtrage avec et sans courant traversant la résistance de 1.2 mOhm :
+  * 0.660 V (valeur fluctuante).
 
 # Relais statique CELDUC pour circuit imprimé SKL10120
 Le relais statique CELDUC [SKL10120](https://www.e-catalogue.celduc-relais.com/fr/index.php?controller=attachment&id_attachment=42) est fabriqué selon une nouvelle technologie **DCB** (**D**irect **C**opper **B**onding) qui offre l'avantage d'un meilleur refroidissement.
