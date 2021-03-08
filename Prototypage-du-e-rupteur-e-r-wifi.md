@@ -29,7 +29,7 @@ Le câblage de cette application 4 sur la breadboard est donné par la photo ci-
   * 1.890 V
   * soit une différence de **0.550 V**, compte tenu de la sensibilité de 100 mV/A donne 4.7 X 0.1 = **0.470 V**
 * Mesure de la tension continue après la cellule de filtrage avec et sans courant traversant la résistance de 1.2 mOhm :
-  * 0.660 V (valeur fluctuante).
+  * 0.660 V (la valeur est la même dans les 2 cas et elle est fluctuante).
 
 # Relais statique CELDUC pour circuit imprimé SKL10120
 Le relais statique CELDUC [SKL10120](https://www.e-catalogue.celduc-relais.com/fr/index.php?controller=attachment&id_attachment=42) est fabriqué selon une nouvelle technologie **DCB** (**D**irect **C**opper **B**onding) qui offre l'avantage d'un meilleur refroidissement.
