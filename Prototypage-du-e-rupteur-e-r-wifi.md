@@ -6,6 +6,7 @@ Le circuit [ASC712](https://pdf1.alldatasheet.com/datasheet-pdf/view/168326/ALLE
 une entrée analogique du microcontrôleur. Ce circuit fait partie d'une famille qui se décline en 3 circuits différents (5, 20, 30A).
 ![ACS 712 5A](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-r-wifi/ACS712_5A.png)
 ![ACS 712 20A](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-r-wifi/ACS712_20A.png)
+
 Le courant consommé par la table de cuisson est au préalable mesuré par un multimètre :
 * <code>**4.7 A (foyer intérieur)**</code>
 * <code>**9.8 A (foyers intérieur et extérieur).**</code>
