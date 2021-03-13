@@ -5,15 +5,18 @@ N.B. (CC-BY - extrait de wikipédia) : "l'œuvre peut être librement utilisée,
 Le circuit [ASC712](https://pdf1.alldatasheet.com/datasheet-pdf/view/168326/ALLEGRO/ACS712.html) est prévu pour mesurer les courants continu et alternatif. Le courant à mesurer traverse une résistance de 1.2 mohm inclus dans le boîtier. Cette résistance baigne dans un champ magnétique qui engendre une tension perpendiculaire à ce dernier. Il s'agit de l'[effet Hall](https://fr.wikipedia.org/wiki/Effet_Hall). Cette tension est amplifiée et disponible en sortie du circuit. Cette tension est proportionnelle au courant qui traverse la résistance. Dans notre cas le courant à mesurer est alternatif, il faut donc prévoir de redresser (voir application 4 de la [datasheet](https://pdf1.alldatasheet.com/datasheet-pdf/view/168326/ALLEGRO/ACS712.html)) le signal avant d'envoyer la tension continue résultante sur 
 une entrée analogique du microcontrôleur. Ce circuit fait partie d'une famille qui se décline en 3 circuits différents (5, 20, 30A).
 
-La mise en oeuvre de ce circuit demande une attention particulière :
-* en fonction de la **sensibilité** souhaitée, le choix de la variante parmi les 3 proposés (5, 20, 30A)
-* l'optimisation du niveau de **bruit** qui implique le choix le valeur ce CF condensateur de filtrage.
+La mise en oeuvre de ce circuit demande une attention particulière des 2 points suivants :
+* en fonction de la valeur du courant à mesurer, le choix de la variante parmi les 3 proposés : 5, 20 et 30A, la **sensibilité** est respectivement : 185, 100, 66 mV/A
+* l'optimisation du niveau de **bruit** implique le choix la valeur du condensateur **CF** de filtrage
 
-La **sensibilité**
+La **sensibilité** est mise en évidence sur les deux graphiques ci-dessous (la variante 20A n'est pas représentée) :
 ![ACS 712 5A](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-r-wifi/ACS712_5A.png)
 ![ACS 712 20A](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-r-wifi/ACS712_30A.png)
 
-Le niveau de **bruit**
+Le niveau de **bruit** en sortie du circuit est maîtrisé par un filtre dont le condensateur CF est externalisé (pin 6), pour la variante 20A :
+  * 4.7 nF pour une bande passante de 20kHz
+  * 47 nF pour une bande passante de 2kHz
+  * 1 nF pour une bande passante de 50kHz
 
 Le courant consommé par la table de cuisson est au préalable mesuré par un multimètre :
 * <code>**4.7 A (foyer intérieur)**</code>
