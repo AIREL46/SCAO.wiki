@@ -16,7 +16,7 @@ La **sensibilité** est mise en évidence sur les deux graphiques ci-dessous (la
 Le niveau de **bruit** en sortie du circuit est maîtrisé par un filtre dont le condensateur CF est externalisé (pin 6), pour la variante 20A :
   * 4.7 nF pour une bande passante de 20kHz
   * 47 nF pour une bande passante de 2kHz
-  * 1 nF pour une bande passante de 50kHz
+  * 1 nF pour une bande passante de 50kHz.
 
 Le courant consommé par la table de cuisson est au préalable mesuré par un multimètre :
 * <code>**4.7 A (foyer intérieur)**</code>
