@@ -2,8 +2,11 @@ Le présent wiki rédigé par Régis LERUSTE est publié sur le site GitHub sous
 
 N.B. (CC-BY - extrait de wikipédia) : "l'œuvre peut être librement utilisée, à la condition de l'attribuer à l'auteur en citant son nom. Cela ne signifie pas que l'auteur est en accord avec l'utilisation qui est fait de ses œuvres."
 # Mesure du courant consommé par la table de cuisson
-Alternative Phidgets : [Current sensor P/N 1122 0](https://www.phidgets.com/?tier=3&catid=16&pcid=14&prodid=93)
+## Phidgets current sensor
+Le module [Current sensor P/N 1122 0](https://www.phidgets.com/?tier=3&catid=16&pcid=14&prodid=93)
+![Phidgets current sensor module](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-r-wifi/phidgets_current-senso.png)
 
+## ACS712
 Le circuit [ASC712](https://pdf1.alldatasheet.com/datasheet-pdf/view/168326/ALLEGRO/ACS712.html) est prévu pour mesurer les courants continu et alternatif. Le courant à mesurer traverse une résistance de 1.2 mohm inclus dans le boîtier. Cette résistance baigne dans un champ magnétique qui engendre une tension perpendiculaire à ce dernier. Il s'agit de l'[effet Hall](https://fr.wikipedia.org/wiki/Effet_Hall). Cette tension est amplifiée et disponible en sortie du circuit. Cette tension est proportionnelle au courant qui traverse la résistance. Dans notre cas le courant à mesurer est alternatif, il faut donc prévoir de redresser (voir application 4 de la [datasheet](https://pdf1.alldatasheet.com/datasheet-pdf/view/168326/ALLEGRO/ACS712.html)) le signal avant d'envoyer la tension continue résultante sur 
 une entrée analogique du microcontrôleur. Ce circuit fait partie d'une famille qui se décline en 3 circuits différents (5, 20, 30A).
 
