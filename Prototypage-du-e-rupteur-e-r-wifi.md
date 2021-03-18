@@ -14,6 +14,8 @@ Pour effectuer les mesures, un multimètre (mode mesure de courant AC) est mis e
 * <code>**0.570 V - 4.7 A**</code> pour le foyer intérieur -> <code>**(0.570/5)X42.04=4.8 A**</code>
 * <code>**1.200 V - 10 A**</code> pour les foyers intérieur et extérieur -> <code>**(1.200/5)X42.04=10.09 A**</code>.
 
+N.B. : le voltage ratio est obtenu en divisant la valeur mesurée par 5 (tension qui alimente le module).
+
 
 
 ## ACS712
