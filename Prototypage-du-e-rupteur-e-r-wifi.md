@@ -8,13 +8,13 @@ Le module [phidgets current sensor P/N 1122 0](https://www.phidgets.com/?tier=3&
 
 ### Mesures
 La formule donnée par [phidgets](https://www.phidgets.com/?tier=3&catid=16&pcid=14&prodid=93) est :
-* <code>**AC Current (RMS)=VoltageRatio×42.04**</code>
+* <code>**AC Current (RMS) = VoltageRatio×42.04**</code>
 
 Pour effectuer les mesures, un multimètre (mode mesure de courant AC) est mis en série avec la table de cuisson et un autre multimètre (mode mesure de tension continue) est connecté sur la sortie RMS, les valeurs relevées sont les suivantes :
-* <code>**0.570 V - 4.7 A**</code> pour le foyer intérieur -> <code>**(0.570/5)X42.04=4.8 A**</code>
-* <code>**1.200 V - 10 A**</code> pour les foyers intérieur et extérieur -> <code>**(1.200/5)X42.04=10.09 A**</code>.
+* <code>**0.570 V - 4.7 A**</code> pour le foyer intérieur -> <code>**(0.570/5)X42.04 = 4.8 A**</code>
+* <code>**1.200 V - 10 A**</code> pour les foyers intérieur et extérieur -> <code>**(1.200/5)X42.04 = 10.09 A**</code>.
 
-N.B. : le voltage ratio est obtenu en divisant la valeur mesurée par 5 (tension qui alimente le module).
+N.B. : le voltage ratio est obtenu en divisant la valeur mesurée par 5 (valeur de la tension qui alimente le module).
 
 
 
