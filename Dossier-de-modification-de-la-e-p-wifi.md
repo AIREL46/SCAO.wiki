@@ -166,3 +166,8 @@ Architecture :
 * Atmel AVR
 * ARM
 * [Wikipédia](https://fr.wikipedia.org/wiki/Arduino)
+## Logiciel
+### Organisation des logiciels SCI
+![Organisation des logiciels SCI](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-wifi/dia/organisation_logiciel_sci.png)
+### Enchainement des modules logiciel
+![Enchainement des modules logiciel](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-wifi/dia/modules_logiciel.png)
