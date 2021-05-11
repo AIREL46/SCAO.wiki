@@ -171,3 +171,5 @@ Architecture :
 ![Organisation des logiciels SCI](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-wifi/dia/organisation_logiciel_sci.png)
 ### Enchainement des modules logiciel
 ![Enchainement des modules logiciel](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-wifi/dia/modules_logiciel.png)
+### Organisation des fichiers Arduino
+![Organisation des fichiers Arduino](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-wifi/dia/organisation_arduino_files.png)
