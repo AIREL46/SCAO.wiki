@@ -182,3 +182,4 @@ L'organisation fonctionnelle est relative à la complexité du projet. Elle se c
 L'organisation logicielle est relative à longueur des programmes et en particulier celle du fichier e-p-wifi.ino. Pour une fonction élémentaire donnée, cette organisation se concrétise en la création d'un fichier séparé de type "header" **.h** pour y mettre les définitions, les fonctions spécifiques, la fonction setup,... Pour plus de détails, voir la [fiche didel](http://www.didel.com/C/FichiersImportes.pdf) :
 ![Organisation des fichiers Arduino](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-wifi/dia/organisation_arduino_files.png)
 ## Echanges des données entre la e-poignée et le e-rupteur
+![Echanges des données entre la e-poignée et le e-rupteur](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-wifi/dia/data_exchange.png)
