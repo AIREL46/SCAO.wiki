@@ -166,12 +166,12 @@ Architecture :
 * Atmel AVR
 * ARM
 * [Wikipédia](https://fr.wikipedia.org/wiki/Arduino)
-## Logiciels Arduino
-Les fichiers sont accessibles dans le [répertoire](https://github.com/AIREL46/SCAO/tree/master/Arduino/e-p-wifi), dont le fichier principal [e-p-wifi.ino](https://github.com/AIREL46/SCAO/tree/master/Arduino/e-p-wifi).
-### Organisation des code source du SCI
+## Logiciel
+Les fichiers du logiciel sont accessibles dans le [répertoire](https://github.com/AIREL46/SCAO/tree/master/Arduino/e-p-wifi), dont le fichier principal [e-p-wifi.ino](https://github.com/AIREL46/SCAO/tree/master/Arduino/e-p-wifi).
+### Organisation des codes sources du SCI
 L'organisation des codes sources du SCI est structurelle, fonctionnelle et logicielle.
-#### Organisation structurelle
-L'organisation structurelle est claquée sur celle des scripts Arduino. Elle se concrétise en une décomposition en 5 paragraphes numérotés de 1 à 5, en conformité avec le diagramme ci-dessous :
+#### Organisation structurelle de l'édition
+L'organisation structurelle de l'édition est claquée sur celle des scripts Arduino. Elle se concrétise en une décomposition en 5 paragraphes numérotés de 1 à 5, en conformité avec le diagramme ci-dessous :
 ![Organisation des logiciels SCI](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-wifi/dia/organisation_logiciel_sci.png)
 #### Organisation fonctionnelle 
 L'organisation fonctionnelle est relative à la complexité du projet. Elle se concrétise en une décomposition de la fonction principale en 11 fonctions élémentaires en conformité avec le diagramme ci-dessous :
@@ -181,3 +181,4 @@ L'organisation fonctionnelle est relative à la complexité du projet. Elle se c
 ### Organisation logicielle
 L'organisation logicielle est relative à longueur des programmes et en particulier celle du fichier e-p-wifi.ino. Pour une fonction élémentaire donnée, cette organisation se concrétise en la création d'un fichier séparé de type "header" **.h** pour y mettre les définitions, les fonctions spécifiques, la fonction setup,... Pour plus de détails, voir la [fiche didel](http://www.didel.com/C/FichiersImportes.pdf) :
 ![Organisation des fichiers Arduino](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-wifi/dia/organisation_arduino_files.png)
+## Echanges des données entre la e-poignée et le e-rupteur
