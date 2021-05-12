@@ -167,6 +167,7 @@ Architecture :
 * ARM
 * [Wikipédia](https://fr.wikipedia.org/wiki/Arduino)
 ## Logiciel
+Les fichiers sont accessibles dans le [répertoire](https://github.com/AIREL46/SCAO/tree/master/Arduino/e-p-wifi), dont le fichier principal [e-p-wifi.ino](https://github.com/AIREL46/SCAO/tree/master/Arduino/e-p-wifi).
 ### Organisation des logiciels SCI
 ![Organisation des logiciels SCI](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-wifi/dia/organisation_logiciel_sci.png)
 ### Enchainement des modules logiciel
