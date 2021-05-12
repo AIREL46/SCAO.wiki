@@ -169,10 +169,11 @@ Architecture :
 ## Logiciels Arduino
 Les fichiers sont accessibles dans le [répertoire](https://github.com/AIREL46/SCAO/tree/master/Arduino/e-p-wifi), dont le fichier principal [e-p-wifi.ino](https://github.com/AIREL46/SCAO/tree/master/Arduino/e-p-wifi).
 ### Organisation des logiciels SCI
-Les logiciels du SCI sont organisés en fonctions et en modules
+Les logiciels du SCI sont organisés en fonctions et en modules.
+#### Organisation fonctionnele
 Les programmes logiciels SCI sont structurés en 5 paragraphes numérotés de 1 à 5 en conformité avec le diagramme ci-dessous :
 ![Organisation des logiciels SCI](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-wifi/dia/organisation_logiciel_sci.png)
-### Modules logiciels
+#### Organisation modulaire
 ![Modules logiciels](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-wifi/dia/modules_logiciel.png)
 ### Organisation des fichiers Arduino
 ![Organisation des fichiers Arduino](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-wifi/dia/organisation_arduino_files.png)https://github.com/AIREL46/SCAO/tree/master/Arduino/e-p-wifi
