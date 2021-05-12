@@ -175,6 +175,8 @@ L'organisation structurelle est claquée sur celle des scripts Arduino. Elle se 
 ![Organisation des logiciels SCI](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-wifi/dia/organisation_logiciel_sci.png)
 #### Organisation fonctionnelle 
 L'organisation fonctionnelle est relative à la complexité du projet. Elle se concrétise en une décomposition de la fonction principale en 11 fonctions élémentaires en conformité avec le diagramme ci-dessous :
+
+
 ![Modules logiciels](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-wifi/dia/modules_logiciel.png)
 ### Organisation logicielle
 L'organisation logicielle est relative à longueur des programmes et en particulier celle du fichier e-p-wifi.ino. Pour une fonction élémentaire donnée, cette organisation se concrétise en la création d'un fichier séparé de type "header" **.h** pour y mettre les définitions, les fonctions spécifiques, la fonction setup,... Pour plus de détails, voir la [fiche didel](http://www.didel.com/C/FichiersImportes.pdf) :
