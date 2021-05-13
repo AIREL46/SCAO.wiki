@@ -167,6 +167,7 @@ Architecture :
 * ARM
 * [Wikipédia](https://fr.wikipedia.org/wiki/Arduino)
 ## Logiciel
+![sci](https://github.com/AIREL46/SCAO/blob/master/wiki/sci.png)
 Les fichiers du logiciel sont accessibles dans le [répertoire](https://github.com/AIREL46/SCAO/tree/master/Arduino/e-p-wifi), dont le fichier principal [e-p-wifi.ino](https://github.com/AIREL46/SCAO/tree/master/Arduino/e-p-wifi).
 ### Organisation des codes sources du SCI
 L'organisation des codes sources du SCI est structurelle, fonctionnelle et logicielle.
