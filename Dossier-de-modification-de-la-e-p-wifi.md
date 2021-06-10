@@ -184,3 +184,5 @@ L'organisation logicielle est relative à longueur des programmes et en particul
 ![Organisation des fichiers Arduino](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-wifi/dia/organisation_arduino_files.png)
 ## Echanges des données entre la e-poignée et le e-rupteur
 ![Echanges des données entre la e-poignée et le e-rupteur](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-wifi/dia/data_exchange.png)
+## Organisation de la communication entre les plateformes MKR wifi 1010 de la e-poignée et du e-rupteur
+![Organisation de la communication entre les plateformes MKR wifi 1010 de la e-poignée et du e-rupteur](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-wifi/dia/org_com_e-p_e-r.png)
