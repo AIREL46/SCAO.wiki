@@ -7,6 +7,7 @@ Cette plateforme vidéo inclus :
 * 000.dvr
 * 000.ts qui inclus la vidéo
 * info3.dvr
+
 Ces fichiers sont stochés sous un répertoire de la forme '[TS]2021-06-21.20.57.02-Arte-65' qui se décompose :
 * [TS]
 * 2021-06-21. la date
