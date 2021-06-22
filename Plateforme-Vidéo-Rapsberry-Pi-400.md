@@ -12,6 +12,5 @@ Ces fichiers sont stochés sous un répertoire de la forme '[TS]2021-06-21.20.57
 * [TS]
 * 2021-06-21. la date
 * 20.57.02 l'heure
-
 * Arte la chaine
 * 65 un chiffre ?
