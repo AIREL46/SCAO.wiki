@@ -14,3 +14,7 @@ Ces fichiers sont stochés sous un répertoire de la forme '[TS]2021-06-21.20.57
 * 20.57.02 l'heure
 * Arte la chaine
 * 65 un chiffre ?
+
+L'identification des fichiers sans le décodeur n'est pas possible, info3.dvr n'est pas éditable. Pour identifier le contenu :
+* avec le programme télé en regard de la date, l'heure et la chaine
+* en le visionnant avec VLC.
