@@ -3,3 +3,13 @@ Cette plateforme vidéo inclus :
 * le lecteur enregistreur Philips HDR3700
 * le décodeur CGV timo 2T-b
 # Type de fichier vidéo
+## Fichiers délivrés par le décodeur CGV timo 2T-b :
+* 000.dvr
+* 000.ts qui inclus la vidéo
+* info3.dvr
+Ces fichiers sont stochés sous un répertoire de la forme '[TS]2021-06-21.20.57.02-Arte-65' qui se décompose :
+* [TS]
+* 2021-06-21. la date
+* 20.57.02 l'heure
+* Arte la chaine
+* 65 un chiffre ?
