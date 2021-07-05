@@ -1,10 +1,14 @@
 ![plateforme vidéo](https://github.com/AIREL46/SCAO/blob/master/wiki/plateforme_video.png)
 Cette plateforme inclus 3 sources vidéo en provenance de :
 * l'ordinateur Rapsberry Pi 400 qui lui même fait appel à 2 sources vidéo en provenance de :
-  * un disque dur externe de 5TO
+  * un disque dur externe de 2TO
   * sa connection Ethernet qui lui donne accès par Internet aux sites des chaînes de télévision
-* le lecteur enregistreur Philips HDR3700
-* le décodeur CGV timo 2T-b
+* le lecteur enregistreur Philips HDR3700 qui lui même fait appel à 2 sources vidéo en provenance de :
+  * d'un disque dur (HDD)
+  * d'un lecteur de DVD
+* le décodeur CGV timo 2T-b qui lui même fait appel à 2 sources vidéo en provenance de :
+  * du décodeur connecté à l'antenne UHF qui permet la réception des chaînes publiques et de la TNT
+  * un disque dur externe de 5TO qui permet l'enregistrement et la lecture des programmes captés par le décodeur.
 # Type de fichier vidéo
 ## Fichiers délivrés par le décodeur CGV timo 2T-b :
 * 000.dvr
