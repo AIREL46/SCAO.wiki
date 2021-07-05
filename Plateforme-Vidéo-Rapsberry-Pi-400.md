@@ -9,6 +9,8 @@ Cette plateforme inclus 3 sources vidéo en provenance de :
 * le décodeur CGV timo 2T-b qui lui même fait appel à 2 sources vidéo en provenance :
   * de son décodeur connecté à l'antenne UHF qui permet la réception des chaînes publiques et de la TNT
   * d'un disque dur externe de 5TO qui permet l'enregistrement et la lecture des programmes captés par le décodeur.
+
+Des difficultés rencontrées pour le son (HDMI) m'ont amené à utilser deux commutateurs séparés (HDMI et audio).
 # Type de fichier vidéo
 ## Fichiers délivrés par le décodeur CGV timo 2T-b :
 * 000.dvr
