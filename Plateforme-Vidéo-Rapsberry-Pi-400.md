@@ -1,6 +1,8 @@
 ![plateforme vidéo](https://github.com/AIREL46/SCAO/blob/master/wiki/plateforme_video.png)
-Cette plateforme vidéo inclus :
-* l'ordinateur Rapsberry Pi 400
+Cette plateforme inclus 3 sources vidéo en provenance de :
+* l'ordinateur Rapsberry Pi 400 qui lui même fait appel à 2 sources vidéo en provenance de :
+  * un disque dur externe de 5TO
+  * sa connection Ethernet qui lui donne accès par Internet aux sites des chaînes de télévision
 * le lecteur enregistreur Philips HDR3700
 * le décodeur CGV timo 2T-b
 # Type de fichier vidéo
