@@ -1,3 +1,4 @@
+![plateforme vidéo](https://github.com/AIREL46/SCAO/blob/master/wiki/plateforme_video.png)
 Cette plateforme vidéo inclus :
 * l'ordinateur Rapsberry Pi 400
 * le lecteur enregistreur Philips HDR3700
