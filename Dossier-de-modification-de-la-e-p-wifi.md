@@ -8,7 +8,7 @@ L'interface de communication permet le dialogue entre la e-poignée (e-p-wifi) e
 2. itc (courant de la table de cuisson) en provenance du module phidgets
 3. P230V à destination de D11 du MKR wifi 1010
 4. VCC en provenance du MKR wifi 1010
-5. cde relais Celduc
+5. cde relais Celduc en provenance de D8 du MKR wifi 1010
 6. NU
 7. NU
 8. GND
