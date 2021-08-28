@@ -4,14 +4,14 @@ Le dossier de modification est structuré en 2 parties distinctes :
 * le shield MKR wifi 1010.
 # Interface de communication
 L'interface de communication permet le dialogue entre la e-poignée (e-p-wifi) et le e-rupteur (e-r-wifi). Il est réalisé par une liaison filaire qui fait appel à une embase Ethernet câblée sur chacun des 2 circuits imprimés. La connection est réalisée par un câble Ethernet de 30 cm de longueur. Les signaux qui transitent sur l'interface sont de 1 à 8, les suivants :
-1. aaaaaaaaaaa
-2. bbbbbbbbb
-3. ccccccccc
-4. ddddddddddd
-5. eeeeeeeeeee
-6. fffffffff
-7. g
-8. h
+1. 5V
+2. itc (courant de la table de cuisson) en provenance du module phidgets
+3. P230V à destination de D11 du MKR wifi 1010
+4. VCC en provenance du MKR wifi 1010
+5. cde relais Celduc
+6. NU
+7. NU
+8. GND
 # Modification de l'assemblage
 ![Assemblage](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/Assemblage_h.png)
 L'assemblage de la e-p-wifi est représenté par la figure ci-dessus :
