@@ -5,6 +5,7 @@ N.B. (CC-BY - extrait de wikipédia) : "l'œuvre peut être librement utilisée,
 ![Schéma de principe 2](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-r-wifi/schema_de_principe.png)
 # Mesure du courant consommé par la table de cuisson
 
+## [Interface de communication] (https://github.com/AIREL46/SCAO/wiki/Dossier-de-modification-de-la-e-p-wifi)
 ## Phidgets current sensor module
 Le module [phidgets current sensor P/N 1122 0](https://www.phidgets.com/?tier=3&catid=16&pcid=14&prodid=93) est représenté ci-dessous sous la forme d'un schéma fonctionnel dont les circuits ne sont pas interconnectés car le schéma électrique n'est pas connu. Les circuits qu'il utilise sont l'ACS712 équivalent à celui du paragraphe suivant, un microcontrôleur et un convertisseur digital analogique. En sortie, il est équipé de 2 connecteurs distincts qui recoivent la tension d'alimentation 5V et délivre une tension continue proportionnelle à la valeur du courant, l'un est relatif au un courant continu, l'autre au un courant alternatif.
 ![Phidgets current sensor module](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-r-wifi/phidgets_current-senso.png)
