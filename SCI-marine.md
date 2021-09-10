@@ -10,3 +10,5 @@ Approvisionnement des pièces chez Leroy Merlin :
 * [a](https://www.leroymerlin.fr/produits/quincaillerie/corde-chaine-cable-tole-fer-et-profile/fer-et-profile/profile-aluminium/carre-plein-aluminium-brut-gris-l-1-m-x-l-0-6-cm-x-h-0-6-cm-80108910.html)
 * [b](https://www.leroymerlin.fr/produits/materiaux/bois-de-charpente-bois-brut-et-dalle-de-construction/accessoires-de-charpente/equerre-de-chaise-fer-zingue-h-16-cm-82347342.html)
 * c : planche à faire découper selon les dimensions portées sur le dessin.
+# Interface électrique
+[convertisseur-12-v-220-230-v-onduleur-1500-3000w](https://www.manomano.fr/p/convertisseur-12-v-220-230-v-onduleur-1500-3000w-2061017)
