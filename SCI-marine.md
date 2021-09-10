@@ -12,3 +12,4 @@ Approvisionnement des pièces chez Leroy Merlin :
 * c : planche à faire découper selon les dimensions portées sur le dessin.
 # Interface électrique
 [convertisseur-12-v-220-230-v-onduleur-1500-3000w](https://www.manomano.fr/p/convertisseur-12-v-220-230-v-onduleur-1500-3000w-2061017)
+[convertisseur-de-courant-12v-230v-1000w](https://www.manomano.fr/catalogue/p/convertisseur-de-courant-12v-230v-1000w-topcar-05101-9460574)
