@@ -1,4 +1,7 @@
 ![Le bateau de Marc](https://github.com/AIREL46/SCAO/blob/master/SCAO-M/sci/bateau.JPG)
+
+La rencontre de Marc Peyroulan permet d'envisager le développement d'une version marine du **S**ystème de **C**uisson **I**ntelligente (**SCI**). Marc est plaisancier, avec Florence son épouse, ils passent une partie de l'année sur un bateau basé en Martinique et l'été à St Molf. Marc rénove actuellement un bateau (photo). Les premiers essais en mer du SCI marine sont prévus durant la période estivale 2022.
+
 Le SCI marine est la version du SCI adaptable sur bateau de plaisance :
 * [rechaud-marin-pour-bateau](https://www.h2r-equipements.com/rechaud-marin-pour-bateau/2007-eno-atoll.html)
 * [kit-balancelle-pour-atoll](https://www.h2r-equipements.com/accessoires-rechaud-four-pour-bateau/2009-eno-kit-balancelle-pour-atoll.html)
