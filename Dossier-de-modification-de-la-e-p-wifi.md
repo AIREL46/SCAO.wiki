@@ -12,6 +12,8 @@ L'interface de communication permet le dialogue entre la e-poignée (e-p-wifi) e
 6. NU
 7. NU
 8. GND
+
+Voir le câblage de la [RJ45](https://fr.wikipedia.org/wiki/RJ45).
 # Modification de l'assemblage
 ![Assemblage](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/Assemblage_h.png)
 L'assemblage de la e-p-wifi est représenté par la figure ci-dessus :
