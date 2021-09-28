@@ -6,9 +6,9 @@ Le dossier de modification est structuré en 2 parties distinctes :
 L'interface de communication permet le dialogue entre la e-poignée (e-p-wifi) et le e-rupteur (e-r-wifi). Il est réalisé par une liaison filaire qui fait appel à une embase Ethernet câblée sur chacun des 2 circuits imprimés. La connection est réalisée par un câble Ethernet de 30 cm de longueur. Les signaux qui transitent sur l'interface sont de 1 à 8, les suivants :
 1. 5V en provenance du MKR wifi 1010 et à destination du relais câblé sur le circuit imprimé
 2. itc (courant de la table de cuisson) en provenance du module phidgets et à destination de A5 du MKR wifi 1010
-3. P230V en provenance du CI P230V et à destination de D11 du MKR wifi 1010
+3. P230V en provenance du CI P230V et à destination de A6-D21 du MKR wifi 1010
 4. VCC en provenance du MKR wifi 1010 et à destination du CI P230V
-5. cde relais Celduc en provenance de D8 du MKR wifi 1010
+5. cde relais Celduc en provenance de A3-D18 du MKR wifi 1010
 6. NU
 7. NU
 8. GND
