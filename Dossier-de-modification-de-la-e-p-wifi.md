@@ -1,4 +1,4 @@
-Le dossier de modification est structuré en 2 parties distinctes :
+Le dossier de modification est structuré en 3 parties distinctes :
 * l'interface de communication
 * l'assemblage
 * le shield MKR wifi 1010.
