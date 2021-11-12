@@ -58,6 +58,8 @@ La modification du top est effectuée sous openscad, elle consiste en :
 * et de l'impression 3D au BlueLab.
 ![](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/willy/top.png)
 # Shield MKR wifi 1010
+## MKR wifi 1010 mechanical drawing
+![](https://github.com/AIREL46/SCAO/blob/master/Ping/LibreCAD/MKR1010.png)
 ## Anomalies constatées et solutions
 * Kicad : le fichier netlist établit la communication entre eschema et pcbnew. Mais il faut faire attention car par exemple un footprint modifié sous eschema n'est pas pris en compte sous pcbnew. Dans cette situation, sous pcbnew, sélectionné le footprint, puis choisir update footprint et appliquer.
 * Décharge de la batterie : la mesure de la tension vbat1 à l'aide d'un pont diviseur (2X4.7K) nécessite un courant de 0.37 mA. Il en résulte que même hors fonctionnement cette consommation reste effective et finie par décharger complétement la batterie. Solution : ne pas câbler la résistance R9.
