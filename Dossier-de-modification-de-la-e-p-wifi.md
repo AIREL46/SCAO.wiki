@@ -2,7 +2,7 @@ Le dossier de modification est structuré en 3 parties distinctes :
 * Liaison filaire (interface de communication)
 * l'assemblage
 * le shield MKR wifi 1010.
-# Interface de communication
+# Liaison filaire (Interface de communication)
 L'interface de communication permet le dialogue entre la e-poignée (e-p-wifi) et le e-rupteur (e-r-wifi). Il est réalisé par une liaison filaire qui fait appel à une embase Ethernet câblée sur chacun des 2 circuits imprimés. La connection est réalisée par un câble Ethernet de 30 cm de longueur. Les signaux qui transitent sur l'interface sont de 1 à 8, les suivants :
 1. GND
 2. 3.3V (VCC) en provenance du MKR wifi 1010 et à destination du CI P230V
