@@ -1,5 +1,5 @@
 Le dossier de modification est structuré en 3 parties distinctes :
-* l'interface de communication
+* Liaison filaire (interface de communication)
 * l'assemblage
 * le shield MKR wifi 1010.
 # Interface de communication
