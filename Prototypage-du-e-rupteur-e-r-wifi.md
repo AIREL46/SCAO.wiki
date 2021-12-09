@@ -8,14 +8,17 @@ N.B. (CC-BY - extrait de wikipédia) : "l'œuvre peut être librement utilisée,
 ![Schéma électrique](https://github.com/AIREL46/SCAO/blob/master/kicad/e-r-wifi/e-r-wifi-lf/e-r-wifi-lf-2.png)
 
 ## Circuit imprimé
-* a) B.Cu
-* ![Circuit imprimé](https://github.com/AIREL46/SCAO/blob/master/kicad/e-r-wifi/e-r-wifi-lf/e-r-wifi-lf-1.png)
+**a) B.Cu**
 
-* b) Plan de perçage PTH
-* ![Plan de perçage 1](https://github.com/AIREL46/SCAO/blob/master/kicad/e-r-wifi/e-r-wifi-lf/e-r-wifi-lf-PTH-drl_map.png)
+![Circuit imprimé](https://github.com/AIREL46/SCAO/blob/master/kicad/e-r-wifi/e-r-wifi-lf/e-r-wifi-lf-1.png)
 
-* c) Plan de perçage NPTH
-* ![Plan de perçage 2](https://github.com/AIREL46/SCAO/blob/master/kicad/e-r-wifi/e-r-wifi-lf/e-r-wifi-lf-NPTH-drl_map.png)
+**b) Plan de perçage PTH**
+
+![Plan de perçage 1](https://github.com/AIREL46/SCAO/blob/master/kicad/e-r-wifi/e-r-wifi-lf/e-r-wifi-lf-PTH-drl_map.png)
+
+**c) Plan de perçage NPTH**
+
+![Plan de perçage 2](https://github.com/AIREL46/SCAO/blob/master/kicad/e-r-wifi/e-r-wifi-lf/e-r-wifi-lf-NPTH-drl_map.png)
 
 # Mesure du courant consommé par la table de cuisson
 
