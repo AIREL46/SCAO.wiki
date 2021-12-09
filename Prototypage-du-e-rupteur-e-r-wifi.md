@@ -3,6 +3,8 @@ Le présent wiki rédigé par Régis LERUSTE est publié sur le site GitHub sous
 N.B. (CC-BY - extrait de wikipédia) : "l'œuvre peut être librement utilisée, à la condition de l'attribuer à l'auteur en citant son nom. Cela ne signifie pas que l'auteur est en accord avec l'utilisation qui est fait de ses œuvres."
 ![Schéma de principe 1](https://github.com/AIREL46/SCAO/blob/master/kicad/e-r-wifi/e-r-wifi.png)
 ![Schéma de principe 2](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-r-wifi/schema_de_principe.png)
+# Liaison filaire
+![Circuit imprimé](https://github.com/AIREL46/SCAO/blob/master/kicad/e-r-wifi/e-r-wifi-lf/e-r-wifi-lf-1.pdf)
 # Mesure du courant consommé par la table de cuisson
 
 ## [Interface de communication] (https://github.com/AIREL46/SCAO/wiki/Dossier-de-modification-de-la-e-p-wifi)
