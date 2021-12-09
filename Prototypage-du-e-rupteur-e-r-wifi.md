@@ -18,8 +18,9 @@ N.B. (CC-BY - extrait de wikipédia) : "l'œuvre peut être librement utilisée,
 
 ## Approvisionnement des composants :
 * Embase RJ45 - Qte=1
-* Embase 2.54 mm - Qte=
+* Embase 2.54 mm - Qte=6
 * Bouton poussoir - Qte=1
+
 **c) Plan de perçage NPTH**
 
 ![Plan de perçage 2](https://github.com/AIREL46/SCAO/blob/master/kicad/e-r-wifi/e-r-wifi-lf/e-r-wifi-lf-NPTH-drl_map.png)
