@@ -14,6 +14,7 @@ Le dossier de modification est structuré en 3 parties distinctes :
 8. cde relais Celduc en provenance de A3-D18 du MKR wifi 1010
 
 Voir le câblage de la [RJ45](https://fr.wikipedia.org/wiki/RJ45).
+
 **b) B.Cu**
 
 ![B.Cu](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-wifi-lf/e-p-wifi-lf-1.png)
