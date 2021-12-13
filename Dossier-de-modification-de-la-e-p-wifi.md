@@ -3,7 +3,7 @@ Le dossier de modification est structuré en 3 parties distinctes :
 * l'assemblage
 * le shield MKR wifi 1010.
 # Liaison filaire (Interface de communication)
-L'interface de communication permet le dialogue entre la e-poignée (e-p-wifi) et le e-rupteur (e-r-wifi). Il est réalisé par une liaison filaire qui fait appel à une embase Ethernet câblée sur chacun des 2 circuits imprimés. La connection est réalisée par un câble Ethernet de 30 cm de longueur. Les signaux qui transitent sur l'interface sont de 1 à 8, les suivants :
+**a) L'interface de communication** permet le dialogue entre la e-poignée (e-p-wifi) et le e-rupteur (e-r-wifi). Il est réalisé par une liaison filaire qui fait appel à une embase Ethernet câblée sur chacun des 2 circuits imprimés. La connection est réalisée par un câble Ethernet de 30 cm de longueur. Les signaux qui transitent sur l'interface sont de 1 à 8, les suivants :
 1. GND
 2. 3.3V (VCC) en provenance du MKR wifi 1010 et à destination du CI P230V
 3. GND
@@ -14,6 +14,12 @@ L'interface de communication permet le dialogue entre la e-poignée (e-p-wifi) e
 8. cde relais Celduc en provenance de A3-D18 du MKR wifi 1010
 
 Voir le câblage de la [RJ45](https://fr.wikipedia.org/wiki/RJ45).
+b) B.Cu
+![B.Cu](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-wifi-lf/e-p-wifi-lf-1.png)
+c) Plan de perçage PTH
+![Plan de perçage PTH](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-wifi-lf/e-p-wifi-lf-PTH-drl_map.png)
+d) Plan de perçage NPTH
+![Plan de perçage NPTH](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-wifi-lf/e-p-wifi-lf-NPTH-drl_map.png)
 # Modification de l'assemblage
 ![Assemblage](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/Assemblage_h.png)
 L'assemblage de la e-p-wifi est représenté par la figure ci-dessus :
