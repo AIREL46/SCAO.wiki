@@ -12,7 +12,7 @@ Le dossier de modification est structuré en 3 parties distinctes :
 6. P230V en provenance du CI P230V et à destination de A6-D21 du MKR wifi 1010
 7. itc (courant de la table de cuisson) en provenance du module phidgets et à destination de A5 du MKR wifi 1010
 8. cde relais Celduc en provenance de A3-D18 du MKR wifi 1010
-
+![Schéma électrique](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-wifi-lf/e-p-wifi-lf.png)
 Voir le câblage de la [RJ45](https://fr.wikipedia.org/wiki/RJ45).
 
 **b) B.Cu**
