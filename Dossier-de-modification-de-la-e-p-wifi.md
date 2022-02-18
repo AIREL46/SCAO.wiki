@@ -29,6 +29,9 @@ Voir le câblage de la [RJ45](https://fr.wikipedia.org/wiki/RJ45).
 
 ![Plan de perçage NPTH](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-wifi-lf/e-p-wifi-lf-NPTH-drl_map.png)
 
+**e) organisation des fichiers .pdf et .png**
+* [Vue du CI en couleur](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-wifi-lf/e-p-wifi-lf-1.pdf)
+
 # Modification de l'assemblage
 ![Assemblage](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/Assemblage_h.png)
 L'assemblage de la e-p-wifi est représenté par la figure ci-dessus :
