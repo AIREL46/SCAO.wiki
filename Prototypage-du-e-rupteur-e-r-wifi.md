@@ -5,7 +5,7 @@ N.B. (CC-BY - extrait de wikipédia) : "l'œuvre peut être librement utilisée,
 ![Schéma de principe 2](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-r-wifi/schema_de_principe.png)
 # Liaison filaire
 ## Schéma électrique
-![Schéma électrique](https://github.com/AIREL46/SCAO/blob/master/kicad/e-r-wifi/e-r-wifi-lf/e-r-wifi-lf-2.png)
+![Schéma électrique](https://github.com/AIREL46/SCAO/blob/master/kicad/e-r-wifi/e-r-wifi-lf/e-r-wifi-lf.png)
 
 ## Circuit imprimé
 **a) B.Cu**
