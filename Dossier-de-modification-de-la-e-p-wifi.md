@@ -31,6 +31,10 @@ Voir le câblage de la [RJ45](https://fr.wikipedia.org/wiki/RJ45).
 
 **e) organisation des fichiers .pdf et .png**
 * [e-p-wifi-lf-1.pdf : vue du CI en couleur](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-wifi-lf/e-p-wifi-lf-1.pdf)
+* [e-p-wifi-lf-2.pdf : tipon noir et blanc du CI](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-wifi-lf/e-p-wifi-lf-2.pdf)
+* [e-p-wifi-lf-3.pdf : implantation des composants sur le CI](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-wifi-lf/e-p-wifi-lf-3.pdf)
+* [e-p-wifi-lf-4.pdf : BOM du CI](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-wifi-lf/e-p-wifi-lf-4.pdf)
+
 
 # Modification de l'assemblage
 ![Assemblage](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/Assemblage_h.png)
