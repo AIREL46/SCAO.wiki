@@ -16,17 +16,12 @@ N.B. (CC-BY - extrait de wikipédia) : "l'œuvre peut être librement utilisée,
 ### **Plan de perçage PTH**
 ![Plan de perçage 1](https://github.com/AIREL46/SCAO/blob/master/kicad/e-r-wifi/e-r-wifi-lf/e-r-wifi-lf-PTH-drl_map.png)
 ### **Plan de perçage NPTH**
+![Plan de perçage 2](https://github.com/AIREL46/SCAO/blob/master/kicad/e-r-wifi/e-r-wifi-lf/e-r-wifi-lf-NPTH-drl_map.png)
 ## Dossier de câblage du Circuit imprimé liaison filaire
 ### **Schéma d'implantation des composants sur le CI**
 ![Circuit imprimé](https://github.com/AIREL46/SCAO/blob/master/kicad/e-r-wifi/e-r-wifi-lf/e-r-wifi-lf-3.png)
 ### **BOM du CI**
 ![Circuit imprimé](https://github.com/AIREL46/SCAO/blob/master/kicad/e-r-wifi/e-r-wifi-lf/e-r-wifi-lf-4.png)
-
-
-![Plan de perçage 2](https://github.com/AIREL46/SCAO/blob/master/kicad/e-r-wifi/e-r-wifi-lf/e-r-wifi-lf-NPTH-drl_map.png)
-
-
-
 ## Approvisionnement des composants :
 * Embase RJ45 - Qte=1
 * Embase 2.54 mm - Qte=6
