@@ -13,10 +13,8 @@ N.B. (CC-BY - extrait de wikipédia) : "l'œuvre peut être librement utilisée,
 ## Dossier de fabrication du Circuit imprimé liaison filaire
 ### **Tipon noir et blanc du CI**
 ![Circuit imprimé](https://github.com/AIREL46/SCAO/blob/master/kicad/e-r-wifi/e-r-wifi-lf/e-r-wifi-lf-2.png)
-### **Plan de perçage PTH**
-![Plan de perçage 1](https://github.com/AIREL46/SCAO/blob/master/kicad/e-r-wifi/e-r-wifi-lf/e-r-wifi-lf-PTH-drl_map.png)
-### **Plan de perçage NPTH**
-![Plan de perçage 2](https://github.com/AIREL46/SCAO/blob/master/kicad/e-r-wifi/e-r-wifi-lf/e-r-wifi-lf-NPTH-drl_map.png)
+### **Plan de perçage**
+![Plan de perçage](https://github.com/AIREL46/SCAO/blob/master/kicad/e-r-wifi/e-r-wifi-lf/e-r-wifi-lf-drl_map.png)
 ## Dossier de câblage du Circuit imprimé liaison filaire
 ### **Schéma d'implantation des composants sur le CI**
 ![Circuit imprimé](https://github.com/AIREL46/SCAO/blob/master/kicad/e-r-wifi/e-r-wifi-lf/e-r-wifi-lf-3.png)
