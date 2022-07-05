@@ -3,6 +3,9 @@ Le présent wiki rédigé par Régis LERUSTE est publié sur le site GitHub sous
 N.B. (CC-BY - extrait de wikipédia) : "l'œuvre peut être librement utilisée, à la condition de l'attribuer à l'auteur en citant son nom. Cela ne signifie pas que l'auteur est en accord avec l'utilisation qui est fait de ses œuvres."
 ![Schéma de principe 1](https://github.com/AIREL46/SCAO/blob/master/kicad/e-r-wifi/e-r-wifi.png)
 ![Schéma de principe 2](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-r-wifi/schema_de_principe.png)
+# Dossier de fabrication de la face avant
+## Face avant cotée
+![Face avant](https://github.com/AIREL46/SCAO/blob/master/kicad/e-r-wifi/face_avant_cotation.png)
 # Dossier de fabrication du Circuit imprimé liaison filaire câblé
 ## Schéma électrique
 ![Schéma électrique](https://github.com/AIREL46/SCAO/blob/master/kicad/e-r-wifi/e-r-wifi-lf/e-r-wifi-lf.png)
