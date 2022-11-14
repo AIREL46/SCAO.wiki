@@ -25,6 +25,8 @@
 
 ![Walter Gropius](https://commons.wikimedia.org/wiki/File:WalterGropius-1919.jpg?uselang=fr)
 
+![Walter Gropius](https://commons.wikimedia.org/wiki/File:WalterGropius-1919.jpg?uselang=fr)
+
 * [Hanes Meyer](https://fr.wikipedia.org/wiki/Hannes_Meyer)
 * [Ludwig Mies Van der Rohe](https://fr.wikipedia.org/wiki/Ludwig_Mies_van_der_Rohe)
 * La fermeture du [Bauhaus](https://fr.wikipedia.org/wiki/Bauhaus)
