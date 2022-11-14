@@ -22,6 +22,7 @@
 * [Hans Scharoun](https://fr.wikipedia.org/wiki/Hans_Scharoun) : de la [nouvelle objectivité](https://fr.wikipedia.org/wiki/Nouvelle_objectivit%C3%A9_(architecture)) (Neue Sachlichkeit) à la Nouvelle construction (Neues Bauen).
 ## 3 : Le [Bauhaus](https://fr.wikipedia.org/wiki/Bauhaus)
 * [Walter Gropius](https://fr.wikipedia.org/wiki/Walter_Gropius)
+![Walter Gropius]((https://commons.wikimedia.org/wiki/File:WalterGropius-1919.jpg?uselang=fr))
 ![Walter Gropius](https://commons.wikimedia.org/wiki/File:WalterGropius-1919.jpg?uselang=fr)
 * [Hanes Meyer](https://fr.wikipedia.org/wiki/Hannes_Meyer)
 * [Ludwig Mies Van der Rohe](https://fr.wikipedia.org/wiki/Ludwig_Mies_van_der_Rohe)
