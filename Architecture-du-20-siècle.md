@@ -10,3 +10,9 @@
 ## 3 : Le [Deutscher Werkbund](https://fr.wikipedia.org/wiki/Deutscher_Werkbund)
 ## 4 : Le style [Art déco]( https://fr.wikipedia.org/wiki/Art_d%C3%A9co) et l'exposition de 1925 à Paris
 ## 5 : [Les mouvements d'avant-garde](https://fr.wikipedia.org/wiki/Avant-garde_(art)) : [Futurisme]( https://fr.wikipedia.org/wiki/Futurisme) italien, [Constructivisme russe](https://fr.wikipedia.org/wiki/Constructivisme_russe) et [Néoplasticisme](https://fr.wikipedia.org/wiki/N%C3%A9oplasticisme) néerlandais.
+## 6 : Les architectes américains
+* [Frank Lloyd Wright](https://fr.wikipedia.org/wiki/Frank_Lloyd_Wright)
+* [Louis Henry Sullivan](https://fr.wikipedia.org/wiki/Louis_Sullivan).
+# II : L'élaboration d'un langage architectural : le [mouvement moderne](https://fr.wikipedia.org/wiki/Architecture_moderne)
+## 1 : [Adolf Loos](https://fr.wikipedia.org/wiki/Adolf_Loos) : un rationalisme ascétique
+## 2 : Le [mouvement expressionniste en Allemagne](
