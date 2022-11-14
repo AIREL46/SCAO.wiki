@@ -15,4 +15,8 @@
 * [Louis Henry Sullivan](https://fr.wikipedia.org/wiki/Louis_Sullivan).
 # II : L'élaboration d'un langage architectural : le [mouvement moderne](https://fr.wikipedia.org/wiki/Architecture_moderne)
 ## 1 : [Adolf Loos](https://fr.wikipedia.org/wiki/Adolf_Loos) : un rationalisme ascétique
-## 2 : Le [mouvement expressionniste en Allemagne](
+## 2 : Le [mouvement expressionniste en Allemagne](https://fr.wikipedia.org/wiki/Architecture_expressionniste) :
+* [Bruno Taut](https://fr.wikipedia.org/wiki/Bruno_Taut) et "l'architecture de verre)"
+* [Hans Poelzig](https://fr.wikipedia.org/wiki/Hans_Poelzig)
+* [Erich Mendelsohn](https://fr.wikipedia.org/wiki/Erich_Mendelsohn)
+* [Hans Scharoun](https://fr.wikipedia.org/wiki/Hans_Scharoun) : de la [nouvelle objectivité](https://fr.wikipedia.org/wiki/Nouvelle_objectivit%C3%A9_(architecture)) (Neue Sachlichkeit) à la Nouvelle construction (Neues Bauen).
