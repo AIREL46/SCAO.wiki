@@ -20,3 +20,10 @@
 * [Hans Poelzig](https://fr.wikipedia.org/wiki/Hans_Poelzig)
 * [Erich Mendelsohn](https://fr.wikipedia.org/wiki/Erich_Mendelsohn)
 * [Hans Scharoun](https://fr.wikipedia.org/wiki/Hans_Scharoun) : de la [nouvelle objectivité](https://fr.wikipedia.org/wiki/Nouvelle_objectivit%C3%A9_(architecture)) (Neue Sachlichkeit) à la Nouvelle construction (Neues Bauen).
+## 3 : Le [Bauhaus](https://fr.wikipedia.org/wiki/Bauhaus)
+* [Walter Gropius](https://fr.wikipedia.org/wiki/Walter_Gropius)
+* [Hanes Meyer](https://fr.wikipedia.org/wiki/Hannes_Meyer)
+* [Ludwig Mies Van der Rohe](https://fr.wikipedia.org/wiki/Ludwig_Mies_van_der_Rohe)
+* La fermeture du [Bauhaus](https://fr.wikipedia.org/wiki/Bauhaus)
+* La postérité du [Bauhaus](https://fr.wikipedia.org/wiki/Bauhaus)
+## 4 : Le [rationalisme italien](https://fr.wikipedia.org/wiki/Architecture_fasciste)
