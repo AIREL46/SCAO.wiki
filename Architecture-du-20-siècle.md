@@ -23,9 +23,7 @@
 ## 3 : Le [Bauhaus](https://fr.wikipedia.org/wiki/Bauhaus)
 * [Walter Gropius](https://fr.wikipedia.org/wiki/Walter_Gropius)
 
-![Walter Gropius](https://commons.wikimedia.org/wiki/File:WalterGropius-1919.jpg?uselang=fr)
-
-![Walter Gropius](https://commons.wikimedia.org/wiki/File:WalterGropius-1919.jpg?uselang=fr)
+![Walter Gropius](https://upload.wikimedia.org/wikipedia/commons/b/b5/WalterGropius-1919.jpg)
 
 * [Hanes Meyer](https://fr.wikipedia.org/wiki/Hannes_Meyer)
 * [Ludwig Mies Van der Rohe](https://fr.wikipedia.org/wiki/Ludwig_Mies_van_der_Rohe)
