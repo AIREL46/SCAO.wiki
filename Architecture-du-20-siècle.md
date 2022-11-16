@@ -31,9 +31,9 @@
 
 ![Hanes Meyer](https://upload.wikimedia.org/wikipedia/commons/c/c9/Hans_Emil_Meyer_OB.F06496c_cropped.jpg)
 
-* [Ludwig Mies Van der Rohe](https://upload.wikimedia.org/wikipedia/commons/8/87/Hugo_Erfurth_-_Portrait_Ludwig_Mies_van_der_Rohe%2C_1934.jpg) - Troisième directeur du Bauhaus
+* [Ludwig Mies Van der Rohe](https://fr.wikipedia.org/wiki/Ludwig_Mies_van_der_Rohe) - Troisième directeur du Bauhaus
 
-![Ludwig Mies Van der Rohe](https://fr.wikipedia.org/wiki/Ludwig_Mies_van_der_Rohe#/media/Fichier:Hugo_Erfurth_-_Portrait_Ludwig_Mies_van_der_Rohe,_1934.jpg)
+![Ludwig Mies Van der Rohe](https://upload.wikimedia.org/wikipedia/commons/8/87/Hugo_Erfurth_-_Portrait_Ludwig_Mies_van_der_Rohe%2C_1934.jpg)
 
 * La fermeture du [Bauhaus](https://fr.wikipedia.org/wiki/Bauhaus)
 * La postérité du [Bauhaus](https://fr.wikipedia.org/wiki/Bauhaus)
