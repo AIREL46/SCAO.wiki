@@ -23,12 +23,18 @@
 * [Erich Mendelsohn](https://fr.wikipedia.org/wiki/Erich_Mendelsohn)
 * [Hans Scharoun](https://fr.wikipedia.org/wiki/Hans_Scharoun) : de la [nouvelle objectivité](https://fr.wikipedia.org/wiki/Nouvelle_objectivit%C3%A9_(architecture)) (Neue Sachlichkeit) à la Nouvelle construction (Neues Bauen).
 ## 3 : Le [Bauhaus](https://fr.wikipedia.org/wiki/Bauhaus)
-* [Walter Gropius](https://fr.wikipedia.org/wiki/Walter_Gropius)
+* [Walter Gropius](https://fr.wikipedia.org/wiki/Walter_Gropius) - Premier directeur du Bauhaus
 
 ![Walter Gropius](https://upload.wikimedia.org/wikipedia/commons/b/b5/WalterGropius-1919.jpg)
 
-* [Hanes Meyer](https://fr.wikipedia.org/wiki/Hannes_Meyer)
-* [Ludwig Mies Van der Rohe](https://fr.wikipedia.org/wiki/Ludwig_Mies_van_der_Rohe)
+* [Hanes Meyer](https://fr.wikipedia.org/wiki/Hannes_Meyer) - Second directeur du Bauhaus
+
+![Hanes Meyer](https://upload.wikimedia.org/wikipedia/commons/c/c9/Hans_Emil_Meyer_OB.F06496c_cropped.jpg)
+
+* [Ludwig Mies Van der Rohe](https://fr.wikipedia.org/wiki/Ludwig_Mies_van_der_Rohe) - Troisième directeur du Bauhaus
+
+![Ludwig Mies Van der Rohe](https://fr.wikipedia.org/wiki/Ludwig_Mies_van_der_Rohe#/media/Fichier:Hugo_Erfurth_-_Portrait_Ludwig_Mies_van_der_Rohe,_1934.jpg)
+
 * La fermeture du [Bauhaus](https://fr.wikipedia.org/wiki/Bauhaus)
 * La postérité du [Bauhaus](https://fr.wikipedia.org/wiki/Bauhaus)
 ## 4 : Le [rationalisme italien](https://fr.wikipedia.org/wiki/Architecture_fasciste)
