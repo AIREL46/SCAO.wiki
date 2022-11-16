@@ -1,4 +1,5 @@
 ![Cauchie](https://upload.wikimedia.org/wikipedia/commons/a/a7/Mais.Cauchie_sgraf._2e_%C3%A9t.JPG)
+**Maison Cauchie, architecte Paul Cauchie**, 1905 - Etterbeek (Bruxelles) Détail sgraffite 2e étage
 # I Introduction : Les prémisses du modernisme
 ## 1 : Nouveaux matériaux et nouvelles formes
 ## 2 : L'[art nouveau](https://fr.wikipedia.org/wiki/Art_nouveau)
