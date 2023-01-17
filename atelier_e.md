@@ -6,6 +6,7 @@ L'objet de l'atelier d'écriture est le regroupement chronologique des différen
 ## Voyages 2022
 * [Bruxelles](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/bruxelles.ods) du 11/05 au 15/05 chez Damien, une journée à Mons.
 * [Paris Mons Amsterdam](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/paris_mons_amsterdam.ods) du 15/06 au 29/06 Chez Micheline, Christophe et Carla - Exposition Edward Munch
+* Mons du 28/07 au 01/08 chez Christophe pour l'hommage à Van Gogh
 * [Borinage Paris](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/borinage_paris.ods) du 15/09 au 26/09 chez Christelle
 * [Londres Paris](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/london_noel_22.ods) du  19/12 au 02/01/2023 chez Alixia, Arnaud et Bruno.
 ## Wikipédia
