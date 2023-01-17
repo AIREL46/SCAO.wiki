@@ -4,9 +4,9 @@ L'objet de l'atelier d'écriture est le regroupement chronologique des différen
 * [Hommage à Vincent Van Gogh les 30 et 31 juillet 2022](https://dodoc.ecriredanslaville.net/_publications/marcasse-b)
 * [Publication des souvenirs de jeunesse](https://dodoc.ecriredanslaville.net/memoires-de-regis/media/memoires-a5-3-r-1*pdf*txt?display=standalone)
 ## Voyages 2022
-* [Bruxelles](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/bruxelles.ods)
-* [Paris Mons Amsterdam](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/paris_mons_amsterdam.ods)
-* [Borinage Paris](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/borinage_paris.ods)
-* [Londres Paris](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/london_noel_22.ods).
+* [Bruxelles](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/bruxelles.ods) du 11/05 au 15/05 chez Damien, une journée à Mons.
+* [Paris Mons Amsterdam](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/paris_mons_amsterdam.ods) du 15/06 au 29/06 Chez Micheline, Christophe et Carla - Exposition Edward Munch
+* [Borinage Paris](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/borinage_paris.ods) du 15/09 au 26/09 chez Christelle
+* [Londres Paris](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/london_noel_22.ods) du  19/12 au 02/01/2023 chez Alixia, Arnaud et Bruno.
 ## Wikipédia
 * [Charbonnage_de_Marcasse](https://fr.wikipedia.org/w/index.php?title=Charbonnage_de_Marcasse)
