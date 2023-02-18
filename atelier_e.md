@@ -10,5 +10,6 @@ L'objet de l'atelier d'écriture est le regroupement chronologique des différen
 * [Borinage Paris](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/borinage_paris.ods) du 15/09 au 26/09 chez Christelle
 * [Londres Paris](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/london_noel_22.ods) du  19/12 au 02/01/2023 chez Alixia, Arnaud et Bruno.
 ## Voyages 2023
+### [Caroline Borinage Luxembourg](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/caro_borinage_luxembourg.ods)
 ## Wikipédia
 * [Charbonnage_de_Marcasse](https://fr.wikipedia.org/w/index.php?title=Charbonnage_de_Marcasse)
