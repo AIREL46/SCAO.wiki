@@ -13,6 +13,7 @@ L'objet de l'atelier d'écriture est le regroupement chronologique des différen
 ### [Caroline Borinage Luxembourg](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/caro_borinage_luxembourg.ods) du 03 au 16/02/2023
 Ce voyage circulaire est organisé autour de 3 objets distincts :
 * une réunion familiale à Bondues (proximité de lille) chez **Caroline**, ma belle sœur, qui est l'occasion de lui attribuer, ainsi qu'à mes neveux et nièces, mon livre "Souvenirs de jeunesse". Cette réunion a également été l'occasion de la visite de la [Villa Cavrois](https://www.villa-cavrois.fr/#) conçue entre 1929 et 1932, elle est la réalisation la plus emblématique de l'architecte [Mallet-Stevens](https://fr.wikipedia.org/wiki/Robert_Mallet-Stevens). C'est à ce titre qu'elle a été classée monument historique en 1990, puis achetée par l'État en 2001.
+
 ![Villa Cavrois](https://upload.wikimedia.org/wikipedia/commons/f/fb/Croix_villa_cavrois_ar.JPG)
 * les recherches sur Vincent Van Gogh au **Borinage**, où je suis hébergé chez Christelle.
 * Une exposition du peintre Yves Zurstrassen, au **Luxembourg**, où je suis hébergé chez Michel,
