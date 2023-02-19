@@ -11,5 +11,9 @@ L'objet de l'atelier d'écriture est le regroupement chronologique des différen
 * [Londres Paris](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/london_noel_22.ods) du  19/12 au 02/01/2023 chez Alixia, Arnaud et Bruno.
 ## Voyages 2023
 ### [Caroline Borinage Luxembourg](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/caro_borinage_luxembourg.ods)
+Ce voyage circulaire est organisé autour de 3 objets distincts :
+* une réunion familiale à Bondues chez Caroline, ma belle sœur, qui est l'occasion de lui attribuer, ainsi qu'à mes neveux et nièces, mon livre "Souvenirs de jeunesse".
+* les recherches sur Vincent Van Gogh au Borinage, où je suis hébergé chez Christelle.
+* Une exposition du peintre Yves Zurstrassen, au Luxembourg, où je suis hébergé chez Michel,
 ## Wikipédia
 * [Charbonnage_de_Marcasse](https://fr.wikipedia.org/w/index.php?title=Charbonnage_de_Marcasse)
