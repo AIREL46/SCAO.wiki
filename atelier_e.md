@@ -16,9 +16,7 @@ L'objet de l'atelier d'écriture est le regroupement chronologique des différen
 
 ![Villa Cavrois](https://upload.wikimedia.org/wikipedia/fr/d/d5/Villa_Cavrois_Image_Facade_Sud.jpg 'Villa Cavrois - Source Wikipédia')
 
-<middle>Villa Cavrois - Source Wikipédia</middle>
-<center>Villa Cavrois - Source Wikipédia</center>
-<centre>Villa Cavrois - Source Wikipédia</centre>
+Villa Cavrois - Source Wikipédia
 
 
 * les recherches sur Vincent Van Gogh au **Borinage**, où je suis hébergé chez Christelle :
