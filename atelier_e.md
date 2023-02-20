@@ -10,7 +10,7 @@ L'objet de l'atelier d'écriture est le regroupement chronologique des différen
 * [Borinage Paris](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/borinage_paris.ods) du 15/09 au 26/09 chez Christelle
 * [Londres Paris](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/london_noel_22.ods) du  19/12 au 02/01/2023 chez Alixia, Arnaud et Bruno.
 ## Voyages 2023
-### [Caroline Borinage Luxembourg](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/caro_borinage_luxembourg.ods) du 03 au 16/02/2023
+### [Caroline_Borinage_Luxembourg](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/caro_borinage_luxembourg.ods) du 03 au 16/02/2023
 Ce voyage circulaire est organisé autour de 3 objets distincts :
 * une réunion familiale à Bondues (proximité de lille) chez **Caroline**, ma belle sœur, qui est l'occasion de lui dédicacer, ainsi qu'à mes neveux et nièces, mon livre "Souvenirs de jeunesse". Cette réunion a également été l'occasion de la visite de la [Villa Cavrois](https://www.villa-cavrois.fr/#) conçue entre 1929 et 1932, elle est la réalisation la plus emblématique de l'architecte [Mallet-Stevens](https://fr.wikipedia.org/wiki/Robert_Mallet-Stevens). C'est à ce titre qu'elle a été classée monument historique en 1990, puis achetée par l'État en 2001.
 
