@@ -16,6 +16,9 @@ Ce voyage circulaire est organisé autour de 3 objets distincts :
 
 ![Villa Cavrois](https://upload.wikimedia.org/wikipedia/fr/d/d5/Villa_Cavrois_Image_Facade_Sud.jpg)
 
+***Villa Cavrois - Source Wikipédia***
+
+
 * les recherches sur Vincent Van Gogh au **Borinage**, où je suis hébergé chez Christelle :
   * le 7 février : Conférence [Gustave Eiffel](https://fr.wikipedia.org/wiki/Gustave_Eiffel) sa vie son Œuvre (Hôtel [Van Der Valk](https://www.tripadvisor.fr/Hotel_Review-g188647-d8068754-Reviews-Van_der_Valk_Congres_Spa_Hotel_Mons-Mons_Hainaut_Province_Wallonia.html#/media/8068754/?albumid=101&type=0&category=101) de Mons) par [Serge Massin](http://confhainaut.canalblog.com/pages/serge-massin/39401649.html) qui développe la conception et la fabrication de la [Tour Eiffel](https://upload.wikimedia.org/wikipedia/commons/a/a8/Tour_Eiffel_Wikimedia_Commons.jpg).
 ![Tour Eiffel](https://upload.wikimedia.org/wikipedia/commons/c/ce/Gustave_Eiffel.jpg)
