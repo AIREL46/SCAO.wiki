@@ -12,13 +12,17 @@ L'objet de l'atelier d'écriture est le regroupement chronologique des différen
 ## Voyages 2023
 ### [Caroline_Borinage_Luxembourg](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/caro_borinage_luxembourg.ods) du 03 au 16/02/2023
 Ce voyage circulaire est organisé autour de 3 objets distincts :
-* une réunion familiale à Bondues (proximité de lille) chez **Caroline**, ma belle sœur, qui est l'occasion de lui dédicacer, ainsi qu'à mes neveux et nièces, mon livre "Souvenirs de jeunesse". Cette réunion a également été l'occasion de la visite de la [Villa Cavrois](https://www.villa-cavrois.fr/#) conçue entre 1929 et 1932, elle est la réalisation la plus emblématique de l'architecte [Mallet-Stevens](https://fr.wikipedia.org/wiki/Robert_Mallet-Stevens). C'est à ce titre qu'elle a été classée monument historique en 1990, puis achetée par l'État en 2001.
-
+* Un séjour à Bondues (proximité de lille) chez **Caroline**, ma belle-sœur
+  * le 3 février : Voyage de St Molf à Lille, puis Houplines et Bondues
+  * le 4 février : 
+   * Visite de la [Villa Cavrois](https://www.villa-cavrois.fr/#) conçue entre 1929 et 1932, elle est la réalisation la plus emblématique de l'architecte [Mallet-Stevens](https://fr.wikipedia.org/wiki/Robert_Mallet-Stevens). C'est à ce titre qu'elle a été classée monument historique en 1990, puis achetée par l'État en 2001.
 ![Villa Cavrois](https://upload.wikimedia.org/wikipedia/fr/d/d5/Villa_Cavrois_Image_Facade_Sud.jpg 'Villa Cavrois - Source Wikipédia')
 Villa Cavrois - Source Wikipédia
-
-
-* Un séjour au **Borinage**, où je suis hébergé chez Christelle :
+   * Restaurant Le St Michel
+   * Soirée crépes chez Olivia
+  * le 5 février : une réunion familiale chez Caroline, qui est l'occasion de lui dédicacer, ainsi qu'à mes neveux et nièces, mon livre "Souvenirs de jeunesse". 
+  * le 6 février : Voyage Bondues -> Paturages (Borinage)
+* Un séjour au **Borinage**, chez Christelle :
   * le 7 février : Conférence [Gustave Eiffel](https://fr.wikipedia.org/wiki/Gustave_Eiffel) sa vie son Œuvre (Hôtel [Van Der Valk](https://www.tripadvisor.fr/Hotel_Review-g188647-d8068754-Reviews-Van_der_Valk_Congres_Spa_Hotel_Mons-Mons_Hainaut_Province_Wallonia.html#/media/8068754/?albumid=101&type=0&category=101) de Mons) par [Serge Massin](http://confhainaut.canalblog.com/pages/serge-massin/39401649.html) qui développe la conception et la fabrication de la [Tour Eiffel](https://upload.wikimedia.org/wikipedia/commons/a/a8/Tour_Eiffel_Wikimedia_Commons.jpg).
 ![Tour Eiffel](https://upload.wikimedia.org/wikipedia/commons/c/ce/Gustave_Eiffel.jpg)
 Gustave Eiffel - Source Wikipédia
