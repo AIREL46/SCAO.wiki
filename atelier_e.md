@@ -12,7 +12,7 @@ L'objet de l'atelier d'écriture est le regroupement chronologique des différen
 ## Voyages 2023
 ### [Caroline_Borinage_Luxembourg](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/caro_borinage_luxembourg.ods) du 03 au 16/02/2023
 Ce voyage circulaire est organisé autour de 3 objets distincts :
-* Un séjour à Bondues (proximité de lille) chez **Caroline**, ma belle-sœur
+* Un séjour à [Bondues](https://fr.wikipedia.org/wiki/Bondues) (proximité de lille) chez **Caroline**, ma belle-sœur
   * le 3 février : Voyage de St Molf à Lille, puis Houplines et Bondues
   * le 4 février : 
     * Visite de la [Villa Cavrois](https://www.villa-cavrois.fr/#) conçue entre 1929 et 1932, elle est la réalisation la plus emblématique de l'architecte [Mallet-Stevens](https://fr.wikipedia.org/wiki/Robert_Mallet-Stevens). C'est à ce titre qu'elle a été classée monument historique en 1990, puis achetée par l'État en 2001.
