@@ -14,7 +14,7 @@ L'objet de l'atelier d'écriture est le regroupement chronologique des différen
 Ce voyage circulaire est organisé autour de 3 objets distincts :
 * une réunion familiale à Bondues (proximité de lille) chez **Caroline**, ma belle sœur, qui est l'occasion de lui dédicacer, ainsi qu'à mes neveux et nièces, mon livre "Souvenirs de jeunesse". Cette réunion a également été l'occasion de la visite de la [Villa Cavrois](https://www.villa-cavrois.fr/#) conçue entre 1929 et 1932, elle est la réalisation la plus emblématique de l'architecte [Mallet-Stevens](https://fr.wikipedia.org/wiki/Robert_Mallet-Stevens). C'est à ce titre qu'elle a été classée monument historique en 1990, puis achetée par l'État en 2001.
 
-![Villa Cavrois](https://upload.wikimedia.org/wikipedia/fr/d/d5/Villa_Cavrois_Image_Facade_Sud.jpg "Villa Cavrois - Source Wikipédia")
+![Villa Cavrois](https://upload.wikimedia.org/wikipedia/fr/d/d5/Villa_Cavrois_Image_Facade_Sud.jpg 'Villa Cavrois - Source Wikipédia')
 
 <middle>Villa Cavrois - Source Wikipédia</middle>
 <center>Villa Cavrois - Source Wikipédia</center>
