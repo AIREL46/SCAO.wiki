@@ -18,8 +18,8 @@ Ce voyage circulaire est organisé autour de 3 objets distincts :
     * Visite de la [Villa Cavrois](https://www.villa-cavrois.fr/#) conçue entre 1929 et 1932, elle est la réalisation la plus emblématique de l'architecte [Mallet-Stevens](https://fr.wikipedia.org/wiki/Robert_Mallet-Stevens). C'est à ce titre qu'elle a été classée monument historique en 1990, puis achetée par l'État en 2001.
 ![Villa Cavrois](https://upload.wikimedia.org/wikipedia/fr/d/d5/Villa_Cavrois_Image_Facade_Sud.jpg 'Villa Cavrois - Source Wikipédia')
 Villa Cavrois - Source Wikipédia
-    * Restaurant Le St Michel
-    * Soirée crépes chez Olivia
+    * Déjeuner au [Restaurant Le St Michel](https://le-saint-michel-merignies.eatbu.com/?lang=fr) à [Mérignies](https://fr.wikipedia.org/wiki/M%C3%A9rignies), le chef est César le fils de Caroline, l'endroit est très bucolique, la restauration bio est rafinée, bravo César, nous nous sommes régalés.
+    * Soirée crépes chez Olivia à [Linselles](https://fr.wikipedia.org/wiki/Linselles), elle est la fille de Caroline, Jérôme est son mari, leur deux enfants sont Aaron et Méline. Ils ont récément effectués d'important travaux d'agrandissement de leur maison qui se concrétisent par une immense salle qui inclue salle à manger et cuisine en prolongement du salon déjà existant. 
   * le 5 février : une réunion familiale chez Caroline, qui est l'occasion de lui dédicacer, ainsi qu'à mes neveux et nièces, mon livre "Souvenirs de jeunesse". 
   * le 6 février : Voyage Bondues -> Paturages (Borinage)
 * Un séjour au **Borinage**, chez Christelle :
