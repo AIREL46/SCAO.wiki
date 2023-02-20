@@ -18,9 +18,19 @@ Ce voyage circulaire est organisé autour de 3 objets distincts :
 Villa Cavrois - Source Wikipédia
 
 
-* les recherches sur Vincent Van Gogh au **Borinage**, où je suis hébergé chez Christelle :
+* Un séjour au **Borinage**, où je suis hébergé chez Christelle :
   * le 7 février : Conférence [Gustave Eiffel](https://fr.wikipedia.org/wiki/Gustave_Eiffel) sa vie son Œuvre (Hôtel [Van Der Valk](https://www.tripadvisor.fr/Hotel_Review-g188647-d8068754-Reviews-Van_der_Valk_Congres_Spa_Hotel_Mons-Mons_Hainaut_Province_Wallonia.html#/media/8068754/?albumid=101&type=0&category=101) de Mons) par [Serge Massin](http://confhainaut.canalblog.com/pages/serge-massin/39401649.html) qui développe la conception et la fabrication de la [Tour Eiffel](https://upload.wikimedia.org/wikipedia/commons/a/a8/Tour_Eiffel_Wikimedia_Commons.jpg).
 ![Tour Eiffel](https://upload.wikimedia.org/wikipedia/commons/c/ce/Gustave_Eiffel.jpg)
-* Une exposition du peintre Yves Zurstrassen, au **Luxembourg**, où je suis hébergé chez Michel,
+Gustave Eiffel - Source Wikipédia
+  * le 8 février : Exposition Pol Bury à La Louvière
+  * le 9 février : Photographie du buste de Vincent Van Gogh Place St Pierre à Wasmes
+  * le 10 février : Rencontre avec Christophe à la brasserie Le Copenhague
+  * le 11 février : Déjeuner chez Christophe
+  * le 12 février : Visite de la maison Boussot à Mons
+  * le 13 février : Visite du musée des beaux arts de Tournai
+  * le 14 février : Voyage de Mons à Luxembourg
+* Un séjour au Luxembourg où je suis hébergé chez Michel :
+  * le 15 février : Exposition du peintre Yves Zurstrassen,
+  * le 16 février : Voyage de retour de Luxembourg à St Molf.
 ## Wikipédia
 * [Charbonnage_de_Marcasse](https://fr.wikipedia.org/w/index.php?title=Charbonnage_de_Marcasse)
