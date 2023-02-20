@@ -17,7 +17,7 @@ Ce voyage circulaire est organisé autour de 3 objets distincts :
 ![Villa Cavrois](https://upload.wikimedia.org/wikipedia/fr/d/d5/Villa_Cavrois_Image_Facade_Sud.jpg)
 
 * les recherches sur Vincent Van Gogh au **Borinage**, où je suis hébergé chez Christelle :
-** le 7 février : Conférence Gustave Eiffel sa vie son Œuvre (Hôtel [Van Der Valk](https://www.tripadvisor.fr/Hotel_Review-g188647-d8068754-Reviews-Van_der_Valk_Congres_Spa_Hotel_Mons-Mons_Hainaut_Province_Wallonia.html#/media/8068754/?albumid=101&type=0&category=101) de Mons)
+ * le 7 février : Conférence Gustave Eiffel sa vie son Œuvre (Hôtel [Van Der Valk](https://www.tripadvisor.fr/Hotel_Review-g188647-d8068754-Reviews-Van_der_Valk_Congres_Spa_Hotel_Mons-Mons_Hainaut_Province_Wallonia.html#/media/8068754/?albumid=101&type=0&category=101) de Mons)
 * Une exposition du peintre Yves Zurstrassen, au **Luxembourg**, où je suis hébergé chez Michel,
 ## Wikipédia
 * [Charbonnage_de_Marcasse](https://fr.wikipedia.org/w/index.php?title=Charbonnage_de_Marcasse)
