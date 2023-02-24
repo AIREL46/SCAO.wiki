@@ -9,10 +9,10 @@ L'objet de l'atelier d'écriture est le regroupement chronologique des différen
 * Mons du 28/07 au 01/08 chez Christophe pour l'hommage à Van Gogh
 * [Borinage Paris](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/borinage_paris.ods) du 15/09 au 26/09 chez Christelle
 * [Londres Paris](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/london_noel_22.ods) du  19/12 au 02/01/2023 chez Alixia, Arnaud et Bruno.
-## Voyages 2023
+## Voyages 2023 - Carnet de voyage
 ### [Caroline_Borinage_Luxembourg](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/caro_borinage_luxembourg.ods) du 03 au 16/02/2023
 Ce voyage circulaire est organisé autour de 3 objets distincts :
-* Un séjour à [Bondues](https://fr.wikipedia.org/wiki/Bondues) (proximité de lille) chez **Caroline**, ma belle-sœur
+* Un séjour à [Bondues](https://fr.wikipedia.org/wiki/Bondues) (proximité de lille) chez **Caroline**, ma belle-sœur :
   * le 3 février : Voyage de St Molf à Lille, puis [Houplines](https://fr.wikipedia.org/wiki/Houplines) et Bondues. Caroline vient me chercher en gare de Lille et nous enmène à Houplines où nous sommes reçus par mon frère Patrick et son épouse Colette. Mon livre ["Souvenirs de jeunesse"](https://dodoc.ecriredanslaville.net/memoires-de-regis/media/memoires-a5-3-r-1*pdf*txt?display=standalone) leur est dédicacé. Un superbe gâteau nous attend ainsi qu'une bouteille de Champagne. La fête commence ! Les conversations vont bon train, essentiellement un échange centré sur les nouvelles concernant nos familles respectives. Nous rentrons ensuite à Bondues, lieu d'habitation de Caroline.
   * le 4 février, avec Caroline : 
     * Visite de la [Villa Cavrois](https://www.villa-cavrois.fr/#) conçue entre 1929 et 1932, elle est la réalisation la plus emblématique de l'architecte [Mallet-Stevens](https://fr.wikipedia.org/wiki/Robert_Mallet-Stevens). C'est à ce titre qu'elle a été classée monument historique en 1990, puis achetée par l'État en 2001.
@@ -26,7 +26,9 @@ Villa Cavrois - Source Wikipédia
   * le 7 février : Conférence [Gustave Eiffel](https://fr.wikipedia.org/wiki/Gustave_Eiffel) sa vie son Œuvre (Hôtel [Van Der Valk](https://www.tripadvisor.fr/Hotel_Review-g188647-d8068754-Reviews-Van_der_Valk_Congres_Spa_Hotel_Mons-Mons_Hainaut_Province_Wallonia.html#/media/8068754/?albumid=101&type=0&category=101) de Mons) par [Serge Massin](http://confhainaut.canalblog.com/pages/serge-massin/39401649.html) qui développe la conception et la fabrication de la [Tour Eiffel](https://upload.wikimedia.org/wikipedia/commons/a/a8/Tour_Eiffel_Wikimedia_Commons.jpg).
 ![Tour Eiffel](https://upload.wikimedia.org/wikipedia/commons/c/ce/Gustave_Eiffel.jpg)
 Gustave Eiffel - Source Wikipédia
-  * le 8 février : Exposition Pol Bury à La Louvière
+  * le 8 février : Exposition [Pol Bury](https://fr.wikipedia.org/wiki/Pol_Bury) à [La Louvière](https://fr.wikipedia.org/wiki/La_Louvi%C3%A8re), Christelle m'apprend le décès dans la nuit de son cousin Luciano, elle l'a accompagné dans la mort et elle est très triste de sa disparition. Je vais seul à La Louvière pour voir l'exposition.
+![](https://upload.wikimedia.org/wikipedia/commons/a/ab/Belgique_-_Bruxelles_-_Noord_Building_-_04.jpg)
+Sculptures de Pol Bury au début du boulevard du Roi Albert II à Bruxelles - Source Wikipédia
   * le 9 février : Photographie du buste de Vincent Van Gogh Place St Pierre à Wasmes
   * le 10 février : Rencontre avec Christophe à la brasserie Le Copenhague
   * le 11 février : Déjeuner chez Christophe
