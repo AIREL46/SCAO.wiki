@@ -27,8 +27,7 @@ Villa Cavrois - Source Wikipédia
 ![Gustave Eiffel](https://upload.wikimedia.org/wikipedia/commons/c/ce/Gustave_Eiffel.jpg)
 Gustave Eiffel - Source Wikipédia
   * le 8 février : Exposition [Pol Bury](https://fr.wikipedia.org/wiki/Pol_Bury) à [La Louvière](https://fr.wikipedia.org/wiki/La_Louvi%C3%A8re), Christelle m'apprend le décès dans la nuit de son cousin Luciano, elle l'a accompagné dans la mort et elle est très triste de sa disparition. Je vais seul à La Louvière pour voir l'exposition.
-![Sculptures de Pol Bury](https://fr.wikipedia.org/wiki/Pol_Bury#/media/Fichier:Belgique_-_Bruxelles_-_Noord_Building_-_04.jpg)
-Sculptures de Pol Bury au début du boulevard du Roi Albert II à Bruxelles - Source Wikipédia
+![Pol Bury](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/caro_borinage_luxembourg/photos/pol_bury_2.JPG)
   * le 9 février : Photographie du buste de Vincent Van Gogh Place St Pierre à Wasmes
   * le 10 février : Rencontre avec Christophe à la brasserie Le Copenhague
   * le 11 février : Déjeuner chez Christophe
