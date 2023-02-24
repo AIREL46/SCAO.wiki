@@ -24,10 +24,10 @@ Villa Cavrois - Source Wikipédia
   * le 6 février : Voyage Bondues -> Paturages (Borinage)
 * Un séjour au **Borinage**, chez Christelle :
   * le 7 février : Conférence [Gustave Eiffel](https://fr.wikipedia.org/wiki/Gustave_Eiffel) sa vie son Œuvre (Hôtel [Van Der Valk](https://www.tripadvisor.fr/Hotel_Review-g188647-d8068754-Reviews-Van_der_Valk_Congres_Spa_Hotel_Mons-Mons_Hainaut_Province_Wallonia.html#/media/8068754/?albumid=101&type=0&category=101) de Mons) par [Serge Massin](http://confhainaut.canalblog.com/pages/serge-massin/39401649.html) qui développe la conception et la fabrication de la [Tour Eiffel](https://upload.wikimedia.org/wikipedia/commons/a/a8/Tour_Eiffel_Wikimedia_Commons.jpg).
-![Tour Eiffel](https://upload.wikimedia.org/wikipedia/commons/c/ce/Gustave_Eiffel.jpg)
+![Gustave Eiffel](https://upload.wikimedia.org/wikipedia/commons/c/ce/Gustave_Eiffel.jpg)
 Gustave Eiffel - Source Wikipédia
   * le 8 février : Exposition [Pol Bury](https://fr.wikipedia.org/wiki/Pol_Bury) à [La Louvière](https://fr.wikipedia.org/wiki/La_Louvi%C3%A8re), Christelle m'apprend le décès dans la nuit de son cousin Luciano, elle l'a accompagné dans la mort et elle est très triste de sa disparition. Je vais seul à La Louvière pour voir l'exposition.
-![Sculptures de Pol Bury](https://upload.wikimedia.org/wikipedia/commons/a/ab/Belgique_-_Bruxelles_-_Noord_Building_-_04.jpg)
+![Sculptures de Pol Bury](https://fr.wikipedia.org/wiki/Pol_Bury#/media/Fichier:Belgique_-_Bruxelles_-_Noord_Building_-_04.jpg)
 Sculptures de Pol Bury au début du boulevard du Roi Albert II à Bruxelles - Source Wikipédia
   * le 9 février : Photographie du buste de Vincent Van Gogh Place St Pierre à Wasmes
   * le 10 février : Rencontre avec Christophe à la brasserie Le Copenhague
