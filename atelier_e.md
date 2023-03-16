@@ -31,21 +31,22 @@ Gustave Eiffel - Source Wikipédia
 ![Pol Bury 2](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/caro_borinage_luxembourg/photos/pol_bury_2.JPG)
 
 Pol Bury - Photo de photo Régis Leruste
+
 Je vais seul à La Louvière pour voir l'exposition. Je m'intéresse en particulier aux mouvemements lents. Certains tableaux sont animés par des moteurs qui permettent la mise en mouvement d'objet. Par exemple, la mise en rotation lente d'objets composants le tableau donnent, à des moments différents des impressions différentes.
 
 ![Pol Bury 1](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/caro_borinage_luxembourg/photos/pol_bury_1.JPG)
 
 Pol Bury - Photo de photo Régis Leruste
 
-![Pol Bury 3](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/caro_borinage_luxembourg/photos/pol_bury_1.JPG)
+![Pol Bury 3](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/caro_borinage_luxembourg/photos/pol_bury_3.JPG)
 
 Pol Bury - Photo de photo Régis Leruste
 
-![Pol Bury 4](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/caro_borinage_luxembourg/photos/pol_bury_1.JPG)
+![Pol Bury 4](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/caro_borinage_luxembourg/photos/pol_bury_4.JPG)
 
 Pol Bury - Photo de photo Régis Leruste
 
-![Pol Bury 5](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/caro_borinage_luxembourg/photos/pol_bury_1.JPG)
+![Pol Bury 5](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/caro_borinage_luxembourg/photos/pol_bury_5.JPG)
 
 Pol Bury - Photo de photo Régis Leruste
 
