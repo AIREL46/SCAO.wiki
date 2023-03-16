@@ -56,6 +56,7 @@ Buste de Vincent Van Gogh - Place St Pierre à Wasmes - Photo de Régis Leruste
     * Rencontre devant le magnifique escalier en colimaçon d'une valeur inestimable ![Escalier du Copenhague](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/caro_borinage_luxembourg/photos/copenhague_escalier.JPG)
 
 Escalier de la brasserie le Copenhague à Mons - Photo Régis Leruste
+
     * Christophe nous invite pour le dîner le lendemain
     * Souper à la [Camerluche](https://elcamerluche.com/)
     * Concert de jazz style [Django Reinhardt](https://fr.wikipedia.org/wiki/Django_Reinhardt)
