@@ -63,6 +63,18 @@ Buste de Vincent Van Gogh - Place St Pierre à Wasmes - Photo de Régis Leruste
 
 Escalier de la brasserie le Copenhague à Mons - Photo Régis Leruste
 
+![Concert de jazz 1](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/caro_borinage_luxembourg/photos/concert_jazz_1.JPG)
+
+Concert de jazz 1 - Photo Régis Leruste
+
+![Concert de jazz 2](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/caro_borinage_luxembourg/photos/concert_jazz_2.JPG)
+
+Concert de jazz 2 - Photo Régis Leruste
+
+![Concert de jazz 3](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/caro_borinage_luxembourg/photos/concert_jazz_3.JPG)
+
+Concert de jazz 3 - Photo Régis Leruste
+
   * le 11 février : Déjeuner chez Christophe
   * le 12 février : Visite de la maison Boussot à Mons
   * le 13 février : Visite du musée des beaux arts de Tournai
