@@ -53,11 +53,11 @@ Pol Bury - Photo de Régis Leruste
 
 Buste de Vincent Van Gogh - Place St Pierre à Wasmes - Photo de Régis Leruste
   * le 10 février avec Luisa : Rencontre avec Christophe à la brasserie Le Copenhague
-   * Rencontre devant le magnifique escalier en colimaçon d'une valeur inestimable
-   * Christophe nous invite pour le dîner le lendemain
-   * Souper à la [Camerluche](https://elcamerluche.com/)
-   * Concert de jazz style [Django Reinhardt](https://fr.wikipedia.org/wiki/Django_Reinhardt)
-   * Retour en taxi à paturages.
+    * Rencontre devant le magnifique escalier en colimaçon d'une valeur inestimable
+    * Christophe nous invite pour le dîner le lendemain
+    * Souper à la [Camerluche](https://elcamerluche.com/)
+    * Concert de jazz style [Django Reinhardt](https://fr.wikipedia.org/wiki/Django_Reinhardt)
+    * Retour en taxi à paturages.
   * le 11 février : Déjeuner chez Christophe
   * le 12 février : Visite de la maison Boussot à Mons
   * le 13 février : Visite du musée des beaux arts de Tournai
