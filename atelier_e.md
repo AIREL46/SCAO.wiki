@@ -75,7 +75,13 @@ Concert de jazz 2 - Photo Régis Leruste
 
 Concert de jazz 3 - Photo Régis Leruste
 
-  * le 11 février : Déjeuner chez Christophe
+  * le 11 février avec Luisa : Déjeuner chez Christophe
+    * Rencontre de Colette
+    * Christophe nous cuisine un merveilleux soufflet
+    * Colette nous emmène au vernissage de l'exposition de [Michele De Lucchi](https://fr.wikipedia.org/wiki/Michele_De_Lucchi) au [Grand-Hornu](https://www.mac-s.be/fr/le-grand-hornu), il abrite aujourd’hui deux institutions : le CID, centre d’innovation et de design, et le MACS, Musée des Arts Contemporains.
+    * [Michele De Lucchi](https://fr.wikipedia.org/wiki/Michele_De_Lucchi) présente son exposition [**"Futuro gentile"**](https://www.cid-grand-hornu.be/fr/expositions/futuro-gentile-un-futur-aimable), il est reconnu internationnalement pour son approche humaniste du design et de l'architecture.
+    * Brève rencontre avec [Filip Depuydt](http://vangoghborinage.canalblog.com/) et son épouse Dominique
+    * Rencontre d'amis de Colette : Myriam et en particulier Christian qui connaît très bien la vie de Vincent Van Gogh.
   * le 12 février : Visite de la maison Boussot à Mons
   * le 13 février : Visite du musée des beaux arts de Tournai
   * le 14 février : Voyage de Mons à Luxembourg
