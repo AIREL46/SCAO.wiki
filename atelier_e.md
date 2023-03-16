@@ -52,8 +52,8 @@ Pol Bury - Photo de Régis Leruste
 ![Buste VVG à Wasmes](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/caro_borinage_luxembourg/photos/buste_vvg_wasmes.JPG)
 
 Buste de Vincent Van Gogh - Place St Pierre à Wasmes - Photo de Régis Leruste
-  * le 10 février avec Luisa : Rencontre avec Christophe à la brasserie Le Copenhague
-    * Rencontre devant le magnifique escalier en colimaçon d'une valeur inestimable
+  * le 10 février avec Luisa : Rencontre avec Christophe à la brasserie Le [Copenhague](https://fr.tripadvisor.be/Restaurant_Review-g188647-d1540387-Reviews-Copenhagen_Tavern-Mons_Hainaut_Province_Wallonia.html)
+    * Rencontre devant le magnifique escalier en colimaçon d'une valeur inestimable [Escalier du Copenhague](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/caro_borinage_luxembourg/photos/copenhague_escalier.JPG)
     * Christophe nous invite pour le dîner le lendemain
     * Souper à la [Camerluche](https://elcamerluche.com/)
     * Concert de jazz style [Django Reinhardt](https://fr.wikipedia.org/wiki/Django_Reinhardt)
