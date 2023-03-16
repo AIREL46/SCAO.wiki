@@ -85,8 +85,9 @@ Concert de jazz 3 - Photo Régis Leruste
     * Colette nous reconduit à Paturages.
     * ![Colette](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/caro_borinage_luxembourg/photos/colette.JPG)
 
-     Colette - Photo Régis Leruste
+       Colette - Photo Régis Leruste
     * ![Le soufflet de Christophe](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/caro_borinage_luxembourg/photos/soufflet.JPG)
+      
       Le soufflet de Christophe - Photo Régis Leruste
 
   * le 12 février : Visite de la maison Boussot à Mons
