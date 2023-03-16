@@ -58,6 +58,7 @@ Buste de Vincent Van Gogh - Place St Pierre à Wasmes - Photo de Régis Leruste
     * Souper à la [Camerluche](https://elcamerluche.com/)
     * Concert de jazz style [Django Reinhardt](https://fr.wikipedia.org/wiki/Django_Reinhardt)
     * Retour en taxi à paturages.
+
 ![Escalier du Copenhague](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/caro_borinage_luxembourg/photos/copenhague_escalier.JPG)
 
 Escalier de la brasserie le Copenhague à Mons - Photo Régis Leruste
