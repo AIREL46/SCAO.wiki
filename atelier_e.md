@@ -7,7 +7,7 @@ L'objet de l'atelier d'écriture est le regroupement chronologique des différen
 * [Bruxelles](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/bruxelles.ods) du 11/05 au 15/05 chez Damien, une journée à Mons.
 * [Paris Mons Amsterdam](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/paris_mons_amsterdam.ods) du 15/06 au 29/06 Chez Micheline, Christophe et Carla - Exposition Edward Munch
 * Mons du 28/07 au 01/08 chez Christophe pour l'hommage à Van Gogh
-* [Borinage Paris](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/borinage_paris.ods) du 15/09 au 26/09 chez Christelle
+* [Borinage Paris](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/borinage_paris.ods) du 15/09 au 26/09 chez Luisa
 * [Londres Paris](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/london_noel_22.ods) du  19/12 au 02/01/2023 chez Alixia, Arnaud et Bruno.
 ## Voyages 2023 - Carnet de voyage
 ### [Caroline_Borinage_Luxembourg](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/caro_borinage_luxembourg.ods) du 03 au 16/02/2023
@@ -22,11 +22,11 @@ Villa Cavrois - Source Wikipédia
     * Soirée crèpes chez Olivia à [Linselles](https://fr.wikipedia.org/wiki/Linselles), elle est la fille de Caroline, Jérôme est son mari, leur deux enfants sont Aaron et Méline. Ils ont récément effectués d'important travaux d'agrandissement de leur maison qui se concrétisent par une immense salle qui inclue salle à manger et cuisine en prolongement du salon déjà existant. 
   * le 5 février : une réunion familiale chez Caroline, qui est l'occasion de lui dédicacer, ainsi qu'à mes neveux et nièces, mon livre ["Souvenirs de jeunesse"](https://dodoc.ecriredanslaville.net/memoires-de-regis/media/memoires-a5-3-r-1*pdf*txt?display=standalone), parmi les personnes présentes : Antoine fils de Caroline, Olivia, Jérôme et leurs enfants, Rébecca et César qui nous ont annoncé leur mariage. Les seuls absents sont la fille de Caroline, Pascaline, son mari jarod et leur enfant Ethan qui habitent aux Etats-UNIS dans l'état du Texas.
   * le 6 février : Voyage Bondues -> Paturages (Borinage)
-* Un séjour au **Borinage**, chez Christelle :
+* Un séjour au **Borinage**, chez Luisa :
   * le 7 février : Conférence [Gustave Eiffel](https://fr.wikipedia.org/wiki/Gustave_Eiffel) sa vie son Œuvre (Hôtel [Van Der Valk](https://www.tripadvisor.fr/Hotel_Review-g188647-d8068754-Reviews-Van_der_Valk_Congres_Spa_Hotel_Mons-Mons_Hainaut_Province_Wallonia.html#/media/8068754/?albumid=101&type=0&category=101) de Mons) par [Serge Massin](http://confhainaut.canalblog.com/pages/serge-massin/39401649.html) qui développe la conception et la fabrication de la [Tour Eiffel](https://upload.wikimedia.org/wikipedia/commons/a/a8/Tour_Eiffel_Wikimedia_Commons.jpg).
 ![Gustave Eiffel](https://upload.wikimedia.org/wikipedia/commons/c/ce/Gustave_Eiffel.jpg)
 Gustave Eiffel - Source Wikipédia
-  * le 8 février : Exposition [Pol Bury](https://fr.wikipedia.org/wiki/Pol_Bury) à [La Louvière](https://fr.wikipedia.org/wiki/La_Louvi%C3%A8re), Christelle m'apprend le décès dans la nuit de son cousin Luciano, elle l'a accompagné dans la mort et elle est très triste de sa disparition. Je vais seul à La Louvière pour voir l'exposition.
+  * le 8 février : Exposition [Pol Bury](https://fr.wikipedia.org/wiki/Pol_Bury) à [La Louvière](https://fr.wikipedia.org/wiki/La_Louvi%C3%A8re), Luisa m'apprend le décès dans la nuit de son cousin Luciano, elle l'a accompagné dans la mort et elle est très triste de sa disparition. Je vais seul à La Louvière pour voir l'exposition.
 
 ![Pol Bury](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/caro_borinage_luxembourg/photos/pol_bury_2.JPG)
 
