@@ -28,27 +28,29 @@ Villa Cavrois - Source Wikipédia
 Gustave Eiffel - Source Wikipédia
   * le 8 février : Exposition [Pol Bury](https://fr.wikipedia.org/wiki/Pol_Bury) à [La Louvière](https://fr.wikipedia.org/wiki/La_Louvi%C3%A8re), Luisa m'apprend le décès dans la nuit de son cousin Luciano, elle l'a accompagné dans la mort et elle est très triste de sa disparition. ![Pol Bury 2](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/caro_borinage_luxembourg/photos/pol_bury_2.JPG)
 
-Pol Bury - Photo de photo Régis Leruste
+Pol Bury - Photo Régis Leruste
 
 Je vais seul à La Louvière pour voir l'exposition. Je m'intéresse en particulier aux mouvemements lents. Certains tableaux sont animés par des moteurs qui permettent la mise en mouvement d'objet. Par exemple, la mise en rotation lente d'objets composants le tableau donnent, à des moments différents des impressions différentes.
 
 ![Pol Bury 1](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/caro_borinage_luxembourg/photos/pol_bury_1.JPG)
 
-Pol Bury - Photo de photo Régis Leruste
+Pol Bury - Photo de Régis Leruste
 
 ![Pol Bury 3](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/caro_borinage_luxembourg/photos/pol_bury_3.JPG)
 
-Pol Bury - Photo de photo Régis Leruste
+Pol Bury - Photo de Régis Leruste
 
 ![Pol Bury 4](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/caro_borinage_luxembourg/photos/pol_bury_4.JPG)
 
-Pol Bury - Photo de photo Régis Leruste
+Pol Bury - Photo de Régis Leruste
 
 ![Pol Bury 5](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/caro_borinage_luxembourg/photos/pol_bury_5.JPG)
 
-Pol Bury - Photo de photo Régis Leruste
+Pol Bury - Photo de Régis Leruste
 
   * le 9 février : Photographie du buste de Vincent Van Gogh Place St Pierre à Wasmes
+![Buste VVG à Wasmes](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/caro_borinage_luxembourg/photos/buste_vvg_wasmes.JPG)
+Buste de Vincent Van Gogh - Place St Pierre à Wasmes
   * le 10 février : Rencontre avec Christophe à la brasserie Le Copenhague
   * le 11 février : Déjeuner chez Christophe
   * le 12 février : Visite de la maison Boussot à Mons
