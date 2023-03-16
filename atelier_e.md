@@ -84,6 +84,8 @@ Concert de jazz 3 - Photo Régis Leruste
     * Rencontre d'amis de Colette : Myriam et en particulier Christian qui connaît très bien la vie de Vincent Van Gogh.
     * Colette nous reconduit à Paturages.
     * ![Colette](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/caro_borinage_luxembourg/photos/colette.JPG)
+
+Colette - Photo Régis Leruste
   * le 12 février : Visite de la maison Boussot à Mons
   * le 13 février : Visite du musée des beaux arts de Tournai
   * le 14 février : Voyage de Mons à Luxembourg
