@@ -89,7 +89,19 @@ Concert de jazz 3 - Photo Régis Leruste
     * ![Le soufflet de Christophe](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/caro_borinage_luxembourg/photos/soufflet.JPG)
       
       Le soufflet de Christophe - Photo Régis Leruste
+    * ![](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/caro_borinage_luxembourg/photos/expo_hornu_1.JPG)
 
+      Futuro Gentile 1 - Photo Régis Leruste
+    * ![](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/caro_borinage_luxembourg/photos/expo_hornu_2.JPG)
+
+      Futuro Gentile 2 - Photo Régis Leruste
+    * ![](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/caro_borinage_luxembourg/photos/expo_hornu_3.JPG)
+
+      Futuro Gentile 3 - Photo Régis Leruste
+
+    * ![](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/caro_borinage_luxembourg/photos/expo_hornu_4.JPG)
+
+      Futuro Gentile 4 - Photo Régis Leruste
   * le 12 février : Visite de la maison Boussot à Mons
   * le 13 février : Visite du musée des beaux arts de Tournai
   * le 14 février : Voyage de Mons à Luxembourg
