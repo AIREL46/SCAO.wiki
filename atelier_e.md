@@ -65,7 +65,7 @@ Escalier de la brasserie le Copenhague à Mons - Photo Régis Leruste
 
 ![Concert de jazz 1](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/caro_borinage_luxembourg/photos/concert_jazz_1.JPG)
 
-Concert de jazz 1 - Photo Régis Leruste
+Concert de jazz 1 [Renaud Dardenne](https://www.jazz4you.be/profil-musicien/dardenne-renaud/) - Photo Régis Leruste
 
 ![Concert de jazz 2](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/caro_borinage_luxembourg/photos/concert_jazz_2.JPG)
 
