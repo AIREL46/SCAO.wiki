@@ -26,9 +26,7 @@ Villa Cavrois - Source Wikipédia
   * le 7 février : Conférence [Gustave Eiffel](https://fr.wikipedia.org/wiki/Gustave_Eiffel) sa vie son Œuvre (Hôtel [Van Der Valk](https://www.tripadvisor.fr/Hotel_Review-g188647-d8068754-Reviews-Van_der_Valk_Congres_Spa_Hotel_Mons-Mons_Hainaut_Province_Wallonia.html#/media/8068754/?albumid=101&type=0&category=101) de Mons) par [Serge Massin](http://confhainaut.canalblog.com/pages/serge-massin/39401649.html) qui développe la conception et la fabrication de la [Tour Eiffel](https://upload.wikimedia.org/wikipedia/commons/a/a8/Tour_Eiffel_Wikimedia_Commons.jpg).
 ![Gustave Eiffel](https://upload.wikimedia.org/wikipedia/commons/c/ce/Gustave_Eiffel.jpg)
 Gustave Eiffel - Source Wikipédia
-  * le 8 février : Exposition [Pol Bury](https://fr.wikipedia.org/wiki/Pol_Bury) à [La Louvière](https://fr.wikipedia.org/wiki/La_Louvi%C3%A8re), Luisa m'apprend le décès dans la nuit de son cousin Luciano, elle l'a accompagné dans la mort et elle est très triste de sa disparition. 
-
-![Pol Bury 2](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/caro_borinage_luxembourg/photos/pol_bury_2.JPG)
+  * le 8 février : Exposition [Pol Bury](https://fr.wikipedia.org/wiki/Pol_Bury) à [La Louvière](https://fr.wikipedia.org/wiki/La_Louvi%C3%A8re), Luisa m'apprend le décès dans la nuit de son cousin Luciano, elle l'a accompagné dans la mort et elle est très triste de sa disparition. ![Pol Bury 2](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/caro_borinage_luxembourg/photos/pol_bury_2.JPG)
 
 Pol Bury - Photo de photo Régis Leruste
 
