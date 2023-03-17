@@ -51,7 +51,8 @@ Pol Bury - Photo de Régis Leruste
   * le 9 février : Photographie du buste de Vincent Van Gogh Place St Pierre à Wasmes
 ![Buste VVG à Wasmes](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/caro_borinage_luxembourg/photos/buste_vvg_wasmes.JPG)
 
-Buste de Vincent Van Gogh - Place St Pierre à Wasmes - Photo de Régis Leruste
+Buste de Vincent Van Gogh - [Sculpture](https://fr.wikipedia.org/wiki/Sculpture) de [Ossip Zadkine](https://fr.wikipedia.org/wiki/Ossip_Zadkine) - Place St Pierre à Wasmes - Photo de Régis Leruste
+Il est également le réalisateur des [Sculptures](https://fr.wikipedia.org/wiki/Sculpture) de [Zundert](https://fr.wikipedia.org/wiki/Zundert) et d'[Auvers-sur-Oise](https://fr.wikipedia.org/wiki/Auvers-sur-Oise).
   * le 10 février avec Luisa : Rencontre avec Christophe à la brasserie Le [Copenhague](https://fr.tripadvisor.be/Restaurant_Review-g188647-d1540387-Reviews-Copenhagen_Tavern-Mons_Hainaut_Province_Wallonia.html)
     * Rencontre devant le magnifique escalier en colimaçon d'une valeur inestimable 
     * Christophe nous invite pour le dîner le lendemain
