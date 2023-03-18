@@ -122,6 +122,10 @@ Concert de jazz 3 - Photo Régis Leruste
        Maison Losseau 4 - Photo Régis Leruste
 
   * le 13 février : Visite du musée des beaux arts de Tournai
+    * Arrivée à Tournai (bus n°2 puis train à partir de Mons)
+    * ![Gare de Tournai]()https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/caro_borinage_luxembourg/photos/gare_tournai.JPG
+    * J'arrive au musée des Beaux Arts à 13h, il est fermé et ouvre à 14h.
+    * ![](https://fr.wikipedia.org/wiki/Mus%C3%A9e_des_Beaux-Arts_de_Tournai)
   * le 14 février : Voyage de Mons à Luxembourg
 * Un séjour au Luxembourg où je suis hébergé chez Michel :
   * le 15 février : Exposition du peintre Yves Zurstrassen,
