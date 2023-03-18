@@ -125,7 +125,7 @@ Concert de jazz 3 - Photo Régis Leruste
     * Arrivée à Tournai (bus n°2 puis train à partir de Mons)
     * ![Gare de Tournai](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/caro_borinage_luxembourg/photos/gare_tournai.JPG)
     * J'arrive au [Musée des Beaux Arts](https://fr.wikipedia.org/wiki/Mus%C3%A9e_des_Beaux-Arts_de_Tournai) à 13h, il est fermé et ouvre à 14h.
-    * ![Musée des Beaux Arts]([File:Tournai, musée des beaux-arts, 02.jpg|thumb|Tournai, musée des beaux-arts, 02|alt=Tournai, musée des beaux-arts, 02.jpg])
+    * ![Musée des Beaux Arts](https://fr.wikipedia.org/wiki/Mus%C3%A9e_des_Beaux-Arts_de_Tournai#/media/Fichier:Tournai,_mus%C3%A9e_des_beaux-arts,_02.jpg)
   * le 14 février : Voyage de Mons à Luxembourg
 * Un séjour au Luxembourg où je suis hébergé chez Michel :
   * le 15 février : Exposition du peintre Yves Zurstrassen,
