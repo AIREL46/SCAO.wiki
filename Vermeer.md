@@ -13,6 +13,6 @@ Johannes Vermeer, Diane et ses compagnes, vers 1653-1656, [La Haye](https://fr.w
 
 Johannes Vermeer, L'entremetteuse
 
-* ![Une jeune fille assoupie](https://upload.wikimedia.org/wikipedia/commons/2/2f/Vermeer_young_women_sleeping.jpg)
+* ![Une jeune fille assoupie](https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Johannes_Vermeer%2C_cameriera_addormentata%2C_1656-57_ca._02.JPG/640px-Johannes_Vermeer%2C_cameriera_addormentata%2C_1656-57_ca._02.JPG)
 
 Johannes Vermeer, une jeule fille assoupie
