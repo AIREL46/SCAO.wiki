@@ -136,8 +136,14 @@ Concert de jazz 3 - Crédit photo : Régis Leruste
   * le 13 février : Visite du musée des beaux arts de Tournai
     * Arrivée à Tournai (bus n°2 puis train à partir de Mons)
     * ![Gare de Tournai](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/caro_borinage_luxembourg/photos/gare_tournai.JPG)
+
+    Gare de Tournai - Crédit photo : Régis Leruste
+
     * J'arrive au [Musée des Beaux Arts](https://fr.wikipedia.org/wiki/Mus%C3%A9e_des_Beaux-Arts_de_Tournai) à 13h, il est fermé et ouvre à 14h, je vais boire une bière en attendant l'ouverture.
     * ![Brasserie](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/caro_borinage_luxembourg/photos/tournai_cafe.JPG)
+
+    Brasserie à Tournai - Crédit photo : Régis Leruste
+
     * ![Musée des Beaux Arts](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Tournai%2C_mus%C3%A9e_des_beaux-arts%2C_02.jpg/640px-Tournai%2C_mus%C3%A9e_des_beaux-arts%2C_02.jpg)
 
     Musée des Beaux Arts de Tournai - Crédit photo : [Wikimedia Commons](https://commons.wikimedia.org/w/index.php?search=musee+des+beaux+arts+Tournai&title=Special:MediaSearch&go=Go&type=image)
