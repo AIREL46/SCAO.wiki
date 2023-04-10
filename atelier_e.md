@@ -32,35 +32,38 @@ Villa Cavrois - Source Wikipédia
   * le 5 février : une réunion familiale chez Caroline, qui est l'occasion de lui dédicacer, ainsi qu'à mes neveux et nièces, mon livre ["Souvenirs de jeunesse"](https://dodoc.ecriredanslaville.net/memoires-de-regis/media/memoires-a5-3-r-1*pdf*txt?display=standalone), parmi les personnes présentes : Antoine fils de Caroline, Olivia, Jérôme et leurs enfants, Rébecca et César qui nous ont annoncé leur mariage. Les seuls absents sont la fille de Caroline, Pascaline, son mari jarod et leur enfant Ethan qui habitent aux Etats-UNIS dans l'état du Texas.
   * le 6 février : Voyage Bondues -> Paturages (Borinage)
 * Un séjour au **Borinage**, chez Luisa :
+  * Promenade dans le [bois de Colfontaine](https://fr.wikipedia.org/wiki/Bois_de_Colfontaine)
   * le 7 février : Conférence [Gustave Eiffel](https://fr.wikipedia.org/wiki/Gustave_Eiffel) sa vie son Œuvre (Hôtel [Van Der Valk](https://www.tripadvisor.fr/Hotel_Review-g188647-d8068754-Reviews-Van_der_Valk_Congres_Spa_Hotel_Mons-Mons_Hainaut_Province_Wallonia.html#/media/8068754/?albumid=101&type=0&category=101) de Mons) par [Serge Massin](http://confhainaut.canalblog.com/pages/serge-massin/39401649.html) qui développe la conception et la fabrication de la [Tour Eiffel](https://upload.wikimedia.org/wikipedia/commons/a/a8/Tour_Eiffel_Wikimedia_Commons.jpg).
 ![Gustave Eiffel](https://upload.wikimedia.org/wikipedia/commons/c/ce/Gustave_Eiffel.jpg)
 Gustave Eiffel - Source Wikipédia
-  * le 8 février : Exposition [Pol Bury](https://fr.wikipedia.org/wiki/Pol_Bury) à [La Louvière](https://fr.wikipedia.org/wiki/La_Louvi%C3%A8re), Luisa m'apprend le décès dans la nuit de son cousin Luciano, elle l'a accompagné dans la mort et elle est très triste de sa disparition. ![Pol Bury 2](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/caro_borinage_luxembourg/photos/pol_bury_2.JPG)
+  * le 8 février : Luisa m'apprend le décès de son cousin Luciano dans la nuit. Elle l'a accompagné dans la mort et elle est très attristée de sa disparition. Je vais seul à [La Louvière](https://fr.wikipedia.org/wiki/La_Louvi%C3%A8re) voir l'exposition [Pol Bury](https://fr.wikipedia.org/wiki/Pol_Bury),
 
-Pol Bury - Photo Régis Leruste
+![Pol Bury 2](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/caro_borinage_luxembourg/photos/pol_bury_2.JPG)
 
-Je vais seul à La Louvière pour voir l'exposition. Je m'intéresse en particulier aux mouvemements lents. Certains tableaux sont animés par des moteurs qui permettent la mise en mouvement d'objet. Par exemple, la mise en rotation lente d'objets composants le tableau donnent, à des moments différents des impressions différentes.
+Pol Bury - Crédit photo : Régis Leruste
+
+Je m'intéresse en particulier aux mouvemements lents. Certains tableaux sont animés par des moteurs qui permettent la mise en mouvement d'objet. Par exemple, la mise en rotation lente d'objets composants le tableau donnent, à des moments différents des impressions différentes.
 
 ![Pol Bury 1](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/caro_borinage_luxembourg/photos/pol_bury_1.JPG)
 
-Pol Bury - Photo de Régis Leruste
+Pol Bury - Crédit photo : Régis Leruste
 
 ![Pol Bury 3](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/caro_borinage_luxembourg/photos/pol_bury_3.JPG)
 
-Pol Bury - Photo de Régis Leruste
+Pol Bury - Crédit photo : Régis Leruste
 
 ![Pol Bury 4](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/caro_borinage_luxembourg/photos/pol_bury_4.JPG)
 
-Pol Bury - Photo de Régis Leruste
+Pol Bury - Crédit photo : Régis Leruste
 
 ![Pol Bury 5](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/caro_borinage_luxembourg/photos/pol_bury_5.JPG)
 
-Pol Bury - Photo de Régis Leruste
+Pol Bury - Crédit photo : Régis Leruste
 
   * le 9 février : Photographie du buste de Vincent Van Gogh Place St Pierre à Wasmes
 ![Buste VVG à Wasmes](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/caro_borinage_luxembourg/photos/buste_vvg_wasmes.JPG)
 
-Buste de Vincent Van Gogh - [Sculpture](https://fr.wikipedia.org/wiki/Sculpture) de [Ossip Zadkine](https://fr.wikipedia.org/wiki/Ossip_Zadkine) - Place St Pierre à Wasmes - Photo de Régis Leruste
+Buste de Vincent Van Gogh - [Sculpture](https://fr.wikipedia.org/wiki/Sculpture) de [Ossip Zadkine](https://fr.wikipedia.org/wiki/Ossip_Zadkine) - Place St Pierre à Wasmes - Crédit photo : Régis Leruste
 
 Il est également le réalisateur des [Sculptures](https://fr.wikipedia.org/wiki/Sculpture) de [Zundert](https://fr.wikipedia.org/wiki/Zundert) et d'[Auvers-sur-Oise](https://fr.wikipedia.org/wiki/Auvers-sur-Oise).
   * le 10 février avec Luisa : Rencontre avec Christophe à la brasserie Le [Copenhague](https://fr.tripadvisor.be/Restaurant_Review-g188647-d1540387-Reviews-Copenhagen_Tavern-Mons_Hainaut_Province_Wallonia.html)
