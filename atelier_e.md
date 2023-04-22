@@ -155,5 +155,14 @@ Concert de jazz 3 - Crédit photo : Régis Leruste
 * Un séjour au Luxembourg où je suis hébergé chez Michel :
   * le 15 février : Exposition du peintre Yves Zurstrassen,
   * le 16 février : Voyage de retour de Luxembourg à St Molf.
+### Expositions [Bruno Leruste](https://fr.linkedin.com/in/bruno-leruste) - [Jean Michel Basquiat](https://fr.wikipedia.org/wiki/Jean-Michel_Basquiat) - Andy Warhol(https://fr.wikipedia.org/wiki/Andy_Warhol) :
+Le voyage est toujours une aventure !
+ * le 18 avril 2023 : [Bruno Leruste](https://fr.linkedin.com/in/bruno-leruste) - **SUPER** IM**PUISSANT** PEUVENT-ILS NOUS SAUVER ? Illustrations à l'encre de Chine. Lieu : [Smart paaddle - Péniche sur la seine à Sartrouville](http://smart-paddle.com/) :
+    * ![affiche](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/bruno_basquiat_warhol/AFF-SUPERimPuissant-SP.JPG)
+
+    * ![article courrier des Yvelines](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/bruno_basquiat_warhol/courrier_yvelines.png)
+
+ * le 19 avril 2023
+ * le 20 avril 2023
 ## Wikipédia
 * [Charbonnage_de_Marcasse](https://fr.wikipedia.org/w/index.php?title=Charbonnage_de_Marcasse)
