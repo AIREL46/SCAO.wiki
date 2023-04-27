@@ -156,8 +156,7 @@ Concert de jazz 3 - Crédit photo : Régis Leruste
   * le 15 février : Exposition du peintre Yves Zurstrassen,
   * le 16 février : Voyage de retour de Luxembourg à St Molf.
 ### Expositions [Bruno Leruste](https://fr.linkedin.com/in/bruno-leruste) - [Jean Michel Basquiat](https://fr.wikipedia.org/wiki/Jean-Michel_Basquiat) - [Andy Warhol](https://fr.wikipedia.org/wiki/Andy_Warhol) :
-Le voyage est toujours une aventure !
- * le 18 avril 2023 : [Bruno Leruste](https://fr.linkedin.com/in/bruno-leruste) - **SUPER** IM**PUISSANT** PEUVENT-ILS NOUS SAUVER ? Illustrations à l'encre de Chine. Lieu : [Smart paddle - Péniche sur la seine à Sartrouville](http://smart-paddle.com/) :
+ * le 18 avril 2023 : Vernissage de l'exposition de [Bruno Leruste](https://fr.linkedin.com/in/bruno-leruste) - **SUPER** IM**PUISSANT** PEUVENT-ILS NOUS SAUVER ? Illustrations à l'encre de Chine. Lieu : [Smart paddle - Péniche sur la seine à Sartrouville](http://smart-paddle.com/) :
     * ![affiche](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/bruno_basquiat_warhol/AFF-SUPERimPuissant-SP.JPG)
 
       Affiche de l'exposition
@@ -165,6 +164,13 @@ Le voyage est toujours une aventure !
     * ![article courrier des Yvelines](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/bruno_basquiat_warhol/courrier_yvelines.png)
 
       Article du Courrier des Yvelines rédigé par Maxime PIMONT
+### Rencontres :
+* Marie-Ange me parle des [Petites Cantines](https://sartrouville.lespetitescantines.org/), elle en est la présidente, Bruno est le trésorier et Stéphanie la secrétaire.
+* Cathy me parle également des [Petites Cantines](https://sartrouville.lespetitescantines.org/).
+* Johan est hébergé provisoirement chez Edina et Bruno.
+### Notes :
+* Une rage des excés et de la [surconsommation](https://fr.wikipedia.org/wiki/Surconsommation).
+* Le voyage est toujours une aventure !
 
  * le 19 avril 2023
  * le 20 avril 2023
