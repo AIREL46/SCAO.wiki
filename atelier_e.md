@@ -180,6 +180,12 @@ Vers midi, j'ai rendez-vous avec Micheline (Airbnb) à son bureau (Gambetta). El
 Crédit photo : Wikimedia commons [Jean-Michel Basquiat](https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Basquiat1984.tif/lossy-page1-640px-Basquiat1984.tif.jpg)
 
 L'exposition m'enthousiasme de part son originalité. Je connais [Jean-Michel Basquiat](https://fr.wikipedia.org/wiki/Jean-Michel_Basquiat) depuis le 17 octobre 2018, date à laquelle je l'ai découvert à la [fondation Louis Vuiton](https://fr.wikipedia.org/wiki/Fondation_d%27entreprise_Louis-Vuitton). C'est Anne Legrand, bridgeuse du [club de Mesquer](https://mesquer.club.ffbridge.fr/), qui m'a incité à aller le voir. [Basquiat Soundtracks](https://philharmoniedeparis.fr/fr/activite/exposition/24617-basquiat-soundtracks) est la première exposition consacrée à la relation puissante de [Jean-Michel Basquiat](https://fr.wikipedia.org/wiki/Jean-Michel_Basquiat) à la musique. Au plaisir des yeux s'additionne celui des sons et des vidéos. Un article élogieux est publié dans le Télérama N° 3822 du 12 avril 2023. Je suis plongé dans l'ambiance de [SOHO](https://fr.wikipedia.org/wiki/SoHo), quartier de Manhattan à New-york. Tout y est : les artistes, la drogue, la prostitution mais surtout la musique, les clubs de jazz en particulier.
+Télérama consacre, dans son numéro 3822, deux articles à [Jean-Michel Basquiat](https://fr.wikipedia.org/wiki/Jean-Michel_Basquiat), le premier [Basquiat Soundtracks](https://philharmoniedeparis.fr/fr/activite/exposition/24617-basquiat-soundtracks), le second Basquiat X Warhol. Ces deux articles traitent des 2 expositions ouvertes au public simultanément à Paris.
+
+![Article Télérama 1/2](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/bruno_basquiat_warhol/telerama_basquiat.png)
+
+![Article Télérama 2/2](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/bruno_basquiat_warhol/telerama_basquiat_suite.png)
+
 #### le 20 avril 2023
 ## Wikipédia
 * [Charbonnage_de_Marcasse](https://fr.wikipedia.org/w/index.php?title=Charbonnage_de_Marcasse)
