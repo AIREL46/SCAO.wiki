@@ -161,7 +161,7 @@ Concert de jazz 3 - Crédit photo : Régis Leruste
 
       Affiche de l'exposition
 
-    * ![article courrier des Yvelines](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/bruno_basquiat_warhol/courrier_yvelines.png)
+![article courrier des Yvelines](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/bruno_basquiat_warhol/courrier_yvelines.png)
 
       Article du Courrier des Yvelines rédigé par Maxime PIMONT
 ### Rencontres :
