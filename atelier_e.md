@@ -157,7 +157,7 @@ Concert de jazz 3 - Crédit photo : Régis Leruste
   * le 16 février : Voyage de retour de Luxembourg à St Molf.
 ### Expositions [Bruno Leruste](https://fr.linkedin.com/in/bruno-leruste) - [Jean Michel Basquiat](https://fr.wikipedia.org/wiki/Jean-Michel_Basquiat) - [Andy Warhol](https://fr.wikipedia.org/wiki/Andy_Warhol) :
 #### le 18 avril 2023 : Vernissage de l'exposition de [Bruno Leruste](https://fr.linkedin.com/in/bruno-leruste) - **SUPER** IM**PUISSANT** PEUVENT-ILS NOUS SAUVER ? Illustrations à l'encre de Chine. Lieu : [Smart paddle - Péniche sur la seine à Sartrouville](http://smart-paddle.com/) :
-    * ![affiche](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/bruno_basquiat_warhol/AFF-SUPERimPuissant-SP.JPG)
+![affiche](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/bruno_basquiat_warhol/AFF-SUPERimPuissant-SP.JPG)
 
       Affiche de l'exposition
 
