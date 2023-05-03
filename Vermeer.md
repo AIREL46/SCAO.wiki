@@ -16,3 +16,5 @@ Johannes Vermeer, L'entremetteuse
 * ![Une jeune fille assoupie](https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Johannes_Vermeer%2C_cameriera_addormentata%2C_1656-57_ca._02.JPG/640px-Johannes_Vermeer%2C_cameriera_addormentata%2C_1656-57_ca._02.JPG)
 
 Johannes Vermeer, une jeule fille assoupie
+
+* ![La liseuse à la fenêtre](https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Johannes_Vermeer_-_Girl_Reading_a_Letter_by_an_Open_Window_-_Google_Art_Project.jpg/640px-Johannes_Vermeer_-_Girl_Reading_a_Letter_by_an_Open_Window_-_Google_Art_Project.jpg)
