@@ -24,3 +24,23 @@ Johannes Vermeer, La liseuse à la fenêtre
 * ![L'officier avec la jeune fille riant](https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Johannes_Vermeer_-_Officer_with_a_Laughing_Girl_-_WGA24622.jpg/640px-Johannes_Vermeer_-_Officer_with_a_Laughing_Girl_-_WGA24622.jpg)
 
 Johannes Vermeer, L'officier avec la jeune fille riant
+
+* ![la laitière](https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Johannes_Vermeer_-_Het_melkmeisje_-_Google_Art_Project.jpg/640px-Johannes_Vermeer_-_Het_melkmeisje_-_Google_Art_Project.jpg)
+
+Johannes Vermeer, La laitière
+
+* ![La ruelle](https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Johannes_Vermeer_-_Gezicht_op_huizen_in_Delft%2C_bekend_als_%27Het_straatje%27_-_Google_Art_Project.jpg/640px-Johannes_Vermeer_-_Gezicht_op_huizen_in_Delft%2C_bekend_als_%27Het_straatje%27_-_Google_Art_Project.jpg)
+
+Johannes Vermeer, La ruelle
+
+* ![la leçon de musique](https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Lady_at_the_Virginals_with_a_Gentleman%2C_by_Johannes_Vermeer.jpg/640px-Lady_at_the_Virginals_with_a_Gentleman%2C_by_Johannes_Vermeer.jpg)
+
+Johannes Vermeer, La leçon de musique
+
+* ![La jeune fille à la perle](https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/1665_Girl_with_a_Pearl_Earring.jpg/640px-1665_Girl_with_a_Pearl_Earring.jpg)
+
+Johannes Vermeer, La jeune fille à la perle
+
+* ![La lettre](https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Johannes_Vermeer_-_A_Lady_Writing_a_Letter_-_WGA24650.jpg/640px-Johannes_Vermeer_-_A_Lady_Writing_a_Letter_-_WGA24650.jpg)
+
+Johannes Vermeer, La lettre
