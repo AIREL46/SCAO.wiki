@@ -42,7 +42,7 @@ Johannes Vermeer, La laitière
 Johannes Vermeer, La ruelle
 
 ## La leçon de musique
-* ![la leçon de musique](https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Lady_at_the_Virginals_with_a_Gentleman%2C_by_Johannes_Vermeer.jpg/640px-Lady_at_the_Virginals_with_a_Gentleman%2C_by_Johannes_Vermeer.jpg)
+![la leçon de musique](https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Lady_at_the_Virginals_with_a_Gentleman%2C_by_Johannes_Vermeer.jpg/640px-Lady_at_the_Virginals_with_a_Gentleman%2C_by_Johannes_Vermeer.jpg)
 
 Johannes Vermeer, La leçon de musique
 
