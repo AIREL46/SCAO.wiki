@@ -43,6 +43,7 @@ Le tableau montre l'angle gauche de la pièce, la jeune femme est absorbée par 
 
 Johannes Vermeer, La ruelle
 
+C'est la vue frontale d'un groupe de maisons, percées de deux portes, observer les horizontales et les verticales, les fenêtres avec volets, ils créent de la profondeur et du relief, l'une des portes est fermée, l'autre est ouverte, elle laisse entrevoir une femme devant un tonneau. Des éléments sont en saillie, les corniches, le banc sur la façade, le sol constitué de petits pavés dessinent des lignes irrégulières, il est traversé par un caniveau en continuité avec une rigole qui remonte jusqu'au tonneau, les couleurs sont contrastées, le sous-bassement est en crépi blanc, les briques sont rouges. Quatre personnages sont présents : la femme devant le tonneau, deux enfants sous le banc et une femme devant la porte. Les couleurs complémentaires sont utilisées, volets rouges, volets verts, on remarque le soucis d'illusionnisme, mur en briques au dessus des deux portes, fissure en haut de la maison.
 ## La leçon de musique
 ![la leçon de musique](https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Lady_at_the_Virginals_with_a_Gentleman%2C_by_Johannes_Vermeer.jpg/640px-Lady_at_the_Virginals_with_a_Gentleman%2C_by_Johannes_Vermeer.jpg)
 
