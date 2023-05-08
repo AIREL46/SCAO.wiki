@@ -57,6 +57,8 @@ C'est le seul paysage de Vermeer. Le fleuve (actuellement [canal du Rhin à la S
 
 Johannes Vermeer, La leçon de musique
 
+Une jeune fille est devant l'instrument, il n'y a pas grand chose sur la gauche du tableau, on remarque le rouge de la jupe, un grand nombre de lignes (le carrelage en particulier), le miroir est penché vers l'avant pour montrer le visage de la jeune fille ainsi que le pied du chevalet pour marquer la présence de l'artiste (référence au peintre [Jan Van Eck](https://fr.wikipedia.org/wiki/Jan_van_Eyck), l'amour est véhiculé par la musique, l'amour est la compagne de la mort. Une viole de gambe est posée au sol.
+
 ## La jeune fille à la perle
 ![La jeune fille à la perle](https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/1665_Girl_with_a_Pearl_Earring.jpg/640px-1665_Girl_with_a_Pearl_Earring.jpg)
 
