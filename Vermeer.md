@@ -40,7 +40,8 @@ Johannes Vermeer, une jeune fille assoupie
 
 Les Objets : tapis oriental (nappe), coupe de fruits, dossiers des chaises (têtes de lion), 
 Derrière la jeune fille, il y a peu de profondeur, une porte est ouverte sur une autre pièce, 
-L'identité de la jeune fille, elle est bien vétue, elle porte des boucles d'oreille, son statut, est-elle la maîtresse de maison ? une servante ? est-elle paresseuse ? négligente ? un pichet verre contient du vin, le verre est renversé, est-elle saoule ? la loi interdit au servante de porter des robes de soie et des bijoux, le tableau radiographié révèle un homme à la porte, un tableau au dessus de la jeune fille représentant Cupidon et un masque, est-elle amoureuse ? est-elle déçue ou trompée ? elle se trouve dans une posture qui prête à la réverie.
+
+L'identité de la jeune fille, elle est bien vétue, elle porte des boucles d'oreille, son statut, est-elle la maîtresse de maison ? une servante ? est-elle paresseuse ? négligente ? un pichet contient du vin, le verre est renversé, est-elle saoule ? la loi interdit au servante de porter des robes de soie et des bijoux, le tableau radiographié révèle un homme à la porte, un tableau au dessus de la jeune fille représentant Cupidon et un masque, est-elle amoureuse ? est-elle déçue ou trompée ? elle se trouve dans une posture qui prête à la réverie.
 
 ## La liseuse à la fenêtre
 ![La liseuse à la fenêtre](https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Johannes_Vermeer_-_Girl_Reading_a_Letter_by_an_Open_Window_-_Google_Art_Project.jpg/640px-Johannes_Vermeer_-_Girl_Reading_a_Letter_by_an_Open_Window_-_Google_Art_Project.jpg)
@@ -62,7 +63,7 @@ L'officier est assis en 3/4 dos à contre jour, il porte un grand chapeau, la je
 
 Quel est le commanditaire ? sans doute un riche bourgeois de Delphes, un prêt (avance) de 200 Florins est attribué à l'artiste.
 
-Les objets : la carte qui représente une partie des [Pays-Bas](https://fr.wikipedia.org/wiki/Pays-Bas) anime le mur, de cette carte vermeer change l'orientation et la légende, les couleurs (bleu pour la terre et ocre pour la mer, le chapeau (Arte, le chapeau de Vermeer) est en poils de castor, ces deux objets induisent le commerce, comptoir à Manhattan, New-amsterdam.
+Les objets : la carte qui représente une partie des [Pays-Bas](https://fr.wikipedia.org/wiki/Pays-Bas) anime le mur, de cette carte vermeer change l'orientation et la légende, les couleurs (bleu pour la terre et ocre pour la mer, le chapeau (Arte, le chapeau de Vermeer) est en poils de castor, ces deux objets induisent le commerce, comptoir à Manhattan, [New-Amsterdam](https://fr.wikipedia.org/wiki/La_Nouvelle-Amsterdam).
 
 La scène de séduction (le vin ressort de la séduction) ou scène de genre.
 
