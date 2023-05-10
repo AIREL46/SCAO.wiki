@@ -6,11 +6,20 @@
 
 Johannes Vermeer, Diane et ses compagnes, vers 1653-1656, [La Haye](https://fr.wikipedia.org/wiki/La_Haye), [Mauritshuis](https://fr.wikipedia.org/wiki/Mauritshuis).
 
+[Article Wikipédia](https://fr.wikipedia.org/wiki/Diane_et_ses_compagnes).
+
+La robe est verte, un symbole de purification se dégage de part le lavement des pieds de Diane.
+
 ## Le christ chez Marthe et Marie
 ![Le christ chez Marthe et marie](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Johannes_Vermeer_-_Christ_in_the_House_of_Martha_and_Mary_-_NG_1670_-_National_Galleries_of_Scotland.jpg/640px-Johannes_Vermeer_-_Christ_in_the_House_of_Martha_and_Mary_-_NG_1670_-_National_Galleries_of_Scotland.jpg)
 
 [Le Christ dans la maison de Marthe et Marie](https://fr.wikipedia.org/wiki/Le_Christ_dans_la_maison_de_Marthe_et_Marie), vers 1654-1656, [Édimbourg](https://fr.wikipedia.org/wiki/%C3%89dimbourg), [Galerie nationale d'Écosse](https://fr.wikipedia.org/wiki/Galerie_nationale_d%27%C3%89cosse)
 
+La population de la ville de Delphes est pour trois quarts de sa population protestante tandis qu'un quart est catholique. Vermeer est opposé au protestantisme.
+
+Tableaux de "peinture de cuisine" antérieurs à ceux de Vermeer.
+
+[Carel Fabritius](https://www.wikiart.org/fr/carel-fabritius), élève de vermeer (atelier de Delphes, est connu pour son tableau [Le chardonneret](https://www.wikiart.org/fr/carel-fabritius/le-chardonneret-1654).
 ## L'entremetteuse
 ![L'entremetteuse](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Johannes_Vermeer_-_The_Procuress_-_WGA24606.jpg/640px-Johannes_Vermeer_-_The_Procuress_-_WGA24606.jpg)
 
