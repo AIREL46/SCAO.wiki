@@ -15,30 +15,56 @@ La robe est verte, un symbole de purification se dégage de part le lavement des
 
 [Le Christ dans la maison de Marthe et Marie](https://fr.wikipedia.org/wiki/Le_Christ_dans_la_maison_de_Marthe_et_Marie), vers 1654-1656, [Édimbourg](https://fr.wikipedia.org/wiki/%C3%89dimbourg), [Galerie nationale d'Écosse](https://fr.wikipedia.org/wiki/Galerie_nationale_d%27%C3%89cosse)
 
-La population de la ville de Delphes est pour trois quarts de sa population protestante tandis qu'un quart est catholique. Vermeer est opposé au protestantisme.
+Marie assise aux pieds du Christ est attentive (vie contemplative) à son discours tandis que Marthe (vie active) est affairée aux tâches culinaires pour le bien recevoir. Le Christ regarde Marthe, tout en désignant Marie de sa main droite. Il semble que Vermeer approuve davantage l'attitude de Marie, c'est vraisemblablement aussi celle de l'Eglise.
+
+La population de la ville de Delphes est pour trois quarts protestante tandis qu'un quart est catholique. Vermeer est opposé au protestantisme.
 
 Tableaux de "peinture de cuisine" antérieurs à ceux de Vermeer.
 
-[Carel Fabritius](https://www.wikiart.org/fr/carel-fabritius), élève de vermeer (atelier de Delphes, est connu pour son tableau [Le chardonneret](https://www.wikiart.org/fr/carel-fabritius/le-chardonneret-1654).
+[Carel Fabritius](https://www.wikiart.org/fr/carel-fabritius), élève de Vermeer (atelier de Delphes, est connu pour son tableau [Le chardonneret](https://www.wikiart.org/fr/carel-fabritius/le-chardonneret-1654).
 ## L'entremetteuse
 ![L'entremetteuse](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Johannes_Vermeer_-_The_Procuress_-_WGA24606.jpg/640px-Johannes_Vermeer_-_The_Procuress_-_WGA24606.jpg)
 
 Johannes Vermeer, L'entremetteuse
+
+[Article Wikipédia](https://fr.wikipedia.org/wiki/L%27Entremetteuse)
+
+C'est une [peinture de genre](https://fr.wikipedia.org/wiki/Sc%C3%A8ne_de_genre), en l'occurence une scène se rapportant à la prostitution. Les personnages : de gauche à droite, l'autoportrait de l'artiste, puis une courtisane, en rouge le client et l'entremetteuse qui reçoit une pièce de monaie de son client.
 
 ## Une jeune fille assoupie
 ![Une jeune fille assoupie](https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Johannes_Vermeer%2C_cameriera_addormentata%2C_1656-57_ca._02.JPG/640px-Johannes_Vermeer%2C_cameriera_addormentata%2C_1656-57_ca._02.JPG)
 
 Johannes Vermeer, une jeune fille assoupie
 
+[Article Wikipédia](https://fr.wikipedia.org/wiki/Une_jeune_fille_assoupie)
+
+Les Objets : tapis oriental (nappe), coupe de fruits, dossiers des chaises (têtes de lion), 
+Derrière la jeune fille, il y a peu de profondeur, une porte est ouverte sur une autre pièce, 
+L'identité de la jeune fille, elle est bien vétue, elle porte des boucles d'oreille, son statut, est-elle la maîtresse de maison ? une servante ? est-elle paresseuse ? négligente ? un pichet verre contient du vin, le verre est renversé, est-elle saoule ? la loi interdit au servante de porter des robes de soie et des bijoux, le tableau radiographié révèle un homme à la porte, un tableau au dessus de la jeune fille représentant Cupidon et un masque, est-elle amoureuse ? est-elle déçue ou trompée ? elle se trouve dans une posture qui prête à la réverie.
+
 ## La liseuse à la fenêtre
 ![La liseuse à la fenêtre](https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Johannes_Vermeer_-_Girl_Reading_a_Letter_by_an_Open_Window_-_Google_Art_Project.jpg/640px-Johannes_Vermeer_-_Girl_Reading_a_Letter_by_an_Open_Window_-_Google_Art_Project.jpg)
 
 Johannes Vermeer, La liseuse à la fenêtre
 
+[Article Wikipédia](https://fr.wikipedia.org/wiki/La_Liseuse_%C3%A0_la_fen%C3%AAtre)
+
+Ce tableau invite à la réverie, la fenêtre est largement ouverte, au premier plan le tapis oriental est sur la table, l'angle gauche de la pièce est mis en évidence, la fenêtre ouverte l'innonde de lumière, la jeune fille est reflétée sur sa vitre, elle est absorbée par la lecture d'une lettre, que contient cette lettre ? quel en est le sujet ? le passage au rayon X du tableau met en évidence un tableau représentant un Cupidon, la chaise est décorée de têtes de lion, la coupe de fruits est garnie, on a l'illusion du mouvement causé par les plis du tapis, l'usage des draperies (rideau vert), en référence à l'antiquité -> anecdote, histoire naturelle -> opposition de deux peintres, art de faire des trompes l'oeil.
+
 ## L'officier avec la jeune fille riant
 ![L'officier avec la jeune fille riant](https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Johannes_Vermeer_-_Officer_with_a_Laughing_Girl_-_WGA24622.jpg/640px-Johannes_Vermeer_-_Officer_with_a_Laughing_Girl_-_WGA24622.jpg)
 
 Johannes Vermeer, L'officier avec la jeune fille riant
+
+[Article Wikipédia](https://fr.wikipedia.org/wiki/Soldat_et_jeune_fille_riant)
+
+L'officier est assis en 3/4 dos à contre jour, il porte un grand chapeau, la jeune fille tient un verre rempli de vin, elle semble petite (disproportion de taille), leur deux chaises sont décorées de tête de lion, quelle est la relation entre ces deux personnages, la séduction est-elle en jeu ? la [caméra obscura](https://fr.wikipedia.org/wiki/Chambre_noire) a-t-elle été utilisée par l'artiste ? ou un fil induit pour repérer la position des objets ?
+
+Quel est le commanditaire ? sans doute un riche bourgeois de Delphes, un prêt (avance) de 200 Florins est attribué à l'artiste.
+
+Les objets : la carte qui représente une partie des [Pays-Bas](https://fr.wikipedia.org/wiki/Pays-Bas) anime le mur, de cette carte vermeer change l'orientation et la légende, les couleurs (bleu pour la terre et ocre pour la mer, le chapeau (Arte, le chapeau de Vermeer) est en poils de castor, ces deux objets induisent le commerce, comptoir à Manhattan, New-amsterdam.
+
+La scène de séduction (le vin ressort de la séduction) ou scène de genre.
 
 ## La laitière
 ![la laitière](https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Johannes_Vermeer_-_Het_melkmeisje_-_Google_Art_Project.jpg/640px-Johannes_Vermeer_-_Het_melkmeisje_-_Google_Art_Project.jpg)
