@@ -18,8 +18,11 @@ Le Thalys est un train qui a connu ses heures de gloire depuis bien longtemps, l
 Pour aider Gwenola à retrouver son code de banque, je simule les chiffres d’un terminal bancaire :
 
 <code>1  2  3</code>
+
 <code>4  5  6</code>
+
 <code>7  8  9</code>
+
 <code>    0</code>  
 
 Après quelques exercices, elle le retrouve comme quoi la mémoire visuelle a son importance.
