@@ -17,13 +17,13 @@ Aujourd’hui, c’est le départ pour Amsterdam. Nous arrivons à la gare du No
 Le Thalys est un train qui a connu ses heures de gloire depuis bien longtemps, les voitures sont vieillissantes, la couleur rouge y domine en donnant l’impression d’un luxe suranné. Nous arrivons à Amsterdam dans le milieu de l’après-midi. L’étape suivante consiste à approvisionner nos forfaits de transport sous la forme, en anglais, de l’« Amsterdam and region travelling ticket ». C’est un forfait qui donne l’accès à tous les moyens de transport dans un rayon d’une trentaine de kilomètres autour d’Amsterdam. Il s’agit aussi bien des trains, tramways, bateaux, métros et bus. Au choix, le forfait court sur 1 à 3 jours, pour un séjour d’une semaine, 2 fois 3 jours font l’affaire en tenant compte que le septième jour peut-être consacrer à la randonnée à bicyclette. Nous prenons le bus 314 pour nous rendre à Édam, pays du fromage. Nous sommes hébergés chez Carla. Je la connais depuis le mois de juin 2018. C’était l’année où j’avais retenu un studio dans une maison flottante appelée Red house. Le propriétaire m’avait fait faux bond la veille du départ en m’entraînant dans une galère mémorable qui s’était terminée par la rencontre de Carla. En dehors des 2 années Covid, je suis allé chez elle chaque année. Elle habite une petite maison et met à disposition 3 chambres sur une plateforme équivalente à celle d’Airbnb. Elle est accueillante et m’a rendu des petits services, par exemples : la réservation de billets pour le musée Van Gogh ainsi que la lessive de mon linge. Elle est veuve, a entre 55 et 60 ans et elle est très active. Le matin, le petit déjeuner est très copieux avec la possibilité d’exploiter les restes pour assurer le sandwich du midi. Ce qui est un gros avantage, car la journée est dédiée en priorité à la visite d’un musée et non à perdre son temps au restaurant.
 Pour aider Gwenola à retrouver son code de banque, je simule les chiffres d’un terminal bancaire :
 
-<code>1  2  3</code>
+<code>**1  2  3**</code>
 
-<code>4  5  6</code>
+<code>**4  5  6**</code>
 
-<code>7  8  9</code>
+<code>**7  8  9**</code>
 
-<code>    0</code>  
+<code>   **0**</code>  
 
 Après quelques exercices, elle le retrouve comme quoi la mémoire visuelle a son importance.
 Nous occupons une chambre, d’environ 9 mètres carrés, équipée de deux lits jumeaux. Gwenola déclare qu’elle est trop petite et que de s’y installer lui semble au-dessus de ses forces. Sur le palier, un coin cuisine complète notre installation. En outre, une salle de bain est commune aux trois chambres. Je mets de l’huile dans les rouages, range, organise, cuisine et nous passons une bonne soirée. Après de nous être mis au lit, un boucan épouvantable survient, en ouvrant la porte, je constate la présence des pompiers sur le palier, en anglais, j’exprime un souhait : « we would like to sleep », Carla est là et m’explique que notre voisine doit être transportée à l’hôpital, la cause n’est pas exprimée. Le lendemain, Carla me dira qu’elle a été admise à l’hôpital et qu’après quelques examens, ils ne l’ont pas gardée. Le diagnostic vraisemblable est la crise d’angoisse.
