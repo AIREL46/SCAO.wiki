@@ -1,0 +1,138 @@
+# Voyages 2023 - Carnet de voyage
+## [Caroline_Borinage_Luxembourg](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/caro_borinage_luxembourg.ods) du 03 au 16/02/2023
+Ce voyage est organisé sur la base de 3 séjours distincts : le premier à Bondues chez [Caroline Leruste](https://www.facebook.com/public/Caroline-Leruste) dans la région de [Lille](https://fr.wikipedia.org/wiki/Lille) pour la dédicace de mon premier livre [Souvenirs de jeunesse](https://dodoc.ecriredanslaville.net/memoires-de-regis/media/memoires-a5-3-r-1*pdf*txt?display=standalone), le second chez Luisa dans le [Borinage](https://fr.wikipedia.org/wiki/Borinage) pour compléter ma connaissance de cette région et le troisième au [Luxembourg](https://fr.wikipedia.org/wiki/Luxembourg) chez Michel motivé par la visite de l'exposition du peintre [Yves Zurstrassen](https://fr.wikipedia.org/wiki/Yves_Zurstrassen#%C5%92uvres_dans_l'espace_public) que j'ai découvert à l'écoute de [France Musique](https://www.radiofrance.fr/francemusique) le 17 janvier 2023 dans l'émission _"La quatre saisons n'est pas qu'une pizza"_ qui est accessible en [podcast](https://fr.wikipedia.org/wiki/Podcasting) en cliquant sur le lien suivant [Je suis un peintre abstrait la musique est mon paysage](https://www.radiofrance.fr/francemusique/podcasts/la-quatre-saisons-n-est-pas-qu-une-pizza/yves-zurstrassen-je-suis-un-peintre-abstrait-la-musique-est-mon-paysage-7704161).
+### Le séjour à [Bondues](https://fr.wikipedia.org/wiki/Bondues) (proximité de lille) chez **Caroline**, ma belle-sœur :
+  * le 3 février : Voyage de St Molf à Lille, puis [Houplines](https://fr.wikipedia.org/wiki/Houplines) et Bondues. Caroline vient me chercher en gare de Lille et nous enmène à Houplines où nous sommes reçus par mon frère Patrick et son épouse Colette. Mon livre ["Souvenirs de jeunesse"](https://dodoc.ecriredanslaville.net/memoires-de-regis/media/memoires-a5-3-r-1*pdf*txt?display=standalone) leur est dédicacé. Un superbe gâteau nous attend ainsi qu'une bouteille de Champagne. La fête commence ! Les conversations vont bon train, essentiellement un échange centré sur les nouvelles concernant nos familles respectives. Nous rentrons ensuite à Bondues, lieu d'habitation de Caroline.
+  * le 4 février, avec Caroline : 
+    * Visite de la [Villa Cavrois](https://www.villa-cavrois.fr/#) conçue entre 1929 et 1932, elle est la réalisation la plus emblématique de l'architecte [Mallet-Stevens](https://fr.wikipedia.org/wiki/Robert_Mallet-Stevens). C'est à ce titre qu'elle a été classée monument historique en 1990, puis achetée par l'État en 2001.
+![Villa Cavrois](https://upload.wikimedia.org/wikipedia/fr/d/d5/Villa_Cavrois_Image_Facade_Sud.jpg 'Villa Cavrois - Source Wikipédia')
+Villa Cavrois - Source Wikipédia
+    * Déjeuner au [Restaurant Le St Michel](https://le-saint-michel-merignies.eatbu.com/?lang=fr) à [Mérignies](https://fr.wikipedia.org/wiki/M%C3%A9rignies), le chef est César le fils de Caroline, l'endroit est très bucolique, la restauration bio est rafinée, bravo César, nous nous sommes régalés.
+    * Soirée crèpes chez Olivia à [Linselles](https://fr.wikipedia.org/wiki/Linselles), elle est la fille de Caroline, Jérôme est son mari, leur deux enfants sont Aaron et Méline. Ils ont récément effectués d'important travaux d'agrandissement de leur maison qui se concrétisent par une immense salle qui inclue salle à manger et cuisine en prolongement du salon déjà existant. 
+  * le 5 février : une réunion familiale chez Caroline, qui est l'occasion de lui dédicacer, ainsi qu'à mes neveux et nièces, mon livre ["Souvenirs de jeunesse"](https://dodoc.ecriredanslaville.net/memoires-de-regis/media/memoires-a5-3-r-1*pdf*txt?display=standalone), parmi les personnes présentes : Antoine fils de Caroline, Olivia, Jérôme et leurs enfants, Rébecca et César qui nous ont annoncé leur mariage. Les seuls absents sont la fille de Caroline, Pascaline, son mari jarod et leur enfant Ethan qui habitent aux Etats-UNIS dans l'état du Texas.
+  * le 6 février : Voyage Bondues -> Paturages (Borinage)
+### Un séjour au **Borinage**, chez Luisa :
+  * Promenade dans le [bois de Colfontaine](https://fr.wikipedia.org/wiki/Bois_de_Colfontaine)
+  * le 7 février : Conférence [Gustave Eiffel](https://fr.wikipedia.org/wiki/Gustave_Eiffel) sa vie son Œuvre (Hôtel [Van Der Valk](https://www.tripadvisor.fr/Hotel_Review-g188647-d8068754-Reviews-Van_der_Valk_Congres_Spa_Hotel_Mons-Mons_Hainaut_Province_Wallonia.html#/media/8068754/?albumid=101&type=0&category=101) de Mons) par [Serge Massin](http://confhainaut.canalblog.com/pages/serge-massin/39401649.html) qui développe la conception et la fabrication de la [Tour Eiffel](https://upload.wikimedia.org/wikipedia/commons/a/a8/Tour_Eiffel_Wikimedia_Commons.jpg).
+![Gustave Eiffel](https://upload.wikimedia.org/wikipedia/commons/c/ce/Gustave_Eiffel.jpg)
+Gustave Eiffel - Source Wikipédia
+  * le 8 février : Luisa m'apprend le décès de son cousin Luciano dans la nuit. Elle l'a accompagné dans la mort et elle est très attristée de sa disparition. Je vais seul à [La Louvière](https://fr.wikipedia.org/wiki/La_Louvi%C3%A8re) voir l'exposition [Pol Bury](https://fr.wikipedia.org/wiki/Pol_Bury),
+
+![Pol Bury 2](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/caro_borinage_luxembourg/photos/pol_bury_2.JPG)
+
+Pol Bury - Crédit photo : Régis Leruste
+
+Je m'intéresse en particulier aux mouvemements lents. Certains tableaux sont animés par des moteurs qui permettent la mise en mouvement d'objet. Par exemple, la mise en rotation lente d'objets composants le tableau donnent, à des moments différents des impressions différentes.
+
+![Pol Bury 1](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/caro_borinage_luxembourg/photos/pol_bury_1.JPG)
+
+Pol Bury - Crédit photo : Régis Leruste
+
+![Pol Bury 3](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/caro_borinage_luxembourg/photos/pol_bury_3.JPG)
+
+Pol Bury - Crédit photo : Régis Leruste
+
+![Pol Bury 4](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/caro_borinage_luxembourg/photos/pol_bury_4.JPG)
+
+Pol Bury - Crédit photo : Régis Leruste
+
+![Pol Bury 5](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/caro_borinage_luxembourg/photos/pol_bury_5.JPG)
+
+Pol Bury - Crédit photo : Régis Leruste
+
+  * le 9 février : Photographie du buste de Vincent Van Gogh Place St Pierre à Wasmes
+![Buste VVG à Wasmes](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/caro_borinage_luxembourg/photos/buste_vvg_wasmes.JPG)
+
+Buste de Vincent Van Gogh - [Sculpture](https://fr.wikipedia.org/wiki/Sculpture) de [Ossip Zadkine](https://fr.wikipedia.org/wiki/Ossip_Zadkine) - Place St Pierre à Wasmes - Crédit photo : Régis Leruste
+
+Il est également le réalisateur des [Sculptures](https://fr.wikipedia.org/wiki/Sculpture) de [Zundert](https://fr.wikipedia.org/wiki/Zundert) et d'[Auvers-sur-Oise](https://fr.wikipedia.org/wiki/Auvers-sur-Oise).
+  * le 10 février avec Luisa : Rencontre avec Christophe à la brasserie Le [Copenhague](https://fr.tripadvisor.be/Restaurant_Review-g188647-d1540387-Reviews-Copenhagen_Tavern-Mons_Hainaut_Province_Wallonia.html)
+    * Rencontre devant le magnifique escalier en colimaçon d'une valeur inestimable 
+    * Christophe nous invite pour le dîner le lendemain
+    * Souper à la [Camerluche](https://elcamerluche.com/)
+    * Concert de jazz style [Django Reinhardt](https://fr.wikipedia.org/wiki/Django_Reinhardt)
+    * Retour en taxi à paturages.
+
+![Escalier du Copenhague](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/caro_borinage_luxembourg/photos/copenhague_escalier.JPG)
+
+Escalier de la brasserie le Copenhague à Mons - Crédit photo : Régis Leruste
+
+![Concert de jazz 1](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/caro_borinage_luxembourg/photos/concert_jazz_1.JPG)
+
+Concert de jazz 1 [Renaud Dardenne](https://www.jazz4you.be/profil-musicien/dardenne-renaud/) - Crédit photo : Régis Leruste
+
+![Concert de jazz 2](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/caro_borinage_luxembourg/photos/concert_jazz_2.JPG)
+
+Concert de jazz 2 - Crédit photo : Régis Leruste
+
+![Concert de jazz 3](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/caro_borinage_luxembourg/photos/concert_jazz_3.JPG)
+
+Concert de jazz 3 - Crédit photo : Régis Leruste
+
+  * le 11 février avec Luisa : Déjeuner chez Christophe
+    * Rencontre de Colette
+    * Christophe nous cuisine un merveilleux soufflet
+    * Colette nous emmène au vernissage de l'exposition de [Michele De Lucchi](https://fr.wikipedia.org/wiki/Michele_De_Lucchi) au [Grand-Hornu](https://www.mac-s.be/fr/le-grand-hornu), il abrite aujourd’hui deux institutions : le CID, centre d’innovation et de design, et le MACS, Musée des Arts Contemporains.
+    * [Michele De Lucchi](https://fr.wikipedia.org/wiki/Michele_De_Lucchi) présente son exposition [**"Futuro gentile"**](https://www.cid-grand-hornu.be/fr/expositions/futuro-gentile-un-futur-aimable), il est reconnu internationnalement pour son approche humaniste du design et de l'architecture.
+    * Brève rencontre avec [Filip Depuydt](http://vangoghborinage.canalblog.com/) et son épouse Dominique
+    * Rencontre d'amis de Colette : Myriam et en particulier Christian qui connaît très bien la vie de Vincent Van Gogh.
+    * Colette nous reconduit à Paturages.
+    * ![Colette](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/caro_borinage_luxembourg/photos/colette.JPG)
+
+       Colette - Crédit photo : Régis Leruste
+    * ![Le soufflet de Christophe](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/caro_borinage_luxembourg/photos/soufflet.JPG)
+      
+      Le soufflet de Christophe - Crédit photo : Régis Leruste
+    * ![](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/caro_borinage_luxembourg/photos/expo_hornu_1.JPG)
+
+      Futuro Gentile 1 - Crédit photo : Régis Leruste
+    * ![](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/caro_borinage_luxembourg/photos/expo_hornu_2.JPG)
+
+      Futuro Gentile 2 - Crédit photo Régis Leruste
+    * ![](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/caro_borinage_luxembourg/photos/expo_hornu_3.JPG)
+
+      Futuro Gentile 3 - Crédit photo : Régis Leruste
+
+    * ![](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/caro_borinage_luxembourg/photos/expo_hornu_4.JPG)
+
+      Futuro Gentile 4 - Crédit photo : Régis Leruste
+  * le 12 février : Visite de la maison Losseau à Mons :
+    * Visite de l'exposition [Spasskoie-Bougival](https://www.maisonlosseau.be/event/expo-ivan-tourgueniev/) : une histoire d’amour et de liberté. [Ivan Tourgueniev](https://fr.wikipedia.org/wiki/Ivan_Tourgueniev). Passeur de cultures et visionnaire pour la paix.
+    * [Ivan Tourgueniev](https://fr.wikipedia.org/wiki/Ivan_Tourgueniev) est _"un écrivain majeur de la littérature, parfois occulté par d'autres "génies" russes comme [Tolstoï](https://fr.wikipedia.org/wiki/L%C3%A9on_Tolsto%C3%AF) ou [Dostoievski](https://fr.wikipedia.org/wiki/Fiodor_Dosto%C3%AFevski). Et pourtant ! S'il semble un grain de sable dans le vent de l'histoire, il a tenté, durant toute sa vie, d'être un briseur de frontières (entre les peuples, entre les sexes, entre les cultures), un amoureux de la nature, et pourrait redevenir, aujourd'hui, un empécheur de penser en rond."_(extrait du guide du visiteur). Il est l'un des membres du groupe des cinq avec [Zola](https://fr.wikipedia.org/wiki/%C3%89mile_Zola), [Edmond de Goncourt](https://fr.wikipedia.org/wiki/Edmond_de_Goncourt), [Daudet](https://fr.wikipedia.org/wiki/Alphonse_Daudet) et [Flaubert](https://fr.wikipedia.org/wiki/Gustave_Flaubert).
+    * ![Ivan Tourgueniev](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/caro_borinage_luxembourg/photos/tourgueniev.png)
+    
+    Ivan Tourgueniev - Photo scannée à partir du guide du visiteur de l'exposition [Spasskoie-Bougival](https://www.maisonlosseau.be/event/expo-ivan-tourgueniev/)
+
+    * Visite de la [maison Losseau](https://fr.wikipedia.org/wiki/Maison_Losseau), elle est une merveille d'architecture et de design. Les photos ne sont pas faciles à prendre ce qui explique leur nombre restreint.
+    * ![Maison losseau 1](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/caro_borinage_luxembourg/photos/maiso_losseau_1.JPG)
+
+       Maison Losseau 1 - Crédit photo : Régis Leruste
+    * ![Maison losseau 2](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/caro_borinage_luxembourg/photos/maison_losseau_2.JPG)
+
+       Maison Losseau 2 - Crédit photo : Régis Leruste
+    * ![Maison losseau 3](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/caro_borinage_luxembourg/photos/maison_losseau_3.JPG)
+
+       Maison Losseau 3 - Crédit photo : Régis Leruste
+    * ![Maison losseau 4](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/caro_borinage_luxembourg/photos/maison_losseau_4.JPG)
+
+       Maison Losseau 4 - Crédit photo : Régis Leruste
+
+  * le 13 février : Visite du musée des beaux arts de Tournai
+    * Arrivée à Tournai (bus n°2 puis train à partir de Mons)
+    * ![Gare de Tournai](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/caro_borinage_luxembourg/photos/gare_tournai.JPG)
+
+    Gare de Tournai - Crédit photo : Régis Leruste
+
+    * J'arrive au [Musée des Beaux Arts](https://fr.wikipedia.org/wiki/Mus%C3%A9e_des_Beaux-Arts_de_Tournai) à 13h, il est fermé et ouvre à 14h, je vais boire une bière en attendant l'ouverture.
+    * ![Brasserie](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/caro_borinage_luxembourg/photos/tournai_cafe.JPG)
+
+    Brasserie à Tournai - Crédit photo : Régis Leruste
+
+    * ![Musée des Beaux Arts](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Tournai%2C_mus%C3%A9e_des_beaux-arts%2C_02.jpg/640px-Tournai%2C_mus%C3%A9e_des_beaux-arts%2C_02.jpg)
+
+    Musée des Beaux Arts de Tournai - Crédit photo : [Wikimedia Commons](https://commons.wikimedia.org/w/index.php?search=musee+des+beaux+arts+Tournai&title=Special:MediaSearch&go=Go&type=image)
+### De Mons à Luxembourg puis retour à St Molf
+  * le 14 février : Voyage de Mons à Luxembourg
+* Un séjour au Luxembourg où je suis hébergé chez Michel :
+  * le 15 février : Exposition du peintre Yves Zurstrassen,
+  * le 16 février : Voyage de retour de Luxembourg à St Molf.
