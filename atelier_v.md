@@ -54,4 +54,4 @@ Dans la fournaise de l’aéroport, nous sommes arrivés en taxi de chez Carla. 
 
 ### Le dimanche 04 juin 2023
 Avec ma nouvelle Zoé, je vais à l’aéroport de Nantes pour chercher Gwenola qui rentre de Dublin. À notre arrivée chez elle, je m’occupe de finaliser les préparatifs d’un dîner préparé au préalable et transporté dans ma glacière.
-Le lendemain, en faisant mon yoga, à l’écoute de Glenn Gould sur France Musique, une pensée m’est venue pour qualifier la beauté de son jeu : chacune des notes est comme un diamant d’une pureté absolue.
+Le lendemain, en faisant mon yoga, à l’écoute de Glenn Gould sur France Musique, une pensée m’est venue pour qualifier la beauté de son jeu : chacune ses notes est comme un diamant d’une pureté absolue.
