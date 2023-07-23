@@ -10,8 +10,7 @@ Alain et Patrice sont déjà à bord du bateau puisqu’ils participaient à la 
 
 ![Réparation de l'enrouleur](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/croisiere/enrouleur.JPG)
 
-Réparation de l'enrouleur de génois - De gauche à droite : Philippe, Jean-Luc Dufour, Patrice
-
+Réparation de l'enrouleur de génois - De gauche à droite : Philippe, Jean-Luc Dufour, Patrice - 
 Crédit photo : Régis Leruste
 
 ## Dimanche 02 juillet 2023 – Navigation de Douarnenez à [Camaret](https://fr.wikipedia.org/wiki/Camaret-sur-Mer)
@@ -19,16 +18,13 @@ La première étape est la sortie de la baie de Douarnenez. Je prends la barre p
 
 ![Tas-de-pois](https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Tas_de_poislamiot.jpg/640px-Tas_de_poislamiot.jpg)
 
-Les tas-de-pois
-
-Source : [Wikimedia commons](https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Tas_de_poislamiot.jpg/640px-Tas_de_poislamiot.jpg)
+Les tas-de-pois - Source : [Wikimedia commons](https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Tas_de_poislamiot.jpg/640px-Tas_de_poislamiot.jpg)
 
 Ensuite, nous arrivons à [Camaret](https://fr.wikipedia.org/wiki/Camaret-sur-Mer), la [tour Vauban](https://fr.wikipedia.org/wiki/Tour_Vauban) est remarquable, le port est accueillant (bassin Vauban). Après la manœuvre d’accostage au ponton, la voile [Solent](https://fr.wikipedia.org/wiki/Solent_(voile)) est rangée dans son sac puis dans le coffre de la cabine avant. Pour le dîner, nous dégustons les maquereaux cuisinés par Philippe. Jean-Luc Leneveu, nous raconte qu’arrivé à l’age de la retraite, il a entrepris  une reconversion au métier de [psychanalyste](https://fr.wikipedia.org/wiki/Psychanalyste). La série télévisée [En thérapie](https://fr.wikipedia.org/wiki/En_th%C3%A9rapie) décrit avec beaucoup de subtilité cette activité. Son parcours atypique retient toute mon attention. Alain et Philippe animent la soirée en chantant des chansons, en particulier de Jacques Brel, Sur le port d’Amsterdam.
 
 ![Tour Vauban](https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/20100712_Tour_Vauban_-_4.jpg/640px-20100712_Tour_Vauban_-_4.jpg)
 
-Tour Vauban
-Source : [Wikimedia commons](https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/20100712_Tour_Vauban_-_4.jpg/640px-20100712_Tour_Vauban_-_4.jpg)
+Tour Vauban - Source : [Wikimedia commons](https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/20100712_Tour_Vauban_-_4.jpg/640px-20100712_Tour_Vauban_-_4.jpg)
 
 ## Lundi 03 juillet 2023 – Navigation de [Camaret](https://fr.wikipedia.org/wiki/Camaret-sur-Mer) à l’[île de Sein](https://fr.wikipedia.org/wiki/%C3%8Ele-de-Sein)
 Entre 6h et 6h45, l’un après l’autre les membres de l’équipage se lèvent. Avant le petit déjeuner, je vais prendre une douche et je fais quelques exercices de gymnastique. Le temps est beau. Comme hier, nous tirons des bords au près du vent et la fin du trajet s’effectue au moteur. Le bateau est mis au mouillage à l’aide de son ancre. Le fait marquant de la journée est la préparation de l’annexe. Elle n’est pas simple, car elle se trouve au fond du coffre que l’équipage connaît bien puisqu’il s’agit de celui où se trouvent les pare-battages nécessaires quotidiennement pour accoster aux pontons des ports. La première phase est donc le vidage du coffre jusqu’à accéder à l’annexe. Ensuite, en raison de son volume et de son poids, elle va être hissée à l’aide d’une drisse, puis positionnée sur l’avant du bateau pour effectuer son gonflage. La plage arrière du bateau, équipée de son échelle, est positionnée. Toujours avec l’aide de la drisse, la phase suivante consiste à la mise à l’eau de cette annexe qui a l’allure d’un petit Zodiac. La dernière phase consiste en l’installation du moteur électrique composé de 3 parties : le moteur lui-même, sa batterie et sa barre de direction. Voilà, la complexité de cette opération explique pourquoi son usage n’a pas été envisagé une seconde fois. Nous débarquons sur une plage de galets. L’annexe est portée et mise en sécurité. Sur l’île, aucune voiture, seulement un transpalette motorisé pour véhiculer les charges. Le soleil inonde l’île, l’agapanthe est la fleur dominante du village de Sein, les jardins sont beaux, les maisons sont simples mais charmantes. Sur le port, nous rejoignons la terrasse du café chez Bruno, il y règne une bonne ambiance, la clientèle est un mélange d’autochtones, d’estivants et de plaisanciers. 
@@ -39,17 +35,14 @@ Le temps est gris et frais, peu de vent, la navigation se fait principalement au
 
 ![Ouessant](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/croisiere/ouessant.JPG)
 
-Ouessant (Stiff)
-Crédit photo : [Régis leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/croisiere/ouessant.JPG)
+Ouessant (Stiff) - Crédit photo : [Régis leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/croisiere/ouessant.JPG)
 
 ## Mercredi 05 juillet 2023 – Navigation de l’[île d’Ouessant](https://fr.wikipedia.org/wiki/%C3%8Ele_d%27Ouessant) à l’[Aber-Ildut](https://fr.wikipedia.org/wiki/Aber-Ildut)
 Je prépare l’apéro, un grain s’annonce, je remballe tout, on ne choisit pas, la nature a tous les droits, l’apéro attendra ! En milieu d’après-midi, nous arrivons au port de plaisance de l’[Aber-Ildut](https://fr.wikipedia.org/wiki/Aber-Ildut). Le manque de places aux pontons, nous invite à une mise à couple en regard de deux autres voiliers. Nos voisins immédiats nous informent d’une réception à leur bord, en début de soirée. Un chemin de terre battue nous conduit au centre du village pour y faire quelques courses d’appoint. Durant l’apéro nous observons un cormoran, perché au sommet d’une balise verte proche de notre bateau. Il se sèche les ailes puis repart en chasse pour assurer sa subsistance. Un peu plus tard, Il revient, digère son repas tout en réitérant son rituel séchage. 
 
 ![Cormoran](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/croisiere/cormoran.jpeg)
 
-Cormoran
-
-Crédit photo : Jean-Luc Dufour
+Cormoran - Crédit photo : Jean-Luc Dufour
 
 Les paysages sont champêtres et bucoliques, un mélange de campagne et de mer que j’ai depuis toujours apprécié. Demain, le lever est fixé à 5 heures, cette mesure est nécessaire en regard de courants prévisibles.
 
@@ -58,9 +51,7 @@ Après un petit déjeuner sommaire, vers 6 heures, nous quittons le port, le lev
 
 ![Jane Birkin](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/croisiere/jane_birkin.png)
 
-Jane Birkin
-
-Source : [Photo scannée à partir du journal Ouest France du 17/07/2023](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/croisiere/jane_birkin.png)
+Jane Birkin - Source : [Photo scannée à partir du journal Ouest France du 17/07/2023](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/croisiere/jane_birkin.png)
 
 
 ## Vendredi 07 juillet 2023 – Navigation de l’[Aber-Vrac’h](https://fr.wikipedia.org/wiki/Aber-Wrac%27h) à [Roscoff](https://fr.wikipedia.org/wiki/Roscoff)
@@ -71,8 +62,6 @@ Dès le lever, un remue-ménage se met en place, il est rythmé par le bruit des
 
 ![Alain](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/croisiere/alain.JPG)
 
-Alain hissé en tête de mat
-
-Crédit photo : [Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/croisiere/alain.JPG)
+Alain hissé en tête de mat - Crédit photo : [Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/croisiere/alain.JPG)
 
 Dans la foulée, une bonne douche récompense nos travaux. J’en profite ensuite pour faire la connaissance du peintre Barazer. Artiste local, dans sa galerie, il peint et expose ses œuvres. L’endroit est également dédié aux spectacles musicaux. Une de ses œuvres de grand format décore le restaurant où nous mangeons avant de repartir en covoiturage vers [La Turballe](https://fr.wikipedia.org/wiki/La_Turballe). Au préalable, le transbordement des bagages a été assuré à l’aide de grandes brouettes mises à la disposition des plaisanciers.
