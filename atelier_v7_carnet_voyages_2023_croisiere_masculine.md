@@ -10,7 +10,7 @@ Alain et Patrice sont déjà à bord du bateau puisqu’ils participaient à la 
 
 ![Réparation de l'enrouleur](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/croisiere/enrouleur.JPG)
 
-Réparation de l'enrouleur - De gauche à droite : Philippe, Jean-Luc Dufour, Patrice
+Réparation de l'enrouleur de génois - De gauche à droite : Philippe, Jean-Luc Dufour, Patrice
 
 Crédit photo : Régis Leruste
 
@@ -27,6 +27,7 @@ Ensuite, nous arrivons à [Camaret](https://fr.wikipedia.org/wiki/Camaret-sur-Me
 
 ![Tour Vauban](https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/20100712_Tour_Vauban_-_4.jpg/640px-20100712_Tour_Vauban_-_4.jpg)
 
+Tour Vauban
 Source : [Wikimedia commons](https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/20100712_Tour_Vauban_-_4.jpg/640px-20100712_Tour_Vauban_-_4.jpg)
 
 ## Lundi 03 juillet 2023 – Navigation de [Camaret](https://fr.wikipedia.org/wiki/Camaret-sur-Mer) à l’[île de Sein](https://fr.wikipedia.org/wiki/%C3%8Ele-de-Sein)
@@ -38,6 +39,7 @@ Le temps est gris et frais, peu de vent, la navigation se fait principalement au
 
 ![Ouessant](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/croisiere/ouessant.JPG)
 
+Ouessant (Stiff)
 Crédit photo : [Régis leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/croisiere/ouessant.JPG)
 
 ## Mercredi 05 juillet 2023 – Navigation de l’[île d’Ouessant](https://fr.wikipedia.org/wiki/%C3%8Ele_d%27Ouessant) à l’[Aber-Ildut](https://fr.wikipedia.org/wiki/Aber-Ildut)
@@ -56,6 +58,8 @@ Après un petit déjeuner sommaire, vers 6 heures, nous quittons le port, le lev
 
 ![Jane Birkin](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/croisiere/jane_birkin.png)
 
+Jane Birkin
+
 Source : [Photo scannée à partir du journal Ouest France du 17/07/2023](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/croisiere/jane_birkin.png)
 
 
@@ -63,7 +67,7 @@ Source : [Photo scannée à partir du journal Ouest France du 17/07/2023](https:
 C’est le denier jour de navigation, le temps est beau, nous jetons quelques aliments à la mer, les goélands accourent et se bagarrent la nourriture. Avant notre arrivée à [Roscoff](https://fr.wikipedia.org/wiki/Roscoff), un grain s’annonce. L’enceinte du port est laide, le béton a été largement utilisé. Cet inconvénient est compensé par une marina accueillante constituée d’un ensemble piétonnier qui inclut la capitainerie, les sanitaires, des commerces, une galerie d’art, des bars et restaurants qui partagent une très belle terrasse. Par ailleurs, le [jardin exotique et botanique](https://fr.wikipedia.org/wiki/Jardin_exotique_et_botanique_de_Roscoff) semble d’un grand intérêt, du port l’on aperçoit le piton rocheux Roc'h Hievec, haut de 18 mètres, qui en fait partie.
 
 ## Samedi 08 juillet 2023 – Rangement du bateau et retour à [La Turballe](https://fr.wikipedia.org/wiki/La_Turballe)
-Dès le lever, un remue-ménage se met en place, il est rythmé par le bruit des fermetures éclair des sacs de voyage, Après le petit-déjeuner, nous nous attelons aux rangements et nettoyages, je me concentre sur la cuisine ainsi que sur les équipets et je participe au nettoyage recto-verso des planchers transportés sur le ponton. Alain est hissé en tête de mat pour effectuer la réparation d'un feu de navigation(connectique défectueuse). 
+Dès le lever, un remue-ménage se met en place, il est rythmé par le bruit des fermetures éclair des sacs de voyage, Après le petit-déjeuner, nous nous attelons aux rangements et nettoyages, je me concentre sur la cuisine ainsi que sur les équipets et je participe au nettoyage recto-verso des planchers transportés sur le ponton. Alain est hissé en tête de mat pour effectuer la réparation d'un feu de navigation (connectique défectueuse). 
 
 ![Alain](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/croisiere/alain.JPG)
 
