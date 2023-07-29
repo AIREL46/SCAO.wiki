@@ -7,7 +7,7 @@ Avec Gwenola, nous prenons le train à la gare centrale de Bruxelles à destinat
 
 ## Vendredi 13 mai 2022
 ### Atomium
-En fin de matinée, Gwenola et moi prenons le tramway pour rejoindre l'[Atomium](https://fr.wikipedia.org/wiki/Atomium), il a été construit à l'occasion de l'exposition universelle de 1958. De cette année là, J'ai le souvenir précis de l'avoir visiter en famille. Avec mes parents et Chantal, de Tourcoing où nous habitions, nous avons fait l'aller-retour sur la journée. En complicité avec ma soeur, nous nous étions passionnées de l'usage des escalators qui relient entre eux les neuf atomes. Soixante-quatre ans après, l'intérêt est différent. Nous visitons en détails les salles d'exposition et observons la vue sur la capitale belge. Nous concluons par un excellent repas pris au restaurant panoramique installé dans l'atome le plus haut qui culmine à 102 mètres.
+En fin de matinée, Gwenola et moi prenons le tramway pour rejoindre l'[Atomium](https://fr.wikipedia.org/wiki/Atomium), il a été construit à l'occasion de l'exposition universelle de 1958. De cette année là, j'ai le souvenir précis de l'avoir visiter en famille. Avec mes parents et Chantal, de Tourcoing où nous habitions, nous avons fait l'aller-retour sur la journée. En complicité avec ma soeur, nous nous étions passionnées de l'usage des escalators qui relient entre eux les neuf atomes. Soixante-quatre ans après, l'intérêt est différent. Nous visitons en détails les salles d'exposition et observons la vue sur la capitale belge. Nous concluons par un excellent repas pris au restaurant panoramique installé dans l'atome le plus haut qui culmine à 102 mètres.
 ### Théâtre de la Monaie
 
 Samedi 14 mai 2022
