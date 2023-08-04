@@ -24,3 +24,7 @@ La journée est consacrée au rebond. Je fais la connaissance de Raphaël. Il es
 ## Mercredi 28 juin 2023
 Bruno et Luka sont partis vers 10h. La fête est finie. J’ai sauvegardé quelques fleurs qui sont les derniers témoins de la beauté de ces noces. Le réfrigérateur est plein des restes des agapes. J’ai mangé des fruits de mer et j’ai bu un vin roumain qui s’accordait très bien avec le gâteau nantais. Je m’occupe de laver les parures des lits de la maison et de celle de Soazig, je n’ai jamais fait autant de lessives de ma vie, l’une derrière l’autre ! Je prépare un autre voyage à bord d’un bateau de croisière. Le départ est fixé samedi premier juillet à Douarnenez-Tréboul.
 
+## Voyage de noces - Trois semaines en juillet 2023
+Maisons-Laffitte -> Munich -> Vienne -> Budapest -> Zagreb -> Zadar -> Split -> Dubrovnik -> Italie (Les Pouilles) -> Naples -> Rome -> Gênes -> Maisons-Laffitte.
+
+
