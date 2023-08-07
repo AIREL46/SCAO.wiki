@@ -30,10 +30,18 @@ C’est à Lille, place du Théâtre, au terminus du tramway, que les retrouvail
 Son fils Stéphane témoigne : « Au retour de Papa, en mai 1942, après une scolarisation au collège Saint-Joseph de Lille, nous réintégrons Tourcoing et sommes inscrits avec Jipé (Jean-Pierre) chez les Frères, à proximité de la rue du Brun-Pain, et ce pour deux ans consécutifs. La guerre n’est pas terminée. Un soir, au retour de l’école, la sirène nous avertit de l’imminence d’un bombardement. Respectant la consigne formulée par les parents, nous nous réfugions chez un marchand de parapluies qui nous accueille et nous réconforte. À propos des précautions face aux bombardements, la maison que nous occupions était dotée d’une
 cave, comme toutes celles avoisinantes. La Défense passive recommandait le percement du mur mitoyen de façon, en cas d’effondrement, que nous ayons la possibilité de passer chez le voisin ou la voisine (en l’occurrence Mme Flourens, qui avait deux fils dont l’un était plus âgé que moi) ! »
 
-La famille Leruste-Delescluse de notre père Stéphane est représentée par Amand (05/09/1881-23/12/1945) et Marie-Louise (28/12/1888-01/08/1966) qui ont eu 6 enfants :
-* Renée (13/09/1908-24/12/1973) mariée à Louis Duprez (12/06/1909-?) et ayant eus pour enfants :
+Durant la seconde guerre mondiale, la famille Leruste-Delescluse de notre père Stéphane est représentée par Amand (05/09/1881-23/12/1945) et Marie-Louise (28/12/1888-01/08/1966) qui ont eu 6 enfants :
+* Renée (13/09/1908-24/12/1973) mariée à Louis Duprez (né le 12/06/1909) et ayant eus pour enfants :
   * Dominique (24/11/1934-10/09/1963)
   * Chantal (née le 04/08/1937)
   * Monique (née le 04/05/1941)
-* Stéphane
+* Stéphane (31/05/1910-24/06/1988)
+  * Stéphane (né le 27/05/1934)
+  * Jean-Pierre (19/09/1938-08/07/2008)
+  * Patrick (né le 19/10/1938)
+* André (né le 05/09/1913)
+* Raymond (né le 11/08/1918)
+* Thérèse (14/01/1922-22/04/1983)
+* Emmanuel (21/12/1923-30/08/2002).
+
 
