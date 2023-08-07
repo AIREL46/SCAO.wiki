@@ -43,9 +43,12 @@ Durant la seconde guerre mondiale, la famille Leruste-Delescluse de notre père 
 * Raymond (né le 11/08/1918)
 * Thérèse (14/01/1922-22/04/1983)
 * Emmanuel (Manu) (21/12/1923-30/08/2002).
+
 Dès le début de la drôle de guerre, en septembre 1939, Louis Duprez, Stéphane, André sont mobilisés. Ils sont tous les trois faits prisonniers. Seul Louis s'est évadé dans le courant de l'année 1940.
 Aux environs de la fin de l'année 1939 et du début de l'année 1940, Amand Leruste décide du départ de sa famille à destination de Saint-Vincent-sur-Jard en Vendée. Le moyen de transport est la voiture familiale, sont du voyage, son épouse Marie-Louise, André, Raymond, Thérèse et Manu.
+
 Sans doute un peu plus tard, à l'issue de l'évasion de Louis, il décide de suivre la famille Leruste vers la Vendée, avec Renée, Dominique, Chantal et Monique. Il est vraisemblable qu'Amand soit revenu en voiture à Tourcoing pour transporter Marie, Stéphane, Jean-Pierre et Patrick.
+
 Le 22 juin 1940, à la signature de L'Armistice, l'exode bat son plein. Les populations du département du Nord sont sévérement touchées. Amand a bien anticipé les événements, par contre à cette date la France est coupée en deux par la ligne de démarcation. Au nord, c'est la zone occupée, au sud la zone libre. Il décide alors un nouveau départ vers la zone libre, en Corrèze, à Tulle.
 
 
