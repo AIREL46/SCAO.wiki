@@ -32,8 +32,8 @@ cave, comme toutes celles avoisinantes. La Défense passive recommandait le perc
 
 La famille Leruste-Delescluse de notre père Stéphane est représentée par Amand (05/09/1881-23/12/1945) et Marie-Louise (28/12/1888-01/08/1966) qui ont eu 6 enfants :
 * Renée (13/09/1908-24/12/1973) mariée à Louis Duprez (12/06/1909-?) et ayant eus pour enfants :
- * Dominique (24/11/1934-10/09/1963)
- * Chantal (née le 04/08/1937)
- * Monique (née le 04/05/1941)
+  * Dominique (24/11/1934-10/09/1963)
+  * Chantal (née le 04/08/1937)
+  * Monique (née le 04/05/1941)
 * Stéphane
 
