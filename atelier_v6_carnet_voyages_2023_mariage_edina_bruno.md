@@ -22,9 +22,10 @@ La journée est consacrée au rebond. Je fais la connaissance de Raphaël. Il es
 À 19h, je suis invité par les mariés au restaurant BOCCA SUNSET sur la plage de Pornichet. La mer est belle, les vagues sont formées, le vent souffle, la température est agréable mais rien de trop. Dans la salle, la vue est belle, l’ambiance est apaisante et chaleureuse. Ce dîner réuni principalement la famille d’Édina,  Éléna qui fête ses 70 ans, Mirona, son mari et son fils Alex, Stephan. J’ai prévu un petit cadeau pour Éléna, un pendentif que j’ai acheté à la verrerie d’art de Guérande. Luka a sympathisé avec Alex qui a 18 ans, il lui parle volontiers en anglais. Bruno et  Édina font un petit discours pour adresser leurs remerciements. Le chef du restaurant est roumain, accompagné de son équipe, il apporte le gâteau d’anniversaire en chantant la chanson rituelle en français, puis il exprime ses vœux en roumain. J’apprends que des cadeaux m’attendent chez moi et je remercie les généreux donateurs. Ce dîner est le terme de ces noces. 
 
 ## Mercredi 28 juin 2023
-Bruno et Luka sont partis vers 10h. La fête est finie. J’ai sauvegardé quelques fleurs qui sont les derniers témoins de la beauté de ces noces. Le réfrigérateur est plein des restes des agapes. J’ai mangé des fruits de mer et j’ai bu un vin roumain qui s’accordait très bien avec le gâteau nantais. Je m’occupe de laver les parures des lits de la maison et de celle de Soazig, je n’ai jamais fait autant de lessives de ma vie, l’une derrière l’autre ! Je prépare un autre voyage à bord d’un bateau de croisière. Le départ est fixé samedi premier juillet à Douarnenez-Tréboul.
+Bruno et Luka sont partis vers 10h. La fête est finie. J’ai sauvegardé quelques fleurs qui sont les derniers témoins de la beauté de ces noces. Le réfrigérateur est plein des restes des agapes. J’ai mangé des fruits de mer et j’ai bu un vin roumain qui s’accordait très bien avec le gâteau nantais. Je m’occupe de laver les parures des lits de la maison et de celles de Soazig, je n’ai jamais fait autant de lessives de ma vie, l’une derrière l’autre ! Je prépare un autre voyage à bord d’un bateau de croisière. Le départ est fixé samedi premier juillet à Douarnenez-Tréboul.
 
 ## Voyage de noces - Trois semaines en juillet 2023
 Maisons-Laffitte -> Munich -> Vienne -> Budapest -> Zagreb -> Zadar -> Split -> Dubrovnik -> Italie (Les Pouilles) -> Naples -> Rome -> Gênes -> Maisons-Laffitte.
-
+## Photos
+[Photos](https://9jcuk.r.a.d.sendibm1.com/mk/cl/f/sh/1f8JIKXwHGYoxC5Bgm6mXsGbrB/iQH8movAm0-l)
 
