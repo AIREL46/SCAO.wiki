@@ -23,8 +23,7 @@ Soirée   spéciale Van Gogh     19h Collège des Bernardins (grand amphi) - 20 
 * Visite de l'exposition Nicolas de Staël au musée d'art moderne.
 ## Jeudi 12 octobre 2023 - Les derniers voyages.
 * Visite de l'exposition "Les derniers voyages" au château d'Auvers-sur-Oise.
-## Vendredi 13 octobre 2023 - Conférence inaugurale de l'exposition.
-### Conférence inaugurale de l'exposition au musée d'Orsay
+## Vendredi 13 octobre 2023 - Conférence inaugurale de l'exposition au musée d'Orsay
 * Conférence inaugurale de l'exposition Van Gogh à Auvers-sur-Oise, Emmanuel Coquery, commisaire de l’exposition, conservateur général, directeur du développement culturel et du musée de la Bibliothèque nationale de France. Par des chemins de traverses étayés par des projections et des extraits de la correspondance de Vincent, il introduit progressivement le contenu de l'exposition.
 ## Samedi 14 octobre 2023 - "Van Gogh à Auvers-sur-Oise"
 * Visite de l'exposition Van Gogh à Auvers-sur-Oise au musée d'Orsay [2].
