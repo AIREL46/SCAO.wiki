@@ -10,17 +10,25 @@ Cette série d'événements vient à la suite de cette même exposition qui s'es
 * Cinéma Le Méliès - Le règne animal - Romain Duris.
 ## Lundi 09 octobre 2023 - Soirée spéciale Van Gogh.
 * Cinéma Le Méliès - Le procès Goldman
-* Soirée spéciale Van Gogh organisée par le Figaro hors-série au collège des Bernardins.
+### Soirée spéciale Van Gogh organisée par le Figaro hors-série au collège des Bernardins.
+Soirée   spéciale Van Gogh     19h Collège des Bernardins (grand amphi) - 20 rue de Poissy – Paris   5ème     
+* Commissaire de l’exposition « Van Gogh à Auvers-sur-Oise » du musée d’Orsay, Emmanuel Coquery expliquera comment Van Gogh construit une œuvre consolante, un éloge de la vie.
+* Wouter van der Veen fera revivre le paisible village d’Auvers-sur-Oise, capitale de l’impressionnisme.
+* François-Bernard Michel, président honoraire de l’Académie nationale de médecine et de l’Académie des beaux-arts, évoquera le cas clinique de Van Gogh. 
+* Historienne d’art et enseignante aux Bernardins, Mélina de Courcy nous fera plonger au coeur de son art, en décryptant plusieurs de ses tableaux. 
+* La table ronde sera suivie du spectacle L’homme inspiré, tiré de la correspondance de Vincent, dans lequel le comédien Gérard Rouzier interprétera Van Gogh, en duo avec le philosophe Denis Cocquet, à l’écoute du jaillissement créatif de Van Gogh et en résonance avec d’autres grands inspirés, mystiques ou artistes.
 ## Mardi 10 octobre 2023 - "Van Gogh à Auvers-sur-Oise"
-* Visite de l'exposition Van Gogh à Auvers-sur-Oise au musée d'Orsay.
+* Visite de l'exposition Van Gogh à Auvers-sur-Oise au musée d'Orsay [1].
 ## Mercredi 11 octobre 2023 - Nicolas de Staël.
 * Visite de l'exposition Nicolas de Staël au musée d'art moderne.
 ## Jeudi 12 octobre 2023 - Les derniers voyages.
 * Visite de l'exposition "Les derniers voyages" au château d'Auvers-sur-Oise.
 ## Vendredi 13 octobre 2023 - Conférence inaugurale de l'exposition.
-* Conférence inaugurale de l'exposition au musée d'Orsay.
-## Samedi 14 octobre 2023 - Modigliani
-* Modigliani à l'orangerie
+### Conférence inaugurale de l'exposition au musée d'Orsay
+* Conférence inaugurale de l'exposition Van Gogh à Auvers-sur-Oise, Emmanuel Coquery, commisaire de l’exposition, conservateur général, directeur du développement culturel et du musée de la Bibliothèque nationale de France. Par des chemins de traverses étayés par des projections et des extraits de la correspondance de Vincent, il introduit progressivement le contenu de l'exposition.
+## Samedi 14 octobre 2023 - "Van Gogh à Auvers-sur-Oise"
+* Visite de l'exposition Van Gogh à Auvers-sur-Oise au musée d'Orsay [2].
 ## Dimanche 15 octobre 2023 - Rencontre de Stéphane-Vincent
-## Lundi 16 octobre 2023 - ?
+## Lundi 16 octobre 2023
+* Modigliani à l'orangerie
 ## Mardi 15 octobre 2023 - Voyage de retour
