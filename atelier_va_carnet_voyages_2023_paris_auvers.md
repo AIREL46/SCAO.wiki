@@ -16,7 +16,7 @@ Soirée   spéciale Van Gogh     19h Collège des Bernardins (grand amphi) - 20 
 * Wouter van der Veen, nous fait vivre le paisible village d’Auvers-sur-Oise, capitale de l’impressionnisme.
 * François-Bernard Michel, président honoraire de l’Académie nationale de médecine et de l’Académie des beaux-arts, évoque le cas clinique de Van Gogh. 
 * Historienne d’art et enseignante aux Bernardins, Mélina de Courcy nous plonge au coeur de son art, en décryptant plusieurs de ses tableaux. 
-* La table ronde sera suivie du spectacle L’homme inspiré, tiré de la correspondance de Vincent, dans lequel le comédien Gérard Rouzier interprétera Van Gogh, en duo avec le philosophe Denis Cocquet, à l’écoute du jaillissement créatif de Van Gogh et en résonance avec d’autres grands inspirés, mystiques ou artistes.
+* La table ronde est suivie du spectacle L’homme inspiré, tiré de la correspondance de Vincent, dans lequel le comédien Gérard Rouzier interpréte Van Gogh, en duo avec le philosophe Denis Cocquet, à l’écoute du jaillissement créatif de Van Gogh et en résonance avec d’autres grands inspirés, mystiques ou artistes.
 ## Mardi 10 octobre 2023 - "Van Gogh à Auvers-sur-Oise"
 * Visite de l'exposition Van Gogh à Auvers-sur-Oise au musée d'Orsay [1].
 ## Mercredi 11 octobre 2023 - Nicolas de Staël.
