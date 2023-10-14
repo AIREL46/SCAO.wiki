@@ -11,6 +11,7 @@ Cette série d'événements vient à la suite de cette même exposition qui s'es
 ## Lundi 09 octobre 2023 - Soirée spéciale Van Gogh.
 * Cinéma Le Méliès - Le procès Goldman
 ### Soirée spéciale Van Gogh organisée par le Figaro hors-série au collège des Bernardins.
+![Collège des Bernardins](https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/College_des_Bernardins.jpg/1280px-College_des_Bernardins.jpg)
 Soirée   spéciale Van Gogh     19h Collège des Bernardins (grand amphi) - 20 rue de Poissy – Paris   5ème     
 * Commissaire de l’exposition « Van Gogh à Auvers-sur-Oise » du musée d’Orsay, Emmanuel Coquery explique comment Van Gogh construit une œuvre consolante, un éloge de la vie.
 * Wouter van der Veen, nous fait vivre le paisible village d’Auvers-sur-Oise, capitale de l’impressionnisme.
