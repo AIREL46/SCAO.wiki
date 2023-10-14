@@ -13,7 +13,8 @@ Cette série d'événements vient à la suite de cette même exposition qui s'es
 ### Soirée spéciale Van Gogh organisée par le Figaro hors-série au collège des Bernardins.
 ![Collège des Bernardins](https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/College_des_Bernardins.jpg/1280px-College_des_Bernardins.jpg)
 
-Collège des Bernardins, grande nef, 13 ième siècle, Paris User:Pancrat Source : From Wikimedia Commons, the free media repository
+
+Collège des Bernardins, grande nef, 13 ième siècle, Paris - Source : From Wikimedia Commons - [Collège des Bernardins](https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/College_des_Bernardins.jpg/1280px-College_des_Bernardins.jpg)
 
 Soirée   spéciale Van Gogh     19h Collège des Bernardins (grand amphi) - 20 rue de Poissy – Paris   5ème     
 * Commissaire de l’exposition « Van Gogh à Auvers-sur-Oise » du musée d’Orsay, Emmanuel Coquery explique comment Van Gogh construit une œuvre consolante, un éloge de la vie.
