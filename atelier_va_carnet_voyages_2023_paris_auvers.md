@@ -29,7 +29,7 @@ Cette série d'événements vient à la suite de cette même exposition qui s'es
 ## Mardi 10 octobre 2023 - "Van Gogh à Auvers-sur-Oise"
 * Visite de l'exposition Van Gogh à Auvers-sur-Oise au musée d'Orsay [1].
 ## Mercredi 11 octobre 2023 - Nicolas de Staël.
-[Nicolas de Staël](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/paris_auvers/photos/nicolas_de_stael.pdf)
+![Nicolas de Staël](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/paris_auvers/photos/nicolas_de_stael.png)
 * Visite de l'exposition Nicolas de Staël au musée d'art moderne.
 ## Jeudi 12 octobre 2023 - Les derniers voyages.
 * Visite de l'exposition "Les derniers voyages" au château d'Auvers-sur-Oise.
@@ -41,4 +41,5 @@ Cette série d'événements vient à la suite de cette même exposition qui s'es
 ## Dimanche 15 octobre 2023 - Rencontre de Stéphane-Vincent
 ## Lundi 16 octobre 2023
 * Modigliani à l'orangerie
+![Modigliani](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/paris_auvers/photos/modigliani.png)
 ## Mardi 15 octobre 2023 - Voyage de retour
