@@ -29,9 +29,11 @@ Cette série d'événements vient à la suite de cette même exposition qui s'es
 ## Mardi 10 octobre 2023 - "Van Gogh à Auvers-sur-Oise"
 * Visite de l'exposition Van Gogh à Auvers-sur-Oise au musée d'Orsay [1].
 ## Mercredi 11 octobre 2023 - Nicolas de Staël.
+![Nocolas de Staël](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/paris_auvers/photos/nicolas_de_stael.pdf)
 * Visite de l'exposition Nicolas de Staël au musée d'art moderne.
 ## Jeudi 12 octobre 2023 - Les derniers voyages.
 * Visite de l'exposition "Les derniers voyages" au château d'Auvers-sur-Oise.
+[Pour consulter le journal d'accompagnement de l'exposition](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/paris_auvers/photos/les_derniers_voyages.pdf).
 ## Vendredi 13 octobre 2023 - Conférence inaugurale de l'exposition au musée d'Orsay
 * Conférence inaugurale de l'exposition Van Gogh à Auvers-sur-Oise, Emmanuel Coquery, commisaire de l’exposition, conservateur général, directeur du développement culturel et du musée de la Bibliothèque nationale de France. Par des chemins de traverses étayés par des projections et des extraits de la correspondance de Vincent, il introduit progressivement le contenu de l'exposition. En particulier, l'ensemble des tableaux au format double carré.
 ## Samedi 14 octobre 2023 - "Van Gogh à Auvers-sur-Oise"
