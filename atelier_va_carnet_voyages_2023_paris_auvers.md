@@ -3,6 +3,8 @@
 
 [Vincent Van Gogh - Champ de blé sous des nuages d'orage - juillet 1890 - Source Wikimédia commons](https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Vincent_van_Gogh_-_Wheatfield_under_thunderclouds_-_Google_Art_Project.jpg)
 
+[Fichier de voyage paris_auvers.ods](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/paris_auvers/paris_auvers.ods)
+
 Ce voyage est motivé par une série d'événements centrée sur l'exposition intitulé [**"Van Gogh à Auvers-sur-Oise"**](https://www.musee-orsay.fr/fr/agenda/expositions/van-gogh-auvers-sur-oise) :
 * La soirée spéciale Van Gogh organisée par le Figaro hors-série au collège des Bernardins.
 * La conférence inaugurale de l'exposition au musée d'Orsay.
