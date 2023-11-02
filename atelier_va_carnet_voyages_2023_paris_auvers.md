@@ -45,7 +45,7 @@ Cette série d'événements vient à la suite de cette même exposition qui s'es
 ### Généalogie :
 * [Arbre généalogique ascendant en éventail de Stéphane-Vincent](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/paris_auvers/photos-pour_stephane/arbre_genealogique_stephane_vincent.pdf)
 * [Arbre généalogique descendant de Stéphane-Armand](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/paris_auvers/photos-pour_stephane/arbre_genealogique_stephane_armand.pdf)
-### Trois Œuvres de Stéphane-Vincent
+### Trois œuvres de Stéphane-Vincent :
 ![Ptoto de ma mère](https://static.wixstatic.com/media/306d62_d19f1ba172e24d488ecfa497186bb558~mv2_d_4264_3312_s_4_2.jpg/v1/fill/w_791,h_615,al_c,q_85,usm_0.66_1.00_0.01,enc_auto/306d62_d19f1ba172e24d488ecfa497186bb558~mv2_d_4264_3312_s_4_2.jpg)
 [Stéphane-Vincent Leruste (1960 à Lille) - Photo de ma mère, 2002, Cire sur bois, 87 x 123 cm](https://static.wixstatic.com/media/306d62_d19f1ba172e24d488ecfa497186bb558~mv2_d_4264_3312_s_4_2.jpg/v1/fill/w_791,h_615,al_c,q_85,usm_0.66_1.00_0.01,enc_auto/306d62_d19f1ba172e24d488ecfa497186bb558~mv2_d_4264_3312_s_4_2.jpg)
 
