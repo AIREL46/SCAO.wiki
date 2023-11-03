@@ -1,5 +1,8 @@
 # Voyages à Paris et Auvers-sur-Oise
 ![Jo Bonger](https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Jo_van_Gogh-Bonger%2C_by_Woodbury_and_Page.jpg/800px-Jo_van_Gogh-Bonger%2C_by_Woodbury_and_Page.jpg)
+
+[Johanna Gezina van Gogh, née Bonger (1862-1925)](https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Jo_van_Gogh-Bonger%2C_by_Woodbury_and_Page.jpg/800px-Jo_van_Gogh-Bonger%2C_by_Woodbury_and_Page.jpg)
+
 ![Champ de blé sous des nuages d'orage](https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Vincent_van_Gogh_-_Wheatfield_under_thunderclouds_-_Google_Art_Project.jpg/1920px-Vincent_van_Gogh_-_Wheatfield_under_thunderclouds_-_Google_Art_Project.jpg)
 
 [Vincent Van Gogh - Champ de blé sous des nuages d'orage - juillet 1890 - Source Wikimédia commons](https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Vincent_van_Gogh_-_Wheatfield_under_thunderclouds_-_Google_Art_Project.jpg)
