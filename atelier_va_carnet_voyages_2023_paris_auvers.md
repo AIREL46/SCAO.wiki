@@ -1,4 +1,11 @@
 # Voyages à Paris et Auvers-sur-Oise
+Ce voyage est la suite de celui du mois de mai avec Gwenola, ce cette même année, qui eut pour destination [Paris, Amsterdam et Dublin](https://github.com/AIREL46/SCAO/wiki/atelier_v5_carnet_voyages_2023_paris_amsterdam_dublin). À Amsterdam, au Van Gogh Museum, nous avions vu l'exposition [Van Gogh in Auvers](https://www.vangoghmuseum.nl/en/visit/whats-on/exhibitions/overview-past-exhibitions/van-gogh-in-auvers-sur-oise) qui constituait la manifestation principale du 150ème anniversaire du Van gogh Museum.
+
+C'est cette même exposition Van Gogh à Auvers-sur-Oise qui est ouverte au Musée d'Orsay depuis le 3 octobre 2023 et se cloturera le 4 février 2024.
+
+Conjointement à cette exposition, nos amis Néerlandais ont mis à l'honneur Jo Bonger, la belle-sœur de Vincent et épouse de Théo Van Gogh. Après le décès des deux frères, elle a effectuée un travail considérable qui a valorisé l'oeuvre de Vincent. De notre côté [Anne Richard](https://fr.wikipedia.org/wiki/Anne_Richard), réalise un très beau documentaire [Van Gogh deux mois et une éternité](https://www.musee-orsay.fr/fr/agenda/evenements/documentaire-vincent-van-gogh-deux-mois-et-une-eternite) qui présente l'important travail réalisé par Jo. Les informations nécessaire à la réalisation de ce documentaire trouvent leur origine dans le journal intime de Jo mis à disposition sur un site connexe de celui du Van Gogh Museum.
+
+
 ![Jo Bonger](https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Jo_van_Gogh-Bonger%2C_by_Woodbury_and_Page.jpg/800px-Jo_van_Gogh-Bonger%2C_by_Woodbury_and_Page.jpg)
 
 [Johanna Gezina van Gogh, née Bonger (1862-1925)](https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Jo_van_Gogh-Bonger%2C_by_Woodbury_and_Page.jpg/800px-Jo_van_Gogh-Bonger%2C_by_Woodbury_and_Page.jpg)
