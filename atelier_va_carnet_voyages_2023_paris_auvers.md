@@ -1,5 +1,5 @@
 # Voyages à Paris et Auvers-sur-Oise
-Ce voyage fait suite à celui du mois de mai avec Gwenola, ce cette même année, qui eut pour destination [Paris, Amsterdam et Dublin](https://github.com/AIREL46/SCAO/wiki/atelier_v5_carnet_voyages_2023_paris_amsterdam_dublin). À Amsterdam, au Van Gogh Museum, nous avions vu l'exposition [Van Gogh in Auvers](https://www.vangoghmuseum.nl/en/visit/whats-on/exhibitions/overview-past-exhibitions/van-gogh-in-auvers-sur-oise) qui constituait la manifestation principale du 150ème anniversaire du Van gogh Museum.
+Ce voyage fait suite à celui du mois de mai avec Gwenola, de cette même année, qui eut pour destination [Paris, Amsterdam et Dublin](https://github.com/AIREL46/SCAO/wiki/atelier_v5_carnet_voyages_2023_paris_amsterdam_dublin). À Amsterdam, au Van Gogh Museum, nous avions vu l'exposition [Van Gogh in Auvers](https://www.vangoghmuseum.nl/en/visit/whats-on/exhibitions/overview-past-exhibitions/van-gogh-in-auvers-sur-oise) qui constituait la manifestation principale du 150ème anniversaire du Van gogh Museum.
 
 C'est cette même exposition Van Gogh à Auvers-sur-Oise qui est ouverte au Musée d'Orsay depuis le 3 octobre 2023 et se cloturera le 4 février 2024.
 
