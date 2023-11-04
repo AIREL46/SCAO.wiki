@@ -1,7 +1,11 @@
 # Voyages à Paris et Auvers-sur-Oise
-Ce voyage fait suite à celui du mois de mai avec Gwenola, de cette même année, qui eut pour destination [Paris, Amsterdam et Dublin](https://github.com/AIREL46/SCAO/wiki/atelier_v5_carnet_voyages_2023_paris_amsterdam_dublin). À Amsterdam, au Van Gogh Museum, nous avions vu l'exposition [Van Gogh in Auvers](https://www.vangoghmuseum.nl/en/visit/whats-on/exhibitions/overview-past-exhibitions/van-gogh-in-auvers-sur-oise) qui constituait la manifestation principale du 150ème anniversaire du Van gogh Museum.
+Ce voyage fait suite à celui du mois de mai dernier, avec Gwenola, qui eut pour destinations successives [Paris, Amsterdam et Dublin](https://github.com/AIREL46/SCAO/wiki/atelier_v5_carnet_voyages_2023_paris_amsterdam_dublin). À Amsterdam, au Van Gogh Museum, nous avions vu l'exposition [Van Gogh in Auvers](https://www.vangoghmuseum.nl/en/visit/whats-on/exhibitions/overview-past-exhibitions/van-gogh-in-auvers-sur-oise) qui constituait la manifestation principale du 150ème anniversaire du Van gogh Museum.
 
-C'est cette même exposition Van Gogh à Auvers-sur-Oise qui est ouverte au Musée d'Orsay depuis le 3 octobre 2023 et se cloturera le 4 février 2024.
+C'est cette même exposition Van Gogh à Auvers-sur-Oise qui est ouverte au Musée d'Orsay depuis le 3 octobre 2023 et se cloturera le 4 février 2024. Le tableau ci-dessous _Champ de blé sous des nuages d'orage_ est celui utilisé pour réaliser l'affiche de l'exposition.
+![Champ de blé sous des nuages d'orage](https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Vincent_van_Gogh_-_Wheatfield_under_thunderclouds_-_Google_Art_Project.jpg/1920px-Vincent_van_Gogh_-_Wheatfield_under_thunderclouds_-_Google_Art_Project.jpg)
+
+[Vincent Van Gogh - Champ de blé sous des nuages d'orage - juillet 1890 - Source Wikimédia commons](https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Vincent_van_Gogh_-_Wheatfield_under_thunderclouds_-_Google_Art_Project.jpg)
+
 
 Conjointement à cette exposition, nos amis Néerlandais ont mis à l'honneur Jo Bonger, la belle-sœur de Vincent et épouse de Théo Van Gogh. Après le décès des deux frères, elle a effectuée un travail considérable qui a valorisé l'oeuvre de Vincent. De notre côté [Anne Richard](https://fr.wikipedia.org/wiki/Anne_Richard), réalise un très beau documentaire [Van Gogh deux mois et une éternité](https://www.musee-orsay.fr/fr/agenda/evenements/documentaire-vincent-van-gogh-deux-mois-et-une-eternite) qui présente l'important travail réalisé par Jo. Les informations nécessaire à la réalisation de ce documentaire trouvent leur origine dans le journal intime de Jo mis à disposition sur le [site bongerdiaries.org](https://www.bongerdiaries.org/dagboek_jo_3_section_77).
 
@@ -9,10 +13,6 @@ Conjointement à cette exposition, nos amis Néerlandais ont mis à l'honneur Jo
 ![Jo Bonger](https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Jo_van_Gogh-Bonger%2C_by_Woodbury_and_Page.jpg/800px-Jo_van_Gogh-Bonger%2C_by_Woodbury_and_Page.jpg)
 
 [Johanna Gezina van Gogh, née Bonger (1862-1925)](https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Jo_van_Gogh-Bonger%2C_by_Woodbury_and_Page.jpg/800px-Jo_van_Gogh-Bonger%2C_by_Woodbury_and_Page.jpg)
-
-![Champ de blé sous des nuages d'orage](https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Vincent_van_Gogh_-_Wheatfield_under_thunderclouds_-_Google_Art_Project.jpg/1920px-Vincent_van_Gogh_-_Wheatfield_under_thunderclouds_-_Google_Art_Project.jpg)
-
-[Vincent Van Gogh - Champ de blé sous des nuages d'orage - juillet 1890 - Source Wikimédia commons](https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Vincent_van_Gogh_-_Wheatfield_under_thunderclouds_-_Google_Art_Project.jpg)
 
 [Fichier de voyage paris_auvers.ods](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/paris_auvers/paris_auvers.ods)
 
