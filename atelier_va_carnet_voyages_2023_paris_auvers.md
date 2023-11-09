@@ -55,7 +55,7 @@ Cette série d'événements vient à la suite de cette même exposition qui s'es
 ### Sites Internet :
 * [Site Instagram de Stéphane-Vincent](https://www.instagram.com/stephi137/?utm_source=qr&igshid=MzNlNGNkZWQ4Mg%3D%3D)
 * [Stéphane-Vincent - Mes Jardins](https://sleruste.wixsite.com/mesjardins/about)
-### Généalogie :de
+### Généalogie :
 * [Arbre généalogique ascendant en éventail de Stéphane-Vincent](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/paris_auvers/photos-pour_stephane/arbre_genealogique_stephane_vincent.pdf)
 * [Arbre généalogique descendant de Stéphane-Armand](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/paris_auvers/photos-pour_stephane/arbre_genealogique_stephane_armand.pdf)
 ### Trois œuvres de Stéphane-Vincent :
