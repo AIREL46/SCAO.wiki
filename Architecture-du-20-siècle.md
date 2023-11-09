@@ -58,16 +58,17 @@ hédoniste en Californie.
 1 : Albert Frey (1903 – 1998).
 2 : Richard Neutra : (1892 – 1970).– B : Les case study house program (CSHP) de 1945.
 
-## IV : En Europe, Le Corbusier après 1945.V : Le Brutalisme.
-### A : Le Corbusier et le Brutalisme.
+## IV : En Europe, Le Corbusier après 1945.
+### V : Le Brutalisme.
+#### A : Le Corbusier et le Brutalisme.
 Le Corbusier après 1945, en 1952, la [Cité radieuse de Marseille](https://fr.wikipedia.org/wiki/Cit%C3%A9_radieuse_de_Marseille)
 ![La cité radieuse](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Corbusierhaus_B-Westend_06-2017.jpg/800px-Corbusierhaus_B-Westend_06-2017.jpg)
 Immeuble villas 120 villas superposées
 ![]()
-### B : Le Brutalisme en Angleterre.
-### C : Louis Kahn (1901 – 1974).
-#### 1 : Espaces « servants » et espaces « servis ».
-#### 2 : Une « architecture creuse ».
+#### B : Le Brutalisme en Angleterre.
+#### C : Louis Kahn (1901 – 1974).
+##### 1 : Espaces « servants » et espaces « servis ».
+##### 2 : Une « architecture creuse ».
 ## VI : Frank-Lloyd Wright (1867 – 1959).
 ## VII Le Style international en dehors de l'Amérique du Nord et de l'Europe.
 ### A : Les architectes urbanistes.
