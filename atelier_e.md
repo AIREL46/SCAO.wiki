@@ -7,7 +7,8 @@ L'objet de l'atelier d'écriture est le regroupement chronologique des différen
 ## Outils logiciels
 ### Téléchargement sur Arte.tv, édition et lecture des vidéos
 Pour installer les logiciels, il convient de se référencer au document [Téléchargement des vidéos sur Arte.tv](https://github.com/AIREL46/SCAO/blob/master/atelier_e/outils_logiciels/Livrable-TelechargementArte.pdf).
-Le principe est le suivant :
+
+L'opération s'effectue selon trois phases :
 * Le téléchargement est réalisé à partir  de l'extension du navigateur Firefox [Vidéo Downloader Pro](https://addons.mozilla.org/fr/firefox/addon/video-downloader-pro-firefox/?utm_source=addons.mozilla.org&utm_medium=referral&utm_content=search)
 * L'édition est réalisée à partir du [logiciel de montage vidéo Pitivi](https://doc.ubuntu-fr.org/pitivi)
 * La lecture est réalisée à partir de [VLC media player](https://www.videolan.org/vlc/index.fr.html).
