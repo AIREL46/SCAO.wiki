@@ -10,7 +10,7 @@ Pour installer les logiciels, il convient de se référencer au document [Télé
 Le principe est le suivant :
 * Le téléchargement est réalisé à partir  de l'extension du navigateur Firefox [Vidéo Downloader Pro](https://addons.mozilla.org/fr/firefox/addon/video-downloader-pro-firefox/?utm_source=addons.mozilla.org&utm_medium=referral&utm_content=search)
 * L'édition est réalisée à partir du [logiciel de montage vidéo Pitivi](https://doc.ubuntu-fr.org/pitivi)
-* La lecture est réalisée à partir de [VLC media player](https://www.videolan.org/vlc/index.fr.html)
+* La lecture est réalisée à partir de [VLC media player](https://www.videolan.org/vlc/index.fr.html).
 ### Importation d'une image stockée dans Wikimedia Commons
 * Aller sur le site [commons.wikimedia.org](https://commons.wikimedia.org)
 * A l'aide du moteur de recherche trouver le(s) image(s), par exemple "musée de Tournai"
