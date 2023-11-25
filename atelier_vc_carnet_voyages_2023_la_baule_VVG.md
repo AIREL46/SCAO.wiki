@@ -1,5 +1,5 @@
 # Vendredi 24 novembre 2023
-Dominique Dupuis-Labbé présente l'exposition "Van Gogh à Auvers-sur-Oise Les derniers mois".
+[L'essence de l'Art](http://lessencedelart.fr) organise la conférence de [Dominique Dupuis-Labbé](https://www.babelio.com/auteur/Dominique-Dupuis-Labbe/88310) à propos de l'exposition "Van Gogh à Auvers-sur-Oise Les derniers mois".
 
 [Vidéo de présentation de l'exposition](https://youtu.be/LNk4JhmTvlo)
 
