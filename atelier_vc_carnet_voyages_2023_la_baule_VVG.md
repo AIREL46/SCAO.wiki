@@ -1,6 +1,9 @@
 # Vendredi 24 novembre 2023
 Dominique Dupuis-Labbé présente l'exposition "Van Gogh à Auvers-sur-Oise Les derniers mois".
-[Vidéo de présentation](https://youtu.be/LNk4JhmTvlo)
+
+[Vidéo de présentation de l'exposition](https://youtu.be/LNk4JhmTvlo)
+
+<iframe width="860" height="484" src="https://www.youtube.com/embed/LNk4JhmTvlo" title="EXPOSITION VAN GOGH À AUVERS-SUR-OISE - Bande annonce - FR/EN | Musée d&#39;Orsay" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 
 Cette exposition est la première consacrée aux œuvres produites par Vincent van Gogh (1853-1890) durant les deux derniers mois de sa vie, à Auvers-sur-Oise, près de Paris. En deux mois, le peintre a produit 74 tableaux et 33 dessins, parmi lesquels des œuvres iconiques : Le Docteur Paul Gachet, l’Eglise d’Auvers-sur-Oise ou encore Champ de blé aux corbeaux.
 
