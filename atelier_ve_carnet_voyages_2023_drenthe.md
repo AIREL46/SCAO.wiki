@@ -4,6 +4,8 @@
 [Air France KLM](https://wwws.airfrance.fr/search/summary?activeConnection=1&bookingFlow=LEISURE&cabinClass=ECONOMY&pax=1:0:0:0:0:0:0:0&connections=NTE:A:20231213@1200:AF8336:N:NYS02OLA:ECONOMY%3EAMS:A-AMS:A:20231219@1510:AF8305:N:NYS02OLA:ECONOMY%3ENTE:A)
 
 [Bus à Assen ligne N°1](https://www.qbuzz.nl/english)
+
+[Google map](https://www.google.com/maps/dir//Hooibeemd,+Assen,+Pays-Bas/@53.0095815,6.5579773,12z/data=!4m8!4m7!1m0!1m5!1m1!1s0x47c8259f22da17ab:0xfacf9c74c0948763!2m2!1d6.5882361!2d53.0158294?entry=ttu)
 ![Nederland](https://upload.wikimedia.org/wikipedia/commons/e/ee/Netherlands_relief_location_map.svg)
 
 ![Carte](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe/carte.png)
