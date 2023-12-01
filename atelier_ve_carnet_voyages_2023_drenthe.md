@@ -9,3 +9,10 @@
 
 [Assen (article Wikipédia)](https://fr.wikipedia.org/wiki/Assen)
 
+[Drents Museum - Travelling with Vincent](https://drentsmuseum.nl/en/van-gogh)
+
+[La maison Van Gogh de Drenthe située à Nieuw-Amsterdam/Veenoord](https://www.vangogh-drenthe.nl/fr/la-maison-de-van-gogh-drenthe/)
+
+[En vélo avec Vincent](https://www.visitdrenthe.com/cycling-walking/routes)
+
+[Airbnb](https://www.airbnb.fr/contact_host/41047200/send_message?check_in=2023-12-13&check_out=2023-12-19)
