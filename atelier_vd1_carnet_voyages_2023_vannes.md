@@ -1,0 +1,1 @@
+![Mariano Otero](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/vannes/mariano_otero.png)
