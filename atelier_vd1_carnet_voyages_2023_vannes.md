@@ -18,7 +18,7 @@ La troisième partie est dédiée au reste de la collection permanente. Deux tab
 
 [Flavien Peslin - Jeune Bretonne](https://upload.wikimedia.org/wikipedia/commons/2/24/Flavien_Peslin_-_Jeune_Bretonne.jpg)
 
-Sur le chemin du retour, nous faisons une halte au manoir de Bonnervo, à proximité de Theix, où Geneviève Asse a séjournée, avec son frère jumeau Michel, durant son enfance.
+Sur le chemin du retour, nous faisons une halte au manoir de Bonnervo, propriété familiale à proximité de Theix, où Geneviève Asse a séjourné, avec son frère jumeau Michel, durant son enfance.
 
 ![Manoir de Bonnervo](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/vannes/manoir_bonnervo.jpg)
 
