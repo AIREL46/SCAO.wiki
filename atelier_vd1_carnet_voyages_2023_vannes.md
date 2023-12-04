@@ -12,7 +12,7 @@ La deuxième partie est dédié à [Geneviève Asse (article Wikipédia)](https:
 
 [Geneviève Asse (1923-2021) - Stéle assemblage 2003 - Huile sur toile _ Musée de Vannes](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/vannes/genevieve_asse.png)
 
-La troisième partie est dédiée au reste de la collection permanente. Deux tableaux sont remarquables. Celui de d'Eugène Delacroix, Le Christ sur la croix et celui de [Flavien Peslin (article Wikipédia)](https://fr.wikipedia.org/wiki/Flavien-Louis_Peslin), la jeune Bretonne.
+La troisième partie est dédiée au reste de la collection permanente. Deux tableaux sont remarquables. Celui d'Eugène Delacroix, Le Christ sur la croix et celui de [Flavien Peslin (article Wikipédia)](https://fr.wikipedia.org/wiki/Flavien-Louis_Peslin), la jeune Bretonne.
 
 ![Flavien Peslin - Jeune Bretonne](https://upload.wikimedia.org/wikipedia/commons/2/24/Flavien_Peslin_-_Jeune_Bretonne.jpg)
 
