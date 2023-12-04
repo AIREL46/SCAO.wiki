@@ -1,5 +1,5 @@
 # Dimanche 3 décembre 2023 - Vannes - La cohue
-Avec Marie, nous sommes allés à vannes avec l'intention de visiter le [Musée des Beaux-Arts La Cohue](https://fr.wikipedia.org/wiki/Mus%C3%A9e_des_Beaux-Arts_La_Cohue_de_Vannes). L'artiste la plus à l'honneur est [Geneviève Asse (article Wikipédia)](https://fr.wikipedia.org/wiki/Genevi%C3%A8ve_Asse).
+Avec Marie, nous sommes allés à Vannes avec l'intention de visiter le [Musée des Beaux-Arts La Cohue](https://fr.wikipedia.org/wiki/Mus%C3%A9e_des_Beaux-Arts_La_Cohue_de_Vannes). L'artiste la plus à l'honneur est [Geneviève Asse (article Wikipédia)](https://fr.wikipedia.org/wiki/Genevi%C3%A8ve_Asse).
 
 La première partie du musée est dédié à une exposition temporaire du peintre espagnol [Mariano Otero (article Wikipédia)](https://fr.wikipedia.org/wiki/Mariano_Otero).
 
