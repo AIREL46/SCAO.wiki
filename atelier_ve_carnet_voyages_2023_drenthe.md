@@ -1,4 +1,8 @@
 # Drenthe
+[Fichier de voyage (ods)](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe/assen.ods)
+
+[Fichier de voyage (pdf)](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe/assen.pdf)
+
 [Train](https://www.ns.nl/en/)
 
 [Air France KLM](https://wwws.airfrance.fr/search/summary?activeConnection=1&bookingFlow=LEISURE&cabinClass=ECONOMY&pax=1:0:0:0:0:0:0:0&connections=NTE:A:20231213@1200:AF8336:N:NYS02OLA:ECONOMY%3EAMS:A-AMS:A:20231219@1510:AF8305:N:NYS02OLA:ECONOMY%3ENTE:A)
