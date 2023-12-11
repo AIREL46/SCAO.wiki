@@ -1,7 +1,7 @@
 # Drenthe
 [Fichier de voyage (ods)](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe/assen.ods)
 
-[Fichier de voyage (pdf)](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe/assen.pdf)
+[Fichier de voyage (pdf)](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe/Assen.pdf)
 
 [Train](https://www.ns.nl/en/)
 
