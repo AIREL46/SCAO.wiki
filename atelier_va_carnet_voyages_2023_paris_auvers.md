@@ -45,6 +45,8 @@ Cette série d'événements vient à la suite de cette même exposition qui s'es
 ![Nicolas de Staël](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/paris_auvers/photos/nicolas_de_stael.png)
 * Visite de l'exposition Nicolas de Staël au musée d'art moderne.
 ## Jeudi 12 octobre 2023 - **"Van Gogh - Les derniers voyages"**
+![Maison du Dr Gachet](https://fr.wikipedia.org/wiki/Auvers-sur-Oise#/media/Fichier:La_Maison_du_Docteur_Gachet_%C3%A0_Auvers,_par_Paul_C%C3%A9zanne.jpg)
+[Paul Cézanne (1839-1906) - Maison du Dr Gachet (Paris, Musée d'Orsay)](https://fr.wikipedia.org/wiki/Auvers-sur-Oise#/media/Fichier:La_Maison_du_Docteur_Gachet_%C3%A0_Auvers,_par_Paul_C%C3%A9zanne.jpg)
 * Visite de l'exposition "Les derniers voyages" au château d'Auvers-sur-Oise.
 [Pour consulter le journal d'accompagnement de l'exposition](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/paris_auvers/photos/les_derniers_voyages.pdf).
 
