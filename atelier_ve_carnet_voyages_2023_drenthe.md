@@ -1,6 +1,20 @@
 # Drenthe du 13/12 au 19/12/2023
 Ce voyage est motivé par l'exposition "Travelling with Vincent" à Assen qui relate la courte période que Vincent a passé dans la province de la Drenthe de septembre à novembre 1883. Cette exposition fête le 140ème anniversaire de l'arrivée de Vincent dans cette province. Assen est situé au nord/est d'Amsterdam, à environ 200 km, accessible en train Inter-cités qui met 2 heures au départ de l'aéroport de Schiphol. Cette période est précédée par [celle de La Haye](https://fr.wikipedia.org/wiki/Vincent_van_Gogh#La_Haye) durant laquelle il a coexisté avec Sien. Et suivie  par un retour chez ses parents installés à [Nuenem](https://fr.wikipedia.org/wiki/Nuenen,_Gerwen_en_Nederwetten).
 
+## 13 décembre 2023
+Marie me conduit à l'aéroport.
+
+En route pour Assen aux Pays-Bas, de la fenêtre du train inter-cités, j'aperçois une campagne désertique entrecoupée de canaux. Quelques éoliennes rappellent que nous sommes au 21ème siècle. La terre regorge d'eau. Les canaux sont à leur plus haut niveau. Les couleurs sont variables : du vert, du jaune, du brun. Par ci, par là, quelques annimaux, des moutons en particulier, s'aliment avec ce que la végétation leur donnent. Tantôt des terres innondées embellissent le paysage. Le train a du retard, la correspondance à Zwolle prévoit 2 minutes pour effectuer le changement, dans les faits, 45 secondes suffiront car les quais sont en vis à vis. Le paysage reste inchangé, nous pénétrons dans la province de la Drenthe et la nuit commence à tomber. Assen est proche, les éclairages s'allument, je ne verrai pas ces premiers paysages.
+
+Voyager permet de se vider la tête pour laisser la place à des idées neuves. En me projetant vers l'été prochain, je pense à un voyage en vélo. Dans un premier temps, je vais prospecter chez un loueur de vélos pour voir quel modèle me conviendrait. L'aspect important est le transport des bagages. En premier mon respirateur, le linge peut-être réduit à l'indispensable et les affaires de toilette aussi. Il faut de change de smartphone, le mien est complétement obsolète. La fonction essentielle est le GPS indispensable pour se déplacer, localisr les chambres d'hôtes et les musées.
+## 14 décembre 2023
+## 15 décembre 2023
+## 16 décembre 2023
+## 17 décembre 2023
+## 18 décembre 2023
+## 19 décembre 2023
+
+
 [Fichier de voyage (ods)](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe/assen.ods)
 
 [Fichier de voyage (pdf)](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe/Assen.pdf)
