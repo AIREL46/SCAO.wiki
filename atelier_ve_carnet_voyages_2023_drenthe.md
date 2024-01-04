@@ -6,10 +6,16 @@ En septembre 1883, après un long voyage en train depuis La Haye, Vincent arrive
 Les trois tableaux les plus connus de cette période sont :
 ![Bateau tourbière avec deux personnages](https://upload.wikimedia.org/wikipedia/commons/3/33/Van_Gogh_-_Torfboot_mit_zwei_Figuren.jpeg)
 [Source : Wikimédia - Vincent van Gogh (1853-1890) - Bateau tourbière avec deux personnages -  Octobre 1883 - Musée régional de Drenthe, Assen](https://upload.wikimedia.org/wikipedia/commons/3/33/Van_Gogh_-_Torfboot_mit_zwei_Figuren.jpeg)
+
+
 ![Vincent van Gogh (1853-1890) - Paysan brûlant les mauvaises herbes - Octobre 1883 - Musée régional de Drenthe, Assen](https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Van_Gogh_-_Bauer%2C_Unkraut_verbrennend.jpeg/1024px-Van_Gogh_-_Bauer%2C_Unkraut_verbrennend.jpeg)
 [Source : Wikimédia - Vincent van Gogh (1853-1890) - Paysan brûlant les mauvaises herbes - Octobre 1883 - Musée régional de Drenthe, Assen](https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Van_Gogh_-_Bauer%2C_Unkraut_verbrennend.jpeg/1024px-Van_Gogh_-_Bauer%2C_Unkraut_verbrennend.jpeg)
+
+
 ![Source : Wikiart.org - Vincent van Gogh (1853-1890) - Drawbridge in Nieuw-Amsterdam - Octobre 1883 - Groninger Museum, Groningen, Netherlands](https://uploads7.wikiart.org/images/vincent-van-gogh/drawbridge-in-nieuw-amsterdam-1883(1).jpg!Large.jpg)
 [Source : Wikiart.org - Vincent van Gogh (1853-1890) - Drawbridge in Nieuw-Amsterdam - Octobre 1883 - Groninger Museum, Groningen, Netherlands](https://uploads7.wikiart.org/images/vincent-van-gogh/drawbridge-in-nieuw-amsterdam-1883(1).jpg!Large.jpg)
+
+
 ## 13 décembre 2023
 Marie me conduit à l'aéroport.
 
