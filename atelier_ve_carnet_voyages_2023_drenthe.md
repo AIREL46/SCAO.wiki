@@ -6,6 +6,7 @@ En septembre 1883, après un long voyage en train depuis La Haye, Vincent arrive
 Aujourd'hui, [La Maison de Van Gogh Drenthe](https://www.vangogh-drenthe.nl/fr/la-maison-de-van-gogh-drenthe/) qu'il a habité se visite. Malheureusement, compte-tenu de la liaison compliqué (3 bus successifs) à partir d'Assen, je ne l'ai pas visitée.
 
 Les trois tableaux les plus connus de cette période sont :
+
 ![Source Wikimédia - Vincent van Gogh (1853-1890) - Deux femmes dans la lande - Octobre 1883 - Amsterdam Van Gogh Museum](https://upload.wikimedia.org/wikipedia/commons/7/7e/Twee_vrouwen_in_het_veen_-_s0129V1962_-_Van_Gogh_Museum.jpg)
 [Source Wikimédia - Vincent van Gogh (1853-1890) - Deux femmes dans la lande - Octobre 1883 - Amsterdam Van Gogh Museum](https://upload.wikimedia.org/wikipedia/commons/7/7e/Twee_vrouwen_in_het_veen_-_s0129V1962_-_Van_Gogh_Museum.jpg)
 
