@@ -2,7 +2,10 @@
 Ce voyage est motivé par l'exposition "Travelling with Vincent" à Assen qui relate la courte période que Vincent a passé dans la province de la Drenthe de septembre à novembre 1883. Cette exposition fête le 140ème anniversaire de l'arrivée de Vincent dans cette province. Assen est situé au nord/est d'Amsterdam, à environ 200 km, accessible en train Inter-cités qui met 2 heures au départ de l'aéroport de Schiphol. Cette période est précédée par [celle de La Haye](https://fr.wikipedia.org/wiki/Vincent_van_Gogh#La_Haye) durant laquelle il a coexisté avec Sien. Et suivie  par un retour chez ses parents installés à [Nuenem](https://fr.wikipedia.org/wiki/Nuenen,_Gerwen_en_Nederwetten).
 
 En septembre 1883, après un long voyage en train depuis La Haye, Vincent arrive à Hoogeveen où il prend une chambre chez un employé de chemin de fer. La ressource principale est la tourbe qui est appréciée comme moyen de chauffage. Il découvre un pays qui l'enchante : "_Tout est beau ici où qu'on aille_". Les masures des paysans sont recouvertent de gazon et des barges chargées de tourbe sont tirées par des hommes, des femmes, des enfants et des chevaux. Le pays l'enchante mais l'accueil n'est pas très chaleureux. Au début du mois d'octobre, il rejoint Nieuw-Amsterdam/Veenoord par voie fluviale, sur le canal qui relie les deux communes, il est transporté par un [coche d'eau](https://fr.wikipedia.org/wiki/Coche_(bateau)). A Nieuw-Amsterdam, il trouve une chambre, c'est le paradis, il est au bout du monde. L'isolement de l'endroit l'obligera à retourner régulièrement à Hoogeveen pour retirer ses mandats postaux. 
-![Coche d'eau](https://upload.wikimedia.org/wikipedia/commons/8/8e/Teken-college-trekschuit.JPG)
+
+![Intérieur d'un coche d'eau néerlandais appelé « trekschuit » (1760)](https://upload.wikimedia.org/wikipedia/commons/8/8e/Teken-college-trekschuit.JPG)
+
+[Source Wikimédia - Intérieur d'un coche d'eau néerlandais appelé « trekschuit » (1760)](https://upload.wikimedia.org/wikipedia/commons/8/8e/Teken-college-trekschuit.JPG)
 
 Aujourd'hui, [La Maison de Van Gogh Drenthe](https://www.vangogh-drenthe.nl/fr/la-maison-de-van-gogh-drenthe/) qu'il a habité se visite. Malheureusement, compte-tenu de la liaison compliqué (3 bus successifs) à partir d'Assen, je ne l'ai pas visitée.
 
