@@ -7,7 +7,13 @@ En septembre 1883, après un long voyage en train depuis La Haye, Vincent arrive
 
 [Source Wikimédia - Intérieur d'un coche d'eau néerlandais appelé « trekschuit » (1760)](https://upload.wikimedia.org/wikipedia/commons/8/8e/Teken-college-trekschuit.JPG)
 
+Durant son séjour à Nieuw-Amsterdam, un jour où son logeur doit se rendre au marché d'Assen, Vincent décide de faire un bout de chemin en sa compagnie. Il veut découvrir le village de Zweeloo, à vingt kilomêtres de là. Le peintre allemand [Max Liebermann](https://fr.wikipedia.org/wiki/Max_Liebermann) y a peint des lavandières dans un verger. Vincent veut voir cet endroit qui a inpiré le peintre, et peut-être l'artiste lui-même, car le bruit court qu'il est revenu dans la région. Les deux hommes partent au milieu de la nuit. Vincent arrive à Zeeloo à six heures du matin. Il apprend que Liebermann ne s'y trouve qu'en été, mais il trouve le petit verger en question et en fait un croquis.
+
+![Source Wikimédia - Max Liebermann (1847-1935) - La blanchisserie peinte à Zweeloo (1882/1883) fait partie des nouvelles acquisitions des musées ouest-allemands à l'après-guerre, son acquéreur étant le Wallraf-Richartz-Museum à Cologne.](https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Die_Rasenbleiche.jpg/1280px-Die_Rasenbleiche.jpg)
+
 Aujourd'hui, [La Maison de Van Gogh Drenthe](https://www.vangogh-drenthe.nl/fr/la-maison-de-van-gogh-drenthe/) qu'il a habité se visite. Malheureusement, compte-tenu de la liaison compliqué (3 bus successifs) à partir d'Assen, je ne l'ai pas visitée.
+
+
 
 Les trois tableaux les plus connus de cette période sont :
 
