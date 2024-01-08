@@ -17,7 +17,7 @@ Aujourd'hui, [La Maison de Van Gogh Drenthe](https://www.vangogh-drenthe.nl/fr/l
 
 
 
-Les trois tableaux les plus connus de cette période sont :
+Les quatre tableaux les plus connus de cette période sont :
 
 ![Source Wikimédia - Vincent van Gogh (1853-1890) - Deux femmes dans la lande - Octobre 1883 - Amsterdam Van Gogh Museum](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe/Twee_vrouwen_in_het_veen_-_s0129V1962_-_Van_Gogh_Museum.jpg)
 
