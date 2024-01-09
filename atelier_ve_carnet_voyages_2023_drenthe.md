@@ -66,6 +66,7 @@ Je vais voir pour la deuxième fois l'exposition "Travelling with Vincent". Les 
 * au mois de novembre, écrite à Zeeloo, le 01.
 * au mois de novembre, écrites à Niew-Amsterdam, le 05, 08, 11, 12/13 et 26.
 * au mois de décembre, écrite à Niew-Amsterdam, le 07.
+
 Le spectacle immersif est projeté en boucle. Quand vous avez traversé le wagon de chemin de fer, une sortie sur votre droite vous permet de pénêtrer dans la deuxième partie de la salle qui est subdivisée en 5 salons de thèmes et de couleurs différents :
 * **Sol & Air** (Grond & Lucht), gris légèrement violet.
 * **Clair & foncé** (Licht & Donker), ocre.
