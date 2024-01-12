@@ -73,6 +73,7 @@ Le spectacle immersif est projeté en boucle. Quand vous avez traversé le wagon
 * Gris soutenu pour **Homme** (Mens).
 * Vert pour **Maison** (Huis).
 * Rouge pour **Tourbe & gazon** (Veen & Turf).
+![Couleur par thème](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe/couleurs/couleur_par_theme.png)
 
 ## Lundi 18 décembre 2023
 ## Mardi 19 décembre 2023
