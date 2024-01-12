@@ -76,6 +76,8 @@ Le spectacle immersif est projeté en boucle. Quand vous avez traversé le wagon
 ![Couleur par thème](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe/couleurs/couleur_par_theme.png)
 
 [Couleur par thème](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe/couleurs/couleur_par_theme.png)
+
+Sur les murs latéraux de chacun, des 5 salons, sont accrochés les œuvres des artistes contemporains, tandis que sur le mur facial  sont accrochés les œuvres de Vincent.
 ## Lundi 18 décembre 2023
 ## Mardi 19 décembre 2023
 
