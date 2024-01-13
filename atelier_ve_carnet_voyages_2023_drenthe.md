@@ -119,10 +119,10 @@ La **seconde** est le portrait de Vincent par John Russel représenté ci-dessou
 La **troisième** est une estampe japonaise :
 ![source : Wikimédia - Vincent Van Gogh (1853-1890) - La Courtisane (1887) - Amsterdam Van Gogh Museum](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Courtisane_%28naar_Eisen%29_-_s0116V1962_-_Van_Gogh_Museum.jpg/800px-Courtisane_%28naar_Eisen%29_-_s0116V1962_-_Van_Gogh_Museum.jpg)
 
-[source : Wikimédia - Vincent Van Gogh (1853-1890) - La Courtisane (1887) - Amsterdam Van Gogh Museum](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Courtisane_%28naar_Eisen%29_-_s0116V1962_-_Van_Gogh_Museum.jpg/800px-Courtisane_%28naar_Eisen%29_-_s0116V1962_-_Van_Gogh_Museum.jpg)
+[Source : Wikimédia - Vincent Van Gogh (1853-1890) - La Courtisane (1887) - Amsterdam Van Gogh Museum](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Courtisane_%28naar_Eisen%29_-_s0116V1962_-_Van_Gogh_Museum.jpg/800px-Courtisane_%28naar_Eisen%29_-_s0116V1962_-_Van_Gogh_Museum.jpg)
 
 La **quatrième** est le Zouave :
-![Source : wikimédia - Vincent Van Gogh (1853-1890) - Le Zouave (juin 1988) - Van Gogh Museum](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Courtisane_%28naar_Eisen%29_-_s0116V1962_-_Van_Gogh_Museum.jpg/800px-Courtisane_%28naar_Eisen%29_-_s0116V1962_-_Van_Gogh_Museum.jpg)
+![Source : wikimédia - Vincent Van Gogh (1853-1890) - Le Zouave (juin 1988) - Van Gogh Museum](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Van_Gogh_-_Der_Zuave_%28Halbfigur%29.jpeg/800px-Van_Gogh_-_Der_Zuave_%28Halbfigur%29.jpeg)
 
 [Source : wikimédia - Vincent Van Gogh (1853-1890) - Le Zouave (juin 1988) - Van Gogh Museum](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Courtisane_%28naar_Eisen%29_-_s0116V1962_-_Van_Gogh_Museum.jpg/800px-Courtisane_%28naar_Eisen%29_-_s0116V1962_-_Van_Gogh_Museum.jpg)
 
