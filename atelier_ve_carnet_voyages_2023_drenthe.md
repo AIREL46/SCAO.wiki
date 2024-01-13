@@ -82,7 +82,7 @@ Sur les murs latéraux de chacun, des 5 salons, sont accrochés les œuvres des 
 
 A l'issue de l'exposition, je décide d'aller déjeuner au Grand Café car le Glühwein m'a laissé une bonne impression. Le Glühwein me rappelle le souvenir de ma première cuite, j'avais treize ans, en Allemagne, avec mes parents, Chantal et Bernard au camping de [Bad Liebenzell](https://en.wikipedia.org/wiki/Bad_Liebenzell). Le flirt de Chantal, c'était Toto la brosse. Il nous avait organisé une soirée pas triste arrosée de Glühwein de sa préparation. J'en avais bu avec excès et le résultat fut conséquent ! Nous sommes dimanche, la salle de restaurant est bondée, je choisis la seule table restée disponible, c'est une table surélevée, une sorte de perchoir d'où je domine toute la salle. Avec le serveur, j'ai d'abord négocié une carte en anglais, que j'ai obtenu, je me suis arrêté sur la ligne steack, je lui ai parlé de l'américain, après un moment de rélexion, il m'a dit filet américain, je lui ai dit oui, il m'a dit non, c'est encore raté et je me suis rabattu sur le steack classique.
 ## Lundi 18 décembre 2023
-Après le trajet en train à destination de Amsterdam Zuid, je prends le tramway pour rejoindre le Museumplein. j'ai un peu de temps devant moi avant de visiter l'exposition "Along the Seine (Les bords de Seine" et je décide d'aller au Blushing. Assis confortablement, je mêne une réflexion sur la communication verbale et la pratique des langues étrangères. Pour le Néerlandais, je me limite à quelques mots indispensables. En particulier, ceux utilisés par les tranports publiques : station (la gare), spoor (le quai), Alsjeblieft (SVP), Dankjewel (merci), Straat (la rue), weg (la route). Pour l'anglais, la majorité de la population néerlandaise le maîtrise. de mon côté et de part mes activités professionnelles antérieures, je l'ai pratiqué et  perfectionné pour parvenir à un niveau de conversation très usuelle en utilisant un vocabulaire simple. Ce niveau me permet de me sortir de situations simples. J'ai beaucoup regardé les films américains en version original ce qui m'a permis d'en améliorer sa compréhension. Je rejoins l'exposition, l'époque concernée est 1886-1888, après un long séjour à Nuenen chez ses parents suivi d'un bref séjour à Anvers, Vincent rejoint son frère Théo à paris. Ce dernier le présente à plusieurs peintres impressionnistes comme Paul Signac, Georges Seurat et Paul Gauguin. Vincent peint aux bords de la Seine, bien souvent à proximité des ponts de comme à Asnières, Gennevilliers, Clichy ainsi que sur l'île de la Jatte.
+Après le trajet en train à destination de Amsterdam Zuid, je prends le tramway pour rejoindre le Museumplein. j'ai un peu de temps devant moi avant de visiter l'exposition "Along the Seine (Les bords de Seine)" et je décide d'aller au Blushing. Assis confortablement, je mêne une réflexion sur la communication verbale et la pratique des langues étrangères. Pour le Néerlandais, je me limite à quelques mots indispensables. En particulier, ceux utilisés par les tranports publiques : station (la gare), spoor (le quai), Alsjeblieft (SVP), Dankjewel (merci), Straat (la rue), weg (la route). Pour l'anglais, la majorité de la population néerlandaise le maîtrise. de mon côté et de part mes activités professionnelles antérieures, je l'ai pratiqué et  perfectionné pour parvenir à un niveau de conversation très usuelle en utilisant un vocabulaire simple. Ce niveau me permet de me sortir de situations simples. J'ai beaucoup regardé les films américains en version original ce qui m'a permis d'améliorer ma compréhension du dialogue. Je rejoins l'exposition, l'époque concernée est 1886-1888, après un long séjour à Nuenen chez ses parents suivi d'un bref séjour à Anvers, Vincent rejoint son frère Théo à Paris. Ce dernier le présente à plusieurs peintres impressionnistes comme Paul Signac, Georges Seurat et Paul Gauguin. Vincent peint aux bords de la Seine, bien souvent à proximité des ponts de comme à Asnières, Gennevilliers, Clichy ainsi que sur l'île de la Jatte.
 ![Source Wikimédia - Vincent van Gogh (1853-1890), Bridges Across the Seine at Asnières, 1887, Emil Bührle Collection, on long-term loan at the Kunsthaus Zürich](https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Vincent_van_Gogh_-_Bridges_across_the_Seine_at_Asnieres.jpg/1024px-Vincent_van_Gogh_-_Bridges_across_the_Seine_at_Asnieres.jpg)
 
 [Source Wikimédia Vincent van Gogh (1853-1890), Bridges Across the Seine at Asnières, 1887, Emil Bührle Collection, on long-term loan at the Kunsthaus Zürich](https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Vincent_van_Gogh_-_Bridges_across_the_Seine_at_Asnieres.jpg/1024px-Vincent_van_Gogh_-_Bridges_across_the_Seine_at_Asnieres.jpg)
@@ -94,10 +94,37 @@ Ce tableau est celui représenté sur l'affiche de l'exposition. Un autre qui ri
 
 C'est la première fois que je vois ce tableau, il est relativement simple, la végétation domine, sur la Seine en arrière-plan, le vent fouette cette végétation en la mettannt en mouvement, il suffit de regarder pour s'apercevoir que c'est bien un Van Gogh, il n'y a pas d'erreur possible, c'est un tableau qui parle !
 
-Après cette exposition temporaire, j'ai revu rapidement la permanente. Je me suis attardé sur les mangeurs de pommes de terre ainsi que sur les portraits de la phase préparatoire de ce même tableau. Dans la galerie de portraits, j'ai noté sur mon petit notebook le découpage de la vie de Vincent en douze périodes successives. Je pense qu'il me faudrait les apprendre par coeur en vue de mémoriser les principaux jalons de sa vie et en associant à chaque site géographique les tableaux qu'il a peints.
+Après cette exposition temporaire, j'ai revu rapidement la permanente. Je me suis attardé sur les mangeurs de pommes de terre ainsi que sur les portraits de la phase préparatoire de ce même tableau. Dans la galerie des portraits, j'ai noté quatre choses sur mon petit notebook. **La première**, c'est le découpage de la vie de Vincent en douze périodes successives. Je pense qu'il me faudrait les apprendre par coeur en vue de mémoriser les principaux jalons de sa vie et en associant à chaque site géographique les tableaux qu'il a peints.
 ![Source : Wikimédia - Vincent Van Gogh (1853-1890) - Les mangeurs de pommes de terre (avril 1885) - Amsterdam Van Gogh Museum](https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/The_Potato_Eaters_-_My_Dream.jpg/1280px-The_Potato_Eaters_-_My_Dream.jpg)
 
 [Source : Wikimédia - Vincent Van Gogh (1853-1890) - Les mangeurs de pommes de terre (avril 1885) - Amsterdam Van Gogh Museum](https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/The_Potato_Eaters_-_My_Dream.jpg/1280px-The_Potato_Eaters_-_My_Dream.jpg)
+
+Voici la liste des périodes :
+* 1853-1869 Zundert
+* 1869-1876 Den Haag, London and Paris
+* 1878-1880 Borinage
+* 1881 Etten
+* 1881 Den Haag
+* 1883 Drenthe
+* 1883-1885 Nuenen
+* 1885 Anvers
+* 1886-1888 Paris
+* 1888 Arles
+* 1889 Saint-Rémy de Provence
+* 1890 Auvers-sur-Oise.
+
+La **seconde** est le portrait de Vincent par John Russel représenté ci-dessous :
+![Source Wikimédia - John Russel (1853-1930) - Portait de Vincent Van Gogh (1886) - Amsterdam Van Gogh Museum](https://upload.wikimedia.org/wikipedia/commons/1/19/John_Peter_Russell%2C_Vincent_van_Gogh%2C_1886.jpg)
+
+La **troisième** est une estampe japonaise :
+![source : Wikimédia - Vincent Van Gogh (1853-1890) - La Courtisane (1887) - Amsterdam Van Gogh Museum](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Courtisane_%28naar_Eisen%29_-_s0116V1962_-_Van_Gogh_Museum.jpg/800px-Courtisane_%28naar_Eisen%29_-_s0116V1962_-_Van_Gogh_Museum.jpg)
+
+[source : Wikimédia - Vincent Van Gogh (1853-1890) - La Courtisane (1887) - Amsterdam Van Gogh Museum](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Courtisane_%28naar_Eisen%29_-_s0116V1962_-_Van_Gogh_Museum.jpg/800px-Courtisane_%28naar_Eisen%29_-_s0116V1962_-_Van_Gogh_Museum.jpg)
+
+La **quatrième** est le Zouave :
+![Source : wikimédia - Vincent Van Gogh (1853-1890) - Le Zouave (juin 1988) - Van Gogh Museum](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Courtisane_%28naar_Eisen%29_-_s0116V1962_-_Van_Gogh_Museum.jpg/800px-Courtisane_%28naar_Eisen%29_-_s0116V1962_-_Van_Gogh_Museum.jpg)
+
+[Source : wikimédia - Vincent Van Gogh (1853-1890) - Le Zouave (juin 1988) - Van Gogh Museum](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Courtisane_%28naar_Eisen%29_-_s0116V1962_-_Van_Gogh_Museum.jpg/800px-Courtisane_%28naar_Eisen%29_-_s0116V1962_-_Van_Gogh_Museum.jpg)
 
 ## Mardi 19 décembre 2023
 
