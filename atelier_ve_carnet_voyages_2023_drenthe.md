@@ -59,15 +59,18 @@ En contraste avec ce que je viens de décrire, aujourd'hui mon bus a quatre minu
 ## Samedi 16 décembre 2023
 
 ![Crédit photo 1 : Régis leruste - Peinture réalisée sur une vitrine par un artiste régional](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe/vvg_1.JPG)
+
 [Crédit photo 1 : Régis leruste - Peinture réalisée sur une vitrine par un artiste régional](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe/vvg_1.JPG)
 
 
 Je commence la journée au supermarché Jumbo. Je profite de la gratuité de la cafétaria. La prestation est simple : café et thé ainsi que sucre et lait en poudre. En buvant ma tasse de thé, je m'imprègne de l'ambiance de l'endroit. Les gens font leurs courses de Noël, l'ambiance est sereine, l'endroit est vaste et évite ainsi toute bousculade. Je suis à côté du rayon sapins de Noël, un client enmène un mini-sapin ainsi que quelques décorations. En bus, je rejoins ensuite le centre historique. Aux abords du Grand Café, l'accueil est chaleureux, un verre de Glühwein (vin chaud) m'est offert. C'est acoolisé mais rien de tel pour vous mettre dans l'ambiance ! Mon objectif est de visiter ce centre historique tout en complétant ma collection de photos de peintures sur vitrines. Celles qui sont peintes par des artistes locaux inspirés par Vincent. Je déambule à leurs recherches et je photographie celles qui me semble les plus pertinentes. Je me procure un plan de la ville pour localiser les édifices remarquables. Après quelques recherches, je finis par trouver le très beau parc du GouverneurStuin (ajouter photo), quoique, un peu triste en cette période hivernale. j'ai repéré un Steack-House qui promet la dégustation d'un filet américain. C'est le nom donné en Belgique au steack tartare ainsi que dans le villes françaises frontalières. Ici aux Pays-Bas, ce nom n'a pas été traduit et se prononce à la française : filet américain. Je pénêtre dans le restaurant et j'y suis accueuilli par le patron. Manque de chance le filet américain n'est servi qu'à partir de 17 heures. A la vue ma déception, le patron file en cuisine pour tenter une dérogogation avec le chef. Impossible, jamais avant 17 heures. En final, il me propose une escalope aux champignons que j'accepte. C'est mon premier vrai repas depuis mon arrirée. Cette réflexion me rappelle celle de François Truffaut. Quand il allait au cinéma, il vérifiait d'abord l'horaire du film, ensuite, boire et manger, lui étaient tout a fait secondaire et seulement si compatible avec le timing. En voyage, c'est un peu la même chose : priorité aux visites des expositions, la bouffe peut toujours attendre !
 
 ![Crédit photo 2 : Régis leruste - Peinture réalisée sur une vitrine par un artiste régional](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe/vvg_2.JPG)
+
 [Crédit photo 2 : Régis leruste - Peinture réalisée sur une vitrine par un artiste régional](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe/vvg_2.JPG)
 
-![Crédit photo 3 : Régis leruste - Peinture réalisée sur une vitrine par un artiste régional](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe/vvg_2.JPG)
+![Crédit photo 3 : Régis leruste - Peinture réalisée sur une vitrine par un artiste régional](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe/vvg_3.JPG)
+
 [Crédit photo 3 : Régis leruste - Peinture réalisée sur une vitrine par un artiste régional](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe/vvg_3.JPG)
 
 
