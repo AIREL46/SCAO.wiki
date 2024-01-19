@@ -1,4 +1,14 @@
 # Drenthe du 13/12 au 19/12/2023
+![Ticket 1](//github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe/ticket_1.png)
+
+![Ticket 2](//github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe/ticket_2.png)
+
+![Carte de bus](//github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe/carte_bus.png)
+
+![Vélo](//github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe/velo.png)
+
+
+
 Ce voyage aux Pays-Bas est motivé par l'exposition "Travelling with Vincent" à Assen qui relate la courte période que Vincent a passé dans la province de la Drenthe de septembre à novembre 1883. Cette exposition fête le 140ème anniversaire de l'arrivée de Vincent dans cette province. Assen est situé au nord/est d'Amsterdam, à environ 200 km, accessible en train Inter-cités qui met environ deux heures au départ de l'aéroport de Schiphol. Cette période est précédée par [celle de La Haye](https://fr.wikipedia.org/wiki/Vincent_van_Gogh#La_Haye) durant laquelle il a coexisté avec Sien, et suivie  par un retour chez ses parents installés à [Nuenem](https://fr.wikipedia.org/wiki/Nuenen,_Gerwen_en_Nederwetten). Le périple de Vincent dans la province de la Drenthe est retracé à partir du [Grand Atlas de Van Gogh de Nienke Denekamp & René Van Blerk](https://hommedeco.fr/le-grand-atlas-de-van-gogh/).
 
 ![Source : Google map - Carte partielle de la province de la Drenthe aux Pays-Bas](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe/carte.png)
