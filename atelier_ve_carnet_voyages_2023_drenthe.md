@@ -1,11 +1,11 @@
 # Drenthe du 13/12 au 19/12/2023
-![Ticket 1](//github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe/ticket_1.png)
+![Ticket 1](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe/ticket_1.png)
 
-![Ticket 2](//github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe/ticket_2.png)
+![Ticket 2](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe/ticket_2.png)
 
-![Carte de bus](//github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe/carte_bus.png)
+![Carte de bus](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe/carte_bus.png)
 
-![Vélo](//github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe/velo.png)
+![Vélo](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe/velo.png)
 
 
 
