@@ -48,6 +48,7 @@ Voyager permet de se vider la tête pour laisser la place à des idées neuves. 
 ![Vélo](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe/velo.png)
 
 [Circuits Vélo Vincent Van Gogh](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe/velo.png)
+
 Dans un premier temps, je vais prospecter chez un loueur de vélos pour voir quel modèle me conviendrait. L'aspect important est le transport des bagages. En premier mon respirateur, le linge peut-être réduit à l'indispensable et les affaires de toilette aussi. Il faut de je change de smartphone, le mien est complétement obsolète. La fonction essentielle est le GPS indispensable pour se déplacer, localiser les chambres d'hôtes et les musées. En outre, il y a l'obtention de la carte d'embarquement pour le vol du retour.
 
 A mon arrivée, je prends possession de ma chambre Airbnb, chez Jolan, à l'adresse suivante : Hooibeemd 31, 9403 Assen. Jolan parle l'anglais mais son vocabulaire est restreint et notre relation se limitera au stricte nécessaire.
@@ -71,15 +72,15 @@ En contraste avec ce que je viens de décrire, aujourd'hui mon bus a quatre minu
 
 Je me décide pour cette solution. A Amsterdam, près du Van Gogh museum, je retrouve un café que j'aime bien, il s'appelle [BLUSHING](https://www.enjoyblushing.com/en/). La salle est agréable et bien décorée. La langue parlée est majoritairement l'anglais, ce qui contraste avec Assen. J'ai mangé correctement et je suis ensuite allé voir les magasins d'habillement pour homme assez chics dans ce quartier. Ce petit voyage éclair m'a permis la préparation de mon voyage de lundi prochain, en particulier pour l'achat des tichets de tramway.
 
-![Ticket de train Aller/Retour à la date indiquée](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe/ticket_1.png)
+![Ticket de train Aller/Retour à la date indiquée (Dagretour)](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe/ticket_1.png)
 
-[Ticket de train Aller/Retour à la date indiquée](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe/ticket_1.png)
+[Ticket de train Aller/Retour à la date indiquée (Dagretour)](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe/ticket_1.png)
 
 
 
-![Ticket de train Aller/Retour à la date indiquée](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe/ticket_2.png)
+![Ticket de train Aller à la date indiquée (Enkeie reis)](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe/ticket_2.png)
 
-[Ticket de train Aller/Retour à la date indiquée](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe/ticket_2.png)
+[Ticket de train Aller à la date indiquée (Enkeie reis)](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe/ticket_2.png)
 
 ## Samedi 16 décembre 2023
 Je commence la journée au supermarché Jumbo. Je profite de la gratuité de la cafétaria. La prestation est simple : café et thé ainsi que sucre et lait en poudre. En buvant ma tasse de thé, je m'imprègne de l'ambiance de l'endroit. Les gens font leurs courses de Noël, l'ambiance est sereine, l'endroit est vaste et évite ainsi toute bousculade. Je suis à côté du rayon sapins de Noël, un client enmène un mini-sapin ainsi que quelques décorations. En bus, je rejoins ensuite le centre historique. Aux abords du Grand Café, l'accueil est chaleureux, un verre de Glühwein (vin chaud) m'est offert. C'est acoolisé mais rien de tel pour vous mettre dans l'ambiance ! Mon objectif est de visiter ce centre historique tout en complétant ma collection de photos de peintures sur vitrines. Celles qui sont peintes par des artistes locaux inspirés par Vincent. Je déambule à leurs recherches et je photographie celles qui me semble les plus pertinentes. Je me procure un plan de la ville pour localiser les édifices remarquables. Après quelques recherches, je finis par trouver le très beau parc du GouverneurStuin (ajouter photo), quoique, un peu triste en cette période hivernale.
