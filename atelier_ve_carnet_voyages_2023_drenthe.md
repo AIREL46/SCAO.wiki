@@ -62,6 +62,7 @@ Hier, en arrivant à la gare d'Assen, je suis allé au bureau de renseignements 
 
 [Carte de bus](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe/carte_bus.png)
 
+
 En contraste avec ce que je viens de décrire, aujourd'hui mon bus a quatre minutes de retard. Pour essayer de compenser ce retard, le chauffeur bat des records de vitesse. Je préviens tardivement de mon intention de décendre au prochain arrêt. Il continue son périple sans tenir compte de ma demande. Et je me retrouve à la gare plutôt qu'en centre ville. Une idée me vient : acheter mon billet pour mon voyage à Amsterdam de lundi prochain. Je souhaite m'adresser à un guichet, il n'y en a pas. Je suis relayé sur l'automate. Je concrétise mon achat mais manque de chance la validité du billet est exclusive à ce jour. Je me renseigne pour effectuer un échange. Rien n'est possible, sinon contacter un numéro de téléphone écrit en caractères de très petites tailles au dos du billet, sans compter que tout est écrit en néerlandais. Pour me donner un temps de réflexion, je rejoins le quartier historique pour prendre des photos des peintres amateurs inspirés par Vincent. Il est midi, un aller-retour avec Amsterdam est encore possible.
 
 ![Crédit photo 1 : Régis leruste - Peinture réalisée sur une vitrine de magasin par un artiste régional](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe/vvg_1.JPG)
@@ -70,9 +71,15 @@ En contraste avec ce que je viens de décrire, aujourd'hui mon bus a quatre minu
 
 Je me décide pour cette solution. A Amsterdam, près du Van Gogh museum, je retrouve un café que j'aime bien, il s'appelle [BLUSHING](https://www.enjoyblushing.com/en/). La salle est agréable et bien décorée. La langue parlée est majoritairement l'anglais, ce qui contraste avec Assen. J'ai mangé correctement et je suis ensuite allé voir les magasins d'habillement pour homme assez chics dans ce quartier. Ce petit voyage éclair m'a permis la préparation de mon voyage de lundi prochain, en particulier pour l'achat des tichets de tramway.
 
-![Ticket 1](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe/ticket_1.png)
+![Ticket de train Aller/Retour à la date indiquée](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe/ticket_1.png)
 
-![Ticket 2](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe/ticket_2.png)
+[Ticket de train Aller/Retour à la date indiquée](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe/ticket_1.png)
+
+
+
+![Ticket de train Aller/Retour à la date indiquée](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe/ticket_2.png)
+
+[Ticket de train Aller/Retour à la date indiquée](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe/ticket_2.png)
 
 ## Samedi 16 décembre 2023
 Je commence la journée au supermarché Jumbo. Je profite de la gratuité de la cafétaria. La prestation est simple : café et thé ainsi que sucre et lait en poudre. En buvant ma tasse de thé, je m'imprègne de l'ambiance de l'endroit. Les gens font leurs courses de Noël, l'ambiance est sereine, l'endroit est vaste et évite ainsi toute bousculade. Je suis à côté du rayon sapins de Noël, un client enmène un mini-sapin ainsi que quelques décorations. En bus, je rejoins ensuite le centre historique. Aux abords du Grand Café, l'accueil est chaleureux, un verre de Glühwein (vin chaud) m'est offert. C'est acoolisé mais rien de tel pour vous mettre dans l'ambiance ! Mon objectif est de visiter ce centre historique tout en complétant ma collection de photos de peintures sur vitrines. Celles qui sont peintes par des artistes locaux inspirés par Vincent. Je déambule à leurs recherches et je photographie celles qui me semble les plus pertinentes. Je me procure un plan de la ville pour localiser les édifices remarquables. Après quelques recherches, je finis par trouver le très beau parc du GouverneurStuin (ajouter photo), quoique, un peu triste en cette période hivernale.
