@@ -78,6 +78,7 @@ Je me décide pour cette solution. A Amsterdam, près du Van Gogh museum, je ret
 
 
 
+
 ![Ticket de train Aller à la date indiquée (Enkeie reis)](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe/ticket_2.png)
 
 [Ticket de train Aller à la date indiquée (Enkeie reis)](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe/ticket_2.png)
