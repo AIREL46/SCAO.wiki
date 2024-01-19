@@ -1,14 +1,4 @@
 # Drenthe du 13/12 au 19/12/2023
-![Ticket 1](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe/ticket_1.png)
-
-![Ticket 2](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe/ticket_2.png)
-
-![Carte de bus](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe/carte_bus.png)
-
-![Vélo](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe/velo.png)
-
-
-
 Ce voyage aux Pays-Bas est motivé par l'exposition "Travelling with Vincent" à Assen qui relate la courte période que Vincent a passé dans la province de la Drenthe de septembre à novembre 1883. Cette exposition fête le 140ème anniversaire de l'arrivée de Vincent dans cette province. Assen est situé au nord/est d'Amsterdam, à environ 200 km, accessible en train Inter-cités qui met environ deux heures au départ de l'aéroport de Schiphol. Cette période est précédée par [celle de La Haye](https://fr.wikipedia.org/wiki/Vincent_van_Gogh#La_Haye) durant laquelle il a coexisté avec Sien, et suivie  par un retour chez ses parents installés à [Nuenem](https://fr.wikipedia.org/wiki/Nuenen,_Gerwen_en_Nederwetten). Le périple de Vincent dans la province de la Drenthe est retracé à partir du [Grand Atlas de Van Gogh de Nienke Denekamp & René Van Blerk](https://hommedeco.fr/le-grand-atlas-de-van-gogh/).
 
 ![Source : Google map - Carte partielle de la province de la Drenthe aux Pays-Bas](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe/carte.png)
@@ -53,7 +43,12 @@ Les quatre tableaux les plus connus de cette période sont :
 ## Mercredi 13 décembre 2023
 Marie me dépose à l'aéroport de Nantes où je prends un vol à destination de Schiphol, aéroport d'Amsterdam. De là, la liaison ferroviaire est immédiate et je me retrouve  à bord d'un train inter-cités à destination d'Assen. De la fenêtre du train, j'aperçois une campagne désertique entrecoupée de canaux. Quelques éoliennes rappellent que nous sommes au 21ème siècle. La terre regorge d'eau. Les canaux sont à leur plus haut niveau. Les couleurs sont variables : du vert, du jaune, du brun. Par ci, par là, quelques annimaux, des moutons en particulier, s'alimentent avec ce que la végétation leur donne. Tantôt des terres innondées embellissent le paysage. Le train a du retard, la correspondance à [Zwolle](https://en.wikipedia.org/wiki/Zwolle) prévoit 2 minutes pour effectuer le changement, dans les faits, 45 secondes suffiront car les quais sont en vis à vis. Le paysage reste inchangé, nous pénétrons dans la province de la Drenthe et la nuit commence à tomber. Assen est proche, les éclairages s'allument.
 
-Voyager permet de se vider la tête pour laisser la place à des idées neuves. En me projetant vers l'été prochain, je pense à un voyage en vélo. Dans un premier temps, je vais prospecter chez un loueur de vélos pour voir quel modèle me conviendrait. L'aspect important est le transport des bagages. En premier mon respirateur, le linge peut-être réduit à l'indispensable et les affaires de toilette aussi. Il faut de je change de smartphone, le mien est complétement obsolète. La fonction essentielle est le GPS indispensable pour se déplacer, localiser les chambres d'hôtes et les musées. En outre, il y a l'obtention de la carte d'embarquement pour le vol du retour.
+Voyager permet de se vider la tête pour laisser la place à des idées neuves. En me projetant vers l'été prochain, je pense à un voyage en vélo. 
+
+![Vélo](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe/velo.png)
+
+[Circuits Vélo Vincent Van Gogh](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe/velo.png)
+Dans un premier temps, je vais prospecter chez un loueur de vélos pour voir quel modèle me conviendrait. L'aspect important est le transport des bagages. En premier mon respirateur, le linge peut-être réduit à l'indispensable et les affaires de toilette aussi. Il faut de je change de smartphone, le mien est complétement obsolète. La fonction essentielle est le GPS indispensable pour se déplacer, localiser les chambres d'hôtes et les musées. En outre, il y a l'obtention de la carte d'embarquement pour le vol du retour.
 
 A mon arrivée, je prends possession de ma chambre Airbnb, chez Jolan, à l'adresse suivante : Hooibeemd 31, 9403 Assen. Jolan parle l'anglais mais son vocabulaire est restreint et notre relation se limitera au stricte nécessaire.
 ## jeudi 14 décembre 2023
@@ -63,6 +58,10 @@ Je me retrouve au centre commercial le plus proche avec l'intention d'y boire un
 ## Vendredi 15 décembre 2023
 Hier, en arrivant à la gare d'Assen, je suis allé au bureau de renseignements des bus. J'ai été accueilli par une jeune-femme brune, gentille et agréable. Je lui ai expliqué que je venais à Assen pour une semaine et que je souhaitais obtenir un forfait pour cette période. Elle a sorti un bloc de papier et une calculette. Elle a noté tous les détails correspondants aux trajets que je souhaitais effectuer. Elle a ensuite chiffré le coût et en final m'a annoncé le prix global incluant celui de la carte. Je lui ai donné mon accord. Le tout s'est concrétisé par le téléchargement du montant exact calculé sur une carte au format carte de crédit. En la quittant, elle m'a souhaité un bon séjour à Assen. je me suis dit que c'était quand même mieux qu'un automate.
 
+![Carte de bus](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe/carte_bus.png)
+
+[Carte de bus](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe/carte_bus.png)
+
 En contraste avec ce que je viens de décrire, aujourd'hui mon bus a quatre minutes de retard. Pour essayer de compenser ce retard, le chauffeur bat des records de vitesse. Je préviens tardivement de mon intention de décendre au prochain arrêt. Il continue son périple sans tenir compte de ma demande. Et je me retrouve à la gare plutôt qu'en centre ville. Une idée me vient : acheter mon billet pour mon voyage à Amsterdam de lundi prochain. Je souhaite m'adresser à un guichet, il n'y en a pas. Je suis relayé sur l'automate. Je concrétise mon achat mais manque de chance la validité du billet est exclusive à ce jour. Je me renseigne pour effectuer un échange. Rien n'est possible, sinon contacter un numéro de téléphone écrit en caractères de très petites tailles au dos du billet, sans compter que tout est écrit en néerlandais. Pour me donner un temps de réflexion, je rejoins le quartier historique pour prendre des photos des peintres amateurs inspirés par Vincent. Il est midi, un aller-retour avec Amsterdam est encore possible.
 
 ![Crédit photo 1 : Régis leruste - Peinture réalisée sur une vitrine de magasin par un artiste régional](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe/vvg_1.JPG)
@@ -70,6 +69,11 @@ En contraste avec ce que je viens de décrire, aujourd'hui mon bus a quatre minu
 [Crédit photo 1 : Régis leruste - Peinture réalisée sur une vitrine de magasin par un artiste régional](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe/vvg_1.JPG)
 
 Je me décide pour cette solution. A Amsterdam, près du Van Gogh museum, je retrouve un café que j'aime bien, il s'appelle [BLUSHING](https://www.enjoyblushing.com/en/). La salle est agréable et bien décorée. La langue parlée est majoritairement l'anglais, ce qui contraste avec Assen. J'ai mangé correctement et je suis ensuite allé voir les magasins d'habillement pour homme assez chics dans ce quartier. Ce petit voyage éclair m'a permis la préparation de mon voyage de lundi prochain, en particulier pour l'achat des tichets de tramway.
+
+![Ticket 1](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe/ticket_1.png)
+
+![Ticket 2](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe/ticket_2.png)
+
 ## Samedi 16 décembre 2023
 Je commence la journée au supermarché Jumbo. Je profite de la gratuité de la cafétaria. La prestation est simple : café et thé ainsi que sucre et lait en poudre. En buvant ma tasse de thé, je m'imprègne de l'ambiance de l'endroit. Les gens font leurs courses de Noël, l'ambiance est sereine, l'endroit est vaste et évite ainsi toute bousculade. Je suis à côté du rayon sapins de Noël, un client enmène un mini-sapin ainsi que quelques décorations. En bus, je rejoins ensuite le centre historique. Aux abords du Grand Café, l'accueil est chaleureux, un verre de Glühwein (vin chaud) m'est offert. C'est acoolisé mais rien de tel pour vous mettre dans l'ambiance ! Mon objectif est de visiter ce centre historique tout en complétant ma collection de photos de peintures sur vitrines. Celles qui sont peintes par des artistes locaux inspirés par Vincent. Je déambule à leurs recherches et je photographie celles qui me semble les plus pertinentes. Je me procure un plan de la ville pour localiser les édifices remarquables. Après quelques recherches, je finis par trouver le très beau parc du GouverneurStuin (ajouter photo), quoique, un peu triste en cette période hivernale.
 
