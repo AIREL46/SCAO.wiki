@@ -19,9 +19,11 @@ _A Nieuw-Amsterdam, il trouve une chambre chez un certain Hendrik Scholte. Aprè
 _![Intérieur d'un coche d'eau néerlandais appelé « trekschuit » (1760)](https://upload.wikimedia.org/wikipedia/commons/8/8e/Teken-college-trekschuit.JPG)_
 
 _[Source Wikimédia - Intérieur d'un coche d'eau néerlandais appelé « trekschuit » (1760)](https://upload.wikimedia.org/wikipedia/commons/8/8e/Teken-college-trekschuit.JPG)_
+
+Aujourd'hui, [La Maison de Van Gogh Drenthe](https://www.vangogh-drenthe.nl/fr/la-maison-de-van-gogh-drenthe/) est située à Nieuw-Amsterdam/Veenoord. Elle est le seul bâtiment accessible au public des Pays-Bas où Vincent Van Gogh a vécu et travaillé. Malheureusement, compte-tenu de la liaison compliqué (3 bus successifs) à partir d'Assen, je ne l'ai pas visitée.
+
 ## Zweeloo
 _Durant son séjour à Nieuw-Amsterdam, un jour où son logeur doit se rendre au marché d'Assen, Vincent décide de faire un bout de chemin en sa compagnie. Il veut découvrir le village de [Zweeloo](https://fr.wikipedia.org/wiki/Zweeloo), à vingt kilomêtres de là. Le peintre allemand [Max Liebermann](https://fr.wikipedia.org/wiki/Max_Liebermann) y a peint des lavandières dans un verger. Vincent veut voir cet endroit qui a inpiré le peintre, et peut-être l'artiste lui-même, car le bruit court qu'il est revenu dans la région. Les deux hommes partent au milieu de la nuit. Vincent arrive à Zweeloo à six heures du matin. Il apprend que Liebermann ne s'y trouve qu'en été, mais il trouve le petit verger en question et en fait un croquis._
-
 De Zweeloo, il a écrit deux lettres à Théo (31 octobre et 1 novembre) ce qui prouve qu'il a dû y séjourner quelques jours.
 
 _Puis, il parcourt à pied les vingt kilomêtres qui le sépare de Nieuw-Amsterdam, en sens inverse. En chemin, il voit des landes, des champs de blés, des fermes, des paysans, des bergers et leurs troupeaux, des ouvriers, des tombereaux à purin... Tout lui parait également beau. A son retour, il envoie une lettre à théo où il décrit avec exaltation "cette terre à l'infini" et "ce ciel illimité" de la Drenthe. "Les chevaux, les gens y semblent aussi petits que des puces"._
@@ -30,9 +32,8 @@ _Puis, il parcourt à pied les vingt kilomêtres qui le sépare de Nieuw-Amsterd
 
 [Source Wikimédia - Max Liebermann (1847-1935) - La blanchisserie peinte à Zweeloo (1882/1883) fait partie des nouvelles acquisitions des musées ouest-allemands à l'après-guerre, son acquéreur étant le Wallraf-Richartz-Museum à Cologne.](https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Die_Rasenbleiche.jpg/1280px-Die_Rasenbleiche.jpg)
 
-Aujourd'hui, [La Maison de Van Gogh Drenthe](https://www.vangogh-drenthe.nl/fr/la-maison-de-van-gogh-drenthe/) est située à Nieuw-Amsterdam/Veenoord. Elle est le seul bâtiment accessible au public des Pays-Bas où Vincent Van Gogh a vécu et travaillé. Malheureusement, compte-tenu de la liaison compliqué (3 bus successifs) à partir d'Assen, je ne l'ai pas visitée.
 ## Retour à la maison
-_Même s'il fait bon vivre devant l'âtre chez Scholte, Vincent commence à se sentirseul. Parfois Sien et les enfants lui manquent. Pour occuper sa solitude, il projette d'aller rendre visite à son ami Anthon van Rappard sur l'île de Terschelling mais il s'avère que son ami est rentré chez lui depuis longtemps._
+_Même s'il fait bon vivre devant l'âtre chez Scholte, Vincent commence à se sentir seul. Parfois Sien et les enfants lui manquent. Pour occuper sa solitude, il projette d'aller rendre visite à son ami Anthon van Rappard sur l'île de Terschelling mais il s'avère que son ami est rentré chez lui depuis longtemps._
 
 _Vincent tente alors de persuader Théo, qui a des soucis professionnels à Paris, de devenir peintre lui aussi et de le rejoindre dans la Drenthe. Théo aurait bien besoin d'un air vivifiant, car sa santé n'est pas au mieux, mais il ne veut absolument pas suivre cette voie. Il refuse de rejoindre son frère._
 
@@ -40,21 +41,27 @@ _Au début du mois de Novembre, le temps tourne à la pluie et au froid. Vincent
 
 
 Les quatre tableaux les plus connus de cette période sont :
+* Deux femmes dans la lande :
 
 ![Source Wikimédia - Vincent van Gogh (1853-1890) - Deux femmes dans la lande - Octobre 1883 - Amsterdam Van Gogh Museum](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe/Twee_vrouwen_in_het_veen_-_s0129V1962_-_Van_Gogh_Museum.jpg)
 
 [Source Wikimédia - Vincent van Gogh (1853-1890) - Deux femmes dans la lande - Octobre 1883 - Amsterdam Van Gogh Museum](https://upload.wikimedia.org/wikipedia/commons/7/7e/Twee_vrouwen_in_het_veen_-_s0129V1962_-_Van_Gogh_Museum.jpg)
 
+* Bateau tourbière avec deux personnages :
 
 ![Bateau tourbière avec deux personnages](https://upload.wikimedia.org/wikipedia/commons/3/33/Van_Gogh_-_Torfboot_mit_zwei_Figuren.jpeg)
 [Source : Wikimédia - Vincent van Gogh (1853-1890) - Bateau tourbière avec deux personnages -  Octobre 1883 - Musée régional de Drenthe, Assen](https://upload.wikimedia.org/wikipedia/commons/3/33/Van_Gogh_-_Torfboot_mit_zwei_Figuren.jpeg)
 
+* Paysan brûlant des mauvaises herbes :
 
 ![Vincent van Gogh (1853-1890) - Paysan brûlant les mauvaises herbes - Octobre 1883 - Musée régional de Drenthe, Assen](https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Van_Gogh_-_Bauer%2C_Unkraut_verbrennend.jpeg/1024px-Van_Gogh_-_Bauer%2C_Unkraut_verbrennend.jpeg)
+
 [Source : Wikimédia - Vincent van Gogh (1853-1890) - Paysan brûlant les mauvaises herbes - Octobre 1883 - Musée régional de Drenthe, Assen](https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Van_Gogh_-_Bauer%2C_Unkraut_verbrennend.jpeg/1024px-Van_Gogh_-_Bauer%2C_Unkraut_verbrennend.jpeg)
 
+* Drawbridge in Nieuw-Amsterdam :
 
 ![Source : Wikiart.org - Vincent van Gogh (1853-1890) - Drawbridge in Nieuw-Amsterdam - Octobre 1883 - Groninger Museum, Groningen, Netherlands](https://uploads7.wikiart.org/images/vincent-van-gogh/drawbridge-in-nieuw-amsterdam-1883(1).jpg!Large.jpg)
+
 [Source : Wikiart.org - Vincent van Gogh (1853-1890) - Drawbridge in Nieuw-Amsterdam - Octobre 1883 - Groninger Museum, Groningen, Netherlands](https://uploads7.wikiart.org/images/vincent-van-gogh/drawbridge-in-nieuw-amsterdam-1883(1).jpg!Large.jpg)
 
 
@@ -108,21 +115,21 @@ Je commence la journée au supermarché Jumbo. Je profite de la gratuité de la 
 
 [Crédit photo : Régis Leruste - Assen - Parc du Gouverneur Stuin](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe/gouverneurstuin-assen.jpg)
 
-j'ai repéré un Steack-House qui promet la dégustation d'un filet américain. C'est le nom donné en Belgique au steack tartare ainsi que dans le villes françaises frontalières. Ici aux Pays-Bas, ce nom n'a pas été traduit et se prononce à la française : filet américain. Je pénêtre dans le restaurant et j'y suis accueuilli par le patron. Manque de chance le filet américain n'est servi qu'à partir de 17 heures. A la vue de ma déception, le patron file en cuisine pour tenter une dérogogation avec le chef. Impossible, jamais avant 17 heures. En final, il me propose une escalope aux champignons que j'accepte. C'est mon premier vrai repas depuis mon arrirée. Cette réflexion me rappelle celle de François Truffaut. Quand il allait au cinéma, il vérifiait d'abord l'horaire du film, ensuite, boire et manger, lui étaient tout a fait secondaire et seulement si compatible avec le timing. En voyage, c'est un peu la même chose : priorité aux visites des expositions, la bouffe peut toujours attendre !
+j'ai repéré un Steack-House qui promet la dégustation d'un filet américain. C'est le nom donné en Belgique au steack tartare ainsi que dans le villes françaises frontalières. Ici aux Pays-Bas, ce nom n'a pas été traduit et se prononce à la française : filet américain. Je pénêtre dans le restaurant et j'y suis accueuilli par le patron. Manque de chance le filet américain n'est servi qu'à partir de 17 heures. A la vue de ma déception, le patron file en cuisine pour tenter une dérogogation avec le chef. Impossible, jamais avant 17 heures. En final, il me propose une escalope aux champignons que j'accepte. C'est mon premier vrai repas depuis mon arrivée. Cette réflexion me rappelle celle de François Truffaut. Quand il allait au cinéma, il vérifiait d'abord l'horaire du film, ensuite, boire et manger, lui étaient tout a fait secondaire et seulement si compatible avec le timing. En voyage, c'est un peu la même chose : priorité aux visites des expositions, la bouffe peut toujours attendre !
 
-![Crédit photo 2 : Régis leruste - Peinture réalisée sur une vitrine par un artiste régional](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe/vvg_2.JPG)
+![Crédit photo 2 : Régis leruste - Peinture réalisée sur une vitrine de magasin par un artiste régional](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe/vvg_2.JPG)
 
-[Crédit photo 2 : Régis leruste - Peinture réalisée sur une vitrine par un artiste régional](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe/vvg_2.JPG)
+[Crédit photo 2 : Régis leruste - Peinture réalisée sur une vitrine de magasin par un artiste régional](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe/vvg_2.JPG)
 
-![Crédit photo 3 : Régis leruste - Peinture réalisée sur une vitrine par un artiste régional](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe/vvg_3.JPG)
+![Crédit photo 3 : Régis leruste - Peinture réalisée sur une vitrine de magasin par un artiste régional](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe/vvg_3.JPG)
 
-[Crédit photo 3 : Régis leruste - Peinture réalisée sur une vitrine par un artiste régional](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe/vvg_3.JPG)
+[Crédit photo 3 : Régis leruste - Peinture réalisée sur une vitrine de magasin par un artiste régional](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe/vvg_3.JPG)
 
 
 
 
 ## Dimanche 17 décembre 2023
-Je vais voir pour la deuxième fois l'exposition "Travelling with Vincent". Les autres peintres qui y sont représentés sont : Charles-François Daubigny, Jean-François Millet, Anton Mauve et Jules Dupré. La salle d'exposition est coupée en deux par un wagon de chemin de fer. Dans ce wagon le public pénêtre, des banquettes vous invitent à vous y assoir. A votre gauche, c'est un spectacle immersif réalisé à partir des oeuvres de Vincent, de paysages de la Drenthe, de locomotives à vapeur, de rails de chemin de fer, de gares ; le tout accompagné d'une bande sonore de qualité. Ce spectacle vous imprégne et vous fait revivre les voyages de Vincent et vous rappelle qu'il était avant tout un grand voyageur dont le besoin de découvertes était perpétuel. A votre droite, les lettres de Vincent à Théo sont affichées. Correspondant à cette période de 87 jours de l'année 1883, ces lettres se succèdent :
+Je vais voir pour la deuxième fois l'exposition "Travelling with Vincent". Les autres peintres qui y sont représentés sont : Charles-François Daubigny, Jean-François Millet, Anton Mauve et Jules Dupré. La salle d'exposition est coupée en deux par un wagon de chemin de fer. Dans ce wagon le public pénêtre, des banquettes vous invitent à vous y assoir. A votre gauche, de la fenêtre du train vous observez un spectacle immersif réalisé à partir des oeuvres de Vincent, de paysages de la Drenthe, de locomotives à vapeur, de rails de chemin de fer, de gares ; le tout accompagné d'une bande sonore de qualité. Ce spectacle vous imprégne et vous fait revivre les voyages de Vincent et vous rappelle qu'il était avant tout un grand voyageur dont le besoin de découvertes était perpétuel. A votre droite, les lettres de Vincent à Théo sont affichées. Correspondant à cette période de 87 jours de l'année 1883, ces lettres se succèdent :
 * au mois de septembre, écrites à [Hoogeveen](https://en.wikipedia.org/wiki/Hoogeveen), les 11/12, 14, 16, 21, 24, 26 et 28.
 * au mois d'octobre, écrites à Niew-Amsterdam, les 03, 07, 12/13, 15, 16, 22, 26, 28.
 * au mois d'octobre, écrite à Zweeloo, le 31.
@@ -142,11 +149,11 @@ Le spectacle immersif est projeté en boucle. Quand vous avez traversé le wagon
 
 Sur les murs latéraux de chacun, des 5 salons, sont accrochés les œuvres des artistes contemporains de Vincent, tandis que sur le mur facial  sont accrochés ses œuvres.
 
-A l'issue de l'exposition, je décide d'aller déjeuner au Grand Café car le Glühwein m'a laissé une bonne impression. Le Glühwein me rappelle le souvenir de ma première cuite, j'avais treize ans, en Allemagne, avec mes parents, Chantal et Bernard au camping de [Bad Liebenzell](https://en.wikipedia.org/wiki/Bad_Liebenzell). Le flirt de Chantal, c'était Toto la brosse. Il nous avait organisé une soirée pas triste arrosée de Glühwein de sa préparation. J'en avais bu avec excès et le résultat fut conséquent !... 
+A l'issue de l'exposition, je décide d'aller déjeuner au Grand Café car le Glühwein m'a laissé une bonne impression. Le Glühwein me rappelle le souvenir de ma première cuite, j'avais treize ans, en Allemagne, avec mes parents, Chantal et Bernard au camping de [Bad Liebenzell](https://en.wikipedia.org/wiki/Bad_Liebenzell). Le flirt de Chantal, un Allemand, surnommé "Toto la brosse", avait organisé une soirée pas triste arrosée de Glühwein de sa préparation. J'en avais bu avec excès et le résultat fut conséquent !... 
 
 Nous sommes dimanche, la salle de restaurant est bondée, je choisis la seule table restée disponible, c'est une table surélevée, une sorte de perchoir d'où je domine toute la salle. Avec le serveur, j'ai d'abord négocié une carte en anglais, que j'ai obtenu, je me suis arrêté sur la ligne steack, je lui ai parlé de l'américain, après un moment de rélexion, il m'a dit filet américain, je lui ai dit oui, il m'a dit non, c'est encore raté et je me suis rabattu sur le steack classique.
 ## Lundi 18 décembre 2023
-Après le trajet en train à destination de Amsterdam Zuid, je prends le tramway pour rejoindre le Museumplein. j'ai un peu de temps devant moi avant de visiter l'exposition "Along the Seine (Les bords de Seine)" et je décide d'aller au Blushing. Assis confortablement, je mêne une réflexion sur la communication verbale et la pratique des langues étrangères. Pour le Néerlandais, je me limite à quelques mots indispensables. En particulier, ceux utilisés par les transports publiques : station (la gare), spoor (le quai), Alsjeblieft (SVP), Dankjewel (merci), Straat (la rue), weg (la route). Pour l'anglais, la majorité de la population néerlandaise le maîtrise. de mon côté et de part mes activités professionnelles antérieures, je l'ai pratiqué et  perfectionné pour parvenir à un niveau de conversation très usuelle en utilisant un vocabulaire simple. Ce niveau me permet de me sortir de la plupart des situations. J'ai beaucoup regardé les films américains en version original ce qui m'a permis d'améliorer ma compréhension des dialogues. Je rejoins l'exposition, l'époque concernée est 1886-1888, après un long séjour à Nuenen chez ses parents suivi d'un bref séjour à Anvers, Vincent rejoint son frère Théo à Paris. Ce dernier le présente à plusieurs peintres impressionnistes comme Paul Signac, Georges Seurat et Paul Gauguin. Vincent peint aux bords de la Seine, bien souvent à proximité des ponts comme à Asnières, Gennevilliers, Clichy ainsi que sur l'île de la Jatte.
+Après le trajet en train à destination d'Amsterdam-Zuid, je prends le tramway pour rejoindre le Museumplein. j'ai un peu de temps devant moi avant de visiter l'exposition "Along the Seine (Les bords de Seine)" et je décide d'aller au Blushing. Assis confortablement, je mêne une réflexion sur la communication verbale et la pratique des langues étrangères. Pour le Néerlandais, je me limite à quelques mots indispensables. En particulier, ceux utilisés par les transports publiques : station (la gare), spoor (le quai), Alsjeblieft (SVP), Dankjewel (merci), Straat (la rue), weg (la route). Pour l'anglais, la majorité de la population néerlandaise le maîtrise. de mon côté et de part mes activités professionnelles antérieures, je l'ai pratiqué et  perfectionné pour parvenir à un niveau de conversation très usuelle en utilisant un vocabulaire simple. Ce niveau me permet de me sortir de la plupart des situations. J'ai beaucoup regardé les films américains en version original ce qui m'a permis d'améliorer ma compréhension des dialogues. Je rejoins l'exposition, l'époque concernée est 1886-1888, après un long séjour à Nuenen chez ses parents suivi d'un bref séjour à Anvers, Vincent rejoint son frère Théo à Paris. Ce dernier le présente à plusieurs peintres impressionnistes comme Paul Signac, Georges Seurat et Paul Gauguin. Vincent peint aux bords de la Seine, bien souvent à proximité des ponts comme à Asnières, Gennevilliers, Clichy ainsi que sur l'île de la Jatte.
 ![Source Wikimédia - Vincent van Gogh (1853-1890), Bridges Across the Seine at Asnières, 1887, Emil Bührle Collection, on long-term loan at the Kunsthaus Zürich](https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Vincent_van_Gogh_-_Bridges_across_the_Seine_at_Asnieres.jpg/1024px-Vincent_van_Gogh_-_Bridges_across_the_Seine_at_Asnieres.jpg)
 
 [Source Wikimédia Vincent van Gogh (1853-1890), Bridges Across the Seine at Asnières, 1887, Emil Bührle Collection, on long-term loan at the Kunsthaus Zürich](https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Vincent_van_Gogh_-_Bridges_across_the_Seine_at_Asnieres.jpg/1024px-Vincent_van_Gogh_-_Bridges_across_the_Seine_at_Asnieres.jpg)
@@ -158,7 +165,7 @@ Ce tableau est celui représenté sur l'affiche de l'exposition. Un autre qui ri
 
 C'est la première fois que je vois ce tableau, il est relativement simple, la végétation domine, sur la Seine en arrière-plan, le vent fouette cette végétation en la mettannt en mouvement, il suffit de regarder pour s'apercevoir que c'est bien un Van Gogh, il n'y a pas d'erreur possible, c'est un tableau qui parle !
 
-Après cette exposition temporaire, j'ai revu rapidement la permanente. Je me suis attardé sur les mangeurs de pommes de terre ainsi que sur les portraits de la phase préparatoire de ce même tableau. A partir de la galerie des portraits, j'ai noté cinq choses sur mon petit notebook. **La première**, c'est le découpage de la vie de Vincent en douze périodes successives. Je pense qu'il me faudrait les apprendre par coeur en vue de mémoriser les principaux jalons de sa vie en associant à chaque site géographique les tableaux qu'il a peints.
+Après cette exposition temporaire, j'ai revu rapidement la permanente. Je me suis attardé sur les mangeurs de pommes de terre ainsi que sur les portraits de la phase préparatoire de ce même tableau. A partir de la galerie des portraits, j'ai noté cinq choses sur mon petit notebook. **La première**, c'est le découpage de la vie de Vincent en douze périodes successives. Je pense qu'il me faudrait les apprendre par coeur en vue de mémoriser les principaux jalons de sa vie en associant à chaque période les tableaux qu'il a peints.
 ![Source : Wikimédia - Vincent Van Gogh (1853-1890) - Les mangeurs de pommes de terre (avril 1885) - Amsterdam Van Gogh Museum](https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/The_Potato_Eaters_-_My_Dream.jpg/1280px-The_Potato_Eaters_-_My_Dream.jpg)
 
 [Source : Wikimédia - Vincent Van Gogh (1853-1890) - Les mangeurs de pommes de terre (avril 1885) - Amsterdam Van Gogh Museum](https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/The_Potato_Eaters_-_My_Dream.jpg/1280px-The_Potato_Eaters_-_My_Dream.jpg)
@@ -196,7 +203,7 @@ Aujourd'hui, c'est le voyage de retour à Saint-Molf, à l'approche de l'aéropo
 
 Cet incident ne m'a pas empéché d'écrire à propos de Vincent. Il est un homme en perpétuel mouvement. Le mouvement se justifie par le besoin de découvrir. Pour utiliser le mot favori de [Jean de Loisy](https://fr.wikipedia.org/wiki/Jean_de_Loisy_(commissaire_d%27exposition)), Vincent est un regardeur. Il regarde en permanence et essaie de découvrir les particularités de tout ce qu'il observe. Le mouvement est un élément essentiel de son oeuvre. j'ai depuis longtemps réfléchi à un mot qui pourrait le qualifier : voyageur, baroudeur, globetrotter, routard, bourlingueur. Aucun mot ne me convient vraiment. Je me souviens d'une époque où je voyagais beaucoup pour mon travail. J'avais institué, me concernant, le terme à charnière de sédentaire-itinérant. J'ai souvenir de mon beau-frère Christian qui se bidonnait quand je l'utilisais. Tout bien réfléchi, je pense que pour Vincent, ce terme lui convient bien. Il faut l'interprêter selon une séquence : sédentaire puis itinérant ou l'inverse. Itinérant, car il est en recherche permanente du lieu adapté. Sédentaire, car ayant trouver le lieu, il souhaite s'y fixer pour une période indéterminée. Partout où il est, comme un radar, son regard analyse et emmagasine toutes les données qui semblent lui convenir. Contrairement à son ami Paul Gauguin qui puise son inspiration dans sa tête tandis que lui a besoin de ces données d'observation.
 
-## Liens utils :
+## Liens utiles :
 [Fichier de voyage (ods)](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe/assen.ods)
 
 [Fichier de voyage (pdf)](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe/Assen.pdf)
