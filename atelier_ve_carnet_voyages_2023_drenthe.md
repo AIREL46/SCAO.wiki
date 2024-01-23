@@ -20,7 +20,7 @@ _![Intérieur d'un coche d'eau néerlandais appelé « trekschuit » (1760)](htt
 
 _[Source Wikimédia - Intérieur d'un coche d'eau néerlandais appelé « trekschuit » (1760)](https://upload.wikimedia.org/wikipedia/commons/8/8e/Teken-college-trekschuit.JPG)_
 
-Aujourd'hui, [La Maison de Van Gogh Drenthe](https://www.vangogh-drenthe.nl/fr/la-maison-de-van-gogh-drenthe/) est située à Nieuw-Amsterdam/Veenoord. Elle est le seul bâtiment accessible au public des Pays-Bas où Vincent Van Gogh a vécu et travaillé. Malheureusement, compte-tenu de la liaison compliqué (3 bus successifs) à partir d'Assen, je ne l'ai pas visitée.
+Aujourd'hui, [La Maison de Van Gogh Drenthe](https://www.vangogh-drenthe.nl/fr/la-maison-de-van-gogh-drenthe/) située à Nieuw-Amsterdam/Veenoord est le seul bâtiment accessible au public des Pays-Bas où Vincent Van Gogh a vécu et travaillé. Malheureusement, compte-tenu de la liaison compliqué (3 bus successifs) à partir d'Assen, je ne l'ai pas visitée.
 
 ## Zweeloo
 _Durant son séjour à Nieuw-Amsterdam, un jour où son logeur doit se rendre au marché d'Assen, Vincent décide de faire un bout de chemin en sa compagnie. Il veut découvrir le village de [Zweeloo](https://fr.wikipedia.org/wiki/Zweeloo), à vingt kilomêtres de là. Le peintre allemand [Max Liebermann](https://fr.wikipedia.org/wiki/Max_Liebermann) y a peint des lavandières dans un verger. Vincent veut voir cet endroit qui a inpiré le peintre, et peut-être l'artiste lui-même, car le bruit court qu'il est revenu dans la région. Les deux hommes partent au milieu de la nuit. Vincent arrive à Zweeloo à six heures du matin. Il apprend que Liebermann ne s'y trouve qu'en été, mais il trouve le petit verger en question et en fait un croquis._
