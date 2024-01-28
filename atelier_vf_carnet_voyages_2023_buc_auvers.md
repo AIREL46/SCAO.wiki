@@ -10,6 +10,7 @@ je suis accueilli par Marie, ma belle-fille et leur deux enfants Raphaël et Cor
 
 [Arbre généalogique de Raphaël Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/genealogie/arbres/raphael.png)
 
+Une version en format pdf des deux arbres généalogiques sont accessibles par les liens [Raphaël](https://github.com/AIREL46/SCAO/blob/master/atelier_e/genealogie/arbres/raphael.pdf) [Corentin](https://github.com/AIREL46/SCAO/blob/master/atelier_e/genealogie/arbres/corentin.pdf)
 ## 25 décembre 2023
 ## 26 décembre 2023
 ## 27 décembre 2023
