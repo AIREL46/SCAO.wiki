@@ -4,7 +4,7 @@ Marie Surel me dépose à la gare de La Baule où je prends un TGV à destinatio
 ![Source : Wikipédia - Acqueduc de Buc](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Buc_Arcades2.jpg/800px-Buc_Arcades2.jpg)
 [Source : Wikipédia - Acqueduc de Buc](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Buc_Arcades2.jpg/800px-Buc_Arcades2.jpg)
 
-je suis accueilli par Marie, ma belle-fille et leur deux enfants Raphaël et Corentin. Les parents de Marie, Dominique et Jérôme sont arrivés dans l'après-midi pour participer comme moi au réveillon de Noêl. A l'attention de mes petits-enfants, j'ai préparé de longue date des arbres généalogiques. 
+je suis accueilli par Marie, ma belle-fille et leur deux enfants Raphaël et Corentin. Les parents de Marie, Dominique et Jérôme sont arrivés dans l'après-midi pour participer comme moi au réveillon de Noêl. A l'attention de mes petits-enfants, j'ai préparé de longue date des arbres généalogiques ascendants pour mes quatre petis-enfants. Chacun d'entre eux se trouve au centre de l'arbre et 3 couronnes affichent successivement : parents, grands-parents et arrières-grands-parents. Voici ci-dessous celui de Raphaël :
 
 ![Arbre généalogique de Raphaël Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/genealogie/arbres/raphael.png)
 
@@ -18,6 +18,13 @@ Arnaud me dépose à la gare de Versailles-Chantier où j'emprunte les transport
 ![Source : Wikipédia - Vincent Van Gogh (1853-1890) - Rue d'Auvers (1890) - musée d'art Ateneum à Helsinki](https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Vincent_van_Gogh_-_Rue_d%27Auvers-sur-Oise.jpg/1024px-Vincent_van_Gogh_-_Rue_d%27Auvers-sur-Oise.jpg)
 
 [Source : Wikipédia - Vincent Van Gogh (1853-1890) - Rue d'Auvers (1890) - musée d'art Ateneum à Helsinki](https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Vincent_van_Gogh_-_Rue_d%27Auvers-sur-Oise.jpg/1024px-Vincent_van_Gogh_-_Rue_d%27Auvers-sur-Oise.jpg)
+
+J'ai pris une photo de l'endroit où Vincent (légérement plus prés) a posé son chevalet, voici la photo :
+
+![Crédit photo : Régis Leruste - Photo du studio](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/buc_auvers/rue_d_auvers.JPG)
+
+[Crédit photo : Régis Leruste - Photo du studio](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/buc_auvers/rue_d_auvers.JPG)
+
 ## 27 décembre 2023
 ## 28 décembre 2023
 ## 29 décembre 2023
