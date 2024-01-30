@@ -14,6 +14,11 @@ Une version en format pdf, des deux arbres généalogiques, est accessible, par 
 ## 25 décembre 2023
 Le déjeuner de Noël se déroule en présence de Martine mon ex-épouse et de la même assemblée que pour le réveillon. Martine est atteinte de la [Maladie_d'Alzheimer](https://fr.wikipedia.org/wiki/Maladie_d%27Alzheimer) qui s'est délarée il y a environ 5 ans. Elle, qui avait une excellente mémoire, souffre aujourd'hui de la perte de la mémoire immédiate. Elle vit dans le passé des années 1970/1990. Elle pense ses parents toujours en vie et son père toujours au travail. Elle ne me reconnait pas vraiment et ne sait plus son age.
 ## 26 décembre 2023
+### Arrivée à Auvers-sur-Oise chez Michel Jabot
+![Source : Wikipédia - Carte de la commune d'Auvers-sur-Oise](https://upload.wikimedia.org/wikipedia/commons/0/0d/Map_commune_FR_insee_code_95039.png)
+
+[Source : Wikipédia - Carte de la commune d'Auvers-sur-Oise](https://upload.wikimedia.org/wikipedia/commons/0/0d/Map_commune_FR_insee_code_95039.png)
+
 Arnaud me dépose à la gare de Versailles-Chantier où j'emprunte les transports en commun pour rejoindre Auvers-sur-Oise. Au 67 de la rue Daubigny, je suis accueilli par Michel Jabot à qui j'ai réservé un studio pour 3 nuits sur la plateforme Airbnb. Durant la visite des lieux, il me parle de l'historique du sudio. A l'origine, il s'agissait d'une porte cochère qui a ensuite été transformée en lieu d'habitation sur deux étages reliés par un étroit escalier en colimaçon. La cerise sur la gâteau est que cet endroit a été peint par Vincent sur un tableau intitulé "Rue d'Auvers".
 ![Source : Wikipédia - Vincent Van Gogh (1853-1890) - Rue d'Auvers (1890) - musée d'art Ateneum à Helsinki](https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Vincent_van_Gogh_-_Rue_d%27Auvers-sur-Oise.jpg/1024px-Vincent_van_Gogh_-_Rue_d%27Auvers-sur-Oise.jpg)
 
@@ -24,6 +29,7 @@ Légérement plus prés de l'endroit où Vincent a posé son chevalet, J'ai pris
 ![Crédit photo : Régis Leruste - Photo du studio](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/buc_auvers/rue_d_auvers.JPG)
 
 [Crédit photo : Régis Leruste - Photo du studio](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/buc_auvers/rue_d_auvers.JPG)
+### Le chemin des peintres
 
 ## 27 décembre 2023
 ## 28 décembre 2023
