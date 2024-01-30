@@ -31,7 +31,7 @@ Légérement plus prés de l'endroit où Vincent a posé son chevalet, J'ai pris
 
 [Crédit photo : Régis Leruste - Photo du studio](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/buc_auvers/rue_d_auvers.JPG)
 ### Le chemin des peintres
-
+![](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/buc_auvers/carte_auvers.png)
 ## 27 décembre 2023
 ## 28 décembre 2023
 ## 29 décembre 2023
