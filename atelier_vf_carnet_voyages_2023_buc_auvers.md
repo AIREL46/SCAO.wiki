@@ -45,7 +45,7 @@ Les tableaux sont reproduits sur des [plaques émaillées](https://fr.wikipedia.
 
 [Source : office de tourisme - Plaque émaillée du tableau de Vincent Van Gogh - Champ de blé aux corbeaux](https://i2.wp.com/tourisme-auverssuroise.fr/wp-content/uploads/2023/09/Plaque-tableau-Champ-de-ble-aux-corbeaux-%C2%A9Auvers-Tourisme-5-768x1024.jpg?strip=info&w=1734&ssl=1)
 
-Sur le plan ci-dessus les tableaux sont symbolisés par un petit chevalet numéroté. Dans l'exemple ci-dessus, il s'agit du numéro cinq. 
+Sur le plan ci-dessus les tableaux sont symbolisés par un petit chevalet numéroté. Dans l'exemple ci-dessus, il s'agit du numéro cinq. Le plan touristique sur lequel l'entièreté du chemin des peintres est représenté est accessible sur le site de [office de tourisme](https://tourisme-auverssuroise.fr/#top) ainsi que par le lien [plan touristique](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/buc_auvers/Plan-Touristique-Auvers-2023-2.pdf). Pour pendre connaissance de l'ensemble des ressources touristiques d'Auvers-sur-Oise, plusieurs jours sont nécessaires et une semaine ne me paraît pas surdimensionnée. Il faut l'organiser par secteurs géographiques, le plus évident pour commencer est celui que s'intitule "la petite boucle et le centre du village.
 ## 27 décembre 2023
 ## 28 décembre 2023
 ## 29 décembre 2023
