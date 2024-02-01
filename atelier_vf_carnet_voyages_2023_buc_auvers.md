@@ -48,7 +48,21 @@ Les tableaux sont reproduits sur des [plaques émaillées](https://fr.wikipedia.
 Sur le plan ci-dessus les tableaux sont symbolisés par un petit chevalet numéroté. Dans l'exemple ci-dessus, il s'agit du numéro cinq. Le plan touristique sur lequel l'entièreté du chemin des peintres est représenté est accessible sur le site de [office de tourisme](https://tourisme-auverssuroise.fr/#top) ainsi que par le lien [plan touristique](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/buc_auvers/Plan-Touristique-Auvers-2023-2.pdf). Pour pendre connaissance de l'ensemble des ressources touristiques d'Auvers-sur-Oise, plusieurs jours sont nécessaires et une semaine ne me paraît pas surdimensionnée. Il faut l'organiser par secteurs géographiques, le plus évident pour commencer est celui que s'intitule "la petite boucle centre du village". En suivant la numérotation des tableaux, le numéro 1 est "La mairie d'Auvers" :
 ![Source : Wikipédia - Vincent Van Gogh (1853-1890) - La mairie d'Auvers - Juillet 1890 - collection privée Leigh B. Block, Chicago](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Van_Gogh_-_Das_Rathaus_in_Auvers_am_14._Juli_1890.jpeg/1024px-Van_Gogh_-_Das_Rathaus_in_Auvers_am_14._Juli_1890.jpeg)
 
-[Source : Wikipédia - Vincent Van Gogh (1853-1890) - La mairie d'Auvers - Juillet 1890 - collection privée Leigh B. Block, Chicago](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Van_Gogh_-_Das_Rathaus_in_Auvers_am_14._Juli_1890.jpeg/1024px-Van_Gogh_-_Das_Rathaus_in_Auvers_am_14._Juli_1890.jpeg)
+[Source : Wikipédia - Vincent Van Gogh (1853-1890) - La mairie d'Auvers-sur-Oise le 14 juillet - Juillet 1890 - collection privée Leigh B. Block, Chicago](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Van_Gogh_-_Das_Rathaus_in_Auvers_am_14._Juli_1890.jpeg/1024px-Van_Gogh_-_Das_Rathaus_in_Auvers_am_14._Juli_1890.jpeg)
+
+Le numéro 2 est l'escalier d'Auvers :
+![Source : Wikipédia - Vincent Van Gogh (1853-1890) - L'escalier d'Auvers - Musée d'art de Saint-Louis aux Etats-Unis](https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Van_Gogh_-_Dorfstra%C3%9Fe_und_Treppe_in_Auvers_mit_Figuren.jpeg/1024px-Van_Gogh_-_Dorfstra%C3%9Fe_und_Treppe_in_Auvers_mit_Figuren.jpeg)
+
+[Source : Wikipédia - Vincent Van Gogh (1853-1890) - L'escalier d'Auvers - Musée d'art de Saint-Louis aux Etats-Unis](https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Van_Gogh_-_Dorfstra%C3%9Fe_und_Treppe_in_Auvers_mit_Figuren.jpeg/1024px-Van_Gogh_-_Dorfstra%C3%9Fe_und_Treppe_in_Auvers_mit_Figuren.jpeg)
+
+Le numéro 3 est le secteur "centre ville" qui comporte plusieurs tableaux:
+![]()
+
+Le numéro 4 est le secteur "Eglise-Cimetière" qui comporte plusieurs tableaux:
+
+![Source : Wikipédia - Vincent van Gogh (1853-1890) - [Eglise d'Auvers](https://fr.wikipedia.org/wiki/L%27%C3%89glise_d%27Auvers-sur-Oise) Juin 1890 - Musée d'Orsay à Paris](https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Vincent_van_Gogh_-_The_Church_in_Auvers-sur-Oise%2C_View_from_the_Chevet_-_Google_Art_Project.jpg/800px-Vincent_van_Gogh_-_The_Church_in_Auvers-sur-Oise%2C_View_from_the_Chevet_-_Google_Art_Project.jpg)
+
+[Source : Wikipédia - Vincent van Gogh (1853-1890) - [Eglise d'Auvers](https://fr.wikipedia.org/wiki/L%27%C3%89glise_d%27Auvers-sur-Oise) Juin 1890 - Musée d'Orsay à Paris](https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Vincent_van_Gogh_-_The_Church_in_Auvers-sur-Oise%2C_View_from_the_Chevet_-_Google_Art_Project.jpg/800px-Vincent_van_Gogh_-_The_Church_in_Auvers-sur-Oise%2C_View_from_the_Chevet_-_Google_Art_Project.jpg)
 
 ## 27 décembre 2023
 ## 28 décembre 2023
