@@ -31,8 +31,8 @@ Légérement plus prés de l'endroit où Vincent a posé son chevalet, J'ai pris
 
 [Crédit photo : Régis Leruste - Photo du studio](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/buc_auvers/rue_d_auvers.JPG)
 ### Le chemin des peintres
-Le chemin des peintres est un circuit pédestre (ou cycliste) au long duquel les tableaux de Vincent sont matérialisés.
-Le visiteur est invité à suivre le chemin en s'aidant du plan mis à disposition par l'[office de tourisme](https://tourisme-auverssuroise.fr/#top). La ville de Arles utilise le même principe touristique. Voici ci-dessous un scan partiel du plan d'Auvers-sur-Oise :
+Le chemin des peintres est un circuit pédestre (ou cycliste) au long duquel les tableaux de Vincent ainsi que d'autres artistes sont matérialisés.
+Le visiteur est invité à suivre le chemin en s'aidant du plan mis à disposition par l'[office de tourisme](https://tourisme-auverssuroise.fr/#top). La ville de Arles utilise le même principe touristique. Voici ci-dessous un scan partiel du plan d'Auvers-sur-Oise sur lequel le chemin est représenté de couleur rouge :
 
 ![Source : Office de tourisme - Scan partiel du chemin des peintres](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/buc_auvers/carte_auvers.png)
 
@@ -44,6 +44,8 @@ Les tableaux sont reproduits sur des [plaques émaillées](https://fr.wikipedia.
 ![Source : office de tourisme - Plaque émaillée du tableau de Vincent Van Gogh - Champ de blé aux corbeaux](https://i2.wp.com/tourisme-auverssuroise.fr/wp-content/uploads/2023/09/Plaque-tableau-Champ-de-ble-aux-corbeaux-%C2%A9Auvers-Tourisme-5-768x1024.jpg?strip=info&w=1734&ssl=1)
 
 [Source : office de tourisme - Plaque émaillée du tableau de Vincent Van Gogh - Champ de blé aux corbeaux](https://i2.wp.com/tourisme-auverssuroise.fr/wp-content/uploads/2023/09/Plaque-tableau-Champ-de-ble-aux-corbeaux-%C2%A9Auvers-Tourisme-5-768x1024.jpg?strip=info&w=1734&ssl=1)
+
+Sur le plan ci-dessus les tableaux sont symbolisés par un petit chevalet numéroté. Dans l'exemple ci-dessus, il s'agit du numéro cinq. 
 ## 27 décembre 2023
 ## 28 décembre 2023
 ## 29 décembre 2023
