@@ -36,7 +36,9 @@ Le chemin des peintres est un circuit pédestre (ou cycliste) au long duquel les
 
 [Source : Office de tourisme - Scan partiel du chemin des peintres](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/buc_auvers/carte_auvers.png)
 
+![Source : office de tourisme - Plaque émaillée du tableau de Vincent Van Gogh - Champ de blé aux corbeaux](https://i2.wp.com/tourisme-auverssuroise.fr/wp-content/uploads/2023/09/Plaque-tableau-Champ-de-ble-aux-corbeaux-%C2%A9Auvers-Tourisme-5-768x1024.jpg?strip=info&w=1734&ssl=1)
 
+[Source : office de tourisme - Plaque émaillée du tableau de Vincent Van Gogh - Champ de blé aux corbeaux](https://i2.wp.com/tourisme-auverssuroise.fr/wp-content/uploads/2023/09/Plaque-tableau-Champ-de-ble-aux-corbeaux-%C2%A9Auvers-Tourisme-5-768x1024.jpg?strip=info&w=1734&ssl=1)
 ## 27 décembre 2023
 ## 28 décembre 2023
 ## 29 décembre 2023
