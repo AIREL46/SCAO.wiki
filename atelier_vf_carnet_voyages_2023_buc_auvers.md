@@ -31,9 +31,12 @@ Légérement plus prés de l'endroit où Vincent a posé son chevalet, J'ai pris
 
 [Crédit photo : Régis Leruste - Photo du studio](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/buc_auvers/rue_d_auvers.JPG)
 ### Le chemin des peintres
-![](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/buc_auvers/carte_auvers.png)
+Le chemin des peintres est un circuit pédestre (ou cycliste) au long duquel les tableaux de Vincent sont matérialisés. Ils sont reproduits sur des [plaques émaillées](https://fr.wikipedia.org/wiki/Plaque_%C3%A9maill%C3%A9e) qui sont maintenus sur des supports métalliques. Ils sont implantés à l'endroit précis où l'artiste a posé son chevalet pour réaliser l'oeuvre. Le visiteur est invité à suivre le chemin en s'aidant du plan mis à disposition par l'[office de tourisme](https://tourisme-auverssuroise.fr/#top). La ville de Arles utilise le même principe touristique. Voici ci-dessous un scan partiel du plan d'Auvers-sur-Oise :
+![Source : Office de tourisme - Scan partiel du chemin des peintres](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/buc_auvers/carte_auvers.png)
 
-![](https://maps.app.goo.gl/psnpq2ZF6iEkA9Eo6)
+[Source : Office de tourisme - Scan partiel du chemin des peintres](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/buc_auvers/carte_auvers.png)
+
+
 ## 27 décembre 2023
 ## 28 décembre 2023
 ## 29 décembre 2023
