@@ -58,12 +58,20 @@ Le numéro 2 est l'escalier d'Auvers :
 Le numéro 3 est le secteur "centre ville" qui comporte plusieurs tableaux:
 ![]()
 
-Le numéro 4 est le secteur "Eglise-Cimetière" qui comporte plusieurs tableaux:
+Le numéro 4 est le secteur "Eglise-Cimetière" qui comporte plusieurs tableaux :
 
 ![Source : Wikipédia - Vincent van Gogh (1853-1890) - [Eglise d'Auvers](https://fr.wikipedia.org/wiki/L%27%C3%89glise_d%27Auvers-sur-Oise) Juin 1890 - Musée d'Orsay à Paris](https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Vincent_van_Gogh_-_The_Church_in_Auvers-sur-Oise%2C_View_from_the_Chevet_-_Google_Art_Project.jpg/800px-Vincent_van_Gogh_-_The_Church_in_Auvers-sur-Oise%2C_View_from_the_Chevet_-_Google_Art_Project.jpg)
 
 [Source : Wikipédia - Vincent van Gogh (1853-1890) - Eglise d'Auvers - Juin 1890 - Musée d'Orsay à Paris](https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Vincent_van_Gogh_-_The_Church_in_Auvers-sur-Oise%2C_View_from_the_Chevet_-_Google_Art_Project.jpg/800px-Vincent_van_Gogh_-_The_Church_in_Auvers-sur-Oise%2C_View_from_the_Chevet_-_Google_Art_Project.jpg)
 
+Le numéro 5 est le "Le champ de blé aux corbeaux" :
+![Source : Wikipédia - Vincent van Gogh (1853-1890) - Le champ de blé aux corbeaux - Juillet 1890 - Musée van Gogh, Amsterdam](https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Vincent_van_Gogh_-_Wheatfield_with_crows_-_Google_Art_Project.jpg/1920px-Vincent_van_Gogh_-_Wheatfield_with_crows_-_Google_Art_Project.jpg)
+
+Le numéro 6 est le secteur "Bords de l'Oise" qui comporte plusieurs tableaux :
+
+Le numéro 7 est "La vigne" : 
+
+![]()
 ## 27 décembre 2023
 ## 28 décembre 2023
 ## 29 décembre 2023
