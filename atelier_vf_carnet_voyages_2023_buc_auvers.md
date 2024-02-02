@@ -79,7 +79,7 @@ Sur le plan ci-dessus les tableaux sont symbolisés par un petit chevalet numér
 
 * **Le chevalet numéro 9** est "Le jardin de Daubigny" : 
 ![Source : Wikipédia - Vincent Van Gogh (1853-1890) - Le jardin de Daubigny (1re version) - Juin 1890 - Musée Van Gogh, Amsterdam](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/De_tuin_van_Daubigny_-_s0104V1962_-_Van_Gogh_Museum.jpg/800px-De_tuin_van_Daubigny_-_s0104V1962_-_Van_Gogh_Museum.jpg)
-![Source : Wikipédia - Vincent Van Gogh (1853-1890) - Le jardin de Daubigny (1re version) - Juin 1890 - Musée Van Gogh, Amsterdam](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/De_tuin_van_Daubigny_-_s0104V1962_-_Van_Gogh_Museum.jpg/800px-De_tuin_van_Daubigny_-_s0104V1962_-_Van_Gogh_Museum.jpg)
+[Source : Wikipédia - Vincent Van Gogh (1853-1890) - Le jardin de Daubigny (1re version) - Juin 1890 - Musée Van Gogh, Amsterdam](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/De_tuin_van_Daubigny_-_s0104V1962_-_Van_Gogh_Museum.jpg/800px-De_tuin_van_Daubigny_-_s0104V1962_-_Van_Gogh_Museum.jpg)
 
 * **Le chevalet numéro 10** est "Secteur Les Vallées" : 
 
