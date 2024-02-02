@@ -60,7 +60,6 @@ Sur le plan ci-dessus les tableaux sont symbolisés par un petit chevalet numér
 ![]()
 
 * **Le chevalet numéro 4** est le secteur "Eglise-Cimetière" qui comporte plusieurs tableaux :
-
 ![Source : Wikipédia - Vincent van Gogh (1853-1890) - [Eglise d'Auvers](https://fr.wikipedia.org/wiki/L%27%C3%89glise_d%27Auvers-sur-Oise) Juin 1890 - Musée d'Orsay à Paris](https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Vincent_van_Gogh_-_The_Church_in_Auvers-sur-Oise%2C_View_from_the_Chevet_-_Google_Art_Project.jpg/800px-Vincent_van_Gogh_-_The_Church_in_Auvers-sur-Oise%2C_View_from_the_Chevet_-_Google_Art_Project.jpg)
 
 [Source : Wikipédia - Vincent van Gogh (1853-1890) - Eglise d'Auvers - Juin 1890 - Musée d'Orsay à Paris](https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Vincent_van_Gogh_-_The_Church_in_Auvers-sur-Oise%2C_View_from_the_Chevet_-_Google_Art_Project.jpg/800px-Vincent_van_Gogh_-_The_Church_in_Auvers-sur-Oise%2C_View_from_the_Chevet_-_Google_Art_Project.jpg)
@@ -79,8 +78,8 @@ Sur le plan ci-dessus les tableaux sont symbolisés par un petit chevalet numér
 ![]()
 
 * **Le chevalet numéro 9** est "Le jardin de Daubigny" : 
-
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/De_tuin_van_Daubigny_-_s0104V1962_-_Van_Gogh_Museum.jpg/800px-De_tuin_van_Daubigny_-_s0104V1962_-_Van_Gogh_Museum.jpg)
+![Source : Wikipédia - Vincent Van Gogh (1853-1890) - Le jardin de Daubigny (1re version) - Juin 1890 - Musée Van Gogh, Amsterdam](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/De_tuin_van_Daubigny_-_s0104V1962_-_Van_Gogh_Museum.jpg/800px-De_tuin_van_Daubigny_-_s0104V1962_-_Van_Gogh_Museum.jpg)
+![Source : Wikipédia - Vincent Van Gogh (1853-1890) - Le jardin de Daubigny (1re version) - Juin 1890 - Musée Van Gogh, Amsterdam](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/De_tuin_van_Daubigny_-_s0104V1962_-_Van_Gogh_Museum.jpg/800px-De_tuin_van_Daubigny_-_s0104V1962_-_Van_Gogh_Museum.jpg)
 
 * **Le chevalet numéro 10** est "Secteur Les Vallées" : 
 
@@ -93,14 +92,14 @@ Sur le plan ci-dessus les tableaux sont symbolisés par un petit chevalet numér
 ![]()
 
 * **Le chevalet numéro 13** est "Portrait du Dr Gachet" : 
-
 ![Source : Wikipédia - Vincent Van Gogh (1853-1890) - Portrait du docteur Gachet avec branche de digitale - Juin 1890 - Musée Van Gogh, Amsterdam](https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Vincent_van_Gogh_-_Dr_Paul_Gachet_-_Google_Art_Project.jpg/800px-Vincent_van_Gogh_-_Dr_Paul_Gachet_-_Google_Art_Project.jpg)
+[Source : Wikipédia - Vincent Van Gogh (1853-1890) - Portrait du docteur Gachet avec branche de digitale - Juin 1890 - Musée Van Gogh, Amsterdam](https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Vincent_van_Gogh_-_Dr_Paul_Gachet_-_Google_Art_Project.jpg/800px-Vincent_van_Gogh_-_Dr_Paul_Gachet_-_Google_Art_Project.jpg)
+
 
 * **Le chevalet numéro 14** est "Secteur Les Rémys" : 
 
 ![]()
 * **Le chevalet numéro 15** est "Maisons à Auvers" : 
-
 ![Source : Wikipédia - Vincent Van Gogh (1853-1890) - Maisons à Auvers - Mai 1890 - Musée des Beaux-Arts de Boston](https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Van_Gogh_-_H%C3%A4user_in_Auvers.jpeg/800px-Van_Gogh_-_H%C3%A4user_in_Auvers.jpeg)
 
 [Source : Wikipédia - Vincent Van Gogh (1853-1890) - Maisons à Auvers - Mai 1890 - Musée des Beaux-Arts de Boston](https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Van_Gogh_-_H%C3%A4user_in_Auvers.jpeg/800px-Van_Gogh_-_H%C3%A4user_in_Auvers.jpeg)
@@ -110,7 +109,6 @@ Sur le plan ci-dessus les tableaux sont symbolisés par un petit chevalet numér
 ![]()
 
 * **Le chevalet numéro 17** est "Maison d'Auvers - Les chaumes du Gré à Chaponval" : 
-
 ![Source : Wikipédia - Vincent van Gogh (1853-1890) - Les chaumes en grès à Chaponval - juillet 1890 - Kunsthaus de Zurich](https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Vincent_van_Gogh_-_Rietgedekte_zandstenen_huisjes_in_Chaponval_%281890%29.jpg/1024px-Vincent_van_Gogh_-_Rietgedekte_zandstenen_huisjes_in_Chaponval_%281890%29.jpg)
 
 [Source : Wikipédia - Vincent van Gogh (1853-1890) - Les chaumes en grès à Chaponval - juillet 1890 - Kunsthaus de Zurich](https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Vincent_van_Gogh_-_Rietgedekte_zandstenen_huisjes_in_Chaponval_%281890%29.jpg/1024px-Vincent_van_Gogh_-_Rietgedekte_zandstenen_huisjes_in_Chaponval_%281890%29.jpg)
@@ -121,7 +119,6 @@ Sur le plan ci-dessus les tableaux sont symbolisés par un petit chevalet numér
 ![]()
 
 * **Le chevalet numéro 19** est "La ferme en été" : 
-
 ![Source : Wikipédia - Vincent Van Gogh (1853-1890) - Fermes avec personnages - Mai-juin 1890 - Musée Van Gogh, Amsterdam](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Boerderij_-_s0108V1962_-_Van_Gogh_Museum.jpg/1024px-Boerderij_-_s0108V1962_-_Van_Gogh_Museum.jpg)
 
 [Source : Wikipédia - Vincent Van Gogh (1853-1890) - Fermes avec personnages - Mai-juin 1890 - Musée Van Gogh, Amsterdam](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Boerderij_-_s0108V1962_-_Van_Gogh_Museum.jpg/1024px-Boerderij_-_s0108V1962_-_Van_Gogh_Museum.jpg)
