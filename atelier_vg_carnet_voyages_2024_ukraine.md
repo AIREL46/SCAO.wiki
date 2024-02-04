@@ -3,3 +3,10 @@ Cette rencontre avec les ukrainiens fait suite à un déjeuner organisé par la 
 
 ![De la gauche vers la droite : Marie, Gwenola, Régis, Lyuba, Ira](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/la_paroisse/lyuba_ira_anatoly.jpg)
 [De la gauche vers la droite : Marie, Gwenola, Régis, Lyuba, Ira](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/la_paroisse/lyuba_ira_anatoly.jpg)
+
+Soizic s'est occupée d'aller les chercher à Pen Bron. Nous les accueillons chaleureusement, les embrassons. Il nous ont amené un plateau de gâteaux de leur confection, l'un d'entre eux est représenté sur la photo ci-dessous :
+
+![gâteau de leur confection](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/la_paroisse/gateau.JPG)
+[gâteau de leur confection](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/la_paroisse/gateau.JPG)
+
+Le problème liguistique se pose immédiatement. Ils ne parlent pas l'anglais et sont en cours d'apprentissage du français. Le smartphone vient à la rescousse, Google translate s'avère indispensable. Marie et Lyuba réussisent à le faire fonctionner en mode vocale, moi avec quelques difficult
