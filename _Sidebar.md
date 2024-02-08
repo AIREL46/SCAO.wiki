@@ -1,5 +1,4 @@
 
-[[e-poignée filaire|e-poignée filaire]]
 
 [[Plateforme Vidéo Rapsberry pi|Plateforme-Vidéo-Rapsberry-pi]]
 
