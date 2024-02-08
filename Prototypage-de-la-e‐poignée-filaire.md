@@ -1,0 +1,9 @@
+# Prototypage de la e-poignée filaire
+## Objet
+L'objet de la e-poignée filaire est la finalisation définitive du projet d'invention du Système de Cuisson Intelligente (SCI).
+## Constitution
+Elle reprend les éléments constitutifs du [Dossier de modification de la e-p-wifi](https://github.com/AIREL46/SCAO/wiki/Dossier-de-modification-de-la-e-p-wifi) en abandonnant la fonction de communication wifi ainsi que la batterie LI-ON.
+## Plan d'actions :
+* Refaire le circuit imprimé "Shield du MKR wifi 1010" en supprimant la batterie LI-ON et en intégrant l'interface de communication filaire (précédemmment monté sur un shield en empilement de celui du MKR wifi 1010). Voir également à la suppression des deux micro-switchs et du bouton poussoir.
+* Installer le top.
+* Refaire les pièces produites en impression 3D avec finition peinture et laque.
