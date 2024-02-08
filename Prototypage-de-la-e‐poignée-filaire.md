@@ -1,6 +1,6 @@
 # Prototypage de la e-poignée filaire
 ## Objet
-L'objet de la e-poignée filaire est la finalisation définitive du projet d'invention du Système de Cuisson Intelligente (SCI).
+Dans le cadre du projet d'invention du Système de Cuisson Intelligente (SCI), l'objet du prototypage de la e-poignée filaire est la finalisation du prototype.
 ## Constitution
 Elle reprend les éléments constitutifs du [Dossier de modification de la e-p-wifi](https://github.com/AIREL46/SCAO/wiki/Dossier-de-modification-de-la-e-p-wifi) en abandonnant la fonction de communication wifi ainsi que la batterie LI-ON.
 ## Plan d'actions :
