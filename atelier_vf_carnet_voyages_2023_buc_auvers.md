@@ -141,9 +141,15 @@ Sur le plan ci-dessus les tableaux sont symbolisés par un petit chevalet numér
 
 [Source : Wikipédia - Image du film "Lust for life" (1956) de Vincente Minelli - Anthony Quinn dans le rôle de Gauguin et Kirk Douglas dans le rôle de Van Gogh](https://upload.wikimedia.org/wikipedia/commons/e/e5/Lust_for_Life_%281956%29_trailer_2.jpg)
 
-J'y prend un café,l'endroit baigne dans la crasse, anciennement il y avait la très belle affiche du film Lust for life mais elle a été supprimée. On y diffuse de la musique Reggae, je suis le seul client. De la fenêtre j'aperçois l'église Notre Dame, c'est le seul lien avec Vincent. 
+J'y prend un café, l'endroit baigne dans la crasse, anciennement il y avait la très belle affiche du film Lust for life mais elle a été supprimée. On y diffuse de la musique Reggae, je suis le seul client, le personel est peu aimable. De la fenêtre j'aperçois l'église Notre Dame que Vincent a peinte, c'est le seul lien avec lui. 
 ### Visite de l'exposition "Van Gogh les derniers voyages"
 ### Café le Balto
+
+![Café Le Balto](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/buc_auvers/Balto.jpg)
+
+[Café Le Balto](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/buc_auvers/Balto.jpg)
+
+Je suis accueilli par un Van Gogh déguisé en père Noël dessiné à même la vitine du café. L'endroit est beaucoup plus décontracté qu'au café de la Paix. Le personnel est attentif. Un groupe d'Arabes discute en dégustant de la bière. Au bar un client assis sur un tabouret déguste une assiette de frites. La Française des jeux est reine, en particulier les jeux à gratter ainsi qu'un terminal qui affiche les résultats de courses de chevaux. En écrivant sur mon notebook, je bois une bière.
 ### 
 
 ## 28 décembre 2023
