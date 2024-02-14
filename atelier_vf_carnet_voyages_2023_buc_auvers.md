@@ -143,6 +143,8 @@ Sur le plan ci-dessus les tableaux sont symbolisés par un petit chevalet numér
 
 J'y prend un café, l'endroit baigne dans la crasse, anciennement il y avait la très belle affiche du film Lust for life mais elle a été supprimée. On y diffuse de la musique Reggae, je suis le seul client, le personel est peu aimable. De la fenêtre j'aperçois l'église Notre Dame que Vincent a peinte, c'est le seul lien avec lui. 
 ### Visite de l'exposition "Van Gogh les derniers voyages"
+C'est au [château d'Auvers-sur-Oise](https://fr.wikipedia.org/wiki/Ch%C3%A2teau_d%27Auvers) que se déroule l'exposition ["Van Gogh les derniers voyages"](https://www.chateau-auvers.fr/actualite/1958/2855-exposition-evenement-2023-van-gogh-les-derniers-voyages.htm).
+Théo dirige la succursale de [Goupil et Cie](https://fr.wikipedia.org/wiki/Goupil_%26_Cie)
 ### Café le Balto
 
 ![Source : https://fr.restaurantguru.com/Balto-Auvers-sur-Oise Café Le Balto](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/buc_auvers/Balto.jpg)
