@@ -69,6 +69,10 @@ Sur le plan ci-dessus les tableaux sont symbolisés par un petit chevalet numér
 
 * **Le chevalet numéro 6** est le secteur "Bords de l'Oise" qui comporte plusieurs tableaux :
 
+![Source : Wikipédia - Vincent Van Gogh (1853-1890) - Bords de l'Oise à Auvers - Detroit Institute of Arts](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Vincent_van_Gogh_-_Bank_of_the_Oise_at_Auvers_-_70.159_-_Detroit_Institute_of_Arts.jpg/1024px-Vincent_van_Gogh_-_Bank_of_the_Oise_at_Auvers_-_70.159_-_Detroit_Institute_of_Arts.jpg)
+
+[Source : Wikipédia - Vincent Van Gogh (1853-1890) - Bords de l'Oise à Auvers - Detroit Institute of Arts](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Vincent_van_Gogh_-_Bank_of_the_Oise_at_Auvers_-_70.159_-_Detroit_Institute_of_Arts.jpg/1024px-Vincent_van_Gogh_-_Bank_of_the_Oise_at_Auvers_-_70.159_-_Detroit_Institute_of_Arts.jpg)
+
 * **Le chevalet numéro 7** est "La vigne" : 
 
 ![]()
@@ -106,7 +110,9 @@ Sur le plan ci-dessus les tableaux sont symbolisés par un petit chevalet numér
 
 * **Le chevalet numéro 16** est "La maison du pendu" : 
 
-![]()
+![Source : Wikipédia - Paul Cézanne (1839-1906) - La maison du pendu (1873) - Paris, Musée d'Orsay](https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/La_Maison_du_pendu%2C_Auvers-sur-Oise%2C_par_Paul_C%C3%A9zanne%2C_FWN_81.jpg/1024px-La_Maison_du_pendu%2C_Auvers-sur-Oise%2C_par_Paul_C%C3%A9zanne%2C_FWN_81.jpg)
+
+[Source : Wikipédia - Paul Cézanne (1839-1906) - La maison du pendu (1873) - Paris, Musée d'Orsay](https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/La_Maison_du_pendu%2C_Auvers-sur-Oise%2C_par_Paul_C%C3%A9zanne%2C_FWN_81.jpg/1024px-La_Maison_du_pendu%2C_Auvers-sur-Oise%2C_par_Paul_C%C3%A9zanne%2C_FWN_81.jpg)
 
 * **Le chevalet numéro 17** est "Maison d'Auvers - Les chaumes du Gré à Chaponval" : 
 ![Source : Wikipédia - Vincent van Gogh (1853-1890) - Les chaumes en grès à Chaponval - juillet 1890 - Kunsthaus de Zurich](https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Vincent_van_Gogh_-_Rietgedekte_zandstenen_huisjes_in_Chaponval_%281890%29.jpg/1024px-Vincent_van_Gogh_-_Rietgedekte_zandstenen_huisjes_in_Chaponval_%281890%29.jpg)
