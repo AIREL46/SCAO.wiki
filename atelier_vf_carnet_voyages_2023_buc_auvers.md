@@ -136,5 +136,15 @@ Sur le plan ci-dessus les tableaux sont symbolisés par un petit chevalet numér
 ![]()
 
 ## 27 décembre 2023
+### Café de la Paix
+![Source : Wikipédia - Image du film "Lust for life" (1956) de Vincente Minelli - Anthony Quinn dans le rôle de Gauguin et Kirk Douglas dans le rôle de Van Gogh](https://upload.wikimedia.org/wikipedia/commons/e/e5/Lust_for_Life_%281956%29_trailer_2.jpg)
+
+[Source : Wikipédia - Image du film "Lust for life" (1956) de Vincente Minelli - Anthony Quinn dans le rôle de Gauguin et Kirk Douglas dans le rôle de Van Gogh](https://upload.wikimedia.org/wikipedia/commons/e/e5/Lust_for_Life_%281956%29_trailer_2.jpg)
+
+J'y prend un café,l'endroit baigne dans la crasse, anciennement il y avait la très belle affiche du film Lust for life mais elle a été supprimée. On y diffuse de la musique Reggae, je suis le seul client. De la fenêtre j'aperçois l'église Notre Dame, c'est le seul lien avec Vincent. 
+### Visite de l'exposition "Van Gogh les derniers voyages"
+### Café le Balto
+### 
+
 ## 28 décembre 2023
 ## 29 décembre 2023
