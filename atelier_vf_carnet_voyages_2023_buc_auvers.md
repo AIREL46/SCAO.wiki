@@ -141,9 +141,13 @@ Sur le plan ci-dessus les tableaux sont symbolisés par un petit chevalet numér
 
 [Source : Wikipédia - Image du film "Lust for life" (1956) de Vincente Minelli - Anthony Quinn dans le rôle de Gauguin et Kirk Douglas dans le rôle de Van Gogh](https://upload.wikimedia.org/wikipedia/commons/e/e5/Lust_for_Life_%281956%29_trailer_2.jpg)
 
-J'y prend un café, l'endroit baigne dans la crasse, anciennement il y avait la très belle affiche du film Lust for life mais elle a été supprimée. On y diffuse de la musique Reggae, je suis le seul client, le personel est peu aimable. De la fenêtre j'aperçois l'église Notre Dame que Vincent a peinte, c'est le seul lien avec lui. 
+J'y prend un café, l'endroit baigne dans la crasse, anciennement il y avait la très belle affiche du film Lust for life mais elle a été supprimée. On y diffuse de la musique Reggae, je suis le seul client, le personel est peu aimable. De la fenêtre j'aperçois l'église Notre Dame que Vincent a peinte, c'est le seul lien avec lui.
+ 
 ### Visite de l'exposition "Van Gogh les derniers voyages"
 C'est au [château d'Auvers-sur-Oise](https://fr.wikipedia.org/wiki/Ch%C3%A2teau_d%27Auvers) que se déroule l'exposition ["Van Gogh les derniers voyages"](https://www.chateau-auvers.fr/actualite/1958/2855-exposition-evenement-2023-van-gogh-les-derniers-voyages.htm).
+
+Je profite de cette exposition pour éclaircir un sujet qui me tiens à coeur. Il s'agit du peintre [Gabriel Guay (1848-1923](https://fr.wikipedia.org/wiki/Gabriel_Guay). Il est mon arrière grand-oncle et possède quelques tableaux de lui recueillis lors des successions de ma mère et de l'une de mes tantes. Cet artiste était l'élève de [Jean-Léon Gérôme](https://fr.wikipedia.org/wiki/Jean-L%C3%A9on_G%C3%A9r%C3%B4me) et de [Justin Lequien (1796-1881)](https://fr.wikipedia.org/wiki/Justin-Marie_Lequien) père. Et chose nouvelle que je découvre en écrivant ces lignes est que de par [mon arbre généalogique](https://gw.geneanet.org/airel46_w?lang=fr&p=gabriel&n=guay&oc=0&type=tree) est que [Gabriel Guay](https://fr.wikipedia.org/wiki/Gabriel_Guay) était marié à Virginie Lequien. La concernant, on se pose évidemment la question de connaître son lien de parenté avec [Justin Lequien](https://fr.wikipedia.org/wiki/Justin-Marie_Lequien) père. J'ai effectué quelques recherches mais je n'ai rien trouvé pour le moment.
+
 Théo dirige la succursale de [Goupil et Cie](https://fr.wikipedia.org/wiki/Goupil_%26_Cie)
 ### Café le Balto
 
@@ -151,8 +155,7 @@ Théo dirige la succursale de [Goupil et Cie](https://fr.wikipedia.org/wiki/Goup
 
 [Source : https://fr.restaurantguru.com/Balto-Auvers-sur-Oise Café Le Balto](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/buc_auvers/Balto.jpg)
 
-Je suis accueilli par un Van Gogh déguisé en père Noël dessiné à même la vitine du café. L'endroit est beaucoup plus décontracté qu'au café de la Paix. Le personnel est attentif. Un groupe d'Arabes discute en dégustant de la bière. Au bar un client assis sur un tabouret déguste une assiette de frites. La Française des jeux est reine, en particulier les jeux à gratter ainsi qu'un terminal qui affiche les résultats de courses de chevaux. En écrivant sur mon notebook, je bois une bière.
-### 
+Je suis accueilli par un Van Gogh déguisé en père Noël dessiné à même la vitine du café. L'endroit est beaucoup plus décontracté qu'au café de la Paix. Le personnel est attentif. Un groupe d'Arabes discute en dégustant de la bière. Au bar un client assis sur un tabouret se régale d'une assiette de frites. La Française des jeux est reine, en particulier les jeux à gratter ainsi qu'un terminal qui affiche les résultats de courses de chevaux. En écrivant sur mon notebook, je bois une bière. Je retiens l'endroit pour mes prochains séjours à Auvers-sur-Oise, en particulier pour y manger le midi.
 
 ## 28 décembre 2023
 ## 29 décembre 2023
