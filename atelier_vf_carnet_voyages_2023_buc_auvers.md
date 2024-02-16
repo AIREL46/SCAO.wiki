@@ -146,13 +146,13 @@ J'y prend un café, l'endroit baigne dans la crasse, anciennement il y avait la 
 ### Visite de l'exposition "Van Gogh les derniers voyages"
 C'est au [château d'Auvers-sur-Oise](https://fr.wikipedia.org/wiki/Ch%C3%A2teau_d%27Auvers) que se déroule l'exposition ["Van Gogh les derniers voyages"](https://www.chateau-auvers.fr/actualite/1958/2855-exposition-evenement-2023-van-gogh-les-derniers-voyages.htm).
 
-Je profite de cette exposition pour éclaircir un sujet qui me tiens à coeur. Il s'agit du peintre [Gabriel Guay (1848-1923](https://fr.wikipedia.org/wiki/Gabriel_Guay). 
+Je profite de cette exposition pour éclaircir un sujet qui me tiens à coeur. Il s'agit du peintre [Gabriel Guay (1848-1923)](https://fr.wikipedia.org/wiki/Gabriel_Guay). 
 
 ![Certificat de décès de Gabriel Guay](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/buc_auvers/certificat_deces_gg.png)
 
 [Certificat de décès de Gabriel Guay](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/buc_auvers/certificat_deces_gg.png)
 
-Il est mon arrière grand-oncle et possède quelques tableaux de lui recueillis lors des successions de ma mère et de l'une de mes tantes. Cet artiste était l'élève de [Jean-Léon Gérôme](https://fr.wikipedia.org/wiki/Jean-L%C3%A9on_G%C3%A9r%C3%B4me) et de [Justin Lequien (1796-1881)](https://fr.wikipedia.org/wiki/Justin-Marie_Lequien) père. Et chose nouvelle que je découvre en écrivant ces lignes est que de par [mon arbre généalogique](https://gw.geneanet.org/airel46_w?lang=fr&p=gabriel&n=guay&oc=0&type=tree) est que [Gabriel Guay](https://fr.wikipedia.org/wiki/Gabriel_Guay) était marié à Virginie Lequien. La concernant, on se pose évidemment la question de connaître son lien de parenté avec [Justin Lequien](https://fr.wikipedia.org/wiki/Justin-Marie_Lequien) père. J'ai effectué quelques recherches mais je n'ai rien trouvé pour le moment.
+Il est mon arrière grand-oncle et j'ai recueillis quelques tableaux de lui lors des successions de ma mère et de l'une de mes tantes. Cet artiste était l'élève de [Jean-Léon Gérôme](https://fr.wikipedia.org/wiki/Jean-L%C3%A9on_G%C3%A9r%C3%B4me) et de [Justin Lequien (1796-1881)](https://fr.wikipedia.org/wiki/Justin-Marie_Lequien) père. [Mon arbre généalogique](https://gw.geneanet.org/airel46_w?lang=fr&p=gabriel&n=guay&oc=0&type=tree) permet de le situer parmi ma famille. [Jean-Léon Gérôme](https://fr.wikipedia.org/wiki/Jean-L%C3%A9on_G%C3%A9r%C3%B4me) et son épouse Marie Goupil
 
 Théo dirige la succursale de [Goupil et Cie](https://fr.wikipedia.org/wiki/Goupil_%26_Cie)
 ### Café le Balto
