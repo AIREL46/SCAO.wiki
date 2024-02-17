@@ -152,9 +152,13 @@ Je profite de cette exposition pour éclaircir un sujet qui me tiens à coeur. I
 
 [Certificat de décès de Gabriel Guay](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/buc_auvers/certificat_deces_gg.png)
 
-Il est mon arrière grand-oncle et j'ai recueillis quelques tableaux de lui lors des successions de ma mère et de l'une de mes tantes. Cet artiste était l'élève de [Jean-Léon Gérôme](https://fr.wikipedia.org/wiki/Jean-L%C3%A9on_G%C3%A9r%C3%B4me) et de [Justin Lequien (1796-1881)](https://fr.wikipedia.org/wiki/Justin-Marie_Lequien) père. [Mon arbre généalogique](https://gw.geneanet.org/airel46_w?lang=fr&p=gabriel&n=guay&oc=0&type=tree) permet de le situer parmi ma famille. [Jean-Léon Gérôme](https://fr.wikipedia.org/wiki/Jean-L%C3%A9on_G%C3%A9r%C3%B4me) et son épouse Marie Goupil
+Il est mon arrière grand-oncle et j'ai recueillis quelques tableaux de lui lors des successions de ma mère et de l'une de mes tantes. Cet artiste était l'élève de [Jean-Léon Gérôme](https://fr.wikipedia.org/wiki/Jean-L%C3%A9on_G%C3%A9r%C3%B4me) et de [Justin Lequien (1796-1881)](https://fr.wikipedia.org/wiki/Justin-Marie_Lequien) père. [Mon arbre généalogique](https://gw.geneanet.org/airel46_w?lang=fr&p=gabriel&n=guay&oc=0&type=tree) le situe parmi ma famille. Concernant son maître [Jean-Léon Gérôme](https://fr.wikipedia.org/wiki/Jean-L%C3%A9on_G%C3%A9r%C3%B4me), dès 1862, ses toiles connaissent une large diffusion, notamment due au fait qu'il collabore avec [Adolphe Goupil](https://fr.wikipedia.org/wiki/Adolphe_Goupil) (1806-1893), un éditeur et marchand d'art renommé. Il épouse d'ailleurs sa fille, Marie Goupil, le 17 janvier 1863.
 
-Théo dirige la succursale de [Goupil et Cie](https://fr.wikipedia.org/wiki/Goupil_%26_Cie)
+![source : Wikipédia - Jean-Léon Gérome (1824-1904) - Suites d'un bal masqué (1857), Chantilly, musée Condé.](https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Jean-L%C3%A9on_G%C3%A9r%C3%B4me_-_Duel_After_a_Masquerade_Ball.jpg/1280px-Jean-L%C3%A9on_G%C3%A9r%C3%B4me_-_Duel_After_a_Masquerade_Ball.jpg)
+
+[source : Wikipédia - Jean-Léon Gérome (1824-1904) - Suites d'un bal masqué (1857), Chantilly, musée Condé.](https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Jean-L%C3%A9on_G%C3%A9r%C3%B4me_-_Duel_After_a_Masquerade_Ball.jpg/1280px-Jean-L%C3%A9on_G%C3%A9r%C3%B4me_-_Duel_After_a_Masquerade_Ball.jpg)
+
+Or [Théo Van Gogh](https://fr.wikipedia.org/wiki/Th%C3%A9odorus_van_Gogh_(n%C3%A9gociant_en_art)) entre à la succursale de bruxelles le 01/01/1873 chez [Goupil et Cie](https://fr.wikipedia.org/wiki/Goupil_%26_Cie), il y gravit les échelons jusqu'au poste de directeur. 
 ### Café le Balto
 
 ![Source : https://fr.restaurantguru.com/Balto-Auvers-sur-Oise Café Le Balto](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/buc_auvers/Balto.jpg)
