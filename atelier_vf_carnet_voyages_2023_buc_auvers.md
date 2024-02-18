@@ -158,7 +158,7 @@ Il est mon arrière grand-oncle et j'ai recueillis quelques tableaux de lui lors
 
 [source : Wikipédia - Jean-Léon Gérome (1824-1904) - Suites d'un bal masqué (1857), Chantilly, musée Condé.](https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Jean-L%C3%A9on_G%C3%A9r%C3%B4me_-_Duel_After_a_Masquerade_Ball.jpg/1280px-Jean-L%C3%A9on_G%C3%A9r%C3%B4me_-_Duel_After_a_Masquerade_Ball.jpg)
 
-Or [Théo Van Gogh](https://fr.wikipedia.org/wiki/Th%C3%A9odorus_van_Gogh_(n%C3%A9gociant_en_art)) (1857-1891) entre le 01/01/1873 chez [Goupil et Cie](https://fr.wikipedia.org/wiki/Goupil_%26_Cie) en sa succursale de Bruxelles, au long de sa carrière, il sera muté à La Haye puis à Paris. Il a gravi les échelons du poste d'employé à celui de directeur. 
+Or [Théo Van Gogh](https://fr.wikipedia.org/wiki/Th%C3%A9odorus_van_Gogh_(n%C3%A9gociant_en_art)) (1857-1891) entre le 01/01/1873 chez [Goupil et Cie](https://fr.wikipedia.org/wiki/Goupil_%26_Cie) en sa succursale de Bruxelles, au long de sa carrière, il sera muté à La Haye puis à Paris. Il a gravi les échelons du poste d'employé à celui de directeur. Il semble plus que probable que [Jean-Léon Gérôme](https://fr.wikipedia.org/wiki/Jean-L%C3%A9on_G%C3%A9r%C3%B4me) ai rencontré [Théo Van Gogh](https://fr.wikipedia.org/wiki/Th%C3%A9odorus_van_Gogh_(n%C3%A9gociant_en_art)).
 ### Café le Balto
 
 ![Source : https://fr.restaurantguru.com/Balto-Auvers-sur-Oise Café Le Balto](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/buc_auvers/Balto.jpg)
