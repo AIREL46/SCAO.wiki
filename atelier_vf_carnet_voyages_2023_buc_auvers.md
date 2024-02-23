@@ -143,22 +143,16 @@ Sur le plan ci-dessus les tableaux sont symbolisés par un petit chevalet numér
 
 J'y prend un café, l'endroit baigne dans la crasse, anciennement il y avait la très belle affiche du film Lust for life mais elle a été supprimée. On y diffuse de la musique Reggae, je suis le seul client, le personel est peu aimable. De la fenêtre j'aperçois l'église Notre Dame que Vincent a peinte, c'est le seul lien avec lui.
 ### Visite de l'exposition "Van Gogh les derniers voyages"
-C'est au [château d'Auvers-sur-Oise](https://fr.wikipedia.org/wiki/Ch%C3%A2teau_d%27Auvers) que se déroule l'exposition ["Van Gogh les derniers voyages"](https://www.chateau-auvers.fr/actualite/1958/2855-exposition-evenement-2023-van-gogh-les-derniers-voyages.htm).
+C'est au [château d'Auvers-sur-Oise](https://fr.wikipedia.org/wiki/Ch%C3%A2teau_d%27Auvers) que se déroule l'exposition ["Van Gogh les derniers voyages"](https://www.chateau-auvers.fr/actualite/1958/2855-exposition-evenement-2023-van-gogh-les-derniers-voyages.htm). Je profite de l'occasion pour éclaircir un sujet qui me tiens à cœur. Je souhaite établir un lien entre Vincent et le peintre [Gabriel Guay](https://fr.wikipedia.org/wiki/Gabriel_Guay) (1848-1923). Mon arrière-grand-père maternelle est Jules-Louis Guay, Gabriel est son frère. De lui, j'ai recueilli quelques tableaux lors des successions de ma mère et de l'une de mes tantes dont j’étais le filleul. Cet artiste était un peintre d'histoire, de genre et académique. D'après des renseignements familiaux, il a vendu ses œuvres dans toute l'Europe ce qui lui a permis de mener une vie confortable. Il était marié à Virginie Lequin qui lui a donné une fille, Margueritte qui est décédée jeune entre vingt et trente ans et n'a pas eu de descendance.
+Mon arbre généalogique le situe parmi ma famille :
 
-Je profite de cette exposition pour éclaircir un sujet qui me tiens à cœur. Je souhaite établir un lien entre Vincent et le peintre [Gabriel Guay](https://fr.wikipedia.org/wiki/Gabriel_Guay) (1848-1923). 
 
-![Source : Wikipédia - Portrait de Gabriel Guay (1848-1923)](https://upload.wikimedia.org/wikipedia/commons/0/09/Gabriel_Guay_portrait.jpg)
-
-[Source : Wikipédia - Portrait de Gabriel Guay (1848-1923)](https://upload.wikimedia.org/wikipedia/commons/0/09/Gabriel_Guay_portrait.jpg)
-
-Mon arrière-grand-père maternelle est Jules-Louis Guay, Gabriel est son frère. De lui, j'ai recueilli quelques tableaux lors des successions de ma mère et de l'une de mes tantes dont j’étais le filleul. Cet artiste était un peintre d'histoire de genre et académique. D'après des renseignements familiaux, il a vendu ses œuvres dans toute l'Europe ce qui lui a permis de mener une vie confortable. Il était marié à Virginie Lequin qui lui a donné une fille, Margueritte qui est décédée jeune entre vingt et trente ans et n'a pas eu de descendance.  [Gabriel Guay](https://fr.wikipedia.org/wiki/Gabriel_Guay)  était l'élève de [Jean-Léon Gérôme](https://fr.wikipedia.org/wiki/Jean-L%C3%A9on_G%C3%A9r%C3%B4me)  (1824-1904) et de [Justin Lequien (1796-1881)](https://fr.wikipedia.org/wiki/Justin-Marie_Lequien) père. 
-
-Mon arbre généalogique le situe parmi ma famille. 
 ![Source : Geneanet - Arbre généalogique de Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/buc_auvers/arbre_regis_leruste.png) 
 
-[Source : Geneanet - Arbre généalogique de Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/buc_auvers/arbre_regis_leruste.png) 
+[Source : Geneanet - Arbre généalogique de Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/buc_auvers/arbre_regis_leruste.png) - [lien Geneanet](https://gw.geneanet.org/airel46_w?lang=fr&p=gabriel&n=guay&oc=0&type=tree)
 
-[lien Geneanet](https://gw.geneanet.org/airel46_w?lang=fr&p=gabriel&n=guay&oc=0&type=tree)
+[Gabriel Guay](https://fr.wikipedia.org/wiki/Gabriel_Guay) était l'élève de [Jean-Léon Gérôme](https://fr.wikipedia.org/wiki/Jean-L%C3%A9on_G%C3%A9r%C3%B4me)  (1824-1904) et de [Justin Lequien (1796-1881)](https://fr.wikipedia.org/wiki/Justin-Marie_Lequien) père. 
+
 
 Concernant son maître [Jean-Léon Gérôme](https://fr.wikipedia.org/wiki/Jean-L%C3%A9on_G%C3%A9r%C3%B4me), dès 1862, ses toiles connaissent une large diffusion, notamment due au fait qu'il collabore avec [Adolphe Goupil](https://fr.wikipedia.org/wiki/Adolphe_Goupil) (1806-1893), un éditeur et marchand d'art renommé. Il épouse d'ailleurs sa fille, Marie Goupil, le 17 janvier 1863.
 
