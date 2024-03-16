@@ -1,4 +1,8 @@
 # Cure ayurvédique à Divali
+![Source : Wilipédia - Carte du parc naturel du Morvan en Bourgogne](https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Carte_du_Parc_naturel_r%C3%A9gional_du_Morvan_en_Bourgogne.svg/800px-Carte_du_Parc_naturel_r%C3%A9gional_du_Morvan_en_Bourgogne.svg.png)
+
+[Source : Wilipédia - Carte du parc naturel du Morvan en Bourgogne](https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Carte_du_Parc_naturel_r%C3%A9gional_du_Morvan_en_Bourgogne.svg/800px-Carte_du_Parc_naturel_r%C3%A9gional_du_Morvan_en_Bourgogne.svg.png)
+
 _**Cure Bahvana Satya**_
 
 _**08 au 14 mars 2024**_
