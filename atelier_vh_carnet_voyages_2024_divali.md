@@ -1,4 +1,6 @@
 # Cure ayurvédique à Divali
+C'est Gwenola qui a découvert cette cure en lisant un article de l'hebdomadaire [La vie](https://www.lavie.fr/) du mois de décembre 2023. Elle m'a fait lire cet article et j'ai été séduit par le programme proposé. Nous nous sommes inscrit pour la cure Bahvana Satya qui s'est déroulé du 08 au 14 mars à la ferme de Divali. Elle est située en région [Franche-Conté](https://fr.wikipedia.org/wiki/Franche-Comt%C3%A9), dans le département de la [Nièvre](https://fr.wikipedia.org/wiki/Ni%C3%A8vre_(d%C3%A9partement)) et elle fait partie du [parc naturel régional du Morvan](https://www.parcdumorvan.org/) dont la carte est représentée ci-dessous :
+
 ![Source : Wikipédia - Carte du parc naturel du Morvan en Bourgogne](https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Carte_du_Parc_naturel_r%C3%A9gional_du_Morvan_en_Bourgogne.svg/800px-Carte_du_Parc_naturel_r%C3%A9gional_du_Morvan_en_Bourgogne.svg.png)
 
 [Source : Wikipédia - Carte du parc naturel du Morvan en Bourgogne](https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Carte_du_Parc_naturel_r%C3%A9gional_du_Morvan_en_Bourgogne.svg/800px-Carte_du_Parc_naturel_r%C3%A9gional_du_Morvan_en_Bourgogne.svg.png)
