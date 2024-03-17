@@ -28,6 +28,7 @@ Si vous arrivez à Divali en voiture vous êtes invité à y rouler lentement :
 [Crédit photo : Régis Leruste - Rouler lentement](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/divali/rouler_lentement.JPG)
 
 Un parking est prévu pour y garer votre voiture, il vous ai conseillé de l'oublier pendant le déroulement de la cure car elle ne vous servira à rien.
+
 _**Cure Bahvana Satya**_
 
 _**08 au 14 mars 2024**_
