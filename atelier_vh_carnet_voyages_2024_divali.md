@@ -7,7 +7,13 @@ C'est Gwenola qui a découvert cette cure en lisant un article de l'hebdomadaire
 
 La ferme de Divali était anciennement l'une des fermes attachées au château d'Argoulais situé à proximité. En 2007, elle a séduit Ariane Cohen qui y a créé un centre de [cures ayurvédiques](https://www.cureayurvediquefrance.com/cures-ayurvediques/). Elle s'est entourée d'une équipe de praticiens en ayurvéda-massage. L'endroit offre un calme rarissisme ainsi qu'un paysage de toute beauté. La photo ci-dessous donne un aperçu de la vue :
 ![Vue](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/divali/vue.JPG)
+
 [Crédit photo : Régis Leruste - La vue](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/divali/vue.JPG)
+
+Nous sommes à six cents mètres d'altitude, au premier plan on aperçoit le bocage, au second en sur-élévation la commune de [Château-Chinon](https://fr.wikipedia.org/wiki/Ch%C3%A2teau-Chinon_(Ville)). La ferme est composée de trois bâtiments principaux, le premier est dédié aux activités de massages et de Yoga, en voici la photo :
+![Crédit photo : Régis Leruste - Bâtiment dédié aux activité de massage et de Yoga](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/divali/massage_yoga.JPG)
+
+[Crédit photo : Régis Leruste - Bâtiment dédié aux activités de massage et de Yoga](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/divali/massage_yoga.JPG)
 
 
 _**Cure Bahvana Satya**_
