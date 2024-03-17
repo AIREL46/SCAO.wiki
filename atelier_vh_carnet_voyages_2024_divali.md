@@ -15,7 +15,19 @@ Nous sommes à six cents mètres d'altitude, au premier plan on aperçoit le boc
 
 [Crédit photo : Régis Leruste - Bâtiment dédié aux activités de massage et de Yoga](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/divali/massage_yoga.JPG)
 
+Le second est la maison d'Ariane dont les chambres sont partagées entre les curistes et les thérapeutes :
+![Crédit photo : Régis Leruste - Maison d'Ariane](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/divali/maison_ariane.JPG)
 
+[Crédit photo : Régis Leruste - Maison d'Ariane](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/divali/maison_ariane.JPG)
+
+Le troisième est dédié à la salle à manger et la cuisine ainsi qu'aux chambres des curistes.
+
+Si vous arrivez à Divali en voiture vous êtes invité à y rouler lentement :
+![Crédit photo : Régis Leruste - Rouler lentement](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/divali/rouler_lentement.JPG)
+
+[Crédit photo : Régis Leruste - Rouler lentement](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/divali/rouler_lentement.JPG)
+
+Un parking est prévu pour y garer votre voiture, il vous ai conseillé de l'oublier pendant le déroulement de la cure car elle ne vous servira à rien.
 _**Cure Bahvana Satya**_
 
 _**08 au 14 mars 2024**_
