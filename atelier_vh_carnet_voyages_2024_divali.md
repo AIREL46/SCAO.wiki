@@ -41,7 +41,19 @@ Le lever est matinal et commence par une séance de yoga. Le petit-déjeuner se 
 Hier, j’ai reçu un premier massage de Jean qui m’a fait du bien. Ce matin, en partant au yoga matinal, faute à mon inattention, en refermant la porte, je me suis blessé le petit doigt de la main gauche. J’ai ressenti un vif pincement. Le sang s’est mis légèrement à couler. L’ongle est sans doute touché. Durant la séance de yoga, lors de mon tour de parole, j’en ai parlé à Ariane qui m’a proposé les soins adéquats. Le jet d’eau du robinet, une huile essentielle Helichryse italienne et de l’arnica feront l’affaire. J’ai reçu un second massage de Marie-Claude. C’est un massage au pochon. Pour moi, c’est la première foi. Je commence à ressentir pleinement les bienfaits de cette cure.
 
 ## 11 mars 2024
-À partir de la ferme de Divali, après 35 minutes de marche, nous arrivons au village de Saint-Hilaire-en-Morvan. Il est traversé par une route départementale qui dessert Château-Chinon situé à cinq kilomètres. Quelques maisons modestes bordent la route. L’église a fière allure et son importance contraste avec l’animation très réduite de l’endroit. Beaucoup de maisons sont à vendre et laisse supposer que la population est en fuite depuis déjà bien longtemps. La mairie occupe une jolie maison, l’activité y est très réduite. Elle est ouverte au public deux demi-journées par semaine. Aux alentours, quelques belles demeures laissent supposer la présence de quelques familles bourgeoises durant la période estivale. Aujourd’hui, j’ai reçu un massage d’Eric pratiqué avec le pochon. En complément, il m’a fait un massage des pieds par application de beurre clarifié à l’aide d’un petit bol en acier inoxydable.
+À partir de la ferme de Divali, après 35 minutes de marche, nous arrivons au village de Saint-Hilaire-en-Morvan. Il est traversé par une route départementale qui dessert Château-Chinon situé à cinq kilomètres. Quelques maisons modestes bordent la route. L’église a fière allure et son importance contraste avec l’animation très réduite de l’endroit.
+
+![Crédit photo : Régis Leruste - Eglise de Saint-Hilaire-en-Morvan](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/divali/eglise.JPG)
+
+[Crédit photo : Régis Leruste - Eglise de Saint-Hilaire-en-Morvan](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/divali/eglise.JPG)
+
+Beaucoup de maisons sont à vendre et laisse supposer que la population est en fuite depuis déjà bien longtemps. La mairie occupe une jolie maison, l’activité y est très réduite. Elle est ouverte au public deux demi-journées par semaine. Aux alentours, quelques belles demeures laissent supposer la présence de quelques familles bourgeoises durant la période estivale.
+
+![Crédit photo : Régis Leruste - Une maison à Saint-Hilaire-en-Morvan](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/divali/maison.JPG)
+
+[Crédit photo : Régis Leruste - Une maison à Saint-Hilaire-en-Morvan](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/divali/maison.JPG)
+
+Aujourd’hui, j’ai reçu un massage d’Eric pratiqué avec le pochon. En complément, il m’a fait un massage des pieds par application de beurre clarifié à l’aide d’un petit bol en acier inoxydable.
 
 ## 12 mars 2024
 J’ai reçu un massage à quatre mains. Les deux premières étaient celles de Laura, les deux autres, celles de Céline. Je me suis donc trouvé entre les mains de deux charmantes jeunes-femmes. Quelle chance! Mon ressenti a été très exceptionnel. C’est la première fois de ma vie que je recevais un tel massage. Ensuite, en salle de repos, je me suis senti complètement déconnecté, sur un nuage. Tout était plus beau que dans un rêve!
@@ -51,7 +63,7 @@ Aujourd'hui, j’ai reçu un cinquième et dernier massage de Céline. Il inclua
 Après le dîner, Ariane nous invite à la réunion de clôture. Elle conclut avec beaucoup d'enthousiasme le déroulement de cette cure puis chacun s'exprime librement sur son ressenti. La soirée se termine dans la joie et la bonne humeur ainsi que le souhait de revenir à Divali.
 ![Crédit photo : Ariane Cohen - Ariane, les thérapeutes et les curistes](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/divali/cure%20du%208%20au%2014%20mars%202024.jpg)
 
-[Crédit photo : Ariane Cohen - Ariane, les thérapeutes et les curistes](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/divali/cure%20du%208%20au%2014%20mars%202024.jpg)
+[Crédit photo : Ariane Cohen - Ariane à genoux au centre, les thérapeutes et les curistes](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/divali/cure%20du%208%20au%2014%20mars%202024.jpg)
 
 ## 14 mars 2024
 Après les préparatifs des bagages, le petit-déjeuner et les adieux aux curistes qui repartent avec leur voiture, nous embarquons dans un taxi équipé de neuf places. La route est belle jusqu'à Nevers, à gauche et à droite des fermes et des bocages se succèdent. Nous avons maintenant la certitude qu' il s'agit d'une région d'élevage de bovins. A l'arrivée en gare de Nevers, nous faisons nos adieux aux curistes qui prennent le train pour Paris. Gwenola et moi, ils nous restent deux bonnes heures avant le départ de notre train. Nous en profitons pour faire un peu de tourisme dans le centre-ville. Nous voyant rapidement le Palais ducal, la cathédrale et faute de temps et de mobilité à cause de nos bagages nous nous réfugions dans un café de la place Carnot où la vue sur les monuments historiques est très belle.
