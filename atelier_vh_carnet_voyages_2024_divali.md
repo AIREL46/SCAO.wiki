@@ -68,10 +68,13 @@ Après le dîner, Ariane nous invite à la réunion de clôture. Elle conclut av
 ## 14 mars 2024
 Après les préparatifs des bagages, le petit-déjeuner et les adieux aux curistes qui repartent avec leur voiture, nous embarquons dans un taxi équipé de neuf places. La route est belle jusqu'à Nevers, à gauche et à droite des fermes et des bocages se succèdent. Nous avons maintenant la certitude qu' il s'agit d'une région d'élevage de bovins. A l'arrivée en gare de Nevers, nous faisons nos adieux aux curistes qui prennent le train pour Paris. Gwenola et moi, ils nous restent deux bonnes heures avant le départ de notre train. Nous en profitons pour faire un peu de tourisme dans le centre-ville. Nous voyant rapidement le Palais ducal, la cathédrale et faute de temps et de mobilité à cause de nos bagages nous nous réfugions dans un café de la place Carnot où la vue sur les monuments historiques est très belle.
 
+Dans le train, nous profitons de notre temps libre pour remplir le tableau des constitutions physiques [Prakriti](https://fr.wikipedia.org/wiki/Prakriti) qu'Ariane nous a conseillé de compléter. Cette démarche nous incite à explorer les principes de l'[Ayurvéda](https://fr.wikipedia.org/wiki/Ayurveda) et en particulier les trois énergies fondamentales ([doshas](https://fr.wikipedia.org/wiki/Dosha)) : vata, pitta et kapha représentées ci-dessous :
+
 ![Source : Wikipédia - Les doshas de l'Ayurvéda et les cinq éléments dont ils sont composés](https://upload.wikimedia.org/wikipedia/commons/4/45/Ayurveda_humors.png)
 
 [Source : Wikipédia - Les doshas de l'Ayurvéda et les cinq éléments dont ils sont composés](https://upload.wikimedia.org/wikipedia/commons/4/45/Ayurveda_humors.png)
 
+Ayant complété le tableau, j'ai entré les résultats dans une feuille de calcul pour ensuite généré un diagrame en forme de camenbert qui facilite l'interprétation.
 ![Répartition des trois énergies fondamentales (doshas)](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/divali/repartition_energies.png)
 
 [Répartition des trois énergies fondamentales (doshas)](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/divali/repartition_energies.png)
