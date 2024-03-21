@@ -5,13 +5,13 @@ C'est Gwenola qui a découvert cette cure en lisant un article de l'hebdomadaire
 
 [Source : Wikipédia - Carte du parc naturel du Morvan en Bourgogne](https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Carte_du_Parc_naturel_r%C3%A9gional_du_Morvan_en_Bourgogne.svg/800px-Carte_du_Parc_naturel_r%C3%A9gional_du_Morvan_en_Bourgogne.svg.png)
 
-La ferme de Divali était anciennement l'une des fermes attachées au château d'Argoulais situé à proximité. En 2007, elle a séduit Ariane Cohen qui y a créé un centre de [cures ayurvédiques](https://www.cureayurvediquefrance.com/cures-ayurvediques/). Elle s'est entourée d'une équipe de praticiens en ayurvéda-massage. L'endroit offre un calme rarissisme ainsi qu'un paysage de toute beauté. La photo ci-dessous donne un aperçu de la vue :
+La ferme de Divali était anciennement l'une des fermes attachées au château d'Argoulais situé à proximité. En 2007, elle a séduit Ariane Cohen qui y a créé un centre de [cures ayurvédiques](https://www.cureayurvediquefrance.com/cures-ayurvediques/). Elle s'est entourée d'une équipe de praticiens en ayurvéda-massage. L'endroit offre un calme rarissime ainsi qu'un paysage de toute beauté. La photo ci-dessous donne un aperçu de la vue :
 ![Vue](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/divali/vue.JPG)
 
 [Crédit photo : Régis Leruste - La vue](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/divali/vue.JPG)
 
 Nous sommes à six cents mètres d'altitude, au premier plan on aperçoit le bocage, au second en sur-élévation la commune de [Château-Chinon](https://fr.wikipedia.org/wiki/Ch%C3%A2teau-Chinon_(Ville)). La ferme est composée de trois bâtiments principaux, le premier est dédié aux activités de massages et de Yoga, en voici la photo :
-![Crédit photo : Régis Leruste - Bâtiment dédié aux activité de massage et de Yoga](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/divali/massage_yoga.JPG)
+![Crédit photo : Régis Leruste - Bâtiment dédié aux activités de massage et de Yoga](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/divali/massage_yoga.JPG)
 
 [Crédit photo : Régis Leruste - Bâtiment dédié aux activités de massage et de Yoga](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/divali/massage_yoga.JPG)
 
@@ -27,7 +27,7 @@ Si vous arrivez à Divali en voiture vous êtes invité à y rouler lentement :
 
 [Crédit photo : Régis Leruste - Rouler lentement](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/divali/rouler_lentement.JPG)
 
-Un parking est prévu pour y garer votre voiture, il vous est conseillé de l'oublier pendant le déroulement de la cure car elle ne vous servira à rien.
+Un parking est prévu pour y garer votre voiture, il vous est conseillé de l'oublier pendant le déroulement de la cure, car elle ne vous servira à rien.
 
 ## 08 mars 2024 
 Luc nous dépose, Gwenola et moi-même, à la gare de La Baule-Escoublac. Après un changement à Nantes, nous prenons un train Intercités à destination de Nevers où un taxi collectif nous attend. Nous allons dans le Morvan, à la ferme de Divali pour participer à une cure ayurvédique. L’activité est encadrée par Ariane assistée de Julie. À la gare de Nevers, le groupe d’environ dix personnes à destination de Divali est réparti en deux taxis. Nous sommes serrés comme des sardines. Gwenola est assise à l’arrière et au milieu très inconfortablement. Nous faisons connaissance avec Anne et Ėlisabeth qui sont toutes les deux habituées de Divali. Le chauffeur, très sympathique, nous donne quelques informations touristiques sur la région.  [Bérégovoy](https://fr.wikipedia.org/wiki/Pierre_B%C3%A9r%C3%A9govoy) était maire de Nevers durant dix ans de 1983 à 1993. [François Mitterand](https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Mitterrand) a été maire de Château-Chinon, à deux kilomètres de Divali, durant vingt-deux ans de 1959 à 1981. Nous sommes en Bourgogne dans le parc national du Morvan. À l’arrivée à la ferme, notre chauffeur s’excuse de l’inconfort du trajet dû à la panne du véhicule, plus spacieux, initialement prévu. Nous sommes accueillis par Ariane qui nous donne quelques informations ainsi qu’un rendez-vous d’entretien individuel. Ariane nous réuni après le dîner, avec les thérapeutes nous sommes environ vingt personnes. Nous prenons la parole l’un après l’autre pour exprimer notre motivation à participer à cette cure. Ensuite, Ariane donne des explications concernant les massages Ayurvédiques. Elle explique l’usage matinal du [gratte-langue](https://www.youtube.com/watch?v=smd57LDnv3M) qui permet d'éliminer les résidus alimentaires accumulés sur la langue. Elle parle du yoga matinal qui débute à 07h15 avant le petit-déjeuner.
@@ -66,7 +66,7 @@ Après le dîner, Ariane nous invite à la réunion de clôture. Elle conclut av
 [Crédit photo : Ariane Cohen - Ariane à genoux au centre, les thérapeutes et les curistes](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/divali/cure%20du%208%20au%2014%20mars%202024.jpg)
 
 ## 14 mars 2024
-Après les préparatifs des bagages, le petit-déjeuner et les adieux aux curistes qui repartent avec leur voiture, nous embarquons dans un taxi équipé de neuf places. La route est belle jusqu'à Nevers, à gauche et à droite des fermes et des bocages se succèdent. Nous avons maintenant la certitude qu' il s'agit d'une région d'élevage de bovins. A l'arrivée en gare de Nevers, nous faisons nos adieux aux curistes qui prennent le train pour Paris. Gwenola et moi, ils nous restent deux bonnes heures avant le départ de notre train. Nous en profitons pour faire un peu de tourisme dans le centre-ville. Nous voyant rapidement le Palais ducal, la cathédrale et faute de temps et de mobilité à cause de nos bagages nous nous réfugions dans un café de la place Carnot où la vue sur les monuments historiques est très belle.
+Après les préparatifs des bagages, le petit-déjeuner et les adieux aux curistes qui repartent avec leur voiture, nous embarquons dans un taxi équipé de neuf places. La route est belle jusqu'à Nevers, à gauche et à droite des fermes et des bocages se succèdent. Nous avons maintenant la certitude qu'il s'agit d'une région d'élevage de bovins. À l'arrivée en gare de Nevers, nous faisons nos adieux aux curistes qui prennent le train pour Paris. Gwenola et moi, ils nous restent deux bonnes heures avant le départ de notre train. Nous en profitons pour faire un peu de tourisme dans le centre-ville. Nous voyant rapidement le Palais ducal, la cathédrale et faute de temps et de mobilité à cause de nos bagages nous nous réfugions dans un café de la place Carnot où la vue sur les monuments historiques est très belle.
 
 Dans le train, nous profitons de notre temps libre pour remplir le [tableau des constitutions physiques](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/divali/repartition_energies.pdf) [Prakriti](https://fr.wikipedia.org/wiki/Prakriti) qu'Ariane nous a conseillé de compléter. Cette démarche nous incite à explorer les principes de l'[Ayurvéda](https://fr.wikipedia.org/wiki/Ayurveda) et en particulier les trois énergies fondamentales ([doshas](https://fr.wikipedia.org/wiki/Dosha)) : vata, pitta et kapha représentées ci-dessous :
 
@@ -74,11 +74,11 @@ Dans le train, nous profitons de notre temps libre pour remplir le [tableau des 
 
 [Source : Wikipédia - Les doshas de l'Ayurvéda et les cinq éléments dont ils sont composés](https://upload.wikimedia.org/wikipedia/commons/4/45/Ayurveda_humors.png)
 
-Ayant complété le tableau, j'ai entré les résultats dans une feuille de calcul pour ensuite généré un diagrame en forme de camenbert qui facilite l'interprétation.
+Ayant complété le tableau, j'ai entré les résultats dans une feuille de calcul, ensuite j’ai généré un diagramme en forme de camembert qui facilite l'interprétation.
 ![Répartition des trois énergies fondamentales (doshas)](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/divali/repartition_energies.png)
 
 [Répartition des trois énergies fondamentales (doshas)](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/divali/repartition_energies.png)
 
 L'analyse de ces résultats doive nous aider à trouver un meilleur équilibre des doshas en les harmonisant. Voici le principe, la pratique me semble à ce jour encore nébuleuse.
 
-Globalement, cette démarche nous a semblé à tous les deux des plus bénéfique. Ils nous restent plein de bons souvenirs. Notre envie est de réussir à prolonger les bienfaits de cette cure. Nous allons reprendre nos habitudes, soyons vigilants à bien les reprendre pour y intégrer les connaissances acquises.
+Globalement, cette démarche nous a semblé, à tous les deux, des plus bénéfiques. Ils nous restent plein de bons souvenirs. Notre envie est de réussir à prolonger les bienfaits de cette cure. Nous allons reprendre nos habitudes, soyons vigilants à bien les reprendre pour y intégrer les connaissances acquises.
