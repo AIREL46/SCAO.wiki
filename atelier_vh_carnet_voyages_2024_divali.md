@@ -83,4 +83,17 @@ L'analyse de ces résultats doive nous aider à trouver un meilleur équilibre d
 
 Globalement, cette démarche nous a semblé, à tous les deux, des plus bénéfiques. Ils nous restent plein de bons souvenirs. Notre envie est de réussir à prolonger les bienfaits de cette cure. Nous allons reprendre nos habitudes, soyons vigilants à bien les reprendre pour y intégrer les connaissances acquises.
 ## Annexe
-[Fontaine jaillisante](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/divali/01%20Fontaine%20Jaillissante.mp3)
+Accédez, téléchargez puis jouez les fichiers son .mp3 suivants :
+* [1-Fontaine jaillisante](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/divali/01%20Fontaine%20Jaillissante.mp3)
+
+* [2-Roseau dans le vent](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/divali/2-roseau-dans-le-vent.mp3)
+
+* [3-Danse du bassin](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/divali/3-danse-du-bassin.mp3)
+
+* [4-Salutation au soleil](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/divali/4-salutation%20soleil.mp3)
+
+* [5-Etirement joie de vivre](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/divali/5-etirement%20joie%20de%20vivre.mp3)
+
+* [6-Etincelle de feu](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/divali/6-etincelle-de-feu.mp3)
+
+* [7-Sama du Kafiristan](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/divali/7-sama-du-kafiristan.mp3)
