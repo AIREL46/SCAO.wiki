@@ -82,3 +82,5 @@ Ayant complété le tableau, j'ai entré les résultats dans une feuille de calc
 L'analyse de ces résultats doive nous aider à trouver un meilleur équilibre des doshas en les harmonisant. Voici le principe, la pratique me semble à ce jour encore nébuleuse.
 
 Globalement, cette démarche nous a semblé, à tous les deux, des plus bénéfiques. Ils nous restent plein de bons souvenirs. Notre envie est de réussir à prolonger les bienfaits de cette cure. Nous allons reprendre nos habitudes, soyons vigilants à bien les reprendre pour y intégrer les connaissances acquises.
+## Annexe
+[Fontaine jaillisante](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/divali/01%20Fontaine%20Jaillissante.mp3)
