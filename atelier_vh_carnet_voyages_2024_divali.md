@@ -53,7 +53,7 @@ Beaucoup de maisons sont à vendre et laisse supposer que la population est en f
 
 [Crédit photo : Régis Leruste - Une maison à Saint-Hilaire-en-Morvan](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/divali/maison.JPG)
 
-Aujourd’hui, j’ai reçu un massage d’Eric pratiqué avec le pochon. En complément, il m’a fait un massage des pieds par application de beurre clarifié à l’aide d’un petit bol en acier inoxydable.
+Aujourd’hui, j’ai reçu un massage d’Eric pratiqué avec le pochon. En complément, il m’a fait un massage des pieds par application de beurre clarifié à l’aide d’un petit bol kansu en alliage de 5 métaux.
 
 ## 12 mars 2024
 J’ai reçu un massage à quatre mains. Les deux premières étaient celles de Laura, les deux autres, celles de Céline. Je me suis donc trouvé entre les mains de deux charmantes jeunes-femmes. Quelle chance! Mon ressenti a été très exceptionnel. C’est la première fois de ma vie que je recevais un tel massage. Ensuite, en salle de repos, je me suis senti complètement déconnecté, sur un nuage. Tout était plus beau que dans un rêve!
