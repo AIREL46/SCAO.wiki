@@ -37,3 +37,16 @@ Le tableau présente la cale d'un bateau, trois personnage, pécheurs, l'un sout
 [Source : Bellas Artes - Joaquim Sorolla (1863-1923) - Retour de la pèche (1894) - Musée national de Bellas Artes à Buesnos-Aires](https://www.bellasartes.gob.ar/media/uploads/coleccion/2007.jpg)
 
 Ce tableau représente une barque de pèche tirée par deux boeufs (réalisme social). Il fut récompensé à Paris.
+### La traite des blanches (1894)
+
+![Source : Wikipédia - Joaquim Sorolla (1863-1923) - La traite de blanches (1894) - Musée Sorolla à Madrid](https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Joaqu%C3%ADn_Sorolla_y_Bastida_-_White_Slave_Trade_-_Google_Art_Project.jpg/1024px-Joaqu%C3%ADn_Sorolla_y_Bastida_-_White_Slave_Trade_-_Google_Art_Project.jpg)
+
+[Source : Wikipédia - Joaquim Sorolla (1863-1923) - La traite de blanches (1894) - Musée Sorolla à Madrid](https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Joaqu%C3%ADn_Sorolla_y_Bastida_-_White_Slave_Trade_-_Google_Art_Project.jpg/1024px-Joaqu%C3%ADn_Sorolla_y_Bastida_-_White_Slave_Trade_-_Google_Art_Project.jpg)
+Dans un wagon de train troisième classe, cinq femmes, baluchon, sac de voyage, quatre jeunes-femmes prostituées assoupies, habillées modestement mais clinquant, une vielle dame qui les accompagne, paysane pauvre.
+### Triste héritage (1899)
+![Source : Wikipédia - Joaquim Sorolla (1863-1923) - Triste héritage (1898) - Source : Wikipédia - Joaquim Sorolla (1863-1923) - Fondation Bancaja à Valence](https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Triste_herencia%2C_por_Joaqu%C3%ADn_Sorolla.jpg/1024px-Triste_herencia%2C_por_Joaqu%C3%ADn_Sorolla.jpg)
+
+
+[Source : Wikipédia - Joaquim Sorolla (1863-1923) - Triste héritage (1898) - Source : Wikipédia - Joaquim Sorolla (1863-1923) - Fondation Bancaja à Valence](https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Triste_herencia%2C_por_Joaqu%C3%ADn_Sorolla.jpg/1024px-Triste_herencia%2C_por_Joaqu%C3%ADn_Sorolla.jpg)
+
+Un religieux, enfants, dont un est soutenu par le religieux malgré ses béquilles, il a du mal à se maintenir debout, ils sont atteints de la polyomiélite, ils sont maigres, sur une plage de valence. le tableau a été présenté à l'exposition universelle de 1900 et a obtenu le grand prix. le religieux vient de Saint-Jean de Dieu, il accompagne dans leur baignade, des enfants handicapés et déhérités. Sorolla a obtenu l'autorisation de peindre ce tableau.
