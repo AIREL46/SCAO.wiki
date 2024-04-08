@@ -31,5 +31,9 @@ Le tableau représente trois personnages. La tête de la jeune-femme est penché
 [Source : Wikipédia - Joaquim Sorolla (1863-1923) - Et en plus, elles disent encore que le poisson est cher ! (1894) - musée du Prado](https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Joaqu%C3%ADn_Sorolla_y_Bastida_-_A%C3%BAn_dicen_que_el_pescado_es_caro.jpg/1024px-Joaqu%C3%ADn_Sorolla_y_Bastida_-_A%C3%BAn_dicen_que_el_pescado_es_caro.jpg)
 
 Le tableau présente la cale d'un bateau, trois personnage, pécheurs, l'un soutient le haut du corps du blessé en lui appuyant une compresse, le blessé est inconscient, son torse est en pleine lumière, sur son torse on apercoit la médaille protectrice des marins qui n'a pas suffit à le protéger. Le titre du tableau est inspiré par un roman, contraste entre le prix du poisson et la dangerosité du métier.
-### Retour de la pèche
-![Retour de la pèche](https://www.bellasartes.gob.ar/media/uploads/coleccion/2007.jpg)
+### Retour de la pèche (1894)
+![Source : Bellas Artes - Joaquim Sorolla (1863-1923) - Retour de la pèche (1894) - Musée national de Bellas Artes à Buesnos-Aires](https://www.bellasartes.gob.ar/media/uploads/coleccion/2007.jpg)
+
+[Source : Bellas Artes - Joaquim Sorolla (1863-1923) - Retour de la pèche (1894) - Musée national de Bellas Artes à Buesnos-Aires](https://www.bellasartes.gob.ar/media/uploads/coleccion/2007.jpg)
+
+Ce tableau représente une barque de pèche tirée par deux boeufs (réalisme social). Il fut récompensé à Paris.
