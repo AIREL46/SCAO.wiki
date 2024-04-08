@@ -12,3 +12,24 @@ Au printemps 2016, Sorolla a fait l'objet d'une exposition [au musée des impres
 ![Source : wikipédia - Vélasquez (1599-1660) - Le Christ en croix (1632)](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Cristo_crucificado.jpg/800px-Cristo_crucificado.jpg)
 
 [Source : wikipédia - Vélasquez (1599-1660) - Le Christ en croix (1632)](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Cristo_crucificado.jpg/800px-Cristo_crucificado.jpg)
+
+Ce voyage produit un changement de thèmes et de style : à son retour en Espagne, il se lance dans des toiles à motifs religieux, notamment L'Enterrement du Christ, avec lequel il n'eut pas le succès espéré.
+
+En 1888, il épouse Clotilde et ils partent en Italie, à Assise. Sa bourse arrive à échéance. Il faut qu'il vende ses tableaux pour faire vivre sa famille. Clotilde devient l'un de ses sujets et elle l'aide à résoudre ses problèmes, rentrés en Espagne pour lancer sa carrière. En 1890, Maria, leur première fille née. En 1892, Joaquim, même prénom que son père, né. En peinture, la famille devient le sujet favori.
+### Marguerite
+En 1892, du courant réalisme social, il peint le tableau intitulé Marguerite :
+
+![Source : Wikipédia - Joaquim Sorolla (1863-1923) - Marguerite (1892) - Saint-Louis USA](https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Joaquin_Sorolla_y_Bastida_-_Another_Marguerite.JPG/1280px-Joaquin_Sorolla_y_Bastida_-_Another_Marguerite.JPG)
+
+[Source : Wikipédia - Joaquim Sorolla (1863-1923) - Marguerite (1892) - Saint-Louis USA](https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Joaquin_Sorolla_y_Bastida_-_Another_Marguerite.JPG/1280px-Joaquin_Sorolla_y_Bastida_-_Another_Marguerite.JPG)
+
+Le tableau représente trois personnages. La tête de la jeune-femme est penchée, son regard exprime le dessaroi, son baluchon est posé à côté d'elle. Derrière elle, deux hommes, en unifome de garde civil, ils la surveillent, elle est prisonnière. Dans le train, entre Valence et Madrid, dans un espace clos, un wagon de troisième classe, par deux fenêtres la lumière pénètre, symbole de la liberté. En référence à une pièce de [Goethe](https://fr.wikipedia.org/wiki/Johann_Wolfgang_von_Goethe) (1749-1832), marguerite tue sa fille. Marguerite est le terme utilisé à Valence pour qualifier les prostituées. Ce tableau, il l'a peint dans un wagon sur une voie déaffectée.
+### Et en plus, elles disent encore que le poisson est cher !
+
+![Source : Wikipédia - Joaquim Sorolla (1863-1923) - Et en plus, elles disent encore que le poisson est cher ! (1894) - musée du Prado](https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Joaqu%C3%ADn_Sorolla_y_Bastida_-_A%C3%BAn_dicen_que_el_pescado_es_caro.jpg/1024px-Joaqu%C3%ADn_Sorolla_y_Bastida_-_A%C3%BAn_dicen_que_el_pescado_es_caro.jpg)
+
+[Source : Wikipédia - Joaquim Sorolla (1863-1923) - Et en plus, elles disent encore que le poisson est cher ! (1894) - musée du Prado](https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Joaqu%C3%ADn_Sorolla_y_Bastida_-_A%C3%BAn_dicen_que_el_pescado_es_caro.jpg/1024px-Joaqu%C3%ADn_Sorolla_y_Bastida_-_A%C3%BAn_dicen_que_el_pescado_es_caro.jpg)
+
+Le tableau présente la cale d'un bateau, trois personnage, pécheurs, l'un soutient le haut du corps du blessé en lui appuyant une compresse, le blessé est inconscient, son torse est en pleine lumière, sur son torse on apercoit la médaille protectrice des marins qui n'a pas suffit à le protéger. Le titre du tableau est inspiré par un roman, contraste entre le prix du poisson et la dangerosité du métier.
+### Retour de la pèche
+![Retour de la pèche](https://www.bellasartes.gob.ar/media/uploads/coleccion/2007.jpg)
