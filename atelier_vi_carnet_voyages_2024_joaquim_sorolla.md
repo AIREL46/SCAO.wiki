@@ -21,12 +21,17 @@ Son étude est représenté ci-dessous :
 
 Ce voyage produit un changement de thèmes et de style : à son retour en Espagne, il se lance dans des toiles à motifs religieux, notamment L'Enterrement du Christ, avec lequel il n'eut pas le succès espéré. Ce tableau est représenté ci-dessous :
 
-![Source : https://arthive.com/es - Joaquim Sorolla (1863-1923) - L'Enterrement du Christ](https://arthive.com/res/media/img/orig/work/683/317993.webp)
+![Source : https://arthive.com/es - Joaquim Sorolla (1863-1923) - L'Enterrement du Christ - Tableau détruit par l'artiste](https://arthive.com/res/media/img/orig/work/683/317993.webp)
 
-[Source : https://arthive.com/es - Joaquim Sorolla (1863-1923) - L'Enterrement du Christ](https://arthive.com/res/media/img/orig/work/683/317993.webp)
+[Source : https://arthive.com/es - Joaquim Sorolla (1863-1923) - L'Enterrement du Christ - Tableau détruit par l'artiste](https://arthive.com/res/media/img/orig/work/683/317993.webp)
 
 
 En 1888, il épouse Clotilde et ils partent en Italie, à Assise. Sa bourse arrive à échéance. Il faut qu'il vende ses tableaux pour faire vivre sa famille. Clotilde devient l'un de ses sujets et elle l'aide à résoudre ses problèmes, rentrés en Espagne pour lancer sa carrière. En 1890, Maria, leur première fille née. En 1892, Joaquim, même prénom que son père, né. En peinture, la famille devient le sujet favori.
+
+![Source : Wikipédia - Joaquim Sorolla (1863-1923) - Vente des melons (1890) - Malaga, musée Carmen Thyssen](https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Vendiendo_melones_%281890%29%2C_por_Joaqu%C3%ADn_Sorolla_y_Bastida.jpg/1280px-Vendiendo_melones_%281890%29%2C_por_Joaqu%C3%ADn_Sorolla_y_Bastida.jpg)
+
+![Source : Wikipédia - Joaquim Sorolla (1863-1923) - Vente des melons (1890) - Malaga, musée Carmen Thyssen](https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Vendiendo_melones_%281890%29%2C_por_Joaqu%C3%ADn_Sorolla_y_Bastida.jpg/1280px-Vendiendo_melones_%281890%29%2C_por_Joaqu%C3%ADn_Sorolla_y_Bastida.jpg)
+
 ### Marguerite
 En 1892, du courant réalisme social, il peint le tableau intitulé Marguerite :
 
@@ -42,10 +47,12 @@ Le tableau représente trois personnages. La tête de la jeune-femme est penché
 [Source : Wikipédia - Joaquim Sorolla (1863-1923) - Et en plus, elles disent encore que le poisson est cher ! (1894) - musée du Prado](https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Joaqu%C3%ADn_Sorolla_y_Bastida_-_A%C3%BAn_dicen_que_el_pescado_es_caro.jpg/1024px-Joaqu%C3%ADn_Sorolla_y_Bastida_-_A%C3%BAn_dicen_que_el_pescado_es_caro.jpg)
 
 Sur la cale d'un bateau, le tableau présente, trois personnages, pécheurs, l'un soutient le haut du corps du blessé en lui appuyant une compresse, il est inconscient, son torse est en pleine lumière, on y aperçoit la médaille protectrice des marins qui n'a pas suffi à le protéger. Le titre du tableau est inspiré par un roman qui exprime le contraste entre le prix du poisson et la dangerosité du métier.
-### Retour de la pêche (1894)
-![Source : Bellas Artes - Joaquim Sorolla (1863-1923) - Retour de la pêche (1894) - Musée national de Bellas Artes à Buesnos-Aires](https://www.bellasartes.gob.ar/media/uploads/coleccion/2007.jpg)
+### [Retour de la pêche : halage de la barque](https://fr.wikipedia.org/wiki/Retour_de_la_p%C3%AAche_:_halage_de_la_barque) (1894)
+![Source : Wikipédia - Joaquim Sorolla (1863-1923) - Retour de la pêche : halage de la barque (1894) - Paris, musée d'Orsay](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Joaqu%C3%ADn_Sorolla_y_Bastida_-_La_vuelta_de_la_pesca.jpg/1280px-Joaqu%C3%ADn_Sorolla_y_Bastida_-_La_vuelta_de_la_pesca.jpg)
 
-[Source : Bellas Artes - Joaquim Sorolla (1863-1923) - Retour de la pêche (1894) - Musée national de Bellas Artes à Buesnos-Aires](https://www.bellasartes.gob.ar/media/uploads/coleccion/2007.jpg)
+[Source : Wikipédia - Joaquim Sorolla (1863-1923) - Retour de la pêche : halage de la barque (1894) - Paris, musée d'Orsay](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Joaqu%C3%ADn_Sorolla_y_Bastida_-_La_vuelta_de_la_pesca.jpg/1280px-Joaqu%C3%ADn_Sorolla_y_Bastida_-_La_vuelta_de_la_pesca.jpg)
+
+
 
 Ce tableau représente une barque de pêche tirée par deux bœufs (réalisme social). Il fut récompensé à Paris.
 ### La traite des blanches (1894)
