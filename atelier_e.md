@@ -9,6 +9,8 @@ L'objet de l'atelier d'écriture est le regroupement chronologique des différen
 * Saison 2 : sans titre pour le moment, cette saison correspondra à ma période d'activité
 * Saison 3 : Carnet de voyage
 #### Souvenirs de jeunesse
+##### Organisation des répertoires
+A partir du répertoire courant, les fichiers sont mémorisés dans le répertoire [code]SCAO/atelier_e/souvenirs_de_jeunesse[/code]
 ##### Publication des souvenirs de jeunesse
 * [Publication des souvenirs de jeunesse](https://dodoc.ecriredanslaville.net/memoires-de-regis/media/memoires-a5-3-r-1*pdf*txt?display=standalone)
 ##### Atelier souvenirs de jeunesse - La guerre
