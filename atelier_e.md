@@ -26,7 +26,7 @@ Un arbre généalogique de la famille Leruste-Delescluse au moment de la guerre 
 * <code>SCAO/atelier_e/genealogie/leruste_delescluse.dia</code>.
 ##### Publication des souvenirs de jeunesse
 * [Publication des souvenirs de jeunesse](https://dodoc.ecriredanslaville.net/memoires-de-regis/media/memoires-a5-3-r-1*pdf*txt?display=standalone)
-##### Atelier souvenirs de jeunesse - La guerre
+##### Atelier souvenirs de jeunesse - La guerre (version incomplète)
 * [Atelier souvenirs de jeunesse la guerre](https://github.com/AIREL46/SCAO/wiki/atelier_souvenirs_de_jeunesse_la_guerre)
 #### Période d'activité
 #### Carnet de voyage
