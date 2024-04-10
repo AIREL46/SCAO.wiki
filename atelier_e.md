@@ -1,9 +1,21 @@
 # Atelier d'écriture
 L'objet de l'atelier d'écriture est le regroupement chronologique des différents événements et documents écrits par Régis Leruste ainsi que tous les outils logiciels nécessaires à cet atelier.
 ## Regroupement chronologique :
+### Hommage à Vincent Van Gogh les 30 et 31 juillet 2022
 * [Hommage à Vincent Van Gogh les 30 et 31 juillet 2022 Interview de Pascal TIERCE](https://youtu.be/hR8Rq2GxHJM)
 * [Hommage à Vincent Van Gogh les 30 et 31 juillet 2022](https://dodoc.ecriredanslaville.net/_publications/marcasse-b)
+### Un projet unique
+* Saison 1 : Souvenirs de jeunesse
+* Saison 2 : sans titre pour le moment, cette saison correspondra à ma période d'activité
+* Saison 3 : Carnet de voyage
+#### Souvenirs de jeunesse
+##### Publication des souvenirs de jeunesse
 * [Publication des souvenirs de jeunesse](https://dodoc.ecriredanslaville.net/memoires-de-regis/media/memoires-a5-3-r-1*pdf*txt?display=standalone)
+##### Atelier souvenirs de jeunesse - La guerre
+* [Atelier souvenirs de jeunesse la guerre](https://github.com/AIREL46/SCAO/wiki/atelier_souvenirs_de_jeunesse_la_guerre)
+#### Période d'activité
+#### Carnet de voyage
+*  
 ## Outils logiciels
 ### Téléchargement sur Arte.tv, édition et lecture des vidéos
 Pour installer les logiciels, il convient de se référencer au document [Téléchargement des vidéos sur Arte.tv](https://github.com/AIREL46/SCAO/blob/master/atelier_e/outils_logiciels/Livrable-TelechargementArte.pdf).
