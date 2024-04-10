@@ -9,8 +9,16 @@ L'objet de l'atelier d'écriture est le regroupement chronologique des différen
 * Saison 2 : sans titre pour le moment, cette saison correspondra à ma période d'activité
 * Saison 3 : Carnet de voyage
 #### Souvenirs de jeunesse
-##### Organisation des répertoires
-A partir du répertoire courant, les fichiers sont mémorisés dans le répertoire <code>SCAO/atelier_e/souvenirs_de_jeunesse</code>, les principaux fichiers se trouvent dans le sous-répertoire <code>mémoires</code>, le fichier qui a servi à la première publication papier est <code>SCAO/atelier_e/souvenirs_de_jeunesse/memoires/memoires_a5_3.odt</code>. Le fichier <code>SCAO/atelier_e/souvenirs_de_jeunesse/memoires/memoires_a5_4.odt</code> est la version complétée en vue d'une nouvelle publication papier. Un arbre généalogique de la famille Leruste-Delescluse au moment de la guerre est accessible par le fichier <code>SCAO/atelier_e/genealogie/leruste_delescluse.dia</code>.
+##### Organisation des répertoires et des fichiers
+A partir du répertoire courant, les fichiers sont mémorisés dans le répertoire : 
+* <code>SCAO/atelier_e/souvenirs_de_jeunesse</code>
+Les principaux fichiers se trouvent dans le sous-répertoire : 
+* <code>mémoires</code>
+Le fichier qui a servi à la première publication papier est : 
+* <code>SCAO/atelier_e/souvenirs_de_jeunesse/memoires/memoires_a5_3.odt</code>
+* Le fichier <code>SCAO/atelier_e/souvenirs_de_jeunesse/memoires/memoires_a5_4.odt</code>
+est la version complétée en vue d'une nouvelle publication papier. Un arbre généalogique de la famille Leruste-Delescluse au moment de la guerre est accessible par le fichier :
+* <code>SCAO/atelier_e/genealogie/leruste_delescluse.dia</code>.
 ##### Publication des souvenirs de jeunesse
 * [Publication des souvenirs de jeunesse](https://dodoc.ecriredanslaville.net/memoires-de-regis/media/memoires-a5-3-r-1*pdf*txt?display=standalone)
 ##### Atelier souvenirs de jeunesse - La guerre
