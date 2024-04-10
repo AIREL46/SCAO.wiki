@@ -14,7 +14,7 @@ A partir du répertoire courant, les fichiers sont mémorisés dans le répertoi
 * <code>SCAO/atelier_e/souvenirs_de_jeunesse</code>
 
 Les principaux fichiers se trouvent dans le sous-répertoire : 
-* <code>mémoires</code>
+* <code>memoires</code>
 
 Le fichier qui a servi à la première publication papier est : 
 * <code>SCAO/atelier_e/souvenirs_de_jeunesse/memoires/memoires_a5_3.odt</code>
