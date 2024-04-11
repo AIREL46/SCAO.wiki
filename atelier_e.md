@@ -31,7 +31,7 @@ Un arbre généalogique de la famille Leruste-Delescluse au moment de la guerre 
 #### Période d'activité
 #### Carnet de voyage
 Chaque voyage est géré par un enregistrement dans fichier de type tableur accessible par le lien suivant :
-*  [Liste des voyages](libreoffice SCAO/atelier_e/voyages/liste_des_voyages.ods)
+*  [Liste des voyages](SCAO/atelier_e/voyages/liste_des_voyages.ods)
 ## Outils logiciels
 ### Téléchargement sur Arte.tv, édition et lecture des vidéos
 Pour installer les logiciels, il convient de se référencer au document [Téléchargement des vidéos sur Arte.tv](https://github.com/AIREL46/SCAO/blob/master/atelier_e/outils_logiciels/Livrable-TelechargementArte.pdf).
