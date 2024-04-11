@@ -30,7 +30,7 @@ Un arbre généalogique de la famille Leruste-Delescluse au moment de la guerre 
 * [Atelier souvenirs de jeunesse la guerre](https://github.com/AIREL46/SCAO/wiki/atelier_souvenirs_de_jeunesse_la_guerre)
 #### Période d'activité
 #### Carnet de voyage
-Chaque voyage est géré par un enregistrement dans fichier de type tableur accessible par le lien suivant :
+Chaque voyage est géré par un enregistrement dans un fichier de type tableur dont les champs sont : date début, date de fin, lieu géographique, événement et C.V. (carnet de voyage). Ce dernier champ permet de faire le lien avec une reliure cartonnée qui est constituée de pochettes en plastique. Chaque pochette contient des documents divers recueillis durant le voyage, en particulier les documents délivrés par les offices de tourisme. La reliure est étiquetée "12 Voyages". Certains voyages font l'objet d'un texte rédigé sous la forme d'un wiki, dans ce cas un repère est indiqué dans le champ "C.V.".Le fichier est accessible par le lien suivant :
 *  [Liste des voyages](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/liste_des_voyages.ods)
 ## Outils logiciels
 ### Téléchargement sur Arte.tv, édition et lecture des vidéos
