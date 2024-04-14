@@ -1,6 +1,7 @@
 
 # 12 avril 2024
 ## Essence de l'art - Conférence de Fabrice Conan sur Frans Hals
+![Source Wikipédia - Frans Hals (1580-1683) - La Bohémienne, (v.1628-1630) - Paris, musée du Louvre](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Frans_Hals_-_Zigeunermeisje.jpg/800px-Frans_Hals_-_Zigeunermeisje.jpg)
 Je suis accompagné de Gwenola pour suivre la conférence de [Fabrice Conan](https://www.amisdumuseelyon.fr/speaker/fabrice-conan/). Nous suivons cette conférence sur le peintre Frans Hals dans le but de préparer notre visite de l'exposition
 [Frans Hals au Rijksmuseum](https://www.rijksmuseum.nl/fr/presse/frans-hals-au-rijksmuseum-en-2024) le 07 juin prochain.
 
