@@ -134,5 +134,8 @@ Concert de jazz 3 - Crédit photo : Régis Leruste
 ### De Mons à Luxembourg puis retour à St Molf
   * le 14 février : Voyage de Mons à Luxembourg
 * Un séjour au Luxembourg où je suis hébergé chez Michel :
-  * le 15 février : Exposition du peintre Yves Zurstrassen,
+  * le 15 février : Exposition du peintre Yves Zurstrassen (voir paragraphe ci-dessous)
   * le 16 février : Voyage de retour de Luxembourg à St Molf.
+#### Exposition du peintre Yves Zurstrassen
+#### Cinémathèque de Luxembourg
+De chez Michel, je prends le tramway, il est gratuit et flambant neuf. Sa propreté et son excellent éclairage donnent l'impression de s'y tenir comme dans un salon 
