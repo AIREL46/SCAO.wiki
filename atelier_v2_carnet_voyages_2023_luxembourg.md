@@ -19,7 +19,7 @@ Je suis accueilli chez Michel. Mounir est son pseudo Airbnb. L'appartement situ�
 
 ![Crédit photo : Sofitel](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/caro_borinage_luxembourg/photos/sofitel.jpg)
 
-![Crédit photo : Sofitel](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/caro_borinage_luxembourg/photos/sofitel.jpg)
+[Crédit photo : Sofitel](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/caro_borinage_luxembourg/photos/sofitel.jpg)
 
 ### le 15 février
 #### Exposition du peintre Yves Zurstrassen
