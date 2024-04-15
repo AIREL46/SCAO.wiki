@@ -6,6 +6,10 @@ Dans le cadre du voyage organisé sur la base de 3 séjours distincts ([lire les
 
 [Crédit photo : Régis leruste - Yves Zurstrassen (1956 à Liège)](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/caro_borinage_luxembourg/photos/yves_zurstrassen_1.JPG)
 
+A la suite de l'audition du podcast, je recopie ci-dessous la phrase de Yves Zurstrassen qui a été l'élément déclencheur de ce voyage au Luxembourg : 
+
+<code>_Un tableau, c'est un voyage, c'est un grand voyage, c'est comme un film. Et ce film est accompagné par la musique, c'est un peu comme surfer sur une vague et la musique est là. C'est le tableau qui se créé._</code>
+
 ### De Mons à Luxembourg puis retour à St Molf
   * le 14 février : Voyage de Mons à Luxembourg
 * Un séjour au Luxembourg où je suis hébergé chez Michel :
