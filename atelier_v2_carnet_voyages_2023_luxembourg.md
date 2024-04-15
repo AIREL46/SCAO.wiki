@@ -10,11 +10,20 @@ A la suite de l'audition du podcast, je recopie ci-dessous la phrase de Yves Zur
 
 <code>_Un tableau, c'est un voyage, c'est un grand voyage, c'est comme un film. Et ce film est accompagné par la musique, c'est un peu comme surfer sur une vague et la musique est là. C'est le tableau qui se créé._</code>
 
-### De Mons à Luxembourg puis retour à St Molf
-  * le 14 février : Voyage de Mons à Luxembourg
-* Un séjour au Luxembourg où je suis hébergé chez Michel :
-  * le 15 février : Exposition du peintre Yves Zurstrassen (voir paragraphe ci-dessous)
-  * le 16 février : Voyage de retour de Luxembourg à St Molf.
+### le 14 février 
+#### Voyage de Mons à Luxembourg
+A Mons, les bus sont en grêve, par téléphone, Luisa réussit à me trouver un taxi, c'est une charmante jeune-femme qui me conduit à la gare de Mons. Elle parle de sa famille, de son mari et de ses enfants, la conversation est très agréable. Elle me dépose et je reprends le fil de mon voyage vers le Luxembourg. C'est un petit train qui avance lentement au travers d'une région montagneuse. Le paysage est étonnant, le train serpente le fond d'une vallée. L'itinéraire passe par les gares de Namur, Libramont, Arlon et Luxembourg son terminus. Je ne connais rien du Luxembourg, sinon que ce pays a la réputation d'être le plus riche d'Europe. Par l'intermédiaire de la plateforme Airbnb, j'ai retenu une chambre chez Mounir dans un appartement situé à côté de la gare.
+
+#### Accueil et soirée chez Michel
+Je suis accueilli chez Michel. Mounir est son pseudo Airbnb. L'appartement situé au 3ème étage est très luxeux, décoré et meublé avec beaucoup de goût. La proximité avec la gare pourrait laisser craindre un environnement bruyant. Et bien non, si la fenêtre est ouverte nous pouvons entendre, en sourdine, les annonces de la gare sont intelligibles. Si vous y prêtez attention, le son émis parait sortir d'une chaîne HI-FI de haute gamme. Nous ne sommes pas à la gare de Nord, nous sommes au Luxembourg, ce n'est pas la même chose. Après mon installation dans la chambre très confortable qui m'est dédiée, Michel accueille un ami en nous sollicite pour boire un verre. Pour moi, c'est du whysky 12 ans d'age servi dans un très beau verre de cristal. La conversation s'engage, Michel et son ami sont homosexuels, tous les deux banquiers, élégants et sympathiques. Ils semblent vivre dans un monde facile où l'argent, sans dire qu'il tombe du ciel, semble presque naturel. L'ami de Michel est un artiste, en amateur il chante en soliste dans des oeuvres lyriques et d'opéra. Ensuite, Michel nous propose d'aller prendre un verre au Sofitel Le Grand Ducal Hotel. Tous les trois, nous nous y rendons à pied, prenons l'ascenceur vers l'étage le plus élevé et accédons au bar. Il fait nuit, la vue sur la ville illuminée est à couper le souffle. Il y a beaucoup de monde, la musique diffusée est de bonne qualité et discrète. Ils boivent des cocktails sophistiqués et je me contente d'une bière. Dans la foulée, Michel nous invite dans un restaurant chinois où il a ses habitudes.
+
+![Crédit photo : Sofitel](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/caro_borinage_luxembourg/photos/sofitel.jpg)
+
+![Crédit photo : Sofitel](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/caro_borinage_luxembourg/photos/sofitel.jpg)
+
+### le 15 février
 #### Exposition du peintre Yves Zurstrassen
 #### Cinémathèque de Luxembourg
 De chez Michel, je prends le tramway, il est gratuit et flambant neuf. Sa propreté et son excellent éclairage donnent l'impression de s'y tenir comme dans un salon 
+### le 16 février : Voyage de retour de Luxembourg à St Molf.
+
