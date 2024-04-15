@@ -132,10 +132,4 @@ Concert de jazz 3 - Crédit photo : Régis Leruste
 
     Musée des Beaux Arts de Tournai - Crédit photo : [Wikimedia Commons](https://commons.wikimedia.org/w/index.php?search=musee+des+beaux+arts+Tournai&title=Special:MediaSearch&go=Go&type=image)
 ### De Mons à Luxembourg puis retour à St Molf
-  * le 14 février : Voyage de Mons à Luxembourg
-* Un séjour au Luxembourg où je suis hébergé chez Michel :
-  * le 15 février : Exposition du peintre Yves Zurstrassen (voir paragraphe ci-dessous)
-  * le 16 février : Voyage de retour de Luxembourg à St Molf.
-#### Exposition du peintre Yves Zurstrassen
-#### Cinémathèque de Luxembourg
-De chez Michel, je prends le tramway, il est gratuit et flambant neuf. Sa propreté et son excellent éclairage donnent l'impression de s'y tenir comme dans un salon 
+[Voir le détail de ce troisième séjour](https://github.com/AIREL46/SCAO/wiki/atelier_v2_carnet_voyages_2023_luxembourg)
