@@ -37,6 +37,13 @@ La galerie [Ceysson & Bénétière](https://www.ceyssonbenetiere.com/fr/home/) p
 [Crédit photo : Régis Leruste - Yves Zurstrassen né en 1956 à Liège](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/caro_borinage_luxembourg/photos/yves_zurstrassen_3.JPG)
 
 #### Cinémathèque de Luxembourg
-De chez Michel, je prends le tramway, il est gratuit et flambant neuf. Sa propreté et son excellent éclairage donnent l'impression de s'y tenir comme dans un salon 
+De chez Michel, je prends le tramway devant la gare, il est gratuit et flambant neuf. Sa propreté et son excellent éclairage donnent l'impression de s'y tenir comme dans un salon. Je descends quelques arrêts suivants. Par le piétonnier, j'accède au coeur de la ville et en particulier à la place d'Armes et son cercle municipal.
+
+![Source : Wikipédia - Cercle municipal de Luxembourg](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Cercle-Municipal-Luxembourg.JPG/1024px-Cercle-Municipal-Luxembourg.JPG)
+
+[Source : Wikipédia - Cercle municipal de Luxembourg](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Cercle-Municipal-Luxembourg.JPG/1024px-Cercle-Municipal-Luxembourg.JPG)
+
+Une salle d'exposition est dédiée à la rétrospective David Lynch ["Les petites histoires intranquilles de David Lynch"](https://lequotidien.lu/a-la-une/les-petites-histoires-intranquilles-de-david-lynch/) qui annonce la projection ses courts métrages : Six Men Getting Sick (1967), The Alphabet (1968), The Grandmother (1970). C'est une chance, une séance est en cours à la [cinémathèque](https://www.vdl.lu/fr/visiter/art-et-culture/lieux-culturels/cinema/cinematheque) située sur la place du Théâtre non loin de là. Dans la foulée, je rejoins la salle et regarde les 3 films. A la sortie, j'admire la salle et ses abords. Le style est celui des années 1940-1950, avec de très belles affiches de cinéma de cette époque, sur lesquelles apparaissent : Louis Jouvet, Michel Simon, Raimu, etc. l'endroit imprégne en moi une image indélébile, le souvenir des salles que j'ai fréquentées là, le souvenir des belles choses et d'une belle époque.
+
 ### le 16 février : Voyage de retour de Luxembourg à St Molf.
 
