@@ -1,4 +1,5 @@
 # Voyages 2023 - Carnet de voyage
+![](https://www.radiofrance.fr/s3/cruiser-production/2022/12/f0135ef9-6970-45c0-850d-dc9ee1283e7c/560x315_zurstra.webp)
 ## [Luxembourg](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/caro_borinage_luxembourg.ods) du 14 au 16/02/2023
 Dans le cadre du voyage organisé sur la base de 3 séjours distincts ([lire les 2 premiers]()), voici le troisième au [Luxembourg](https://fr.wikipedia.org/wiki/Luxembourg) chez Michel. Ce voyage est  motivé par la visite de l'exposition du peintre [Yves Zurstrassen](https://fr.wikipedia.org/wiki/Yves_Zurstrassen#%C5%92uvres_dans_l'espace_public) que j'ai découvert à l'écoute de [France Musique](https://www.radiofrance.fr/francemusique) le 17 janvier 2023 dans l'émission _"La quatre saisons n'est pas qu'une pizza"_ qui est accessible en [podcast](https://fr.wikipedia.org/wiki/Podcasting) en cliquant sur le lien suivant [Je suis un peintre abstrait la musique est mon paysage](https://www.radiofrance.fr/francemusique/podcasts/la-quatre-saisons-n-est-pas-qu-une-pizza/yves-zurstrassen-je-suis-un-peintre-abstrait-la-musique-est-mon-paysage-7704161).
 
