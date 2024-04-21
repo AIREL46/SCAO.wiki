@@ -24,8 +24,15 @@ _Ses tableaux se distinguent par leur expressivité. Les coups de pinceau détac
 
 Son style devait par ailleurs exercer une influence considérable, plus de deux siècles après lui, sur les représentants des courants [réaliste](https://fr.wikipedia.org/wiki/R%C3%A9alisme_(peinture)) — comme [Gustave Courbet](https://fr.wikipedia.org/wiki/Gustave_Courbet) —, et [impressionniste](https://fr.wikipedia.org/wiki/Impressionnisme) — comme [Van Gogh](https://fr.wikipedia.org/wiki/Vincent_van_Gogh).
 
-Le tableau "La Bohémienne" apparaît dès le début de ce document car je l'ai rencontré récemment en lisant le livre ["Les yeux de Mona"](https://www.babelio.com/livres/Schlesser-Les-Yeux-de-Mona/1579372) de [Thomas Schlesser](https://fr.wikipedia.org/wiki/Thomas_Schlesser). Ce tableau illustre son chapitre 6 intitulé **"Frans Hals - Respecte les petites gens"**. Voici le commentaire qu'il en fait :
+Le tableau "La Bohémienne" apparaît dès le début de ce document car j'ai eu le plaisir de le découvrir récemment en lisant le livre ["Les yeux de Mona"](https://www.babelio.com/livres/Schlesser-Les-Yeux-de-Mona/1579372) de [Thomas Schlesser](https://fr.wikipedia.org/wiki/Thomas_Schlesser). Ce tableau illustre son chapitre 6 intitulé **"Frans Hals - Respecte les petites gens"**. Voici le commentaire qu'il en fait :
 
 ![Source : Les yeux de Mona de Thomas Schlesser - Extrait : commentaire du tableau "La Bohémienne" de Frans Hals](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/la_baule_frans_hals/frans_hals_la_bohemienne.png)
 
 [Source : Les yeux de Mona de Thomas Schlesser - Extrait : commentaire du tableau "La Bohémienne" de Frans Hals](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/la_baule_frans_hals/frans_hals_la_bohemienne.png)
+
+La conférence de [Fabrice Conan](https://www.amisdumuseelyon.fr/speaker/fabrice-conan/) a consisté en une course de vitesse en balayant une bonne trentaine de tableaux. Je ne suis pas du tout d'accord avec ce genre de démarche. A mon sens, en deux heures, il est possible de parler entre un et quatre tableaux et pas plus. Pour cette raison, je ne parlerai ci-dessous que des quelques tableaux qui me semblent essentiels.
+
+![Source : Wikipédia - Frans Hals (1580-1683) - Banquet des officiers du corps des archers de Saint-Georges (1616) - Musée Frans Hals à Harlem](https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Frans_Hals_-_Banket_van_de_officieren_van_de_Sint-Joris-Doelen.jpg/1920px-Frans_Hals_-_Banket_van_de_officieren_van_de_Sint-Joris-Doelen.jpg)
+
+[Source : Wikipédia - Frans Hals (1580-1683) - Banquet des officiers du corps des archers de Saint-Georges (1616) - Musée Frans Hals à Harlem](https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Frans_Hals_-_Banket_van_de_officieren_van_de_Sint-Joris-Doelen.jpg/1920px-Frans_Hals_-_Banket_van_de_officieren_van_de_Sint-Joris-Doelen.jpg)
+
