@@ -24,7 +24,7 @@ _Ses tableaux se distinguent par leur expressivité. Les coups de pinceau détac
 
 Son style devait par ailleurs exercer une influence considérable, plus de deux siècles après lui, sur les représentants des courants [réaliste](https://fr.wikipedia.org/wiki/R%C3%A9alisme_(peinture)) — comme [Gustave Courbet](https://fr.wikipedia.org/wiki/Gustave_Courbet) —, et [impressionniste](https://fr.wikipedia.org/wiki/Impressionnisme) — comme [Van Gogh](https://fr.wikipedia.org/wiki/Vincent_van_Gogh).
 
-J'ai choisi (ci-dessus) la Bohémienne pour illustrer le début de ce document car C'est ce tableau qui a été choisi par [Thomas Schlesser](https://fr.wikipedia.org/wiki/Thomas_Schlesser) pour son livre ["Les yeux de Mona"](https://www.babelio.com/livres/Schlesser-Les-Yeux-de-Mona/1579372), voici le commentaire qu'il fait à propos de "La Bohémienne" :
+J'ai choisi (ci-dessus) le tableau "La Bohémienne" au début de ce document car il est l'un, des cinquante deux tableaux choisis par [Thomas Schlesser](https://fr.wikipedia.org/wiki/Thomas_Schlesser) pour illustrer son livre ["Les yeux de Mona"](https://www.babelio.com/livres/Schlesser-Les-Yeux-de-Mona/1579372). Ce tableau illustre le chapitre 6 intitulé **"Frans Hals - Respecte les petites gens"** voici le commentaire qu'il fait son propos Bohémienne" :
 
 ![Source : Les yeux de Mona de Thomas Schlesser - Extrait : commentaire du tableau "La Bohémienne" de Frans Hals](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/la_baule_frans_hals/frans_hals_la_bohemienne.png)
 
