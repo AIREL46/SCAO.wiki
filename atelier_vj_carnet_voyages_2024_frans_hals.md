@@ -36,3 +36,7 @@ La conférence de [Fabrice Conan](https://www.amisdumuseelyon.fr/speaker/fabrice
 
 [Source : Wikipédia - Frans Hals (1580-1683) - Banquet des officiers du corps des archers de Saint-Georges (1616) - Musée Frans Hals à Harlem](https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Frans_Hals_-_Banket_van_de_officieren_van_de_Sint-Joris-Doelen.jpg/1920px-Frans_Hals_-_Banket_van_de_officieren_van_de_Sint-Joris-Doelen.jpg)
 
+![Source : Wikipédia - Frans Hals (1580-1683) - Bouffon au luth, v.1623-1624, huile sur toile, 70 x 62 cm (musée du Louvre, Paris)](https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Frans_Hals_-_Luitspelende_nar.jpg/800px-Frans_Hals_-_Luitspelende_nar.jpg)
+
+[Source : Wikipédia - Frans Hals (1580-1683) - Bouffon au luth, v.1623-1624, huile sur toile, 70 x 62 cm (musée du Louvre, Paris)](https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Frans_Hals_-_Luitspelende_nar.jpg/800px-Frans_Hals_-_Luitspelende_nar.jpg)
+
