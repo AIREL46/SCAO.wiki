@@ -24,7 +24,7 @@ _Ses tableaux se distinguent par leur expressivité. Les coups de pinceau détac
 
 Son style devait par ailleurs exercer une influence considérable, plus de deux siècles après lui, sur les représentants des courants [réaliste](https://fr.wikipedia.org/wiki/R%C3%A9alisme_(peinture)) — comme [Gustave Courbet](https://fr.wikipedia.org/wiki/Gustave_Courbet) —, et [impressionniste](https://fr.wikipedia.org/wiki/Impressionnisme) — comme [Van Gogh](https://fr.wikipedia.org/wiki/Vincent_van_Gogh).
 
-Le tableau "La Bohémienne" apparaît dès le début de ce document car j'ai eu le plaisir de le découvrir récemment en lisant le livre ["Les yeux de Mona"](https://www.babelio.com/livres/Schlesser-Les-Yeux-de-Mona/1579372) de [Thomas Schlesser](https://fr.wikipedia.org/wiki/Thomas_Schlesser). Ce tableau illustre son chapitre 6 intitulé **"Frans Hals - Respecte les petites gens"**. Voici le commentaire qu'il en fait :
+Le tableau ["La Bohémienne"](https://fr.wikipedia.org/wiki/La_Boh%C3%A9mienne_(Hals)) apparaît dès le début de ce document car j'ai eu le plaisir de le découvrir récemment en lisant le livre ["Les yeux de Mona"](https://www.babelio.com/livres/Schlesser-Les-Yeux-de-Mona/1579372) de [Thomas Schlesser](https://fr.wikipedia.org/wiki/Thomas_Schlesser). Ce tableau illustre son chapitre 6 intitulé **"Frans Hals - Respecte les petites gens"**. Voici le commentaire qu'il en fait :
 
 ![Source : Les yeux de Mona de Thomas Schlesser - Extrait : commentaire du tableau "La Bohémienne" de Frans Hals](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/la_baule_frans_hals/frans_hals_la_bohemienne.png)
 
@@ -32,11 +32,38 @@ Le tableau "La Bohémienne" apparaît dès le début de ce document car j'ai eu 
 
 La conférence de [Fabrice Conan](https://www.amisdumuseelyon.fr/speaker/fabrice-conan/) a consisté en une course de vitesse en balayant une bonne trentaine de tableaux. Je ne suis pas du tout d'accord avec ce genre de démarche. A mon sens, en deux heures, il est possible de parler de un à quatre tableaux et pas plus. Pour cette raison, je ne parlerai ci-dessous que des quelques tableaux qui me semblent essentiels.
 
+## [Banquet des officiers du corps des archers de Saint-Georges (1616)](https://fr.wikipedia.org/wiki/Banquet_des_officiers_du_corps_des_archers_de_Saint-Georges)
+
 ![Source : Wikipédia - Frans Hals (1580-1683) - Banquet des officiers du corps des archers de Saint-Georges (1616) - Musée Frans Hals à Harlem](https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Frans_Hals_-_Banket_van_de_officieren_van_de_Sint-Joris-Doelen.jpg/1920px-Frans_Hals_-_Banket_van_de_officieren_van_de_Sint-Joris-Doelen.jpg)
 
 [Source : Wikipédia - Frans Hals (1580-1683) - Banquet des officiers du corps des archers de Saint-Georges (1616) - Musée Frans Hals à Harlem](https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Frans_Hals_-_Banket_van_de_officieren_van_de_Sint-Joris-Doelen.jpg/1920px-Frans_Hals_-_Banket_van_de_officieren_van_de_Sint-Joris-Doelen.jpg)
 
+## Bouffon au luth
+
 ![Source : Wikipédia - Frans Hals (1580-1683) - Bouffon au luth, v.1623-1624, huile sur toile, 70 x 62 cm (musée du Louvre, Paris)](https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Frans_Hals_-_Luitspelende_nar.jpg/800px-Frans_Hals_-_Luitspelende_nar.jpg)
 
 [Source : Wikipédia - Frans Hals (1580-1683) - Bouffon au luth, v.1623-1624, huile sur toile, 70 x 62 cm (musée du Louvre, Paris)](https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Frans_Hals_-_Luitspelende_nar.jpg/800px-Frans_Hals_-_Luitspelende_nar.jpg)
+
+## [Le Cavalier riant](https://fr.wikipedia.org/wiki/Le_Cavalier_riant)
+
+![Source : Wikipédia - Frans Hals (1580-1683) - Le Cavalier riant (1624) - Wallace Collection (musée) de Londres](https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Cavalier_soldier_Hals-1624x.jpg/800px-Cavalier_soldier_Hals-1624x.jpg)
+
+[Source : Wikipédia - Frans Hals (1580-1683) - Le Cavalier riant (1624) - Wallace Collection (musée) de Londres](https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Cavalier_soldier_Hals-1624x.jpg/800px-Cavalier_soldier_Hals-1624x.jpg)
+
+## [Le Joueur de rommelpot](https://fr.wikipedia.org/wiki/Le_Joueur_de_rommelpot)
+
+![Source : Wikipédia - Frans Hals (1580-1683) - Le Joueur de rommelpot (tambour à friction) (première partie du 17ème siècle) - Musée d'Art Kimbell, Fort Worth, Texas, USA](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Frans_Hals_-_Le_Joueur_de_rommelpot_%22avec_cinq_enfants%22.jpg/800px-Frans_Hals_-_Le_Joueur_de_rommelpot_%22avec_cinq_enfants%22.jpg)
+
+[Source : Wikipédia - Frans Hals (1580-1683) - Le Joueur de rommelpot (tambour à friction) (première partie du 17ème siècle) - Musée d'Art Kimbell, Fort Worth, Texas, USA](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Frans_Hals_-_Le_Joueur_de_rommelpot_%22avec_cinq_enfants%22.jpg/800px-Frans_Hals_-_Le_Joueur_de_rommelpot_%22avec_cinq_enfants%22.jpg)
+
+## [La Sorcière de Haarlem](https://fr.wikipedia.org/wiki/Malle_Babbe)
+![Source : Wikipédia - Frans Hals (1580-1683) - La Sorcière de Haarlem (environ 1633-1635) - Gemäldegalerie, Berlin, Allemagne](https://fr.wikipedia.org/wiki/Malle_Babbe)
+
+[Source : Wikipédia - Frans Hals (1580-1683) - La Sorcière de Haarlem (environ 1633-1635) - Gemäldegalerie, Berlin, Allemagne](https://fr.wikipedia.org/wiki/Malle_Babbe)
+
+## [Portrait d'Isaac Abrahamsz. Massa](https://fr.wikipedia.org/wiki/Portrait_d%27Isaac_Abrahamsz._Massa)
+
+![Source : Wikipédia - Frans Hals (1580-1683) - Portrait d'Isaac Abrahamsz. Massa (1626) - Musée des beaux-arts de l'Ontario à Toronto au Canada](https://upload.wikimedia.org/wikipedia/commons/c/c4/Portrait_of_Isaac_Abrahamsz._Massa_by_Frans_Hals.png)
+
+[Source : Wikipédia - Frans Hals (1580-1683) - Portrait d'Isaac Abrahamsz. Massa (1626) - Musée des beaux-arts de l'Ontario à Toronto au Canada](https://upload.wikimedia.org/wikipedia/commons/c/c4/Portrait_of_Isaac_Abrahamsz._Massa_by_Frans_Hals.png)
 
