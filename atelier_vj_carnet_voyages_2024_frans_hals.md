@@ -57,9 +57,10 @@ La conférence de [Fabrice Conan](https://www.amisdumuseelyon.fr/speaker/fabrice
 [Source : Wikipédia - Frans Hals (1580-1683) - Le Joueur de rommelpot (tambour à friction) (première partie du 17ème siècle) - Musée d'Art Kimbell, Fort Worth, Texas, USA](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Frans_Hals_-_Le_Joueur_de_rommelpot_%22avec_cinq_enfants%22.jpg/800px-Frans_Hals_-_Le_Joueur_de_rommelpot_%22avec_cinq_enfants%22.jpg)
 
 ## [La Sorcière de Haarlem](https://fr.wikipedia.org/wiki/Malle_Babbe)
-![Source : Wikipédia - Frans Hals (1580-1683) - La Sorcière de Haarlem (environ 1633-1635) - Gemäldegalerie, Berlin, Allemagne](https://fr.wikipedia.org/wiki/Malle_Babbe)
+![Source : Wikipédia - Frans Hals (1580-1683) - La Sorcière de Haarlem (environ 1633-1635) - Gemäldegalerie, Berlin, Allemagne](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Frans_Hals_021.jpg/800px-Frans_Hals_021.jpg)
 
-[Source : Wikipédia - Frans Hals (1580-1683) - La Sorcière de Haarlem (environ 1633-1635) - Gemäldegalerie, Berlin, Allemagne](https://fr.wikipedia.org/wiki/Malle_Babbe)
+[Source : Wikipédia - Frans Hals (1580-1683) - La Sorcière de Haarlem (environ 1633-1635) - Gemäldegalerie, Berlin, Allemagne](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Frans_Hals_021.jpg/800px-Frans_Hals_021.jpg)
+
 
 ## [Portrait d'Isaac Abrahamsz. Massa](https://fr.wikipedia.org/wiki/Portrait_d%27Isaac_Abrahamsz._Massa)
 
