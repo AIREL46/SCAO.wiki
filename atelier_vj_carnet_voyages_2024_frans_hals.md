@@ -6,7 +6,7 @@
 
 [Source Wikipédia - Frans Hals (1580-1683) - La Bohémienne, (v.1628-1630) - Paris, musée du Louvre](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Frans_Hals_-_Zigeunermeisje.jpg/800px-Frans_Hals_-_Zigeunermeisje.jpg)
 
-Je suis accompagné de Gwenola pour suivre la conférence de [Fabrice Conan](https://www.amisdumuseelyon.fr/speaker/fabrice-conan/). Nous suivons cette conférence sur le peintre Frans Hals dans le but de préparer notre visite de l'exposition
+Je suis accompagné de Gwenola pour suivre la conférence de [Fabrice Conan](https://www.amisdumuseelyon.fr/speaker/fabrice-conan/) sur le peintre Frans Hals. Notre but est la préparation de notre visite de l'exposition
 [Frans Hals au Rijksmuseum](https://www.rijksmuseum.nl/fr/presse/frans-hals-au-rijksmuseum-en-2024) le 07 juin prochain.
 
 La vidéo, mise à disposition par L'Essence de l'art, est trop volumineuse pour être mis à disposition sur la plateforme Github, Par contre le résumé du texte est mis à disposition dans le [fichier pdf](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/la_baule_frans_hals/F%20Hals%20resume%CC%81%20leda.pdf). Les clichés sont accessibles dans le [fichier pdf](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/la_baule_frans_hals/Frans%20Hals%20cliche%CC%81s.pdf). La vidéo est accessible localement sur mon ordinateur fixe à l'adresse <code>Vidéos/essence_de_l_art/frans_hals/'Frans Hals video.mp4'</code>.
@@ -30,7 +30,7 @@ Le tableau "La Bohémienne" apparaît dès le début de ce document car j'ai eu 
 
 [Source : Les yeux de Mona de Thomas Schlesser - Extrait : commentaire du tableau "La Bohémienne" de Frans Hals](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/la_baule_frans_hals/frans_hals_la_bohemienne.png)
 
-La conférence de [Fabrice Conan](https://www.amisdumuseelyon.fr/speaker/fabrice-conan/) a consisté en une course de vitesse en balayant une bonne trentaine de tableaux. Je ne suis pas du tout d'accord avec ce genre de démarche. A mon sens, en deux heures, il est possible de parler entre un et quatre tableaux et pas plus. Pour cette raison, je ne parlerai ci-dessous que des quelques tableaux qui me semblent essentiels.
+La conférence de [Fabrice Conan](https://www.amisdumuseelyon.fr/speaker/fabrice-conan/) a consisté en une course de vitesse en balayant une bonne trentaine de tableaux. Je ne suis pas du tout d'accord avec ce genre de démarche. A mon sens, en deux heures, il est possible de parler de un à quatre tableaux et pas plus. Pour cette raison, je ne parlerai ci-dessous que des quelques tableaux qui me semblent essentiels.
 
 ![Source : Wikipédia - Frans Hals (1580-1683) - Banquet des officiers du corps des archers de Saint-Georges (1616) - Musée Frans Hals à Harlem](https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Frans_Hals_-_Banket_van_de_officieren_van_de_Sint-Joris-Doelen.jpg/1920px-Frans_Hals_-_Banket_van_de_officieren_van_de_Sint-Joris-Doelen.jpg)
 
