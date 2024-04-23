@@ -52,3 +52,7 @@ Une salle d'exposition est dédiée à la rétrospective David Lynch ["Les petit
 
 ### le 16 février : Voyage de retour de Luxembourg à St Molf.
 Hier, j'ai commencé la lecture du livre ["Mein kampf"](https://fr.wikipedia.org/wiki/Mein_Kampf) écrit par [Adolf Hitler](https://fr.wikipedia.org/wiki/Adolf_Hitler) que Michel m'a prêté. Il est très intéressant et j'ai envie de l'acheter.
+
+Voila, ce fut un séjour éclair, l'objectif initial n'a pas été atteint, par contre, ce fut l'occasion d'un bref aperçu sur une ville singulière et d'un grand intérêt.
+
+Treize mois plus tard, je rencontre lors d'une [cure ayurvédique à Divali](https://github.com/AIREL46/SCAO/wiki/atelier_vh_carnet_voyages_2024_divali), Marcel et Eva, couple très sympathique, qui habitent Luxembourg Ville.
