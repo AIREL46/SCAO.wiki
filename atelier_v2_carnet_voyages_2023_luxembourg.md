@@ -11,7 +11,7 @@ Dans le cadre du voyage organisé sur la base de 3 séjours distincts ([lire les
 
 [Crédit photo : Régis leruste - Yves Zurstrassen (1956 à Liège)](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/caro_borinage_luxembourg/photos/yves_zurstrassen_1.JPG)
 
-A la suite de l'audition du podcast, je recopie ci-dessous la phrase de Yves Zurstrassen qui a été l'élément déclencheur de ce voyage au Luxembourg : 
+À la suite de l'audition du podcast, je recopie ci-dessous la phrase de Yves Zurstrassen qui a été l'élément déclencheur de ce voyage au Luxembourg : 
 
 <code>_**Un tableau, c'est un voyage, c'est un grand voyage, c'est comme un film. Et ce film est accompagné par la musique, c'est un peu comme surfer sur une vague et la musique est là. C'est le tableau qui se créé.**_</code>
 
@@ -55,4 +55,5 @@ Hier, j'ai commencé la lecture du livre ["Mein kampf"](https://fr.wikipedia.org
 
 Voila, ce fut un séjour éclair, l'objectif initial n'a pas été atteint, par contre, ce fut l'occasion d'un bref aperçu sur une ville singulière et d'un grand intérêt.
 
-Treize mois plus tard, je rencontre lors d'une [cure ayurvédique à Divali](https://github.com/AIREL46/SCAO/wiki/atelier_vh_carnet_voyages_2024_divali), Marcel et Eva, couple très sympathique, qui habitent Luxembourg Ville.
+Treize mois plus tard, je rencontre lors d'une [cure ayurvédique à Divali](https://github.com/AIREL46/SCAO/wiki/atelier_vh_carnet_voyages_2024_divali), Marcel et Éva, couple très sympathique, qui habitent Luxembourg Ville.
+
