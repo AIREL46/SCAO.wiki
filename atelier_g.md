@@ -11,7 +11,7 @@ Je l'ai ensuite complété, dans la mesure où les informations m'aient été co
 * du site du ministère de la culture, légion d'honneur, la grande chancellerie, base Léonore
 ### Exemple pour Jacques Delpierre, né à Saint-Omer, département du Pas de Calais, en 1904, pour lequel je recherche la date de son décès
 #### Naissance de Jacques Delpierre
-* trouver son acte de naissance aux [archives départementales](https://archives-departementales.com/)
+* trouver son confirmation de sa naissance aux [archives départementales](https://archives-departementales.com/)
 * sur la carte de France, cliquez sur Pas de Calais,
 * un portail s'affiche, cliquer sur le [lien](https://archivespasdecalais.fr/)
 * un menu s'affiche et propose trois onglets (<code>archives numérisées, chercher dans les archives, recherche par commune</code>)
