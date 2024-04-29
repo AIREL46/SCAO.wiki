@@ -9,7 +9,8 @@ Je l'ai ensuite complété, dans la mesure où les informations m'aient été co
 * des archives départementales ou de Paris (tables décénales, mentions marginales)
 * du site de l'INSEE qui indique les dates des décès depuis 197X
 * du site du ministère de la culture, légion d'honneur, la grande chancellerie, base Léonore
-### Exemple pour Jacques Delpierre, né à Saint-Omer, département du Pas de Calais, en 1904, pour lequel je recherche la date de son décès :
+### Exemple pour Jacques Delpierre, né à Saint-Omer, département du Pas de Calais, en 1904, pour lequel je recherche la date de son décès
+#### Naissance de Jacques Delpierre
 * trouver son acte de naissance aux [archives départementales](https://archives-departementales.com/)
 * sur la carte de France, cliquez sur Pas de Calais,
 * un portail s'affiche, cliquer sur le [lien](https://archivespasdecalais.fr/)
@@ -31,6 +32,8 @@ Je l'ai ensuite complété, dans la mesure où les informations m'aient été co
 * le classement est alphabétique en regard des noms de famille
 * dans le bas de l'écran vous disposez d'un menu permettant les réglages du visualisateur, en particulier, à droite la possibilité de déplacement dans les pages de la table (début, -1, -10, +1, +10, fin)
 * sur la vue 32/95, page de gauche, avant dernière ligne vous trouvez : Delpierre Jacques, Jules, Léon, 26 septembre 1904
+#### Acte de naissance de Jacques Delpierre
+#### Acte de décès de Jacques Delpierre
 
 
 
