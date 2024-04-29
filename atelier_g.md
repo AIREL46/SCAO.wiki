@@ -5,7 +5,7 @@ Je l'ai ensuite complété, dans la mesure où les informations m'aient été co
 * la descendance paternelle 
 * mon ascendance maternelle, en y joignant la famille Delpierre-Guay.
 ## Recherches Internet à l'aide :
-* de Geneanet doté de l'option payante "Premium" par le biais de l'association "Les amis de Guérande" accessible lors de permanence, le jeudi après-midi en particulier.
+* de Geneanet doté de l'option payante "Premium" par le biais de l'association "Les amis de Guérande" accessible lors des permanences, le jeudi après-midi en particulier.
 * des archives départementales ou de Paris (tables décénales, mentions marginales)
 * du site de l'INSEE qui indique les dates des décès depuis 197X
 * du site du ministère de la culture, légion d'honneur, la grande chancellerie, base Léonore
@@ -19,7 +19,7 @@ Je l'ai ensuite complété, dans la mesure où les informations m'aient été co
 * plusieurs onglets apparaissent, cliquer sur <code>"tables décennales"</code>
 * après un texte d'introduction intitulé "Tables décennales de l'état civil", tirer vers le bas avec la souris pour faire apparaitre le questionnaire permettant de préciser la recherche
 * saisir le lieu : <code>Saint-Omer (Pas-de-Calais, France)</code>
-* chocher type d'acte (naissance, mariage, décès) : <code>naissance</code>
+* cocher type d'acte (naissance, mariage, décès) : <code>naissance</code>
 * saisir l'année de naissance : En : <code>1904</code>
 * ne rien saisir sur le champ "Recherche par cote"
 * cliquer sur <code>Rechercher</code>
