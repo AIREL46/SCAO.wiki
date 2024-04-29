@@ -23,11 +23,17 @@ Je l'ai ensuite complété, dans la mesure où les informations m'aient été co
 * saisir l'année de naissance : En : <code>1904</code>
 * ne rien saisir sur le champ "Recherche par cote"
 * cliquer sur <code>Rechercher</code>
-* <div class="cnres">Un résultat trouvé</div><div class="rechGrillePageDiv"><div class="pager_precedent_suivant_padding"></div><div class="pager_page_div"><ul class="pager_page_ul"><li class="pager_page_libelle">Page : </li><li class="pager_courant">1</li></ul></div><div class="pager_precedent_suivant_padding"></div></div>
+* Un résultat trouvé : 3 E 749 | Saint-Omer | 1903-1912 | Naissance | <code>Consulter</code>
+* la cote est 3 E 749, la ville est Saint-Omer, la table décennale est celle se rapportant aux années de 1903 à 1912
+* cliquer sur le bouton <code>Consulter</code>
+* la table décennale s'affiche dans un visualisateur, elle contient 95 vues (pages de gauche et de droite de la table)
+* en faisant un clic droit, vous avez accès à la fontion "loupe"
+* le classement est alphabétique en regard des noms de famille
+* dans le bas de l'écran vous disposez d'un menu permettant les réglages du visualisateur, en particulier, à droite la possibilité de déplacement dans les pages de la table (début, -1, -10, +1, +10, fin)
+* sur la vue 32/95, page de gauche, avant dernière ligne vous trouvez : Delpierre Jacques, Jules, Léon, 26 septembre 1904
 
 
-3 E 749 | Saint-Omer | 1903-1912 | Naissance | Consulter
 
-<div class="rechGrillePageDiv"><div class="pager_precedent_suivant_padding"></div><div class="pager_page_div"><ul class="pager_page_ul"><li class="pager_page_libelle">Page : </li><li class="pager_courant">1</li></ul></div></div>
+
 
 [Bruno leruste](https://gw.geneanet.org/airel46_w?lang=fr&p=bruno+thierry&n=leruste&oc=0&type=tree)
