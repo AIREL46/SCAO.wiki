@@ -35,6 +35,16 @@ Je l'ai ensuite complété, dans la mesure où les informations m'aient été co
 * en conclusion, cette recherche nous donne la date précise de sa naissance ainsi que ses deuxième et troisième prénoms.
 * l'étape suivante est de trouver son acte de naissance en espérant que les mentions marginales nous indiquent la date et le lieu de son décès.
 #### Acte de naissance de Jacques Delpierre
+* trouver l'acte de naissance aux [archives départementales](https://archives-departementales.com/)
+* sur la carte de France, cliquez sur Pas de Calais,
+* un portail s'affiche, cliquer sur le [lien](https://archivespasdecalais.fr/)
+* un menu s'affiche et propose trois onglets (<code>archives numérisées, chercher dans les archives, recherche par commune</code>)
+* choisir archives numérisées et cliquer sur le bouton <code>[consulter](https://www.archivespasdecalais.fr/Chercher/Archives-numerisees)</code>
+* plusieurs onglets apparaissent, cliquer sur <code>"[état civil](https://www.archivespasdecalais.fr/Chercher/Archives-numerisees/Etat-civil)"</code>
+* plusieurs onglets apparaissent, cliquer sur <code>"[tables décennales](https://archivesenligne.pasdecalais.fr/console/ir_seriel.php?id=56&p=formulaire_tables)"</code>
+* après un texte d'introduction intitulé "Tables décennales de l'état civil", tirer vers le bas avec la souris pour faire apparaitre le questionnaire permettant de préciser la recherche
+* saisir le lieu : <code>Saint-Omer (Pas-de-Calais, France)</code>
+
 #### Acte de décès de Jacques Delpierre
 ## Lien inter arbre
 J'ai expérimenté la mise en place d'un lien inter arbre (LIA) entre mon arbre à l'emplacement de [Caroline Debieuvre](https://gw.geneanet.org/airel46_w?lang=fr&p=caroline&n=debieuvre&oc=0&type=tree) et celui de [Loïc Pénet](https://gw.geneanet.org/lpenet?lang=fr&n=debieuvre&oc=0&p=caroline&type=tree) pour visualiser l'ascendance de caroline. J'ai installé ce LIA à l'aide du [mode d'emploi Geneanet](https://www.geneanet.org/forum/viewtopic.php?t=556121). Ce LIA n'a pas fonctionné, j'ai établi une requête sur le forum Geneanet, voici leur réponse : "Plusieurs possibilités, mais celle qui me semble la plus "plausible" : vous avez mis un lien sur une personne contemporaine. Or le mode d'emploi https://www.geneanet.org/forum/viewtopic.php?t=556121 précise qu'il faut choisir une personne non "semi masquée". Comme les règles de confidentialité ont évolué, pas mal de fiches se retrouvent passée de fait de public à "semi-masqué" et là, ben ca marche peut être pas ( les LIA sont toujours en version "test" depuis 2017 et pas forcément completement débugée ...) autre possiblité : la personne propriétaire de l'arbre "visé" a "bloqué" les LIA...
