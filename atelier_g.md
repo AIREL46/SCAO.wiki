@@ -32,7 +32,13 @@ Je l'ai ensuite complété, dans la mesure où les informations m'aient été co
 * le classement est alphabétique en regard des noms de famille
 * dans le bas de l'écran vous disposez d'un menu permettant les réglages du visualisateur, en particulier, à droite la possibilité de déplacement dans les pages de la table (début, -1, -10, +1, +10, fin)
 * sur la vue 32/95, page de gauche, avant dernière ligne vous trouvez : Delpierre Jacques, Jules, Léon, 26 septembre 1904
-* en conclusion, cette recherche nous donne la date précise de sa naissance ainsi que ses deuxième et troisième prénoms.
+* en conclusion, cette recherche nous donne la date précise de sa naissance ainsi que ses deuxième et troisième prénoms :
+
+![Source Geneanet - Naissance de Jacques Jules Léon Delpierre le 25/09/1904 à Saint-Omer (62) - Table décennale - vue ](https://github.com/AIREL46/SCAO/blob/master/atelier_e/genealogie/actes/jacques_delpierre_naissance.png)
+
+[Source Geneanet - Naissance de Jacques Jules Léon Delpierre le 25/09/1904 à Saint-Omer (62) - Table décennale - vue ](https://github.com/AIREL46/SCAO/blob/master/atelier_e/genealogie/actes/jacques_delpierre_naissance.png)
+
+
 * l'étape suivante est de trouver son acte de naissance en espérant que les mentions marginales nous indiquent la date et le lieu de son décès.
 #### Acte de naissance de Jacques Delpierre
 * trouver l'acte de naissance aux [archives départementales](https://archives-departementales.com/)
