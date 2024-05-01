@@ -34,9 +34,9 @@ Je l'ai ensuite complété, dans la mesure où les informations m'aient été co
 * sur la vue 32/95, page de gauche, avant dernière ligne vous trouvez : Delpierre Jacques, Jules, Léon, 26 septembre 1904
 * en conclusion, cette recherche nous donne la date précise de sa naissance ainsi que ses deuxième et troisième prénoms :
 
-![Source Geneanet - Naissance de Jacques Jules Léon Delpierre le 25/09/1904 à Saint-Omer (62) - Table décennale - vue ](https://github.com/AIREL46/SCAO/blob/master/atelier_e/genealogie/actes/jacques_delpierre_naissance.png)
+![Source Geneanet - Naissance de Jacques Jules Léon Delpierre le 25/09/1904 à Saint-Omer (62) - Table décennale - vue 32/95 avant dernière ligne de la page de gauche](https://github.com/AIREL46/SCAO/blob/master/atelier_e/genealogie/actes/jacques_delpierre_naissance.png)
 
-[Source Geneanet - Naissance de Jacques Jules Léon Delpierre le 25/09/1904 à Saint-Omer (62) - Table décennale - vue ](https://github.com/AIREL46/SCAO/blob/master/atelier_e/genealogie/actes/jacques_delpierre_naissance.png)
+[Source Geneanet - Naissance de Jacques Jules Léon Delpierre le 25/09/1904 à Saint-Omer (62) - Table décennale - vue 32/95 avant dernière ligne de la page de gauche](https://github.com/AIREL46/SCAO/blob/master/atelier_e/genealogie/actes/jacques_delpierre_naissance.png)
 
 
 * l'étape suivante est de trouver son acte de naissance en espérant que les mentions marginales nous indiquent la date et le lieu de son décès.
@@ -55,7 +55,7 @@ Je l'ai ensuite complété, dans la mesure où les informations m'aient été co
 
 [Source Geneanet - Naissance de Jacques Jules Léon Delpierre le 25/09/1904 à Saint-Omer (62) - AD 62 3° 765/459 vue 73/108](https://github.com/AIREL46/SCAO/blob/master/atelier_e/genealogie/actes/jacques_delpierre_acte_naissance.png)
 
-
+* voila, l'acte de naissance est trouvé une mention marginale nous renseigne sur son mariage, par contre, la date de son décès n'a pas été reporté en mention marginale.
 #### Acte de décès de Jacques Delpierre
 ## Lien inter arbre
 J'ai expérimenté la mise en place d'un lien inter arbre (LIA) entre mon arbre à l'emplacement de [Caroline Debieuvre](https://gw.geneanet.org/airel46_w?lang=fr&p=caroline&n=debieuvre&oc=0&type=tree) et celui de [Loïc Pénet](https://gw.geneanet.org/lpenet?lang=fr&n=debieuvre&oc=0&p=caroline&type=tree) pour visualiser l'ascendance de caroline. J'ai installé ce LIA à l'aide du [mode d'emploi Geneanet](https://www.geneanet.org/forum/viewtopic.php?t=556121). Ce LIA n'a pas fonctionné, j'ai établi une requête sur le forum Geneanet, voici leur réponse : "Plusieurs possibilités, mais celle qui me semble la plus "plausible" : vous avez mis un lien sur une personne contemporaine. Or le mode d'emploi https://www.geneanet.org/forum/viewtopic.php?t=556121 précise qu'il faut choisir une personne non "semi masquée". Comme les règles de confidentialité ont évolué, pas mal de fiches se retrouvent passée de fait de public à "semi-masqué" et là, ben ca marche peut être pas ( les LIA sont toujours en version "test" depuis 2017 et pas forcément completement débugée ...) autre possiblité : la personne propriétaire de l'arbre "visé" a "bloqué" les LIA...
