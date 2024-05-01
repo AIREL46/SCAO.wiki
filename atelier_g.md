@@ -23,15 +23,17 @@ Je l'ai ensuite complété, dans la mesure où les informations m'aient été co
 * cocher type d'acte (naissance, mariage, décès) : <code>naissance</code>
 * saisir l'année de naissance : En : <code>1904</code>
 * ne rien saisir sur le champ "Recherche par cote"
-* cliquer sur <code>Rechercher</code>
+* cliquer sur <code>[Rechercher]()</code>
 * Un résultat trouvé : 3 E 749 | Saint-Omer | 1903-1912 | Naissance | <code>Consulter</code>
 * la cote est 3 E 749, la ville est Saint-Omer, la table décennale est celle se rapportant aux années de 1903 à 1912
-* cliquer sur le bouton <code>Consulter</code>
+* cliquer sur le bouton <code>[Consulter](https://archivesenligne.pasdecalais.fr/v2/ad62/visualiseur/tables.html?id=366307019)</code>
 * la table décennale s'affiche dans un visualisateur, elle contient 95 vues (chaque vue représente les pages de gauche et de droite de la table)
 * en faisant un clic droit, vous avez accès à la fontion "loupe"
 * le classement est alphabétique en regard des noms de famille
 * dans le bas de l'écran vous disposez d'un menu permettant les réglages du visualisateur, en particulier, à droite la possibilité de déplacement dans les pages de la table (début, -1, -10, +1, +10, fin)
 * sur la vue 32/95, page de gauche, avant dernière ligne vous trouvez : Delpierre Jacques, Jules, Léon, 26 septembre 1904
+* en conclusion, cette recherche nous donne la date précise de sa naissance ainsi que ses deuxième et troisième prénoms.
+* l'étape suivante est de trouver son acte de naissance en espérant que les mentions marginales nous indiquent la date et le lieu de son décès.
 #### Acte de naissance de Jacques Delpierre
 #### Acte de décès de Jacques Delpierre
 ## Lien inter arbre
