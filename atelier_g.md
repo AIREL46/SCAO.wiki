@@ -41,9 +41,14 @@ Je l'ai ensuite complété, dans la mesure où les informations m'aient été co
 * un menu s'affiche et propose trois onglets (<code>archives numérisées, chercher dans les archives, recherche par commune</code>)
 * choisir archives numérisées et cliquer sur le bouton <code>[consulter](https://www.archivespasdecalais.fr/Chercher/Archives-numerisees)</code>
 * plusieurs onglets apparaissent, cliquer sur <code>"[état civil](https://www.archivespasdecalais.fr/Chercher/Archives-numerisees/Etat-civil)"</code>
-* plusieurs onglets apparaissent, cliquer sur <code>"[tables décennales](https://archivesenligne.pasdecalais.fr/console/ir_seriel.php?id=56&p=formulaire_tables)"</code>
-* après un texte d'introduction intitulé "Tables décennales de l'état civil", tirer vers le bas avec la souris pour faire apparaitre le questionnaire permettant de préciser la recherche
-* saisir le lieu : <code>Saint-Omer (Pas-de-Calais, France)</code>
+* plusieurs onglets apparaissent, cliquer sur <code>"[Actes paroissiaux et détat civil](https://archivesenligne.pasdecalais.fr/console/ir_seriel.php?id=56&p=formulaire_etat_civil)"</code>
+* après un texte d'introduction intitulé "Registres paroissiaux et actes d'état civil", tirer vers le bas avec la souris pour faire apparaitre le questionnaire permettant de préciser la recherche
+* saisir le lieu : <code>Saint-Omer (Pas-de-Calais, France)</code>, puis l'année <code>1904</code>, puis cocher le type de l'acte <code>naissance</code>, ne rien renseigner sur <code>Recherche par la cote</code> et cliquer sur <code>Rechercher</code>, puis <code>Consulter</code> et préciser la vue 73/108 pour en final trouver l'acte de naissance n°355 en bas de la page de droite :
+
+![Source Geneanet - Naissance de Jacques Jules Léon Delpierre le 25/09/1904 à Saint-Omer (62) - AD 62 3° 765/459 vue 73/108](https://github.com/AIREL46/SCAO/blob/master/atelier_e/genealogie/actes/jacques_delpierre_acte_naissance.png)
+
+[Source Geneanet - Naissance de Jacques Jules Léon Delpierre le 25/09/1904 à Saint-Omer (62) - AD 62 3° 765/459 vue 73/108](https://github.com/AIREL46/SCAO/blob/master/atelier_e/genealogie/actes/jacques_delpierre_acte_naissance.png)
+
 
 #### Acte de décès de Jacques Delpierre
 ## Lien inter arbre
