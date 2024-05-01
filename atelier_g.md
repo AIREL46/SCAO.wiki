@@ -15,9 +15,9 @@ Je l'ai ensuite complété, dans la mesure où les informations m'aient été co
 * sur la carte de France, cliquez sur Pas de Calais,
 * un portail s'affiche, cliquer sur le [lien](https://archivespasdecalais.fr/)
 * un menu s'affiche et propose trois onglets (<code>archives numérisées, chercher dans les archives, recherche par commune</code>)
-* choisir archives numérisées et cliquer sur le bouton <code>consulter</code>
-* plusieurs onglets apparaissent, cliquer sur <code>"état civil"</code>
-* plusieurs onglets apparaissent, cliquer sur <code>"tables décennales"</code>
+* choisir archives numérisées et cliquer sur le bouton <code>[consulter](https://www.archivespasdecalais.fr/Chercher/Archives-numerisees)</code>
+* plusieurs onglets apparaissent, cliquer sur <code>"[état civil](https://www.archivespasdecalais.fr/Chercher/Archives-numerisees/Etat-civil)"</code>
+* plusieurs onglets apparaissent, cliquer sur <code>"[tables décennales](https://archivesenligne.pasdecalais.fr/console/ir_seriel.php?id=56&p=formulaire_tables)"</code>
 * après un texte d'introduction intitulé "Tables décennales de l'état civil", tirer vers le bas avec la souris pour faire apparaitre le questionnaire permettant de préciser la recherche
 * saisir le lieu : <code>Saint-Omer (Pas-de-Calais, France)</code>
 * cocher type d'acte (naissance, mariage, décès) : <code>naissance</code>
