@@ -34,6 +34,9 @@ Je l'ai ensuite complété, dans la mesure où les informations m'aient été co
 * sur la vue 32/95, page de gauche, avant dernière ligne vous trouvez : Delpierre Jacques, Jules, Léon, 26 septembre 1904
 #### Acte de naissance de Jacques Delpierre
 #### Acte de décès de Jacques Delpierre
+## Lien inter arbre
+J'ai expérimenté la mise en place d'un lien inter arbre (LIA) entre mon arbre à l'emplacement de [Caroline Debieuvre](https://gw.geneanet.org/airel46_w?lang=fr&p=caroline&n=debieuvre&oc=0&type=tree) et celui de [Loïc](https://gw.geneanet.org/lpenet?lang=fr&n=debieuvre&oc=0&p=caroline&type=tree) pour visualiser l'ascendance de caroline. J'ai installé ce LIA à l'aide du [mode d'emploi Geneanet](https://www.geneanet.org/forum/viewtopic.php?t=556121). Ce LIA n'a pas fonctionné, j'ai établi une requête sur le forum Geneanet, voici leur réponse : "Plusieurs possibilités, mais celle qui me semble la plus "plausible" : vous avez mis un lien sur une personne contemporaine. Or le mode d'emploi https://www.geneanet.org/forum/viewtopic.php?t=556121 précise qu'il faut choisir une personne non "semi masquée". Comme les règles de confidentialité ont évolué, pas mal de fiches se retrouvent passée de fait de public à "semi-masqué" et là, ben ca marche peut être pas ( les LIA sont toujours en version "test" depuis 2017et pas forcément completement débugée ...) autre possiblité : la personne propriétaire de l'arbre "visé" a "bloqué" les LIA...
+ou encore : la fiche sur laquelle vous avez "pointé" a été modifiée entre temps, a été ré-indexée et votre LIA a perdu la trace (l'ancienne indexation renvoyant "fiche inconnue"... ). à voir avec d'autres avis ou la technique..."
 
 
 
