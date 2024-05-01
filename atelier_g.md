@@ -11,7 +11,7 @@ Je l'ai ensuite complété, dans la mesure où les informations m'aient été co
 * du site du ministère de la culture, légion d'honneur, la grande chancellerie, base Léonore
 ### Exemple pour Jacques Delpierre, né à Saint-Omer, département du Pas de Calais, en 1904, pour lequel je recherche la date de son décès
 #### Naissance de Jacques Delpierre
-* trouver son confirmation de sa naissance aux [archives départementales](https://archives-departementales.com/)
+* trouver la confirmation de sa naissance aux [archives départementales](https://archives-departementales.com/)
 * sur la carte de France, cliquez sur Pas de Calais,
 * un portail s'affiche, cliquer sur le [lien](https://archivespasdecalais.fr/)
 * un menu s'affiche et propose trois onglets (<code>archives numérisées, chercher dans les archives, recherche par commune</code>)
@@ -27,7 +27,7 @@ Je l'ai ensuite complété, dans la mesure où les informations m'aient été co
 * Un résultat trouvé : 3 E 749 | Saint-Omer | 1903-1912 | Naissance | <code>Consulter</code>
 * la cote est 3 E 749, la ville est Saint-Omer, la table décennale est celle se rapportant aux années de 1903 à 1912
 * cliquer sur le bouton <code>Consulter</code>
-* la table décennale s'affiche dans un visualisateur, elle contient 95 vues (pages de gauche et de droite de la table)
+* la table décennale s'affiche dans un visualisateur, elle contient 95 vues (chaque vue représente les pages de gauche et de droite de la table)
 * en faisant un clic droit, vous avez accès à la fontion "loupe"
 * le classement est alphabétique en regard des noms de famille
 * dans le bas de l'écran vous disposez d'un menu permettant les réglages du visualisateur, en particulier, à droite la possibilité de déplacement dans les pages de la table (début, -1, -10, +1, +10, fin)
