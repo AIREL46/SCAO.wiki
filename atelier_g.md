@@ -55,8 +55,9 @@ Je l'ai ensuite complété, dans la mesure où les informations m'aient été co
 
 [Source Geneanet - Naissance de Jacques Jules Léon Delpierre le 25/09/1904 à Saint-Omer (62) - AD 62 3° 765/459 vue 73/108](https://github.com/AIREL46/SCAO/blob/master/atelier_e/genealogie/actes/jacques_delpierre_acte_naissance.png)
 
-* voila, l'acte de naissance est trouvé une mention marginale nous renseigne sur son mariage, par contre, la date de son décès n'a pas été reporté en mention marginale.
+* voila, l'acte de naissance est trouvé une mention marginale nous renseigne sur son mariage dans le douzième arrondissement de Paris, par contre, la date de son décès n'a pas été reporté en mention marginale.
 #### Acte de décès de Jacques Delpierre
+De mes souvenirs de jeunesse, Jacques Delpierre habitait Paris, nous savons qu'il s'y est mariè dans le douzième arrondissement, si nous supposons qu'il est resté dans cet arrondissement, nous allons effectué nos recherche sur cette bade
 * [Archives de Paris](http://www.archives.paris.fr/)
 * [Etat civil de Paris](http://www.archives.paris.fr/r/124/etat-civil-de-paris/)
 * [Etat civil à partir de 1860](http://www.archives.paris.fr/r/284/etat-civil-a-partir-de-1860/)
