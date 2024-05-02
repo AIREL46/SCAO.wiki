@@ -57,7 +57,7 @@ Je l'ai ensuite complété, dans la mesure où les informations m'aient été co
 
 * voila, l'acte de naissance est trouvé une mention marginale nous renseigne sur son mariage dans le douzième arrondissement de Paris, par contre, la date de son décès n'a pas été reporté en mention marginale.
 #### Acte de décès de Jacques Delpierre
-De mes souvenirs de jeunesse, Jacques Delpierre habitait Paris, nous savons qu'il s'y est mariè dans le douzième arrondissement, si nous supposons qu'il est resté dans cet arrondissement, nous allons effectué nos recherche sur cette bade
+De mes souvenirs de jeunesse, Jacques Delpierre habitait Paris et y est décédé entre 1965 et 1972, nous savons qu'il s'y est mariè dans le douzième arrondissement, si nous supposons qu'il est resté dans cet arrondissement, nous allons effectué nos recherche sur cette base :
 * [Archives de Paris](http://www.archives.paris.fr/)
 * [Etat civil de Paris](http://www.archives.paris.fr/r/124/etat-civil-de-paris/)
 * [Etat civil à partir de 1860](http://www.archives.paris.fr/r/284/etat-civil-a-partir-de-1860/)
