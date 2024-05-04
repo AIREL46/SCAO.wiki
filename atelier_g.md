@@ -7,7 +7,7 @@ Je l'ai ensuite complété, dans la mesure où les informations m'aient été co
 ## Recherches Internet à l'aide :
 * de Geneanet doté de l'option payante "Premium" par le biais de l'association "Les amis de Guérande" accessible lors des permanences, le jeudi après-midi en particulier.
 * des archives départementales ou de Paris (tables décénales, mentions marginales)
-* du site de l'INSEE qui indique les dates des décès depuis 197X
+* du site de l'[INSEE](https://arbre.app/insee) qui indique les dates et les lieux des décès depuis 1970
 * du site du ministère de la culture, légion d'honneur, la grande chancellerie, base Léonore
 ### Exemple pour Jacques Delpierre, né à Saint-Omer, département du Pas de Calais, en 1904, pour lequel je recherche la date de son décès
 #### Naissance de Jacques Delpierre
