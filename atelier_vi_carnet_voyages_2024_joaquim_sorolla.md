@@ -86,17 +86,17 @@ Ce tableau est une scène de genre dans un contexte religieux.. L'enfant de choe
 
 ### Le jour heureux
 
-![Source : wahooart.com - Joaquim Sorolla (1863-1923) - Galerie d'art moderne à Udine en Italie](https://fr.wahooart.com/@@/8BWSK7-Joaquin-Sorolla-Y-Bastida-Le-jour-heureux)
+![Source : wahooart.com - Joaquim Sorolla (1863-1923) - Galerie d'art moderne à Udine en Italie](https://fr.wahooart.com/Art.nsf/artwork-header.jpg)
 
-[Source : wahooart.com - Joaquim Sorolla (1863-1923) - Galerie d'art moderne à Udine en Italie](https://fr.wahooart.com/@@/8BWSK7-Joaquin-Sorolla-Y-Bastida-Le-jour-heureux)
+[Source : wahooart.com - Joaquim Sorolla (1863-1923) - Galerie d'art moderne à Udine en Italie](https://fr.wahooart.com/Art.nsf/artwork-header.jpg)
 
 Ce tableau représente une jeune fille le jour de sa communion solennelle. Il s'agit d'une baraque de plage pauvre, en témoigne les planches disjointes et en mauvais état.
 
 ### Les progrès de la médecine : Les chercheurs
 
-![Source : Wikipédia - Joaquim Sorolla (1863-1923) - Les chercheurs (1897) - Madrid, musée Sorolla](https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Joaqu%C3%ADn_Sorolla_y_Bastida_-_Research_-_Google_Art_Project.jpg/1024px-Joaqu%C3%ADn_Sorolla_y_Bastida_-_Research_-_Google_Art_Project.jpg]
+![Source : Wikipédia - Joaquim Sorolla (1863-1923) - Les chercheurs (1897) - Madrid, musée Sorolla](https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Joaqu%C3%ADn_Sorolla_y_Bastida_-_Research_-_Google_Art_Project.jpg/1024px-Joaqu%C3%ADn_Sorolla_y_Bastida_-_Research_-_Google_Art_Project.jpg)
 
-[Source : Wikipédia - Joaquim Sorolla (1863-1923) - Les chercheurs (1897) - Madrid, musée Sorolla](https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Joaqu%C3%ADn_Sorolla_y_Bastida_-_Research_-_Google_Art_Project.jpg/1024px-Joaqu%C3%ADn_Sorolla_y_Bastida_-_Research_-_Google_Art_Project.jpg]
+[Source : Wikipédia - Joaquim Sorolla (1863-1923) - Les chercheurs (1897) - Madrid, musée Sorolla](https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Joaqu%C3%ADn_Sorolla_y_Bastida_-_Research_-_Google_Art_Project.jpg/1024px-Joaqu%C3%ADn_Sorolla_y_Bastida_-_Research_-_Google_Art_Project.jpg)
 
 Le tableau représente le laboratoire du Docteur [Simarro Lacabra](https://fr.wikipedia.org/wiki/Luis_Simarro_Lacabra), lui est en plein travail, en blouse blanche, l'éclairage se focalise sur lui, le reste de l'assemblée est dans l'ombre. La couleur domine au premier plan, elle s'atténue ensuite. Sorolla admire Rembrant, comme lui, il s'intéresse au progrès scientifique.
 
