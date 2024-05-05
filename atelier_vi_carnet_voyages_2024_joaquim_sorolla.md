@@ -72,3 +72,31 @@ Ce tableau présente, un religieux, des jeunes-enfants, dont un est soutenu par 
 ![Source : DailyArt - Joaquim Sorolla (1863-1923) - Après le bain (1892) - Musée Sorolla à Madrid](https://img.getdailyart.com/87426/conversions/img-202001285e3042a8a2698-iPad.jpg)
 
 [Source : DailyArt - Joaquim Sorolla (1863-1923) - Après le bain (1892) - Musée Sorolla à Madrid](https://img.getdailyart.com/87426/conversions/img-202001285e3042a8a2698-iPad.jpg)
+
+Le tableau représente une jeune-femme assise sur le sol avec une grande serviette blanche. La présence du marbre au sol et sur le mur laisse à penser qu'elle se trouve dans des thermes. Le marbre est brillant et offre l'effet d'un miroir.
+### Le Salon de peinture et de sculpture (Wikipédia)
+_Le Salon de peinture et de sculpture, appelé de manière générique le Salon, est une manifestation artistique qui a eu lieu à [Paris](https://fr.wikipedia.org/wiki/Paris) de la fin du XVIIe siècle à 1880. Il exposait les œuvres des artistes agréés originellement par l'[Académie royale de peinture et de sculpture](https://fr.wikipedia.org/wiki/Acad%C3%A9mie_royale_de_peinture_et_de_sculpture) créée par [Mazarin](https://fr.wikipedia.org/wiki/Jules_Mazarin), puis par l'[Académie des beaux-arts](https://fr.wikipedia.org/wiki/Acad%C3%A9mie_des_beaux-arts_(France))._
+### Le  baiser de la relique
+
+![Source : Wikipédia - Joaquim Sorolla (1863-1923) - Le  baiser de la relique (1893) - Musée des Beaux-Arts de Bilbao](https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Joaqu%C3%ADn_Sorolla_-_Kissing_the_Relic_-_Google_Art_Project.jpg/1024px-Joaqu%C3%ADn_Sorolla_-_Kissing_the_Relic_-_Google_Art_Project.jpg)
+
+[Source : Wikipédia - Joaquim Sorolla (1863-1923) - Le  baiser de la relique (1893) - Musée des Beaux-Arts de Bilbao](https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Joaqu%C3%ADn_Sorolla_-_Kissing_the_Relic_-_Google_Art_Project.jpg/1024px-Joaqu%C3%ADn_Sorolla_-_Kissing_the_Relic_-_Google_Art_Project.jpg)
+
+Ce tableau est une scène de genre dans un contexte religieux.. L'enfant de choeur, en aube blanche, vend des timbres religieux.
+
+### Le jour heureux
+
+![Source : wahooart.com - Joaquim Sorolla (1863-1923) - Galerie d'art moderne à Udine en Italie](https://fr.wahooart.com/@@/8BWSK7-Joaquin-Sorolla-Y-Bastida-Le-jour-heureux)
+
+[Source : wahooart.com - Joaquim Sorolla (1863-1923) - Galerie d'art moderne à Udine en Italie](https://fr.wahooart.com/@@/8BWSK7-Joaquin-Sorolla-Y-Bastida-Le-jour-heureux)
+
+Ce tableau représente une jeune fille le jour de sa communion solennelle. Il s'agit d'une baraque de plage pauvre, en témoigne les planches disjointes et en mauvais état.
+
+### Les progrès de la médecine : Les chercheurs
+
+![Source : Wikipédia - Joaquim Sorolla (1863-1923) - Les chercheurs (1897) - Madrid, musée Sorolla](https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Joaqu%C3%ADn_Sorolla_y_Bastida_-_Research_-_Google_Art_Project.jpg/1024px-Joaqu%C3%ADn_Sorolla_y_Bastida_-_Research_-_Google_Art_Project.jpg]
+
+[Source : Wikipédia - Joaquim Sorolla (1863-1923) - Les chercheurs (1897) - Madrid, musée Sorolla](https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Joaqu%C3%ADn_Sorolla_y_Bastida_-_Research_-_Google_Art_Project.jpg/1024px-Joaqu%C3%ADn_Sorolla_y_Bastida_-_Research_-_Google_Art_Project.jpg]
+
+Le tableau représente le laboratoire du Docteur [Simarro Lacabra](https://fr.wikipedia.org/wiki/Luis_Simarro_Lacabra), lui est en plein travail, en blouse blanche, l'éclairage se focalise sur lui, le reste de l'assemblée est dans l'ombre. La couleur domine au premier plan, elle s'atténue ensuite. Sorolla admire Rembrant, comme lui, il s'intéresse au progrès scientifique.
+
