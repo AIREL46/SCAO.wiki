@@ -11,16 +11,16 @@ Elle reprend les éléments constitutifs du [Dossier de modification de la e-p-w
 La réalisation est confiée à Refaire le circuit imprimé est confié à Atexa Electronique atexa@wanadoo.fr, le dossier qui accompagne est constitué de : 
 * le schéma électrique ci-dessous :
 
-![schema_electrique_shield_mkr_wifi_1010.png](SCAO/kicad/e-p-filaire/schema_electrique_shield_mkr_wifi_1010.png)
+![Schéma electrique du shield mkr_wifi_1010](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-filaire/e-p-wifi.png)
 
 [schema_electrique_shield_mkr_wifi_1010.png](SCAO/kicad/e-p-filaire/schema_electrique_shield_mkr_wifi_1010.png)
 
 * une esquisse du CI qui indique ses dimensions ainsi que l'implantation des principaux composants :
 
-![Esquisse du CI]()
+![Esquisse du CI](https://github.com/AIREL46/SCAO/blob/master/Ping/LibreCAD/MKR1010-shield.png)
 
 * une nomemclature :
 
-![Nomemclature](SCAO/kicad/e-p-filaire/nono_shield_mkr_wifi_1010_filaire.png)
+![Nomemclature](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-filaire/nono_shield_mkr_wifi_1010_filaire.pdf)
 
-[Nomemclature](SCAO/kicad/e-p-filaire/nono_shield_mkr_wifi_1010_filaire.png)
+[Nomemclature](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-filaire/nono_shield_mkr_wifi_1010_filaire.pdf)
