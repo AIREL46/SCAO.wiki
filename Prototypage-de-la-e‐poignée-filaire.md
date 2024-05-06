@@ -24,3 +24,9 @@ La réalisation est confiée à Refaire le circuit imprimé est confié à Atexa
 ![Nomemclature](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-filaire/nono_shield_mkr_wifi_1010_filaire.pdf)
 
 [Nomemclature](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-filaire/nono_shield_mkr_wifi_1010_filaire.pdf)
+
+* l'interface speaker
+
+![Interface speaker](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-wifi/b_speaker.png)
+[Interface speaker](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-wifi/b_speaker.png)
+
