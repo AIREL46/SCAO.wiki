@@ -7,3 +7,20 @@ Elle reprend les éléments constitutifs du [Dossier de modification de la e-p-w
 * Refaire le circuit imprimé "Shield du MKR wifi 1010" en supprimant la batterie LI-ON et en intégrant l'interface de communication filaire (précédemmment monté sur un shield en empilement de celui du MKR wifi 1010). Voir également à la suppression des deux micro-switchs, du bouton poussoir et de l'interrupteur de mise en route.
 * Installer le top.
 * Refaire les pièces produites en impression 3D avec finition peinture et laque.
+### Refaire le circuit imprimé "Shield du MKR wifi 1010"
+La réalisation est confiée à Refaire le circuit imprimé est confié à Atexa Electronique atexa@wanadoo.fr, le dossier qui accompagne est constitué de : 
+* le schéma électrique ci-dessous :
+
+![schema_electrique_shield_mkr_wifi_1010.png](SCAO/kicad/e-p-filaire/schema_electrique_shield_mkr_wifi_1010.png)
+
+[schema_electrique_shield_mkr_wifi_1010.png](SCAO/kicad/e-p-filaire/schema_electrique_shield_mkr_wifi_1010.png)
+
+* une esquisse du CI qui indique ses dimensions ainsi que l'implantation des principaux composants :
+
+![Esquisse du CI]()
+
+* une nomemclature :
+
+![Nomemclature](SCAO/kicad/e-p-filaire/nono_shield_mkr_wifi_1010_filaire.png)
+
+[Nomemclature](SCAO/kicad/e-p-filaire/nono_shield_mkr_wifi_1010_filaire.png)
