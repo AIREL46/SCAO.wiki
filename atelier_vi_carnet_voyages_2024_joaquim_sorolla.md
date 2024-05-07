@@ -59,6 +59,7 @@ Ce tableau représente une barque de pêche tirée par deux bœufs ([réalisme s
 ![Source : Wikipédia - Joaquim Sorolla (1863-1923) - La traite de blanches (1894) - Musée Sorolla à Madrid](https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Joaqu%C3%ADn_Sorolla_y_Bastida_-_White_Slave_Trade_-_Google_Art_Project.jpg/1024px-Joaqu%C3%ADn_Sorolla_y_Bastida_-_White_Slave_Trade_-_Google_Art_Project.jpg)
 
 [Source : Wikipédia - Joaquim Sorolla (1863-1923) - La traite de blanches (1894) - Musée Sorolla à Madrid](https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Joaqu%C3%ADn_Sorolla_y_Bastida_-_White_Slave_Trade_-_Google_Art_Project.jpg/1024px-Joaqu%C3%ADn_Sorolla_y_Bastida_-_White_Slave_Trade_-_Google_Art_Project.jpg)
+
 Ce tableau présente, dans un wagon de train troisième classe, cinq femmes avec baluchon et sac de voyage. Quatre d'entre-elles sont des jeunes-femmes prostituées. Elles sont assoupies, habillées modestement mais clinquant. La cinquième est une vielle dame qui les accompagne, une paysanne pauvre.
 ### Triste héritage (1899)
 ![Source : Wikipédia - Joaquim Sorolla (1863-1923) - Triste héritage (1898) - Source : Wikipédia - Joaquim Sorolla (1863-1923) - Fondation Bancaja à Valence](https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Triste_herencia%2C_por_Joaqu%C3%ADn_Sorolla.jpg/1024px-Triste_herencia%2C_por_Joaqu%C3%ADn_Sorolla.jpg)
@@ -66,7 +67,7 @@ Ce tableau présente, dans un wagon de train troisième classe, cinq femmes avec
 
 [Source : Wikipédia - Joaquim Sorolla (1863-1923) - Triste héritage (1898) - Source : Wikipédia - Joaquim Sorolla (1863-1923) - Fondation Bancaja à Valence](https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Triste_herencia%2C_por_Joaqu%C3%ADn_Sorolla.jpg/1024px-Triste_herencia%2C_por_Joaqu%C3%ADn_Sorolla.jpg)
 
-Ce tableau présente, un religieux, des jeunes-enfants, dont un est soutenu par le religieux malgré ses béquilles. Il a du mal à se maintenir debout. Ils sont tous atteints de la poliomyélite, ils sont maigres, sur une plage de Valence. Le tableau a été présenté à l'exposition universelle de 1900 et y a obtenu le grand prix. Le religieux vient de l’ordre de Saint-Jean de Dieu, il accompagne dans leur baignade, des enfants handicapés et déshérités. Sorolla a demandé et obtenu l'autorisation pour peindre ce tableau.
+Ce tableau présente, un religieux, des jeunes-enfants, dont un, malgré ses béquilles, est soutenu par le religieux. Il a du mal à se maintenir debout. Ils sont tous atteints de la poliomyélite, ils sont maigres, sur une plage de Valence. Le tableau a été présenté à l'exposition universelle de 1900 et y a obtenu le grand prix. Le religieux vient de l’ordre de Saint-Jean de Dieu, il accompagne dans leur baignade, des enfants handicapés et déshérités. Sorolla a demandé et obtenu l'autorisation pour peindre ce tableau.
 ### Après le bain
 
 ![Source : DailyArt - Joaquim Sorolla (1863-1923) - Après le bain (1892) - Musée Sorolla à Madrid](https://img.getdailyart.com/87426/conversions/img-202001285e3042a8a2698-iPad.jpg)
@@ -82,7 +83,7 @@ _Le Salon de peinture et de sculpture, appelé de manière générique le Salon,
 
 [Source : Wikipédia - Joaquim Sorolla (1863-1923) - Le  baiser de la relique (1893) - Musée des Beaux-Arts de Bilbao](https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Joaqu%C3%ADn_Sorolla_-_Kissing_the_Relic_-_Google_Art_Project.jpg/1024px-Joaqu%C3%ADn_Sorolla_-_Kissing_the_Relic_-_Google_Art_Project.jpg)
 
-Ce tableau est une scène de genre dans un contexte religieux.. L'enfant de choeur, en aube blanche, vend des timbres religieux.
+Ce tableau est une scène de genre dans un contexte religieux. L'enfant de choeur, en aube blanche, vend des timbres religieux.
 
 ### Le jour heureux
 
@@ -110,3 +111,13 @@ En 1895, son épouse Clothilde met au monde Elina, il créé ce tableau hypermin
 ![Source : Wikipédia - Joaquim Sorolla (1863-1923) - Clotilde in evening dress (1910) - musée Sorolla à Madrid](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Joaqu%C3%ADn_Sorolla_y_Bastida_-_Clotilde_in_evening_dress_-_Google_Art_Project.jpg/800px-Joaqu%C3%ADn_Sorolla_y_Bastida_-_Clotilde_in_evening_dress_-_Google_Art_Project.jpg)
 
 [Source : Wikipédia - Joaquim Sorolla (1863-1923) - Clotilde in evening dress (1910) - musée Sorolla à Madrid](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Joaqu%C3%ADn_Sorolla_y_Bastida_-_Clotilde_in_evening_dress_-_Google_Art_Project.jpg/800px-Joaqu%C3%ADn_Sorolla_y_Bastida_-_Clotilde_in_evening_dress_-_Google_Art_Project.jpg)
+
+Clothilde a quarante-cinq quand elle pose pour ce tableau, elle est très belle!
+
+### Portrait de Benito Pérez Galdós (1911)
+
+![Source : https://hispanicsociety.org/ - Joaquim Sorolla (1863-1923) - Portrait de Benito Pérez Galdós (1911) - Musée Benito Pérez aux Canaries](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/saint_nazaire/benito_perez.jpg)
+
+[Source : https://hispanicsociety.org/ - Joaquim Sorolla (1863-1923) - Portrait de Benito Pérez Galdós (1911) - Musée Benito Pérez aux Canaries](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/saint_nazaire/benito_perez.jpg)
+
+
