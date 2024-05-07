@@ -86,9 +86,9 @@ Ce tableau est une scène de genre dans un contexte religieux.. L'enfant de choe
 
 ### Le jour heureux
 
-![Source : wahooart.com - Joaquim Sorolla (1863-1923) - Galerie d'art moderne à Udine en Italie]()
+![Source : wahooart.com - Joaquim Sorolla (1863-1923) - Galerie d'art moderne à Udine en Italie](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/saint_nazaire/sorolla_jours_heureux.png)
 
-[Source : wahooart.com - Joaquim Sorolla (1863-1923) - Galerie d'art moderne à Udine en Italie]()
+[Source : wahooart.com - Joaquim Sorolla (1863-1923) - Galerie d'art moderne à Udine en Italie](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/saint_nazaire/sorolla_jours_heureux.png)
 
 Ce tableau représente une jeune fille le jour de sa communion solennelle. Il s'agit d'une baraque de plage pauvre, en témoigne les planches disjointes et en mauvais état.
 
