@@ -99,4 +99,11 @@ Ce tableau représente une jeune fille le jour de sa communion solennelle. Il s'
 [Source : Wikipédia - Joaquim Sorolla (1863-1923) - Les chercheurs (1897) - Madrid, musée Sorolla](https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Joaqu%C3%ADn_Sorolla_y_Bastida_-_Research_-_Google_Art_Project.jpg/1024px-Joaqu%C3%ADn_Sorolla_y_Bastida_-_Research_-_Google_Art_Project.jpg)
 
 Le tableau représente le laboratoire du Docteur [Simarro Lacabra](https://fr.wikipedia.org/wiki/Luis_Simarro_Lacabra), lui est en plein travail, en blouse blanche, l'éclairage se focalise sur lui, le reste de l'assemblée est dans l'ombre. La couleur domine au premier plan, elle s'atténue ensuite. Sorolla admire Rembrant, comme lui, il s'intéresse au progrès scientifique.
+### Mère
+
+![Source : Wikipédia - Joaquim Sorolla (1863-1923) - Mère (1895-1900) - Madrid, musée Sorolla](https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Joaqu%C3%ADn_Sorolla_y_Bastida_-_Mother_-_Google_Art_Project.jpg/1280px-Joaqu%C3%ADn_Sorolla_y_Bastida_-_Mother_-_Google_Art_Project.jpg)
+
+[Source : Wikipédia - Joaquim Sorolla (1863-1923) - Mère (1895-1900) - Madrid, musée Sorolla](https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Joaqu%C3%ADn_Sorolla_y_Bastida_-_Mother_-_Google_Art_Project.jpg/1280px-Joaqu%C3%ADn_Sorolla_y_Bastida_-_Mother_-_Google_Art_Project.jpg)
+
+En 1895, son épouse Clothilde met au monde Elina, il créé ce tableau hyperminimaliste intitulé Mère. C'est une composition très épurée en nuances de blanc, on ne voit que le textile et le mur, le dessus de lit est en satin. Il est comparable au peintre américain [Whistler](https://fr.wikipedia.org/wiki/James_Abbott_McNeill_Whistler) (1834-1903), en particulier pour son tableau [Symphonie en blanc n°1 : la jeune fille en blanc](https://fr.wikipedia.org/wiki/Symphonie_en_blanc_n%C2%B01_:_la_jeune_fille_en_blanc)
 
