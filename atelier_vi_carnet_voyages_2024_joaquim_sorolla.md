@@ -116,9 +116,11 @@ Clothilde a quarante-cinq quand elle pose pour ce tableau, elle est très belle!
 
 ### Portrait de Benito Pérez Galdós (1911)
 
-![Source : https://hispanicsociety.org/ - Joaquim Sorolla (1863-1923) - Portrait de Benito Pérez Galdós (1911) - Musée Benito Pérez aux Canaries](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/saint_nazaire/benito_perez.jpg)
+![Source : https://hispanicsociety.org/ - Joaquim Sorolla (1863-1923) - Portrait de Benito Pérez Galdós (1911) - Musée Benito Pérez aux Canaries](https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Perez_galdos.jpg/1024px-Perez_galdos.jpg)
 
-[Source : https://hispanicsociety.org/ - Joaquim Sorolla (1863-1923) - Portrait de Benito Pérez Galdós (1911) - Musée Benito Pérez aux Canaries](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/saint_nazaire/benito_perez.jpg)
+[Source : https://hispanicsociety.org/ - Joaquim Sorolla (1863-1923) - Portrait de Benito Pérez Galdós (1911) - Musée Benito Pérez aux Canaries](https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Perez_galdos.jpg/1024px-Perez_galdos.jpg)
+
+C'est un portrait, important de son oeuvre, de [Benito Pérez Galdós](https://fr.wikipedia.org/wiki/Benito_P%C3%A9rez_Gald%C3%B3s), écrivain espagnol. Sa main droite est en appui sur une canne, il fume une cigarette
 ### Portrait d’Aureliano de Beruete (1902)
 
 ![Source : Wikipédia - Joaquim Sorolla (1863-1923) - Portrait d’Aureliano de Beruete (1902) - Musée du Prado à Madrid](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Aureliano_de_Beruete_padre_%28Sorolla%29.jpg/800px-Aureliano_de_Beruete_padre_%28Sorolla%29.jpg)
