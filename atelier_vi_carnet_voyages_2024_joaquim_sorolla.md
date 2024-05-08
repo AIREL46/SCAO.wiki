@@ -139,6 +139,12 @@ Clothilde a quarante-cinq quand elle pose pour ce tableau, elle est très belle!
 
 ### En raccommodant les filets
 
+### En transportant le raisin
+
+![Source : reproArte - Joaquim Sorolla (1863-1923) - En transportant le raisin (1900) - musée des Asturies à Oviedo](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/saint_nazaire/sorolla_en_trasportant_le_raisin.jpg)
+
+[Source : reproArte - Joaquim Sorolla (1863-1923) - En transportant le raisin (1900) - musée des Asturies à Oviedo](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/saint_nazaire/sorolla_en_trasportant_le_raisin.jpg)
+
 ### Fin de journée à Javea
 
 ![Source : Artworks - Joaquim Sorolla (1863-1923) - Fin de journée à Javea (1900) - Collection privée](https://raw.githubusercontent.com/AIREL46/SCAO/master/atelier_e/voyages/saint_nazaire/sorolla_fin_de_journee_a_javea.webp)
