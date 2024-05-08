@@ -131,4 +131,23 @@ Clothilde a quarante-cinq quand elle pose pour ce tableau, elle est très belle!
 
 [Source : Artworks - Joaquim Sorolla (1863-1923) - Amalia Romea, Senora Laiglesia (1897) - Collection privée](https://arthive.com/res/media/img/oy800/work/131/379438.webp)
 
+### En cousant la voile
 
+![Source : Wikipédia - Joaquim Sorolla (1863-1923) - Cousant la voile (1896), Madrid, musée Sorolla](https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Cosiendo_la_vela.jpg/1280px-Cosiendo_la_vela.jpg)
+
+[Source : Wikipédia - Joaquim Sorolla (1863-1923) - Cousant la voile (1896), Madrid, musée Sorolla](https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Cosiendo_la_vela.jpg/1280px-Cosiendo_la_vela.jpg)
+
+### En raccommodant les filets
+
+### Fin de journée à Javea
+
+![Source : Artworks - Joaquim Sorolla (1863-1923) - Fin de journée à Javea (1900) - Collection privée](https://raw.githubusercontent.com/AIREL46/SCAO/master/atelier_e/voyages/saint_nazaire/sorolla_fin_de_journee_a_javea.webp)
+
+[Source : Artworks - Joaquim Sorolla (1863-1923) - Fin de journée à Javea (1900) - Collection privée](https://raw.githubusercontent.com/AIREL46/SCAO/master/atelier_e/voyages/saint_nazaire/sorolla_fin_de_journee_a_javea.webp)
+
+
+### La plage
+
+![Source : Philadelphia museum of art - Joaquim Sorolla (1863-1923) - Enfants au bord de la mer (1903) - Philadelphia museum of art](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/saint_nazaire/sorolla_enfants_au_bord_de_la_mer.png)
+
+[Source : Philadelphia museum of art - Joaquim Sorolla (1863-1923) - Enfants au bord de la mer (1903) - Philadelphia museum of art](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/saint_nazaire/sorolla_enfants_au_bord_de_la_mer.png)
