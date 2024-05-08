@@ -119,7 +119,8 @@ Clothilde a quarante-cinq quand elle pose pour ce tableau, elle est très belle!
 ![Source : https://hispanicsociety.org/ - Joaquim Sorolla (1863-1923) - Portrait de Benito Pérez Galdós (1911) - Musée Benito Pérez aux Canaries](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/saint_nazaire/benito_perez.jpg)
 
 [Source : https://hispanicsociety.org/ - Joaquim Sorolla (1863-1923) - Portrait de Benito Pérez Galdós (1911) - Musée Benito Pérez aux Canaries](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/saint_nazaire/benito_perez.jpg)
-
+### Portrait d’Aureliano de Beruete (1902)
+![Portrait d’Aureliano de Beruete (1902) - Musée du Prado à Madrid](https://fr.wikipedia.org/wiki/Aureliano_de_Beruete#/media/Fichier:Aureliano_de_Beruete_padre_(Sorolla).jpg)
 ### Portrait de Amalia Romea, Senora Laiglesia
 
 ![Source : Artworks - Joaquim Sorolla (1863-1923) - Amalia Romea, Senora Laiglesia (1897) - Collection privée](https://arthive.com/res/media/img/oy800/work/131/379438.webp)
