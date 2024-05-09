@@ -18,7 +18,7 @@ Son étude est représentée ci-dessous :
 
 [Source : Wikipédia - Joaquin Sorolla (1863-1923) - Etude du Christ (1883) - Collection privée à Madrid](https://upload.wikimedia.org/wikipedia/commons/9/90/Estudio_de_Cristo_%281883%29._Joaquin_Sorolla.jpg)
 
-Ce voyage produit l'invite à un changement de thèmes et de style : à son retour en Espagne, il se lance dans des toiles aux motifs religieux, notamment L'[Enterrement du Christ](https://arthive.com/res/media/img/orig/work/683/317993.webp), avec lequel il n'eut pas le succès espéré. Ce tableau est représenté ci-dessous :
+Ce voyage l'invite à un changement de thèmes et de style : à son retour en Espagne, il se lance dans des toiles aux motifs religieux, notamment L'[Enterrement du Christ](https://arthive.com/res/media/img/orig/work/683/317993.webp), avec lequel il n'eut pas le succès espéré. Ce tableau est représenté ci-dessous :
 
 ![Source : https://arthive.com/es - Joaquim Sorolla (1863-1923) - L'Enterrement du Christ - Tableau détruit par l'artiste](https://arthive.com/res/media/img/orig/work/683/317993.webp)
 
@@ -67,7 +67,7 @@ Ce tableau présente, dans un wagon de train troisième classe, cinq femmes avec
 
 [Source : Wikipédia - Joaquim Sorolla (1863-1923) - Triste héritage (1898) - Source : Wikipédia - Joaquim Sorolla (1863-1923) - Fondation Bancaja à Valence](https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Triste_herencia%2C_por_Joaqu%C3%ADn_Sorolla.jpg/1024px-Triste_herencia%2C_por_Joaqu%C3%ADn_Sorolla.jpg)
 
-Ce tableau présente, un religieux, des jeunes-enfants, dont un, malgré ses béquilles, est soutenu par le religieux. Il a du mal à se maintenir debout. Ils sont tous atteints de la poliomyélite, ils sont maigres, sur une plage de Valence. Le tableau a été présenté à l'exposition universelle de 1900 et y a obtenu le grand prix. Le religieux vient de l’ordre de Saint-Jean de Dieu, il accompagne dans leur baignade, des enfants handicapés et déshérités. Sorolla a demandé et obtenu l'autorisation pour peindre ce tableau.
+Ce tableau présente, sur une plage de Valence, un religieux, des jeunes-enfants, dont un, malgré ses béquilles, est soutenu par le religieux. Il a du mal à se maintenir debout. Ils sont tous atteints de la poliomyélite, ils sont maigres. Le tableau a été présenté à l'exposition universelle de 1900 et y a obtenu le grand prix. Le religieux vient de l’ordre de Saint-Jean de Dieu, il accompagne dans leur baignade, des enfants handicapés et déshérités. Sorolla a demandé et obtenu l'autorisation pour peindre ce tableau.
 ### Après le bain
 
 ![Source : DailyArt - Joaquim Sorolla (1863-1923) - Après le bain (1892) - Musée Sorolla à Madrid](https://img.getdailyart.com/87426/conversions/img-202001285e3042a8a2698-iPad.jpg)
@@ -127,7 +127,7 @@ C'est un portrait, important de son oeuvre, de [Benito Pérez Galdós](https://f
 
 [Source : Wikipédia - Joaquim Sorolla (1863-1923) - Portrait d’Aureliano de Beruete (1902) - Musée du Prado à Madrid](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Aureliano_de_Beruete_padre_%28Sorolla%29.jpg/800px-Aureliano_de_Beruete_padre_%28Sorolla%29.jpg)
 
-Aureliano de Beruete et un homme politique qui s'est reconverti dans les arts : critique d'art (étude sur Vélasquez), peintre (tableau sur un chevalet). Lors d'un voyage à Paris, à [Barbizon](https://fr.wikipedia.org/wiki/Barbizon), il rencontre Monet. Il aide Sorolla à accéder à une clientèle aisée et désirante de portraits masculins, d'hommes politiques.
+Aureliano de Beruete et un homme politique qui s'est reconverti dans les arts : critique d'art (étude sur Vélasquez), peintre (tableau sur un chevalet). Lors d'un voyage à Paris, à [Barbizon](https://fr.wikipedia.org/wiki/Barbizon), il rencontre Monet. Il aide Sorolla à accéder à une clientèle aisée et désireuse de portraits masculins, d'hommes politiques.
 
 ### Portrait de Amalia Romea, Senora Laiglesia
 
