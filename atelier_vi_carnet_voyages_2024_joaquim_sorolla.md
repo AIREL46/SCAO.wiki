@@ -83,7 +83,7 @@ _Le Salon de peinture et de sculpture, appelé de manière générique le Salon,
 
 [Source : Wikipédia - Joaquim Sorolla (1863-1923) - Le  baiser de la relique (1893) - Musée des Beaux-Arts de Bilbao](https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Joaqu%C3%ADn_Sorolla_-_Kissing_the_Relic_-_Google_Art_Project.jpg/1024px-Joaqu%C3%ADn_Sorolla_-_Kissing_the_Relic_-_Google_Art_Project.jpg)
 
-Ce tableau est une scène de genre dans un contexte religieux. L'enfant de choeur, en aube blanche, vend des timbres religieux.
+Ce tableau est une scène de genre dans un contexte religieux. L'enfant de chœur, en aube blanche, vend des timbres religieux.
 
 ### Le jour heureux
 
@@ -106,7 +106,7 @@ Le tableau représente le laboratoire du Docteur [Simarro Lacabra](https://fr.wi
 
 [Source : Wikipédia - Joaquim Sorolla (1863-1923) - Mère (1895-1900) - Madrid, musée Sorolla](https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Joaqu%C3%ADn_Sorolla_y_Bastida_-_Mother_-_Google_Art_Project.jpg/1280px-Joaqu%C3%ADn_Sorolla_y_Bastida_-_Mother_-_Google_Art_Project.jpg)
 
-En 1895, son épouse Clothilde met au monde Elina, il créé ce tableau hyperminimaliste intitulé Mère. C'est une composition très épurée en nuances de blanc, on ne voit que le textile et le mur, le dessus de lit est en satin. Il est comparable au peintre américain [Whistler](https://fr.wikipedia.org/wiki/James_Abbott_McNeill_Whistler) (1834-1903), en particulier pour son tableau [Symphonie en blanc n°1 : la jeune fille en blanc](https://fr.wikipedia.org/wiki/Symphonie_en_blanc_n%C2%B01_:_la_jeune_fille_en_blanc). Ci-dessous, quinze ans plus tard, voici Clothilde en robe de soirée :
+En 1895, son épouse Clothilde met au monde Elina, il créé ce tableau hyper-minimaliste intitulé Mère. C'est une composition très épurée en nuances de blanc, on ne voit que le textile et le mur, le dessus de lit est en satin. Il est comparable au peintre américain [Whistler](https://fr.wikipedia.org/wiki/James_Abbott_McNeill_Whistler) (1834-1903), en particulier pour son tableau [Symphonie en blanc n°1 : la jeune fille en blanc](https://fr.wikipedia.org/wiki/Symphonie_en_blanc_n%C2%B01_:_la_jeune_fille_en_blanc). Ci-dessous, quinze ans plus tard, voici Clothilde en robe de soirée :
 
 ![Source : Wikipédia - Joaquim Sorolla (1863-1923) - Clotilde in evening dress (1910) - musée Sorolla à Madrid](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Joaqu%C3%ADn_Sorolla_y_Bastida_-_Clotilde_in_evening_dress_-_Google_Art_Project.jpg/800px-Joaqu%C3%ADn_Sorolla_y_Bastida_-_Clotilde_in_evening_dress_-_Google_Art_Project.jpg)
 
@@ -120,7 +120,7 @@ Clothilde a quarante-cinq quand elle pose pour ce tableau, elle est très belle!
 
 [Source : https://hispanicsociety.org/ - Joaquim Sorolla (1863-1923) - Portrait de Benito Pérez Galdós (1911) - Musée Benito Pérez aux Canaries](https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Perez_galdos.jpg/1024px-Perez_galdos.jpg)
 
-C'est un portrait, important de son oeuvre, de [Benito Pérez Galdós](https://fr.wikipedia.org/wiki/Benito_P%C3%A9rez_Gald%C3%B3s) . Sa main droite est en appui sur une canne, il fume une cigarette. [Benito Pérez Galdós](https://fr.wikipedia.org/wiki/Benito_P%C3%A9rez_Gald%C3%B3s) est un grand écrivain espagnol qui a écrit des oeuves de préoccupations sociales.
+C'est un portrait, important de son œuvre, de [Benito Pérez Galdós](https://fr.wikipedia.org/wiki/Benito_P%C3%A9rez_Gald%C3%B3s) . Sa main droite est en appui sur une canne, il fume une cigarette. [Benito Pérez Galdós](https://fr.wikipedia.org/wiki/Benito_P%C3%A9rez_Gald%C3%B3s) est un grand écrivain espagnol qui a écrit des œuvres de préoccupations sociales.
 ### Portrait d’Aureliano de Beruete (1902)
 
 ![Source : Wikipédia - Joaquim Sorolla (1863-1923) - Portrait d’Aureliano de Beruete (1902) - Musée du Prado à Madrid](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Aureliano_de_Beruete_padre_%28Sorolla%29.jpg/800px-Aureliano_de_Beruete_padre_%28Sorolla%29.jpg)
@@ -161,7 +161,7 @@ Le cap San Antonio offre est un site sauvage, la mer est cristalline.
 
 [Source : reproArte - Joaquim Sorolla (1863-1923) - En transportant le raisin (1900) - musée des Asturies à Oviedo](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/saint_nazaire/sorolla_en_trasportant_le_raisin.jpg)
 
-A l'ombre, sous les arches, le raisin est transporté en vue de le faire sécher.
+À l'ombre, sous les arches, le raisin est transporté en vue de le faire sécher.
 
 ### Fin de journée à Javea
 
@@ -177,4 +177,4 @@ Quatre pêcheurs hisse le bateau sur la plage, c'est la fin de la journée, les 
 
 [Source : Philadelphia museum of art - Joaquim Sorolla (1863-1923) - Enfants au bord de la mer (1903) - Philadelphia museum of art](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/saint_nazaire/sorolla_enfants_au_bord_de_la_mer.png)
 
-Au bord de la mer, deux gamins nus jouent, une très jeune-fille vétue d'une jolie robe les observe. Elle tient son chapeau et sa robe pour contrer les effets du vent. Contrairement aux garçons, elle n'a pas les mêmes droit et se doit de rester habiller. Au large, un bateau (non visible sur la photo du tableau) est hissé par deux boeufs. La luminosité est très forte, les corps des enfants offrent un effet miroir.
+Au bord de la mer, deux gamins nus jouent, une très jeune-fille vêtue d'une jolie robe les observe. Elle tient son chapeau et sa robe pour contrer les effets du vent. Contrairement aux garçons, elle n'a pas les mêmes droits et se doit de rester habiller. Au large, un bateau (non visible sur la photo du tableau) est hissé par deux bœufs. La luminosité est très forte, les corps des enfants offrent un effet miroir.
