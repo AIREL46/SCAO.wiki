@@ -120,12 +120,14 @@ Clothilde a quarante-cinq quand elle pose pour ce tableau, elle est très belle!
 
 [Source : https://hispanicsociety.org/ - Joaquim Sorolla (1863-1923) - Portrait de Benito Pérez Galdós (1911) - Musée Benito Pérez aux Canaries](https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Perez_galdos.jpg/1024px-Perez_galdos.jpg)
 
-C'est un portrait, important de son oeuvre, de [Benito Pérez Galdós](https://fr.wikipedia.org/wiki/Benito_P%C3%A9rez_Gald%C3%B3s), écrivain espagnol. Sa main droite est en appui sur une canne, il fume une cigarette
+C'est un portrait, important de son oeuvre, de [Benito Pérez Galdós](https://fr.wikipedia.org/wiki/Benito_P%C3%A9rez_Gald%C3%B3s) . Sa main droite est en appui sur une canne, il fume une cigarette. [Benito Pérez Galdós](https://fr.wikipedia.org/wiki/Benito_P%C3%A9rez_Gald%C3%B3s) est un grand écrivain espagnol qui a écrit des oeuves de préoccupations sociales.
 ### Portrait d’Aureliano de Beruete (1902)
 
 ![Source : Wikipédia - Joaquim Sorolla (1863-1923) - Portrait d’Aureliano de Beruete (1902) - Musée du Prado à Madrid](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Aureliano_de_Beruete_padre_%28Sorolla%29.jpg/800px-Aureliano_de_Beruete_padre_%28Sorolla%29.jpg)
 
 [Source : Wikipédia - Joaquim Sorolla (1863-1923) - Portrait d’Aureliano de Beruete (1902) - Musée du Prado à Madrid](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Aureliano_de_Beruete_padre_%28Sorolla%29.jpg/800px-Aureliano_de_Beruete_padre_%28Sorolla%29.jpg)
+
+Aureliano de Beruete et un homme politique qui s'est reconverti dans les arts : critique d'art (étude sur Vélasquez), peintre (tableau sur un chevalet). Lors d'un voyage à Paris, à [Barbizon](https://fr.wikipedia.org/wiki/Barbizon), il rencontre Monet. Il aide Sorolla à accéder à une clientèle aisée et désirante de portraits masculins, d'hommes politiques.
 
 ### Portrait de Amalia Romea, Senora Laiglesia
 
@@ -133,20 +135,25 @@ C'est un portrait, important de son oeuvre, de [Benito Pérez Galdós](https://f
 
 [Source : Artworks - Joaquim Sorolla (1863-1923) - Amalia Romea, Senora Laiglesia (1897) - Collection privée](https://arthive.com/res/media/img/oy800/work/131/379438.webp)
 
+Amalia Romea, jambes tendues, elle déploie une magnifique robe, faite de dentelles et d'effets de transparence. Un voilage est disposé devant un paravent.
+
 ### En cousant la voile
 
 ![Source : Wikipédia - Joaquim Sorolla (1863-1923) - Cousant la voile (1896), Madrid, musée Sorolla](https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Cosiendo_la_vela.jpg/1280px-Cosiendo_la_vela.jpg)
 
 [Source : Wikipédia - Joaquim Sorolla (1863-1923) - Cousant la voile (1896), Madrid, musée Sorolla](https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Cosiendo_la_vela.jpg/1280px-Cosiendo_la_vela.jpg)
 
-### En raccommodant les filets
+Dans un jardin, le long d'une allée sous une pergola, une voile est partiellement déployée, plusieurs femmes sont affairées à un travail de couture. Les couleurs sont diverses : le blanc de la voile, le rose de la robe, le rouge de la ceinture. Nous observons les jeux de l'ombre et de la lumière. Malgré la tâche compliquée de réparation de cette voile, il se dégage une impression de bonne humeur.
 
+### En raccommodant les filets
+Analyser les couleurs et les jeux de lumières. La photo du tableau n'a pas été trouvée sur Internet.
 ### Cap San Antonio
 
 ![Source :  - Joaquim Sorolla (1863-1923) - Cap San Antonio - Collection privée](https://www.javea.com/wp-content/uploads/2022/03/invitacion-a-los-actos-de-homenaje-a-joaquin-sorolla-en-xabia.jpg)
 
 [Source :  - Joaquim Sorolla (1863-1923) - Cap San Antonio - Collection privée](https://www.javea.com/wp-content/uploads/2022/03/invitacion-a-los-actos-de-homenaje-a-joaquin-sorolla-en-xabia.jpg)
 
+Le cap San Antonio offre est un site sauvage, la mer est cristalline.
 
 ### En transportant le raisin
 
@@ -154,15 +161,20 @@ C'est un portrait, important de son oeuvre, de [Benito Pérez Galdós](https://f
 
 [Source : reproArte - Joaquim Sorolla (1863-1923) - En transportant le raisin (1900) - musée des Asturies à Oviedo](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/saint_nazaire/sorolla_en_trasportant_le_raisin.jpg)
 
+A l'ombre, sous les arches, le raisin est transporté en vue de le faire sécher.
+
 ### Fin de journée à Javea
 
 ![Source : Artworks - Joaquim Sorolla (1863-1923) - Fin de journée à Javea (1900) - Collection privée](https://raw.githubusercontent.com/AIREL46/SCAO/master/atelier_e/voyages/saint_nazaire/sorolla_fin_de_journee_a_javea.webp)
 
 [Source : Artworks - Joaquim Sorolla (1863-1923) - Fin de journée à Javea (1900) - Collection privée](https://raw.githubusercontent.com/AIREL46/SCAO/master/atelier_e/voyages/saint_nazaire/sorolla_fin_de_journee_a_javea.webp)
 
+Quatre pêcheurs hisse le bateau sur la plage, c'est la fin de la journée, les ombres sont plus importantes.
 
 ### La plage
 
 ![Source : Philadelphia museum of art - Joaquim Sorolla (1863-1923) - Enfants au bord de la mer (1903) - Philadelphia museum of art](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/saint_nazaire/sorolla_enfants_au_bord_de_la_mer.png)
 
 [Source : Philadelphia museum of art - Joaquim Sorolla (1863-1923) - Enfants au bord de la mer (1903) - Philadelphia museum of art](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/saint_nazaire/sorolla_enfants_au_bord_de_la_mer.png)
+
+Au bord de la mer, deux gamins nus jouent, une très jeune-fille vétue d'une jolie robe les observe. Elle tient son chapeau et sa robe pour contrer les effets du vent. Contrairement aux garçons, elle n'a pas les mêmes droit et se doit de rester habiller. Au large, un bateau (non visible sur la photo du tableau) est hissé par deux boeufs. La luminosité est très forte, les corps des enfants offrent un effet miroir.
