@@ -1,4 +1,4 @@
-
+Régis Leruste
 
 [[Plateforme Vidéo Rapsberry pi|Plateforme-Vidéo-Rapsberry-pi]]
 
