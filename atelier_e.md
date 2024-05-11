@@ -8,7 +8,7 @@ L'objet de l'atelier d'écriture est le regroupement chronologique des différen
 * Saison 1 : Souvenirs de jeunesse
 * Saison 2 : sans titre pour le moment, cette saison correspondra à ma période d'activité
 * Saison 3 : Carnet de voyage
-#### Souvenirs de jeunesse
+#### Saison 1 - Souvenirs de jeunesse
 ##### Organisation des répertoires et des fichiers
 A partir du répertoire courant, les fichiers sont mémorisés dans le répertoire : 
 * <code>SCAO/atelier_e/souvenirs_de_jeunesse</code>
@@ -28,11 +28,23 @@ Un arbre généalogique de la famille Leruste-Delescluse au moment de la guerre 
 * [Publication des souvenirs de jeunesse](https://dodoc.ecriredanslaville.net/memoires-de-regis/media/memoires-a5-3-r-1*pdf*txt?display=standalone)
 ##### Atelier souvenirs de jeunesse - La guerre (version incomplète)
 * [Atelier souvenirs de jeunesse la guerre](https://github.com/AIREL46/SCAO/wiki/atelier_souvenirs_de_jeunesse_la_guerre)
-#### Période d'activité
-#### Carnet de voyage
+#### Saison 2 - Période d'activité
+#### Saison 3 Carnet de voyage
 Chaque voyage est géré par un enregistrement dans un fichier de type tableur dont les champs sont : date début, date de fin, lieu géographique, événement et C.V. (carnet de voyage). Ce dernier champ permet de faire le lien avec une reliure cartonnée qui est constituée de pochettes en plastique. Chaque pochette contient des documents divers recueillis durant le voyage, en particulier les documents délivrés par les offices de tourisme. La reliure est étiquetée "12 Voyages". Certains voyages font l'objet d'un texte rédigé sous la forme d'un wiki, dans ce cas un repère est indiqué dans le champ "C.V.".Le fichier est accessible par le lien suivant [Liste des voyages](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/liste_des_voyages.ods)
 
 C'est à l'occasion du voyage à Buc et Auvers-sur-Oise, en particulier, le 27 décembre 2023, lors de la visite de l'exposition "Van Gogh les derniers voyages" au château d'Auvers-sur-Oise que je tente d'établir un lien entre Gabriel Guay et Vincent Van Gogh. Pour accéder au wiki de ce voyage, voici le lien [Voyage à Buc et Auvers-sur-Oise](https://github.com/AIREL46/SCAO/wiki/atelier_vf_carnet_voyages_2023_buc_auvers).
+##### [Voyages 2022](https://github.com/AIREL46/SCAO/wiki/atelier_v1_voyages-2022)
+Ce wiki répertorie les voyages effectués en 2022.
+
+##### [Bruxelles et Mons](https://github.com/AIREL46/SCAO/wiki/atelier_v1_voyages-2022_bruxelles)
+Avec Gwenola, nous séjournons chez son fils Damien, partons une première excursion dans le Borinage, visitons l'Atonium, passons une soirée au théâtre de la monaie, visitons la grand place et les galeries Saint-Hubert.
+##### [Caro Borinage Luxembourg](https://github.com/AIREL46/SCAO/wiki/atelier_v2_carnet_voyages_2023_caro_borinage_luxembourg)
+Trois séjours distincts : chez caroline à Bondues, chez Luisa dans le Borinage, chez michel au Luxembourg.
+
+##### [Luxembourg](https://github.com/AIREL46/SCAO/wiki/atelier_v2_carnet_voyages_2023_luxembourg)
+Troisième séjour du voyage [Caro Borinage Luxembourg](https://github.com/AIREL46/SCAO/wiki/atelier_v2_carnet_voyages_2023_caro_borinage_luxembourg).
+##### [Expositions : Bruno Leruste - Jean Michel Basquiat - Andy Warhol](https://fr.wikipedia.org/wiki/Andy_Warhol)(https://github.com/AIREL46/SCAO/wiki/atelier_v3_carnet_voyages_2023_expositions_bruno_basquiat_wharhol)
+
 ## Outils logiciels
 ### Téléchargement sur Arte.tv, édition et lecture des vidéos
 Pour installer les logiciels, il convient de se référencer au document [Téléchargement des vidéos sur Arte.tv](https://github.com/AIREL46/SCAO/blob/master/atelier_e/outils_logiciels/Livrable-TelechargementArte.pdf).
