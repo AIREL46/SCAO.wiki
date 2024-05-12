@@ -43,7 +43,7 @@ Trois séjours distincts : chez caroline à Bondues, chez Luisa dans le Borinage
 
 ##### [Luxembourg](https://github.com/AIREL46/SCAO/wiki/atelier_v2_carnet_voyages_2023_luxembourg)
 Troisième séjour du voyage [Caro Borinage Luxembourg](https://github.com/AIREL46/SCAO/wiki/atelier_v2_carnet_voyages_2023_caro_borinage_luxembourg).
-##### [Expositions : Bruno Leruste - Jean Michel Basquiat - Andy Warhol](https://fr.wikipedia.org/wiki/Andy_Warhol)(https://github.com/AIREL46/SCAO/wiki/atelier_v3_carnet_voyages_2023_expositions_bruno_basquiat_wharhol)
+##### [Expositions : Bruno Leruste - Jean Michel Basquiat - Andy Warhol](https://github.com/AIREL46/SCAO/wiki/atelier_v3_carnet_voyages_2023_expositions_bruno_basquiat_wharhol)
 
 ## Outils logiciels
 ### Téléchargement sur Arte.tv, édition et lecture des vidéos
