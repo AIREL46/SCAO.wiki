@@ -36,53 +36,53 @@ C'est à l'occasion du voyage à Buc et Auvers-sur-Oise, en particulier, le 27 d
 ##### [Voyages 2022](https://github.com/AIREL46/SCAO/wiki/atelier_v1_voyages-2022)
 Ce wiki répertorie les voyages effectués en 2022.
 
-##### [Bruxelles et Mons](https://github.com/AIREL46/SCAO/wiki/atelier_v1_voyages-2022_bruxelles)
+##### [Bruxelles et Mons du 11 au 15/05/2022](https://github.com/AIREL46/SCAO/wiki/atelier_v1_voyages-2022_bruxelles)
 Avec Gwenola, nous séjournons chez son fils Damien, partons une première excursion dans le Borinage, visitons l'Atonium, passons une soirée au théâtre de la monaie, visitons la grand place et les galeries Saint-Hubert.
-##### [Caro Borinage Luxembourg](https://github.com/AIREL46/SCAO/wiki/atelier_v2_carnet_voyages_2023_caro_borinage_luxembourg)
+##### [Caro Borinage Luxembourg du 03/02 au 16/02/2023](https://github.com/AIREL46/SCAO/wiki/atelier_v2_carnet_voyages_2023_caro_borinage_luxembourg)
 Trois séjours distincts : chez caroline à Bondues, chez Luisa dans le Borinage, chez michel au Luxembourg.
 
-##### [Luxembourg](https://github.com/AIREL46/SCAO/wiki/atelier_v2_carnet_voyages_2023_luxembourg)
+##### [Luxembourg - du 14 au 16/02/23](https://github.com/AIREL46/SCAO/wiki/atelier_v2_carnet_voyages_2023_luxembourg)
 Troisième séjour du voyage [Caro Borinage Luxembourg](https://github.com/AIREL46/SCAO/wiki/atelier_v2_carnet_voyages_2023_caro_borinage_luxembourg).
 
-##### [Expositions : Bruno Leruste - Jean Michel Basquiat - Andy Warhol](https://github.com/AIREL46/SCAO/wiki/atelier_v3_carnet_voyages_2023_expositions_bruno_basquiat_wharhol)
+##### [Expositions : Bruno Leruste - Jean Michel Basquiat - Andy Warhol - du 18 au 21/04/23](https://github.com/AIREL46/SCAO/wiki/atelier_v3_carnet_voyages_2023_expositions_bruno_basquiat_wharhol)
 
-##### [Coloscopie](https://github.com/AIREL46/SCAO/wiki/atelier_v4_carnet_voyages_2023_coloscopie)
+##### [Saint-Nazaire - Coloscopie - du 11 au 12/05/23](https://github.com/AIREL46/SCAO/wiki/atelier_v4_carnet_voyages_2023_coloscopie)
 
-##### [Paris - Amsterdam - Dublin](https://github.com/AIREL46/SCAO/wiki/atelier_v5_carnet_voyages_2023_paris_amsterdam_dublin)
+##### [Paris - Amsterdam - Dublin - du 17/05 au 04/06/23](https://github.com/AIREL46/SCAO/wiki/atelier_v5_carnet_voyages_2023_paris_amsterdam_dublin)
 
-##### [Mariage d'Edina et Bruno](https://github.com/AIREL46/SCAO/wiki/atelier_v6_carnet_voyages_2023_mariage_edina_bruno)
+##### [Saint-Molf - Mariage d'Edina et Bruno - du 23 au 28/06/23](https://github.com/AIREL46/SCAO/wiki/atelier_v6_carnet_voyages_2023_mariage_edina_bruno)
 
-##### [Croisière masculine](https://github.com/AIREL46/SCAO/wiki/atelier_v7_carnet_voyages_2023_croisiere_masculine)
+##### [Douarnenez -> Roscoff - Croisière masculine - du 01 au 08/07/23](https://github.com/AIREL46/SCAO/wiki/atelier_v7_carnet_voyages_2023_croisiere_masculine)
 
-##### [Douarnenez](https://github.com/AIREL46/SCAO/wiki/atelier_v8_carnet_voyages_2023_douarnenez)
+##### [Douarnenez - du 31/07 au 02/08/23](https://github.com/AIREL46/SCAO/wiki/atelier_v8_carnet_voyages_2023_douarnenez)
 
-##### [Pont Aven](https://github.com/AIREL46/SCAO/wiki/atelier_v9_carnet_voyages_2023_pont_aven)
+##### [Pont Aven - Automne 2023](https://github.com/AIREL46/SCAO/wiki/atelier_v9_carnet_voyages_2023_pont_aven)
 
-##### [Paris - Auvers-sur-Oise](https://github.com/AIREL46/SCAO/wiki/atelier_va_carnet_voyages_2023_paris_auvers)
+##### [Paris - Auvers-sur-Oise - du 08 au 15/10/23](https://github.com/AIREL46/SCAO/wiki/atelier_va_carnet_voyages_2023_paris_auvers)
 
-##### [Paris - Stéphane-Vincent](https://github.com/AIREL46/SCAO/wiki/atelier_va_carnet_voyages_2023_paris_auvers_a)
+##### [Paris - Stéphane-Vincent - le 15/10/23](https://github.com/AIREL46/SCAO/wiki/atelier_va_carnet_voyages_2023_paris_auvers_a)
 
-##### [Nantes - Suzanne Valadon](https://github.com/AIREL46/SCAO/wiki/atelier_vb_carnet_voyages_2023_nantes_suzanne_valadon)
+##### [Nantes - Suzanne Valadon - le 29/10/23](https://github.com/AIREL46/SCAO/wiki/atelier_vb_carnet_voyages_2023_nantes_suzanne_valadon)
 
-##### [La Baule - Vincent Van Gogh](https://github.com/AIREL46/SCAO/wiki/atelier_vc_carnet_voyages_2023_la_baule_VVG)
+##### [La Baule - Vincent Van Gogh - Le 24/11/23](https://github.com/AIREL46/SCAO/wiki/atelier_vc_carnet_voyages_2023_la_baule_VVG)
 
-##### [Saint-Molf - Le pain de mie - Les Ukrainiens](https://github.com/AIREL46/SCAO/wiki/atelier_vd_carnet_voyages_2023_la_paroisse)
+##### [Saint-Molf - Le pain de mie - Les Ukrainiens le 26/11/23](https://github.com/AIREL46/SCAO/wiki/atelier_vd_carnet_voyages_2023_la_paroisse)
 
-##### [Vannes - La Cohue](https://github.com/AIREL46/SCAO/wiki/atelier_vda_carnet_voyages_2023_vannes)
+##### [Vannes - La Cohue - 03/12/23](https://github.com/AIREL46/SCAO/wiki/atelier_vda_carnet_voyages_2023_vannes)
 
-##### [Nantes - ](https://github.com/AIREL46/SCAO/wiki/atelier_vdb_carnet_voyages_2023_nantes)
+##### [Nantes - Frac - 10/12/23](https://github.com/AIREL46/SCAO/wiki/atelier_vdb_carnet_voyages_2023_nantes)
 
-##### [Drenthe - Travel with Vincent](https://github.com/AIREL46/SCAO/wiki/atelier_ve_carnet_voyages_2023_drenthe)
+##### [Drenthe - Travel with Vincent - du 13 au 19/12/23](https://github.com/AIREL46/SCAO/wiki/atelier_ve_carnet_voyages_2023_drenthe)
 
-##### [Buc - Auvers-sur-Oise - Vincent](https://github.com/AIREL46/SCAO/wiki/atelier_vf_carnet_voyages_2023_buc_auvers)
+##### [Buc - Auvers-sur-Oise - Vincent du 24 au 29/12/23](https://github.com/AIREL46/SCAO/wiki/atelier_vf_carnet_voyages_2023_buc_auvers)
 
-##### [Saint-Molf - Déjeuner avec les Ukrainiens](https://github.com/AIREL46/SCAO/wiki/atelier_vg_carnet_voyages_2024_ukraine)
+##### [Saint-Molf - Déjeuner avec les Ukrainiens - le 03/02/24](https://github.com/AIREL46/SCAO/wiki/atelier_vg_carnet_voyages_2024_ukraine)
 
-##### [Divali - Cure ayurvédique](https://github.com/AIREL46/SCAO/wiki/atelier_vh_carnet_voyages_2024_divali)
+##### [Divali - Cure ayurvédique - du 08 au 14/03/24](https://github.com/AIREL46/SCAO/wiki/atelier_vh_carnet_voyages_2024_divali)
 
-##### [Saint-Nazaire - Joaquim Sorolla](https://github.com/AIREL46/SCAO/wiki/atelier_vi_carnet_voyages_2024_joaquim_sorolla)
+##### [Saint-Nazaire - Joaquim Sorolla - les 04, 18/04 et 16/05/24](https://github.com/AIREL46/SCAO/wiki/atelier_vi_carnet_voyages_2024_joaquim_sorolla)
 
-##### [La Baule - Frans Hals](https://github.com/AIREL46/SCAO/wiki/atelier_vj_carnet_voyages_2024_frans_hals)
+##### [La Baule - Frans Hals le 12/04/24](https://github.com/AIREL46/SCAO/wiki/atelier_vj_carnet_voyages_2024_frans_hals)
 
 ##### []()
 
