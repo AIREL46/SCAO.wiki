@@ -66,7 +66,7 @@ Troisième séjour du voyage [Caro Borinage Luxembourg](https://github.com/AIREL
 
 ##### [La Baule - Vincent Van Gogh - Le 24/11/23](https://github.com/AIREL46/SCAO/wiki/atelier_vc_carnet_voyages_2023_la_baule_VVG)
 
-##### [Saint-Molf - Le pain de mie - Les Ukrainiens le 26/11/23](https://github.com/AIREL46/SCAO/wiki/atelier_vd_carnet_voyages_2023_la_paroisse)
+##### [Saint-Molf - Le mie de pain- Les Ukrainiens le 26/11/23](https://github.com/AIREL46/SCAO/wiki/atelier_vd_carnet_voyages_2023_la_paroisse)
 
 ##### [Vannes - La Cohue - 03/12/23](https://github.com/AIREL46/SCAO/wiki/atelier_vda_carnet_voyages_2023_vannes)
 
