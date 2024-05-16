@@ -182,8 +182,8 @@ Au bord de la mer, deux gamins nus jouent, une très jeune-fille vêtue d'une jo
 ### Instantané Biarritz
 En 1903, Joaquim Sorolla est au sommet de son art, il a acquis une stature internationnale. A Paris, en 1906, il participe à l'expostion de la galerie [Georges Petit](https://fr.wikipedia.org/wiki/Georges_Petit_(galeriste)) (1856-1920). Quatre-cent-quatre-vingt-dix-sept de ses oeuvres sont exposées. Dans ses nouvelles création, il prend en compte les conditions d'éclairage des salles d'exposition. Pour exemple le tableau Instantané ci-dessous :
 
-![Source : Wikipédia - Joaquim Sorolla (1863-1923) - Instantané (1906) - Musée Sorolla à Madrid](https://upload.wikimedia.org/wikipedia/commons/8/84/Joaqu%C3%ADn_Sorolla_y_Bastida_-_Capturing_the_moment_-_Google_Art_Project.jpg)
-![essai](https://upload.wikimedia.org/wikipedia/commons/8/84/Joaqu%C3%ADn_Sorolla_y_Bastida_-_Capturing_the_moment_-_Google_Art_Project.jpg)
+![Source : Wikipédia - Joaquim Sorolla (1863-1923) - Instantané (1906) - Musée Sorolla à Madrid](https://upload.wikimedia.org/wikipedia/commons/8/84/Joaquim_Sorolla_y_Bastida_-_Capturing_the_moment_-_Google_Art_Project.jpg)
+
 [Source : Wikipédia - Joaquim Sorolla (1863-1923) - Instantané (1906) - Musée Sorolla à Madrid](https://upload.wikimedia.org/wikipedia/commons/8/84/Joaqu%C3%ADn_Sorolla_y_Bastida_-_Capturing_the_moment_-_Google_Art_Project.jpg)
 
 Sur ce tableau, la ligne d'horizon est inexistante, à l'arrière plan figure Maria et au premier plan sa mère Clothilde coiffée d'une capeline qui dissimule son visage. Elle tient un appareil de photo et est entrain d'effectuer des réglages. L'appareil est un [Kodak](https://fr.wikipedia.org/wiki/Kodak) de 1902. C'est l'époque où la [photographie](https://fr.wikipedia.org/wiki/Photographie) est en plein essor grace en particulier à [Louis Lumière](https://fr.wikipedia.org/wiki/Louis_Lumi%C3%A8re).
