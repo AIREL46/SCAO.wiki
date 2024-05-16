@@ -186,7 +186,7 @@ En 1903, Joaquim Sorolla est au sommet de son art, il a acquis une stature inter
 ![essai](https://upload.wikimedia.org/wikipedia/commons/8/84/Joaqu%C3%ADn_Sorolla_y_Bastida_-_Capturing_the_moment_-_Google_Art_Project.jpg)
 [Source : Wikipédia - Joaquim Sorolla (1863-1923) - Instantané (1906) - Musée Sorolla à Madrid](https://upload.wikimedia.org/wikipedia/commons/8/84/Joaqu%C3%ADn_Sorolla_y_Bastida_-_Capturing_the_moment_-_Google_Art_Project.jpg)
 
-Sur ce tableau, la ligne d'horizon est inexistante, à l'arrière plan figure Maria et au premier plan sa mère Clothilde coiffée d'une capeline qui dissimule son visage. Elle tient un appareil de photo et est entrain d'effectuer des réglages. L'appareil est un Kodak(https://fr.wikipedia.org/wiki/Kodak) de 1902. C'est l'époque où la [photographie](https://fr.wikipedia.org/wiki/Photographie) est en plein essor grace en particulier à [Louis Lumière](https://fr.wikipedia.org/wiki/Louis_Lumi%C3%A8re).
+Sur ce tableau, la ligne d'horizon est inexistante, à l'arrière plan figure Maria et au premier plan sa mère Clothilde coiffée d'une capeline qui dissimule son visage. Elle tient un appareil de photo et est entrain d'effectuer des réglages. L'appareil est un [Kodak](https://fr.wikipedia.org/wiki/Kodak) de 1902. C'est l'époque où la [photographie](https://fr.wikipedia.org/wiki/Photographie) est en plein essor grace en particulier à [Louis Lumière](https://fr.wikipedia.org/wiki/Louis_Lumi%C3%A8re).
 
 ### Mes enfants
 
