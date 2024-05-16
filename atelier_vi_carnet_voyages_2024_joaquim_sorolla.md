@@ -196,7 +196,7 @@ Sur ce tableau, la ligne d'horizon est inexistante, à l'arrière plan figure Ma
 
 Ce tableau, peint en intérieur, est sombre. Ses trois enfants y sont représentés. Ses deux filles, en arrière plan vêtues de la même robe rouge. Son fils Joaquim est au premier plan. A droite, est représenté un tableau posé sur son chevalet. Ce tableau fait référence à celui de Vélasquez, _Les Ménines_ (demoiselles d'honneur) représenté ci-dessous :
 
-![Source : Wikipédia - Diégo Vélasquez (1599-1660 - Les Ménines (1656) - Musée du Prado à Madrid) ](https://upload.wikimedia.org/wikipedia/commons/3/31/Las_Meninas%2C_by_Diego_Vel%C3%A1zquez%2C_from_Prado_in_Google_Earth.jpg)
+![Source : Wikipédia - Diégo Vélasquez (1599-1660) - Les Ménines (1656) - Musée du Prado à Madrid](https://upload.wikimedia.org/wikipedia/commons/3/31/Las_Meninas%2C_by_Diego_Vel%C3%A1zquez%2C_from_Prado_in_Google_Earth.jpg)
 
 [Source : Wikipédia - Diégo Vélasquez (1599-1660 - Les Ménines (1656) - Musée du Prado à Madrid) ](https://upload.wikimedia.org/wikipedia/commons/3/31/Las_Meninas%2C_by_Diego_Vel%C3%A1zquez%2C_from_Prado_in_Google_Earth.jpg)
 
