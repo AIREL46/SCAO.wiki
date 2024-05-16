@@ -178,3 +178,43 @@ Quatre pêcheurs hisse le bateau sur la plage, c'est la fin de la journée, les 
 [Source : Philadelphia museum of art - Joaquim Sorolla (1863-1923) - Enfants au bord de la mer (1903) - Philadelphia museum of art](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/saint_nazaire/sorolla_enfants_au_bord_de_la_mer.png)
 
 Au bord de la mer, deux gamins nus jouent, une très jeune-fille vêtue d'une jolie robe les observe. Elle tient son chapeau et sa robe pour contrer les effets du vent. Contrairement aux garçons, elle n'a pas les mêmes droits et se doit de rester habiller. Au large, un bateau (non visible sur la photo du tableau) est hissé par deux bœufs. La luminosité est très forte, les corps des enfants offrent un effet miroir.
+
+### Instantané Biarritz
+En 1903, Joaquim Sorolla est au sommet de son art, il a acquis une stature internationnale. A Paris, en 1906, il participe à l'expostion de la galerie [Georges Petit](https://fr.wikipedia.org/wiki/Georges_Petit_(galeriste)) (1856-1920). Quatre-cent-quatre-vingt-dix-sept de ses oeuvres sont exposées. Dans ses nouvelles création, il prend en compte les conditions d'éclairage des salles d'exposition. Pour exemple le tableau Instantané ci-dessous :
+
+![Source : Wikipédia - Joaquim Sorolla (1863-1923) - Instantané (1906) - Musée Sorolla à Madrid](https://upload.wikimedia.org/wikipedia/commons/8/84/Joaqu%C3%ADn_Sorolla_y_Bastida_-_Capturing_the_moment_-_Google_Art_Project.jpg)
+
+[Source : Wikipédia - Joaquim Sorolla (1863-1923) - Instantané (1906) - Musée Sorolla à Madrid](https://upload.wikimedia.org/wikipedia/commons/8/84/Joaqu%C3%ADn_Sorolla_y_Bastida_-_Capturing_the_moment_-_Google_Art_Project.jpg)
+
+Sur ce tableau, la ligne d'horizon est inexistante, à l'arrière plan figure Maria et au premier plan sa mère Clothilde coiffée d'une capeline qui dissimule son visage. Elle tient un appareil de photo et est entrain d'effectuer des réglages. L'appareil est un Kodak(https://fr.wikipedia.org/wiki/Kodak) de 1902. C'est l'époque où la [photographie](https://fr.wikipedia.org/wiki/Photographie) est en plein essor grace en particulier à [Louis Lumière](https://fr.wikipedia.org/wiki/Louis_Lumi%C3%A8re).
+
+### Mes enfants
+
+![Source : WahooArt - Joaquim Sorolla (1863-1923) - Mes enfants (1904) - Musée Sorolla à Madrid](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/saint_nazaire/sorolla_mes_enfants.png)
+
+[Source : WahooArt - Joaquim Sorolla (1863-1923) - Mes enfants (1904) - Musée Sorolla à Madrid](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/saint_nazaire/sorolla_mes_enfants.png)
+
+Ce tableau, peint en intérieur, est sombre. Ses trois enfants y sont représentés. Ses deux filles, en arrière plan vêtues de la même robe rouge. Son fils Joaquim est au premier plan. A droite, est représenté un tableau posé sur son chevalet. Ce tableau fait référence à celui de Vélasquez, _Les Ménines_ (demoiselles d'honneur) représenté ci-dessous :
+
+![Source : Wikipédia - Diégo Vélasquez (1599-1660 - Les Ménines (1656) - Musée du Prado à Madrid) ](https://upload.wikimedia.org/wikipedia/commons/3/31/Las_Meninas%2C_by_Diego_Vel%C3%A1zquez%2C_from_Prado_in_Google_Earth.jpg)
+
+[Source : Wikipédia - Diégo Vélasquez (1599-1660 - Les Ménines (1656) - Musée du Prado à Madrid) ](https://upload.wikimedia.org/wikipedia/commons/3/31/Las_Meninas%2C_by_Diego_Vel%C3%A1zquez%2C_from_Prado_in_Google_Earth.jpg)
+
+et en relation avec [John Singer Sargent](https://fr.wikipedia.org/wiki/John_Singer_Sargent), peintre américain et particulièrement connu pour son habileté dans les [portraits](https://fr.wikipedia.org/wiki/Portrait).
+
+### Maria malade au Pardo
+En 1906, pour favoriser la guerisson de sa fille Maria atteinte de la tuberculose, il fait l'acquisition d'une propriété sur la [colline du Pardo](https://fr.wikipedia.org/wiki/Mont_du_Pardo). Cette propriété bénéficie du grand air en raison de sa situation en altitude et son éloignement de Madrid. Elle est proche du [palais royal du Pardo](https://fr.wikipedia.org/wiki/Palais_royal_du_Pardo), lui-même distant de six kilomêtres de la capitale. Le tableau _Maria malade au Pardo_ représente sa fille :
+
+![Source : pubhist.com - Joaquim Sorolla (1863-1923) - Maria malade au Pardo (1906) - ?](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/saint_nazaire/sorolla_maria_convalescente_au_pardo.jpg)
+
+[Source : pubhist.com - Joaquim Sorolla (1863-1923) - Maria malade au Pardo (1906) - ?](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/saint_nazaire/sorolla_maria_convalescente_au_pardo.jpg)
+
+Elle porte un manteau noir avec un de fourrure, derrière elle, les sommets sont enneigés, son visage est légèrement grisé, elle est assise et adossée à une série d'oreillers sur lesquels l'ombre se dessine. Au dessus de sa tête, un triangle jaune, superposé à la montagne, est l'une des extrémité du parasol qui l'abrite du soleil.
+
+### Maria peignant au Pardo
+
+![Source : WikiArt.org - Joaquim Sorolla (1863-1923) - Maria peignant au Pardo (1907) - Collection privée](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/saint_nazaire/sorolla_maria_peignant_au_pardo.jpg)
+
+[Source : WikiArt.org - Joaquim Sorolla (1863-1923) - Maria peignant au Pardo (1907) - Collection privée](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/saint_nazaire/sorolla_maria_peignant_au_pardo.jpg)
+
+Maria est convalescence, sa santé s'améliore, le parasol est ici représenté dans son entièreté, sur ses genoux, est posé la boîte de couleurs, nous sommes à la sortie de l'hiver 1906-1907, elle marche sur les traces de son père. Elle ne deviendra pas peintre professionnel, toutefois, elle épousera un peintre et mettra au monde une fille qui le deviendra.
