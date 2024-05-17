@@ -186,7 +186,7 @@ En 1903, Joaquim Sorolla est au sommet de son art, il a acquis une stature inter
 
 [Source : Wikipédia - Joaquim Sorolla (1863-1923) - Instantané (1906) - Musée Sorolla à Madrid](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/saint_nazaire/Sorolla_instantane.jpg)
 
-Sur ce tableau, la ligne d'horizon est inexistante, à l'arrière plan figure Maria et au premier plan sa mère Clothilde coiffée d'une capeline qui dissimule son visage. Elle tient un appareil de photo et est entrain d'effectuer des réglages. L'appareil est un [Kodak](https://fr.wikipedia.org/wiki/Kodak) de 1902. C'est l'époque où la [photographie](https://fr.wikipedia.org/wiki/Photographie) est en plein essor grace en particulier à [Louis Lumière](https://fr.wikipedia.org/wiki/Louis_Lumi%C3%A8re).
+Sur ce tableau, la ligne d'horizon est inexistante, à l'arrière plan figure Maria et au premier plan sa mère Clothilde coiffée d'une capeline qui dissimule son visage. Elle tient un appareil de photo et elle est entrain d'effectuer des réglages. L'appareil est un [Kodak](https://fr.wikipedia.org/wiki/Kodak) de 1902. C'est l'époque où la [photographie](https://fr.wikipedia.org/wiki/Photographie) est en plein essor grace en particulier à [Louis Lumière](https://fr.wikipedia.org/wiki/Louis_Lumi%C3%A8re).
 
 ### Mes enfants
 
@@ -194,7 +194,7 @@ Sur ce tableau, la ligne d'horizon est inexistante, à l'arrière plan figure Ma
 
 [Source : WahooArt - Joaquim Sorolla (1863-1923) - Mes enfants (1904) - Musée Sorolla à Madrid](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/saint_nazaire/sorolla_mes_enfants.png)
 
-Ce tableau, peint en intérieur, est sombre. Ses trois enfants y sont représentés. Ses deux filles, en arrière plan vêtues de la même robe rouge. Son fils Joaquim est au premier plan. A droite, est représenté un tableau posé sur son chevalet. Ce tableau fait référence à celui de Vélasquez, _Les Ménines_ (demoiselles d'honneur) représenté ci-dessous :
+Ce tableau, peint en intérieur, est sombre. Ses trois enfants y sont représentés. Ses deux filles, en arrière plan vêtues de la même robe rouge. Son fils Joaquim est au premier plan. A droite, est représenté un tableau posé sur un chevalet. Ce tableau fait référence à celui de Vélasquez, _Les Ménines_ (demoiselles d'honneur) représenté ci-dessous :
 
 ![Source : Wikipédia - Diégo Vélasquez (1599-1660) - Les Ménines (1656) - Musée du Prado à Madrid](https://upload.wikimedia.org/wikipedia/commons/3/31/Las_Meninas%2C_by_Diego_Vel%C3%A1zquez%2C_from_Prado_in_Google_Earth.jpg)
 
@@ -209,7 +209,7 @@ En 1906, pour favoriser la guerisson de sa fille Maria atteinte de la tuberculos
 
 [Source : pubhist.com - Joaquim Sorolla (1863-1923) - Maria malade au Pardo (1906) - ?](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/saint_nazaire/sorolla_maria_convalescente_au_pardo.jpg)
 
-Elle porte un manteau noir avec un de fourrure, derrière elle, les sommets sont enneigés, son visage est légèrement grisé, elle est assise et adossée à une série d'oreillers sur lesquels l'ombre se dessine. Au dessus de sa tête, un triangle jaune, superposé à la montagne, est l'une des extrémité du parasol qui l'abrite du soleil.
+Elle porte un manteau noir avec un col de fourrure, derrière elle, les sommets sont enneigés, son visage est légèrement grisé, elle est assise et adossée à une série d'oreillers sur lesquels l'ombre se dessine. Au dessus de sa tête, un triangle jaune, superposé à la montagne, est l'une des extrémité du parasol qui l'abrite du soleil.
 
 ### Maria peignant au Pardo
 
