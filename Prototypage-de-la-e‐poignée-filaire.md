@@ -9,13 +9,13 @@ Elle reprend les éléments constitutifs du [Dossier de modification de la e-p-w
 * Refaire les pièces produites en impression 3D avec finition peinture et laque.
 ### Refaire le circuit imprimé "Shield du MKR wifi 1010"
 La réalisation est confiée à Atexa Electronique atexa@wanadoo.fr, le dossier qui accompagne est constitué de : 
-* le schéma électrique ci-dessous :
+#### Le schéma électrique ci-dessous :
 
 ![Schéma electrique du shield mkr_wifi_1010](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-filaire/e-p-wifi.png)
 
 [schema_electrique_shield_mkr_wifi_1010.png](SCAO/kicad/e-p-filaire/schema_electrique_shield_mkr_wifi_1010.png)
 
-* une esquisse du CI qui indique ses dimensions ainsi que l'implantation des principaux composants :
+#### Une esquisse du CI qui indique ses dimensions ainsi que l'implantation des principaux composants :
 
 ![Esquisse du CI](https://github.com/AIREL46/SCAO/blob/master/Ping/LibreCAD/MKR1010-shield.png)
 
@@ -25,13 +25,13 @@ Cette esquise est réalisée à partir des fichiers suivants :
   * <code>SCAO/Ping/LibreCAD/MKR1010-shield.dxf</code>
   * <code>SCAO/kicad/e-p-wifi-shield/e-p-wifi.kicad_pro</code>
 
-* une nomemclature :
+#### une nomemclature :
 
 ![Nomemclature](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-filaire/nono_shield_mkr_wifi_1010_filaire.png)
 
 [Nomemclature](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-filaire/nono_shield_mkr_wifi_1010_filaire.png)
 
-* l'interface speaker
+#### L'interface speaker
 
 ![Interface speaker](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-wifi/b_speaker.png)
 [Interface speaker](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-wifi/b_speaker.png)
