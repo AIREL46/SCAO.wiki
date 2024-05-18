@@ -20,6 +20,7 @@ La réalisation est confiée à Atexa Electronique atexa@wanadoo.fr, le dossier 
 ![Esquisse du CI](https://github.com/AIREL46/SCAO/blob/master/Ping/LibreCAD/MKR1010-shield.png)
 
 Cette esquise est réalisée à partir des fichiers suivants :
+  * [La datasheet du MKR wifi 1010](https://docs.arduino.cc/resources/datasheets/ABX00023-datasheet.pdf)
   * <code>SCAO/Ping/LibreCAD/MKR1010.dxf</code>
   * <code>SCAO/Ping/LibreCAD/MKR1010-shield.dxf</code>
   * <code>SCAO/kicad/e-p-wifi-shield/e-p-wifi.kicad_pro</code>
