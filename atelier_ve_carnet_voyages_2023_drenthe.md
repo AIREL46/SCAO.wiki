@@ -235,4 +235,5 @@ Cet incident ne m'a pas empêché d'écrire à propos de Vincent. Il est un homm
 [En vélo avec Vincent](https://www.visitdrenthe.com/cycling-walking/routes)
 
 [Airbnb](https://www.airbnb.fr/contact_host/41047200/send_message?check_in=2023-12-13&check_out=2023-12-19)
+[Location de vélo à Hoogeveen](https://www.fietsverhuureuropa.nl/rentals/fietsverhuur-hoogeveen/#insight)
 
