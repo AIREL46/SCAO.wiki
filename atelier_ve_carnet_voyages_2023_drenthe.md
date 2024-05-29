@@ -141,6 +141,23 @@ Je vais voir pour la deuxième fois l'exposition "Travelling with Vincent". Les 
 * au mois de novembre, écrite à Zweeloo, le 01.
 * au mois de novembre, écrites à Niew-Amsterdam, les 05, 08, 11, 12/13 et 26.
 * au mois de décembre, écrite à Niew-Amsterdam, le 07.
+Correspondant à cette période de 87 jours de l'année 1883, parmi les vingt-trois lettres mentionnées ci-dessus, les deux livres en ma possession, le premier « Lettres à Théo » de chez Folioplus, n’en comporte aucune, le second « Lettres à son frère Théo » de chez Gallimard, en comporte huit. La liste partielle ci-dessous indique, concernant ce second livre, la numérotation suivie de la lettre N (écrite en Néerlandais) des lettres de cette période :
+* 323N : Hoogeveen, sans date
+* 324N : ?, sans date
+* 325N : ?, sans date
+* 326N : ?, sans date
+* 327N : absente
+* 328N : ?, sans date
+* 329N : ?, sans date
+* 330N : absente
+* 331N : absente
+* 332N : ?, sans date
+* 333N : absente
+* 334N : absente
+* 335N : absente
+* 336N : absente
+* 337N : absente
+* 338N : ?, sans date.
 
 Le spectacle immersif est projeté en boucle. Quand vous avez traversé le wagon de chemin de fer, une sortie sur votre droite vous permet de pénétrer dans la deuxième partie de la salle qui est subdivisée en 5 salons. Chaque salon se distingue par une couleur correspondant à un thème :
 * Gris légèrement violet pour **Sol & Air** (Grond & Lucht).
