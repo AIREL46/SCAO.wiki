@@ -141,6 +141,7 @@ Je vais voir pour la deuxième fois l'exposition "Travelling with Vincent". Les 
 * au mois de novembre, écrite à Zweeloo, le 01.
 * au mois de novembre, écrites à Niew-Amsterdam, les 05, 08, 11, 12/13 et 26.
 * au mois de décembre, écrite à Niew-Amsterdam, le 07.
+
 Correspondant à cette période de 87 jours de l'année 1883, parmi les vingt-trois lettres mentionnées ci-dessus, les deux livres en ma possession, le premier « Lettres à Théo » de chez Folioplus, n’en comporte aucune, le second « Lettres à son frère Théo » de chez Gallimard, en comporte huit. La liste partielle ci-dessous indique, concernant ce second livre, la numérotation suivie de la lettre N (écrite en Néerlandais) des lettres de cette période :
 * 323N : Hoogeveen, sans date
 * 324N : ?, sans date
