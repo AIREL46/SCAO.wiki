@@ -1,24 +1,28 @@
-# Drenthe 2
+# Voyage aux Pays-Bas
+Ce voyage aux Pays-Bas avec Gwenola se déroule en 2 séjours distincts :
+* le premier dans la province de la Drenthe où Vincent a véçu à l'automne 1883
+* le second dans la province de la Hollande Méridionnale à Leiden où Hanneke et Han, des amis de Gwenola, habitent.
+## Drenthe 2
 En fin d'après-midi, notre train, après un arrêt en gare de de **Meppel**, arrive à Hoogeveen, notre destination, conformément aux prévisions, le bus 522 est à 17h04, nous avons un peu de temps avant son départ pour prospecter la location de vélos électriques. Mauvaise nouvelle, le loueur de bicyclette m'annonce qu'il ne loue pas de vélos èlectriques. Une mauvaise nouvelle n'arrivant jamais seule, le chauffeur du bus à destination de **Meppel** nous persuade que nous pouvons aller à Witteveen en passant par [Ruinen](https://fr.wikipedia.org/wiki/Ruinen), arrêt désservi par sa ligne. Son bus part plus tôt que le 522, notre raisonnement se retrouve quelque peu chambouler mais dans la précipitation nous nous laissons séduire et montons dans le bus en instance de départ. Sur la route, je regarde l'écran qui visualise les noms des arrêts successifs. Aucun d'entre eux n'a de signification pour moi sauf **Meppel station** son terminus, gare où mous sommes passée environ une heure au paravent. Ma certitude est que nous ne sommes cernaiment pas dans la bonne direction. A [Ruinen](https://fr.wikipedia.org/wiki/Ruinen), nous descendons du bus.
 Notre hôte, Youp, est venu nous chercher à Ruinen et nous a amené à Witteveen. Sur la route, je lui ai fait part de mon émerveillement en regardant les paysages. Instantanément, un flash c’est produit dans ma tête. J’ai partagé le ressenti que Vincent a eu en septembre 1883 quand il a vu pour la première fois ces mêmes paysages.
 Écrire la phrase de la lettre à Théo.
-# Drenthe 3
+## Drenthe 3
 Ce matin, Youp nous a emmené à Westerbork pour louer des vélos électriques. Par ce moyen nous allons pouvoir faire nos approvisionnements de nourriture et effectuer nos différents déplacements, en particulier à Nieuw Amsterdam pour y visiter la maison Van Gogh. Witteveen est un petit hameau de quelques habitants. Il n’y a aucun commerce ni café, ni restaurant. Nous sommes allés nous promener dans la forêt jusqu’aux abords d’un petit lac. La tiny house que nous occupons est proche de l’église du dimanche habitée par nos hôtes, Aleid et Youp.
 L’endroit bénéficie d’un calme absolu propice au recueillement et au repos. Les paysages sont magnifiques et la végétation est belle et d’une fraîcheur inouïe.
-# Drenthe 4
+## Drenthe 4
 Aujourd’hui, je suis allé à la maison Van Gogh à Nieuw-Amsterdam avec mon vélo électrique. Gwénola est restée à la tiny house pour se reposer. Cinquante kilomètres A/R, quatre heures sur le vélo, j’en ai plein les bottes! J’ai été accueilli par Lellie, une charmante jeune-femme. Elle me parle de Vincent en anglais. Comme je connais bien sa vie, je comprends facilement ce qu’elle me dit. Je parcours l’exposition avec passion. Chaque objet offre de l’intérêt. Vincent semble revivre au milieu de ces décors, ces fac-similés de lettres, des reproductions de ses contemporains, des vidéos, etc. La chambre à coucher est meublé à l’identique ou tout au moins le fait paraître. Quel plaisir d’échanger avec Leslie que je ressens passionnée autant que moi. Pour la première fois, je lache la phrase : I am in love with him. Je m’attarde dans tous les coins, j’observe, j’imprime dans ma tête, je voudrais rester là très longtemps. En final, je remercie chaleureusement Lellie et j’enfourche avec regrets ma bicyclette.
-# Drenthe 5
+## Drenthe 5
 Aujourd’hui, nous sommes allés acheter des légumes chez un cultivateur local. C’est un moyen très pratique pour effectuer ses approvisionnements. Ensuite, nous sommes partis à Zweeloo où Vincent est passé avec l’intention de rencontrer le peintre Max Lieberman. En l’occurrence, sans succès, puisque le peintre y avait séjourné durant l’été 1883, puis reparti en Allemagne. Ce fait, nous a été confirmé par la personne qui nous a accueillis au Tourist Info.
-# Drenthe 6
+## Drenthe 6
 Aujourd’hui, nous sommes en route pour le camp de Westerbork ou Anne Franck a transité avant sa déportation vers Auchwitch. La visite du camp nous donne une idée globale de son organisation: la kommandantur, la maison du commandant, les baraquements, les wagons de chemin de fer, derrière la clôture de fils barbelés, un mirador. En fin de voie, le boutoir, qui pour moi, symbolise la fin ultime. Le musée présente une collection d’objets ayant appartenus aux deportes juifs : des valises garnies, photos, habits, des machines à écrire. Une reconstitution d’une chambrée: 3 lits superposés, une table pour manger ainsi que divers objets. La plaque du wagon de chemin de chemin de fer qui indique les destinations À/R du convoi. En outre, des vidéos qui restituent la vie dans le camp Ainsi que les départs dés convois.
 La densité de la population en Drenthe est faible. La culture et l’élevage y sont pratiqués. Les routes et les pistes cyclables font l’objet d’un trafic assez faibles. L’endroit où nous nous trouvons est extrêmement calme, la vie y est sereine et sans stress. Les néerlandais ont un mode de vie beaucoup plus cool que chez nous.
-# Drenthe 8
+## Drenthe 8
 Nous découvrons tardivement le village de Orevelt situé à trois kilomètres de Witteveen. C’est un village de chaumières agrémenté de commerces à l’ancienne. Je repère une location style Airbnb, affaire à suivre dans le cadre d’un prochain séjour aux Pays-Bas.
 Aujourd’hui, nous sommes dans le train à destination de Leyden ou de déroulera la deuxième partie de notre séjour en compagnie d’Hanneke et Han. En perspective, ce soir un dîner chez eux, demain la visite de Leiden et en ce qui me concerne, les jours suivants, les visites des musées, Van Gogh à Amsterdam ainsi que Mauritshuis à D’en Haag.
-# Leiden 1
+## Leiden 1
 Hier, nous sommes arrivés à Leiden où Hanneke et Han nous ont accueillis puis conduit à notre hôtel. Pour le dîner, Han est venu nous chercher et emmener chez eux à Leiderdorp. Hanneke nous a cuisiné un repas de roi. Aujourd’hui, nous avons visité la ville, en commençant par le Singelpark, suivi d’un déjeuner sur la terrasse d’un restaurant et d’une promenade en bateau sur les canaux. Le Singelpark est une réalisation récente. Il consiste en une interconnections des parcs existants pour constituer un circuit qui encercle la ville. La construction de plusieurs nouveaux ponts a été nécessaire. Leiden est la troisième plus grande ville des Pays-Bas après Amsterdam et Rotterdam. Historiquement, c’est une ville universitaire. C’est en son jardin botanique que fut plantée la première tulipe. Le centre-ville est exclusivement réservé aux piétons et aux cyclistes. Il y a beaucoup de terrasses en particulier aux bords des canaux. Une partie de la famille Van Gogh à habité Leiden. La mère de Vincent et son oncle Cornelius sont enterrés dans un cimetière qui se trouve sur le circuit du Singelpark.
 
-# Leiden 2
+## Leiden 2
 Aujourd’hui c’est la visite de l’exposition Mathew Wong au Van Gogh muséum d’Amsterdam.
 * 1) Morning landscape (2017)
 La rivière est bleu-vert, la forêt multicolore, le chemin est en pointillés, le ciel est jaune.
@@ -29,6 +33,6 @@ Il s’agit d’un triptyque, une barque à voile : le matin, le midi et le soir
 * 4) Path of the sea (2019)
 Le commissaire de l’exposition nous invite à regarder ce tableau en silence. Il faut le regarder pausement en attendant le moment où il commence à vous parler. Pour vous aider à comprendre son langage, il convient de détailler le contenu de sa composition. Le contenu du message n’est pas forcément intelligible, il convient seulement de l’imprimer dans un coin de votre tête. C’est comme le fiacre de Vincent, il pourra servir par ailleurs, pour vous ou pour les autres.
 
-# Leiden 3
+## Leiden 3
 Aujourd’hui, pour la première fois, je suis allé au Mauritshuis à D’en Haag. C’est un musée très ancien qui est resté dans son jus. Il est bien sûr intéressant pour y voir les tableaux de Vermeer, en particulier la jeune fille à la perle, la vue de Delft et Diane (à compléter). Également, on peut y voir des très beaux tableaux de Rembrandt ainsi qu’Adam et Ève de Broghel et Rubens.
 
