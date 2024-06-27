@@ -65,13 +65,13 @@ Hier, nous sommes arrivés à Leiden où Hanneke et Han nous ont accueillis puis
 Le Singelpark est situé le long des remparts du XVIIe siècle entourant le centre-ville historique de Leyde. Il s'agit en fait d'un anneau de sept parcs le long du singlel, ou fossé de la ville, long de 6,3 km. Le Singelpark vise à devenir le parc urbain le plus long, le plus attrayant et le plus passionnant des Pays-Bas. Il est une réalisation récente. Il consiste en une interconnection des parcs existants pour constituer un circuit qui encercle la ville. La construction de plusieurs nouveaux ponts a été nécessaire à cette réalisation. La mère de Vincent, son oncle Cornelius ainsi que d'autres personnes de la famille Van Gogh sont enterrés dans le cimetière Groenesteeg de Leiden qui se trouve sur le circuit du Singelpark. Le lien ci-dessous permet d'accéder à un document rédigé en Néerlandais qui présente Anna van Gogh-Carbentus (1819-1907), la mère de Vincent ainsi que des proches de Vincent également enterrés dans ce cimetière. Ce document décrit cette « grande famille Van Gogh » et sa décendance. il précise les activités professionnelles de chacun ainsi que leur lieu d'habitation à Leiden. Voici le lien [Famille Van Gogh à Leiden](https://www.begraafplaatsgroenesteeg.nl/N_B_personen/Van%20Gogh%20-%20artikel.pdf). 
 ## Visite de l’exposition Mathew Wong au Van Gogh muséum d’Amsterdam le 12 juin 2024
 Aujourd’hui c’est la visite de l’exposition Mathew Wong au Van Gogh muséum d’Amsterdam.
-* 1) Morning landscape (2017)
+ * 1) Morning landscape (2017)
 La rivière est bleu-vert, la forêt multicolore, le chemin est en pointillés, le ciel est jaune.
-* 2) Landscape with mother with child
+ * 2) Landscape with mother with child
 Le soleil occupe une large place sur le tableau qui est aux limites du figuratif et de l’abstrait.
-* 3) Thé journey home (2017) collection privée
+ * 3) Thé journey home (2017) collection privée
 Il s’agit d’un triptyque, une barque à voile : le matin, le midi et le soir : le ciel est rouge-orangé, le soleil est rouge-orangé, la mer est de la même couleur que le soleil mais le mouvement de brosse est différent, en cercles et en ondulations.
-* 4) Path of the sea (2019)
+ * 4) Path of the sea (2019)
 Le commissaire de l’exposition nous invite à regarder ce tableau en silence. Il faut le regarder pausement en attendant le moment où il commence à vous parler. Pour vous aider à comprendre son langage, il convient de détailler le contenu de sa composition. Le contenu du message n’est pas forcément intelligible, il convient seulement de l’imprimer dans un coin de votre tête. C’est comme le fiacre de Vincent, il pourra servir par ailleurs, pour vous ou pour les autres.
 
 ## Mauritshuis à Den Haag le 13 juin 2024
