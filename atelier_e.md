@@ -3,7 +3,7 @@ L'objet de l'atelier d'écriture est le regroupement chronologique des différen
 ## Regroupement chronologique :
 ### Fichier chronologique de la vie de Vincent Van Gogh
 Le fichier chronologique de la vie de Vincent Van Gogh est un fichier de type tableur accessible pat la commande :
-* <code>Libreoffice SCAO/atelier_e/vvg/chronologie_vvg.ods</code>
+* <code>libreoffice SCAO/atelier_e/vvg/chronologie_vvg.ods</code>
 ### Hommage à Vincent Van Gogh les 30 et 31 juillet 2022
 * [Hommage à Vincent Van Gogh les 30 et 31 juillet 2022 Interview de Pascal TIERCE](https://youtu.be/hR8Rq2GxHJM)
 * [Hommage à Vincent Van Gogh les 30 et 31 juillet 2022](https://dodoc.ecriredanslaville.net/_publications/marcasse-b)
