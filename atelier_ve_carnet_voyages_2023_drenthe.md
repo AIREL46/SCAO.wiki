@@ -194,18 +194,18 @@ Après cette exposition temporaire, j'ai revu rapidement la permanente. Je me su
 [Source : Wikimédia - Vincent Van Gogh (1853-1890) - Les mangeurs de pommes de terre (avril 1885) - Amsterdam Van Gogh Museum](https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/The_Potato_Eaters_-_My_Dream.jpg/1280px-The_Potato_Eaters_-_My_Dream.jpg)
 
 Voici la liste des périodes :
-* 1853-1869 Zundert
-* 1869-1876 Den Haag, London and Paris
-* 1878-1880 Borinage
-* 1881 Etten
-* 1881 Den Haag
-* 1883 Drenthe
-* 1883-1885 Nuenen
-* 1885 Anvers
-* 1886-1888 Paris
-* 1888 Arles
-* 1889 Saint-Rémy de Provence
-* 1890 Auvers-sur-Oise.
+* 1 - 1853-1869 Zundert
+* 2 - 1869-1876 Den Haag, London and Paris
+* 3 - 1878-1880 Borinage
+* 4 - 1881 Etten
+* 5 - 1881 Den Haag
+* 6 - 1883 Drenthe
+* 7 - 1883-1885 Nuenen
+* 8 - 1885 Anvers
+* 9 - 1886-1888 Paris
+* 10 - 1888 Arles
+* 11 - 1889 Saint-Rémy de Provence
+* 12 - 1890 Auvers-sur-Oise.
 
 La **seconde** est le portrait de Vincent par John Russel représenté ci-dessous :
 ![Source Wikimédia - John Russel (1853-1930) - Portait de Vincent Van Gogh (1886) - Amsterdam Van Gogh Museum](https://upload.wikimedia.org/wikipedia/commons/1/19/John_Peter_Russell%2C_Vincent_van_Gogh%2C_1886.jpg)
