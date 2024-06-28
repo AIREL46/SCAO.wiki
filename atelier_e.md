@@ -2,7 +2,7 @@
 L'objet de l'atelier d'écriture est le regroupement chronologique des différents événements et documents écrits par Régis Leruste ainsi que tous les outils logiciels nécessaires à cet atelier.
 ## Regroupement chronologique :
 ### Fichier chronologique de la vie de Vincent Van Gogh
-Le fichier chronologique de la vie de Vincent Van Gogh est un fichier de type tableur accessible pat la commande :
+Le fichier chronologique de la vie de Vincent Van Gogh est un fichier de type tableur accessible par la commande :
 * <code>libreoffice SCAO/atelier_e/vvg/chronologie_vvg.ods</code>
 ### Hommage à Vincent Van Gogh les 30 et 31 juillet 2022
 * [Hommage à Vincent Van Gogh les 30 et 31 juillet 2022 Interview de Pascal TIERCE](https://youtu.be/hR8Rq2GxHJM)
