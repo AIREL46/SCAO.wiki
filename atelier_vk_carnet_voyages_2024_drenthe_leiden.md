@@ -69,7 +69,12 @@ Aujourd’hui c’est la visite de l’exposition [Matthew Wong](https://en.wiki
 La rivière est bleu-vert, la forêt multicolore, le chemin est en pointillés, le ciel est jaune.
 ### Landscape with mother with child
 Le soleil occupe une large place sur le tableau qui est aux limites du figuratif et de l’abstrait.
-### Thé journey home (2017) collection privée
+### The journey home (le voyage de retour) (2017) collection privée
+
+![Crédit photo : Régis Leruste - Mattew Wong (1984-2019) - Le voyage de retour (2017) - Exposition temporaire au Van Gogh Museum d'Amsterdam](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe_a/wong_tableau.JPG)
+
+[Crédit photo : Régis Leruste - Mattew Wong (1984-2019) - Le voyage de retour (2017) - Exposition temporaire au Van Gogh Museum d'Amsterdam](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe_a/wong_tableau.JPG)
+
 Il s’agit d’un triptyque, une barque à voile : le matin, le midi et le soir : le ciel est rouge-orangé, le soleil est rouge-orangé, la mer est de la même couleur que le soleil mais le mouvement de brosse est différent, en cercles et en ondulations.
 ### Path of the sea (2019)
 Le commissaire de l’exposition nous invite à regarder ce tableau en silence. Il faut le regarder pausement en attendant le moment où il commence à vous parler. Pour vous aider à comprendre son langage, il convient de détailler le contenu de sa composition. Le contenu du message n’est pas forcément intelligible, il convient seulement de l’imprimer dans un coin de votre tête. C’est comme le fiacre de Vincent, il pourra servir par ailleurs, pour vous ou pour les autres.
