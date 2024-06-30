@@ -57,6 +57,11 @@ Aujourd’hui, nous sommes en route pour le camp de Westerbork ou Anne Franck a 
 La densité de la population en Drenthe est faible. La culture et l’élevage y sont pratiqués. Les routes et les pistes cyclables font l’objet d’un trafic assez faibles. L’endroit où nous nous trouvons est extrêmement calme, la vie y est sereine et sans stress. Les néerlandais ont un mode de vie beaucoup plus cool que chez nous.
 
 Nous découvrons tardivement le village de Orevelt situé à trois kilomètres de Witteveen. C’est un village de chaumières agrémenté de commerces à l’ancienne. Je repère une location style Airbnb, affaire à suivre dans le cadre d’un prochain séjour aux Pays-Bas.
+
+![Village d'Orevelt](https://lh5.googleusercontent.com/p/AF1QipMjkmwtOlML7dggoJz80BoVKKLsWuItxnd4V9jq=w408-h306-k-no)
+
+[Village d'Orevelt](https://lh5.googleusercontent.com/p/AF1QipMjkmwtOlML7dggoJz80BoVKKLsWuItxnd4V9jq=w408-h306-k-no)
+
 ## Trajet de Witteveen à Leiden le 10 juin 2024
 Aujourd’hui, nous sommes dans le train à destination de Leyden ou se déroulera la deuxième partie de notre séjour en compagnie d’Hanneke et Han. En perspective, ce soir un dîner chez eux, demain la visite de Leiden et en ce qui me concerne, les jours suivants, les visites des musées, Van Gogh à Amsterdam ainsi que Mauritshuis à Den Haag.
 ## Visite de Leiden le 11 juin 2024
