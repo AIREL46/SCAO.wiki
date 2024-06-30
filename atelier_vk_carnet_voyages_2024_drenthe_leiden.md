@@ -68,6 +68,11 @@ Aujourd’hui c’est la visite de l’exposition [Matthew Wong](https://en.wiki
 ### Morning landscape (2017)
 La rivière est bleu-vert, la forêt multicolore, le chemin est en pointillés, le ciel est jaune.
 ### Landscape with mother with child
+
+![Source : Artists Rights Society (ARS), New York. Courtesy Museum of Fine Arts, Boston - Matthew Wong (Canadian, 1984–2019), Landscape with Mother and Child, 2017. Oil on canvas. Brooker‑Pardee Family. © 2023 Matthew Wong Foundation](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe_a/wong_landscape_with_mother_and_childd.png)
+
+[Source : Artists Rights Society (ARS), New York. Courtesy Museum of Fine Arts, Boston - Matthew Wong (Canadian, 1984–2019), Landscape with Mother and Child, 2017. Oil on canvas. Brooker‑Pardee Family. © 2023 Matthew Wong Foundation](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe_a/wong_landscape_with_mother_and_childd.png)
+
 Le soleil occupe une large place sur le tableau qui est aux limites du figuratif et de l’abstrait.
 ### The journey home (le voyage de retour) (2017) collection privée
 
