@@ -66,6 +66,11 @@ Le Singelpark est situé le long des remparts du XVIIe siècle entourant le cent
 ## Visite de l’exposition Matthew Wong au Van Gogh muséum d’Amsterdam le 12 juin 2024
 Aujourd’hui c’est la visite de l’exposition "Painting as a Last Resort (La peinture comme dernier recours)" de [Matthew Wong](https://en.wikipedia.org/wiki/Matthew_Wong) (1984-2019) au Van Gogh muséum d’Amsterdam. L'exposition explore l'œuvre de Matthew Wong et son lien artistique et personnel indéniable avec Vincent van Gogh. Wong a rapidement développé un style très personnel avec des peintures et des dessins exubérants et mystiques, acclamés dans le monde entier. Comme à mon habitude, je m'attarde sur quelques tableaux que je détaille ci-dessous.
 ### Morning landscape (2017)
+
+![Source : vangoghmuseum.nl - Matthew Wong (Canadian, 1984–2019) - Morning landscape (2017)](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe_a/morning_landscape.png)
+
+[Source : vangoghmuseum.nl - Matthew Wong (Canadian, 1984–2019) - Morning landscape (2017)](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe_a/morning_landscape.png)
+
 La rivière est bleu-vert, la forêt multicolore, le chemin est en pointillés, le ciel est jaune.
 ### Landscape with mother with child
 
@@ -82,6 +87,11 @@ Le soleil occupe une large place sur le tableau qui est aux limites du figuratif
 
 Il s’agit d’un triptyque, une barque à voile : le matin, le midi et le soir : le ciel est rouge-orangé, le soleil est rouge-orangé, la mer est de la même couleur que le soleil mais le mouvement de brosse est différent, en cercles et en ondulations.
 ### Path of the sea (2019)
+
+![Source : vangoghmuseum.nl - Matthew Wong (Canadian, 1984–2019) - Path of the sea (2019)](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe_a/path_of_the_sea.png)
+
+[Source : vangoghmuseum.nl - Matthew Wong (Canadian, 1984–2019) - Path of the sea (2019)](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe_a/path_of_the_sea.png)
+
 Le commissaire de l’exposition nous invite à regarder ce tableau en silence. Il faut le regarder pausement en attendant le moment où il commence à vous parler. Pour vous aider à comprendre son langage, il convient de détailler le contenu de sa composition. Le contenu du message n’est pas forcément intelligible, il convient seulement de l’imprimer dans un coin de votre tête. C’est comme le fiacre de Vincent, il pourra servir par ailleurs, pour vous ou pour les autres.
 ### Mangeurs de pommes de terres
 ![Source : Noordbrabantsmuseum - Vincent Van Gogh (1853-1890) - Tête de femme (Gordina de Groot), (1885) - Collection privée](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe_a/gordina_de_grotte.png)
