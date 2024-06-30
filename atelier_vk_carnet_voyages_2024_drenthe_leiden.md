@@ -62,6 +62,7 @@ Nous découvrons tardivement le village de Orevelt situé à trois kilomètres d
 
 [Village d'Orevelt](https://lh5.googleusercontent.com/p/AF1QipMjkmwtOlML7dggoJz80BoVKKLsWuItxnd4V9jq=w408-h306-k-no)
 
+Ce village donne l'impression d'un retour dans le passé, le décor fait pensé à celui qu'à dû connaitre Vincent en 1883.
 ## Trajet de Witteveen à Leiden le 10 juin 2024
 Aujourd’hui, nous sommes dans le train à destination de Leyden ou se déroulera la deuxième partie de notre séjour en compagnie d’Hanneke et Han. En perspective, ce soir un dîner chez eux, demain la visite de Leiden et en ce qui me concerne, les jours suivants, les visites des musées, Van Gogh à Amsterdam ainsi que Mauritshuis à Den Haag.
 ## Visite de Leiden le 11 juin 2024
