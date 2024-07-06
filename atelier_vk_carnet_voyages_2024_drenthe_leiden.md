@@ -57,7 +57,7 @@ Aujourd’hui, nous sommes allés acheter des légumes chez un cultivateur local
 
 [Crédit photo : Régis Leruste - Piste cyclable dans la forêt](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe_a/piste_cyclable.JPG)
 
-Aujourd’hui, nous sommes en route pour le [camp de Westerbork](https://fr.wikipedia.org/wiki/Camp_de_regroupement_et_de_transit_de_Westerbork) ou [Anne Frank](https://fr.wikipedia.org/wiki/Anne_Frank) a transité avant sa déportation vers Auschwitz. Le camp de regroupement et de transit de [Westerbork](https://fr.wikipedia.org/wiki/Westerbork) est un camp de détention [nazi](https://fr.wikipedia.org/wiki/Nazisme) situé dans le nord-est des [Pays-Bas](https://fr.wikipedia.org/wiki/Pays-Bas). Utilisé pendant la [Seconde Guerre mondiale](https://fr.wikipedia.org/wiki/Seconde_Guerre_mondiale) comme étape vers les camps d'extermination de [Pologne](https://fr.wikipedia.org/wiki/Pologne) occupée, il détenait environ 10 000 personnes après octobre 1942. Quelque 107 000 victimes sont passées par ce camp ou y sont décédées.
+Aujourd’hui, avec nos vélos électriques, nous sommes en route pour le [camp de Westerbork](https://fr.wikipedia.org/wiki/Camp_de_regroupement_et_de_transit_de_Westerbork) ou [Anne Frank](https://fr.wikipedia.org/wiki/Anne_Frank) a transité avant sa déportation vers [Auschwitz](https://fr.wikipedia.org/wiki/Auschwitz). Le camp de regroupement et de transit de [Westerbork](https://fr.wikipedia.org/wiki/Westerbork) est un camp de détention [nazi](https://fr.wikipedia.org/wiki/Nazisme) situé dans le nord-est des [Pays-Bas](https://fr.wikipedia.org/wiki/Pays-Bas). Utilisé pendant la [Seconde Guerre mondiale](https://fr.wikipedia.org/wiki/Seconde_Guerre_mondiale) comme étape vers les camps d'extermination de [Pologne](https://fr.wikipedia.org/wiki/Pologne) occupée, il détenait environ 10 000 personnes après octobre 1942. Quelque 107 000 victimes sont passées par ce camp ou y sont décédées.
 
 ![Crédit photo : Régis Leruste - Camp de Westerbrok - Le mirador](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe_a/mirador.JPG)
 
@@ -65,9 +65,9 @@ Aujourd’hui, nous sommes en route pour le [camp de Westerbork](https://fr.wiki
 
 La visite du camp nous donne une idée globale de son organisation : la kommandantur, la maison du commandant, les baraquements, les wagons de chemin de fer, derrière la clôture de fils barbelés, un mirador (photo). En fin de voie, le boutoir, qui pour moi, symbolise la fin ultime.
 
-![Crédit photo : Régis Leruste - Camp de Westerbrok - Wagon de tranport des prisonniers juifs](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe_a/wagon_detail.JPG)
+![Crédit photo : Régis Leruste - Camp de Westerbrok - Wagon de transport des prisonniers juifs](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe_a/wagon_detail.JPG)
 
-[Crédit photo : Régis Leruste - Camp de Westerbrok - Wagon de tranport des prisonniers juifs](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe_a/wagon_detail.JPG)
+[Crédit photo : Régis Leruste - Camp de Westerbrok - Wagon de transport des prisonniers juifs](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe_a/wagon_detail.JPG)
 
 Les prisonniers juifs étaient tranportés vers les camps [de concentration](https://fr.wikipedia.org/wiki/Camps_de_concentration_nazis), [de travail forcé](https://fr.wikipedia.org/wiki/Camp_de_travail) et [d'extermination](https://fr.wikipedia.org/wiki/Camps_d%27extermination_nazis) allemands par [train](https://fr.wikipedia.org/wiki/Trains_de_la_Shoah) dans des wagons à bestiaux.
 
