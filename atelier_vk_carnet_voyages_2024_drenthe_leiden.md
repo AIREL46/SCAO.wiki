@@ -79,7 +79,7 @@ Le musée présente une collection d’objets ayant appartenu aux déportés jui
 
 ![source : Wikipédia - General map of deportation routes and camps](https://en.wikipedia.org/wiki/Holocaust_train?oldid=723060427#/media/File:WW2-Holocaust-Europe-2007Borders.png)
 
-[source : Wikipédia - General map of deportation routes and camps](https://en.wikipedia.org/wiki/Holocaust_train?oldid=723060427#/media/File:WW2-Holocaust-Europe-2007Borders.png)
+[source : Wikipédia - General map of deportation routes and camps](https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/WW2-Holocaust-Europe-2007Borders.png/1024px-WW2-Holocaust-Europe-2007Borders.png)
 
 La carte générale des camps allemands dans le cadre de la « [Solution finale](https://fr.wikipedia.org/wiki/Shoah) », nous renseigne des différents camps d'extermination, en particulier celui de Cluj Napoca en Roumanie, ville d'origine d'Edina Czedula, ma belle-fille.
 La densité de la population en Drenthe est faible. La culture et l’élevage y sont pratiqués. Les routes et les pistes cyclables font l’objet d’un trafic assez faibles. L’endroit où nous nous trouvons est extrêmement calme, la vie y est sereine et sans stress. Les néerlandais ont un mode de vie beaucoup plus cool que chez nous.
