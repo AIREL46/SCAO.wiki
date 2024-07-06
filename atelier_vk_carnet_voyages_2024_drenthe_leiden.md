@@ -52,8 +52,26 @@ Ensuite, nous prenoms un verre au Blushing et nous évoquons notre séjour à le
 
 Aujourd’hui, nous sommes allés acheter des légumes chez un cultivateur local. C’est un moyen très pratique pour effectuer ses approvisionnements. Ensuite, nous sommes partis à [Zweeloo](https://fr.wikipedia.org/wiki/Zweeloo) où Vincent est passé avec l’intention de rencontrer le peintre [Max Lieberman](https://fr.wikipedia.org/wiki/Max_Liebermann) (1847-1935). En l’occurrence, sans succès, puisque le peintre y avait séjourné durant l’été 1883, puis reparti en Allemagne. Ce fait, nous a été confirmé par la personne qui nous a accueillis au Tourist Info. j'ai décrit en détails la découverte de Zweeloo par Vincent lors de mon séjour à Assen en décembre 2023, le texte est accessible par le lien : [Zweeloo](https://github.com/AIREL46/SCAO/wiki/atelier_ve_carnet_voyages_2023_drenthe#zweeloo).
 ## Le camp de Westerbork le 09 juin 2024
+
+![Crédit photo : Régis Leruste - Piste cyclable dans la forêt](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe_a/piste_cyclable.JPG)
+
+[Crédit photo : Régis Leruste - Piste cyclable dans la forêt](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe_a/piste_cyclable.JPG)
+
 Aujourd’hui, nous sommes en route pour le [camp de Westerbork](https://fr.wikipedia.org/wiki/Camp_de_regroupement_et_de_transit_de_Westerbork) ou [Anne Frank](https://fr.wikipedia.org/wiki/Anne_Frank) a transité avant sa déportation vers Auschwitz. Le camp de regroupement et de transit de [Westerbork](https://fr.wikipedia.org/wiki/Westerbork) est un camp de détention [nazi](https://fr.wikipedia.org/wiki/Nazisme) situé dans le nord-est des [Pays-Bas](https://fr.wikipedia.org/wiki/Pays-Bas). Utilisé pendant la [Seconde Guerre mondiale](https://fr.wikipedia.org/wiki/Seconde_Guerre_mondiale) comme étape vers les camps d'extermination de [Pologne](https://fr.wikipedia.org/wiki/Pologne) occupée, il détenait environ 10 000 personnes après octobre 1942. Quelque 107 000 victimes sont passées par ce camp ou y sont décédées.
-La visite du camp nous donne une idée globale de son organisation : la kommandantur, la maison du commandant, les baraquements, les wagons de chemin de fer, derrière la clôture de fils barbelés, un mirador. En fin de voie, le boutoir, qui pour moi, symbolise la fin ultime. Le musée présente une collection d’objets ayant appartenu aux déportés juifs : des valises garnies, photos, habits, ainsi que des machines à écrire affectées à la [Kommandantur](https://fr.wikipedia.org/wiki/Kommandantur). Une reconstitution d’une chambrée : 3 lits superposés, une table pour manger ainsi que divers objets. La plaque du wagon de chemin de chemin de fer qui indique les destinations A/R du convoi. En outre, des vidéos qui restituent la vie dans le camp ainsi que les départs des convois.
+![Crédit photo : Régis Leruste - Camp de Westerbrok - Le mirador](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe_a/mirador.JPG)
+La visite du camp nous donne une idée globale de son organisation : la kommandantur, la maison du commandant, les baraquements, les wagons de chemin de fer, derrière la clôture de fils barbelés, un mirador (photo). En fin de voie, le boutoir, qui pour moi, symbolise la fin ultime.
+
+![Crédit photo : Régis Leruste - Camp de Westerbrok - Wagon de tranport des prisonniers juifs](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe_a/wagon_detail.JPG)
+
+[Crédit photo : Régis Leruste - Camp de Westerbrok - Wagon de tranport des prisonniers juifs](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe_a/wagon_detail.JPG)
+
+Les prisonniers juifs étaient tranportés vers les camps [de concentration](https://fr.wikipedia.org/wiki/Camps_de_concentration_nazis), [de travail forcé](https://fr.wikipedia.org/wiki/Camp_de_travail) et [d'extermination](https://fr.wikipedia.org/wiki/Camps_d%27extermination_nazis) allemands par [train](https://fr.wikipedia.org/wiki/Trains_de_la_Shoah) dans des wagons à bestiaux.
+
+Le musée présente une collection d’objets ayant appartenu aux déportés juifs : des valises garnies, photos, habits, ainsi que des machines à écrire affectées à la [Kommandantur](https://fr.wikipedia.org/wiki/Kommandantur). Une reconstitution d’une chambrée : 3 lits superposés, une table pour manger ainsi que divers objets. La plaque du wagon de chemin de chemin de fer qui indique les destinations A/R du convoi. En outre, des vidéos qui restituent la vie dans le camp ainsi que les départs des convois.
+
+![Crédit photo : Régis Leruste - Camp de Westerbrok - Plaque signalétique du wagon](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe_a/wagon_plaque.JPG)
+
+[Crédit photo : Régis Leruste - Camp de Westerbrok - Plaque signalétique du wagon](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe_a/wagon_plaque.JPG)
 
 La densité de la population en Drenthe est faible. La culture et l’élevage y sont pratiqués. Les routes et les pistes cyclables font l’objet d’un trafic assez faibles. L’endroit où nous nous trouvons est extrêmement calme, la vie y est sereine et sans stress. Les néerlandais ont un mode de vie beaucoup plus cool que chez nous.
 
