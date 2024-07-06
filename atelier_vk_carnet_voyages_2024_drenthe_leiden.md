@@ -77,7 +77,7 @@ Le musée présente une collection d’objets ayant appartenu aux déportés jui
 
 [Crédit photo : Régis Leruste - Camp de Westerbrok - Plaque signalétique du wagon](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe_a/wagon_plaque.JPG)
 
-![source : Wikipédia - General map of deportation routes and camps](https://en.wikipedia.org/wiki/Holocaust_train?oldid=723060427#/media/File:WW2-Holocaust-Europe-2007Borders.png)
+![source : Wikipédia - General map of deportation routes and camps](https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/WW2-Holocaust-Europe-2007Borders.png/1024px-WW2-Holocaust-Europe-2007Borders.png)
 
 [source : Wikipédia - General map of deportation routes and camps](https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/WW2-Holocaust-Europe-2007Borders.png/1024px-WW2-Holocaust-Europe-2007Borders.png)
 
