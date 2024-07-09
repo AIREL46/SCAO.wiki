@@ -1,6 +1,11 @@
 # Voyage aux Pays-Bas du 04 au 14 juin 2024
 Ce voyage aux Pays-Bas avec Gwenola se déroule en 2 séjours distincts :
 * le premier dans la province de la Drenthe où Vincent a véçu à l'automne 1883
+
+![Source : Google map - Carte partielle de la province de la Drenthe aux Pays-Bas](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe/carte.png)
+
+[Source : Google map - Carte partielle de la province de la Drenthe aux Pays-Bas](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe/carte.png)
+
 * le second dans la province de la Hollande Méridionnale à Leiden où Hanneke et Han, des amis de Gwenola, habitent.
 ## Trajet de Saint-Molf à Witteveen le 04 juin 2024
 Avec ma voiture, Marie nous dépose en fin de matinée à l'aéroport de Nantes où nous prenons un vol pour Schiphol, l'aéroport d'Amsterdam. A notre arrivée à Schiphol, nous prenons un train en direction de la Drenthe.
