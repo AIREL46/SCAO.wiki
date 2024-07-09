@@ -1,6 +1,6 @@
 # Voyage aux Pays-Bas du 04 au 14 juin 2024
 Ce voyage aux Pays-Bas avec Gwenola se déroule en 2 séjours distincts :
-* le premier dans la province de la Drenthe où Vincent a véçu à l'automne 1883
+* le premier, à Witteveen à trois kilomêtres à l'est de Orvelte sur la carte ci-dessous, dans la province de la Drenthe où Vincent a véçu à l'automne 1883
 
 ![Source : Google map - Carte partielle de la province de la Drenthe aux Pays-Bas](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe/carte.png)
 
