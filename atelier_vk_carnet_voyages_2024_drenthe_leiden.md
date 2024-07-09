@@ -11,7 +11,29 @@ En dehors du fait que nous avons atterri dans un très joli village, il nous fau
 ## Location des vélos et découverte de la Drenthe le 05 juin 2024
 Ce matin, Youp nous a emmené à Westerbork pour louer des vélos électriques. Par ce moyen nous allons pouvoir faire nos approvisionnements de nourriture et effectuer nos différents déplacements, en particulier à Nieuw Amsterdam pour y visiter la maison Van Gogh. Witteveen est un petit hameau de quelques habitants. Il n’y a aucun commerce ni café, ni restaurant. Nous sommes allés nous promener dans la forêt jusqu’aux abords d’un petit lac. La tiny house que nous occupons est proche de l’église du dimanche habitée par nos hôtes, Aleid et Youp. Anciennement, elle était une école où le catéchisme était enseigné. Aujourd'hui réaménagée, elle comporte dès sont entrèe la salle de bains et les toilettes. Ensuite une grande salle de quarante mêtres carrés constitue la pièce de vie avec : cuisine, coin télévision, table pour les repas et les lits. Elle ouverte sur la verdure, le jardin et la forêt par de nombreuses fenêtres. L’endroit bénéficie d’un calme absolu propice au recueillement et au repos. Les paysages sont magnifiques et la végétation est belle et d’une fraîcheur inouïe.
 ## La maison Van Gogh à Nieuw-Amsterdam le 06 juin 2024
-Aujourd’hui, je suis allé à la maison Van Gogh à Nieuw-Amsterdam avec mon vélo électrique. Gwenola est restée à la tiny-house pour se reposer. Cinquante kilomètres A/R, quatre heures sur le vélo, j’en ai plein les bottes! J’ai été accueilli par Lellie, une charmante jeune-femme. Elle me parle de Vincent en anglais. Comme je connais bien sa vie, je comprends facilement ce qu’elle me dit. Je parcours l’exposition avec passion. Chaque objet offre de l’intérêt. Vincent semble revivre au milieu de ces décors, ces fac-similés de lettres, des reproductions de ses contemporains, des vidéos, etc. La chambre à coucher est meublé à l’identique ou tout au moins le fait paraître. Quel plaisir d’échanger avec Lellie que je ressens passionnée autant que moi. Pour la première fois, je lache la phrase : I am in love with him. Je m’attarde dans tous les coins, j’observe, j’imprime dans ma tête, je voudrais rester là très longtemps. En final, je remercie chaleureusement Lellie et j’enfourche avec regrets ma bicyclette.
+
+![Crédit photo : Régis Leruste - Panneau indicateur de l'un des trois circuits cycliste Van Gogh](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe_a/v_v_g_fietsroute.JPG)
+
+[Crédit photo : Régis Leruste - Panneau indicateur de l'un des trois circuits cycliste Van Gogh](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe_a/v_v_g_fietsroute.JPG)
+
+Aujourd’hui, je suis allé à la maison Van Gogh à Nieuw-Amsterdam avec mon vélo électrique. Gwenola est restée à la tiny-house pour se reposer. Cinquante kilomètres A/R, quatre heures sur le vélo, j’en ai plein les bottes!
+
+![Crédit photo : Régis leruste - Buste de Vincent installé à l'entrée de la maison Van Gogh de Niew-Amsterdam](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe_a/v_v_g_buste.JPG)
+
+[Crédit photo : Régis leruste - Buste de Vincent installé à l'entrée de la maison Van Gogh de Niew-Amsterdam](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe_a/v_v_g_buste.JPG)
+
+J’ai été accueilli par Lellie, une charmante jeune-femme. Elle me parle de Vincent en anglais. Comme je connais bien sa vie, je comprends facilement ce qu’elle me dit. Je parcours l’exposition avec passion. Chaque objet offre de l’intérêt. Vincent semble revivre au milieu de ces décors, ces fac-similés de lettres, des reproductions de ses contemporains, des vidéos, etc. La chambre à coucher est meublé à l’identique ou tout au moins le fait paraître. Quel plaisir d’échanger avec Lellie que je ressens passionnée autant que moi. Pour la première fois, je lache la phrase : I am in love with him. Je m’attarde dans tous les coins, j’observe, j’imprime dans ma tête, je voudrais rester là très longtemps. En final, je remercie chaleureusement Lellie et j’enfourche avec regrets ma bicyclette.
+
+![Crédit photo : Régis leruste - Armoire installée dans la salle du premier étage de la maison Van Gogh de Niew-Amsterdam](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe_a/v_v_g_armoire.JPG)
+
+[Crédit photo : Régis leruste - Armoire installée dans la salle du premier étage de la maison Van Gogh de Niew-Amsterdam](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe_a/v_v_g_armoire.JPG)
+
+Un mois après mon passage à Niew-Amsterdam, j'ai reçu un SMS d'Hanneke m'indiquant l'installation récente d'une nouvelle statue de Vincent à Niew-Amsterdam. Cette statue a été commandée à l'approche de l'exposition "Travel with Vincent" à Assen à laquelle j'ai participé en décemmbre 2023. Je n'étais pas du tout au courant de l'existence de cette statue dont je n'ai pas entendu parlé ni à Assen, ni à Niew-Amsterdam. Voici le lien communiqué par Hanneke pour accéder à l'article en néerlandais qui en parle : [Standbeeld Van Gogh krijgt vaste plek in Drenthe](https://nos.nl/artikel/2527677-standbeeld-van-gogh-krijgt-vaste-plek-in-drenthe), voici la photo de la statue :
+
+![source : website van NOS - Statue de Vincent Van Gogh (2023)](https://cdn.nos.nl/image/2024/07/06/1105109/1024x576a.jpg)
+
+[source : website van NOS - Statue de Vincent Van Gogh (2023)](https://cdn.nos.nl/image/2024/07/06/1105109/1024x576a.jpg)
+
 ## Expositions Frans Hals et Vincent Van Gogh au Rijksmuseum d'Amsterdam avec Hanneke et Han le 07 juin 2024
 
 ![Source : Wikipédia - Frans Hals (1580-1683) - Le Cavalier riant (1624) - Wallace Collection (musée) de Londres](https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Cavalier_soldier_Hals-1624x.jpg/800px-Cavalier_soldier_Hals-1624x.jpg)
