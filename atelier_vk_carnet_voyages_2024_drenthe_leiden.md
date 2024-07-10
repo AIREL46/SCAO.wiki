@@ -190,13 +190,13 @@ Le patron, italien pure souche, me fait penser à Aristote Onassis. Il est petit
 
 [Crédit photo : Régis Leruste - De la gauche vers la droite : Han, Vim, Gwenola et Maguy](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe_a/resto_2.JPG)
 
-![Crédit photo : Régis Leruste - De la gauche vers la droite : ](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe_a/resto_3.JPG)
+![Crédit photo : Régis Leruste - De la gauche vers la droite : Han, Vim et Gwenola](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe_a/resto_3.JPG)
 
-[Crédit photo : Régis Leruste - De la gauche vers la droite : ](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe_a/resto_3.JPG)
+[Crédit photo : Régis Leruste - De la gauche vers la droite : Han, Vim et Gwenola](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe_a/resto_3.JPG)
 
-![Crédit photo : Régis Leruste - De la gauche vers la droite : ](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe_a/resto_4.JPG)
+![Crédit photo : Régis Leruste - De la gauche vers la droite : Kony, Tony et Hanneke](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe_a/resto_4.JPG)
 
-[Crédit photo : Régis Leruste - De la gauche vers la droite : ](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe_a/resto_4.JPG)
+[Crédit photo : Régis Leruste - De la gauche vers la droite : Kony, Tony et Hanneke](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe_a/resto_4.JPG)
 
 ## Mauritshuis à Den Haag le 13 juin 2024
 Aujourd’hui, pour la première fois, je suis allé au Mauritshuis à Den Haag. C’est un musée très ancien qui est resté dans son jus. Il est bien sûr intéressant pour y voir les tableaux de Vermeer, en particulier la jeune fille à la perle, la vue de Delft et Diane (à compléter). Également, on peut y voir des très beaux tableaux de Rembrandt ainsi qu’Adam et Ève de Broghel et Rubens.
