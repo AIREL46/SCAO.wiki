@@ -204,5 +204,18 @@ Le patron, italien pure souche, me fait penser à Aristote Onassis. Il est petit
 [Crédit photo : Régis Leruste - De la gauche vers la droite : Kony, Tony et Hanneke](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe_a/resto_4.JPG)
 
 ## Mauritshuis à Den Haag le 13 juin 2024
-Aujourd’hui, pour la première fois, je suis allé au Mauritshuis à Den Haag. C’est un musée très ancien qui est resté dans son jus. Il est bien sûr intéressant pour y voir les tableaux de Vermeer, en particulier la jeune fille à la perle, la vue de Delft et Diane (à compléter). Également, on peut y voir des très beaux tableaux de Rembrandt ainsi qu’Adam et Ève de Broghel et Rubens.
+Aujourd’hui, pour la première fois, je suis allé au Mauritshuis à Den Haag. C’est un musée très ancien qui est resté dans son jus. Il est bien sûr intéressant pour y voir les tableaux de Vermeer, en particulier la jeune fille à la perle, la vue de Delft et Diane (à compléter). Également, on peut y voir des très beaux tableaux de Rembrandt ainsi qu’Adam et Ève de Broghel et Rubens. Lors du printemps 2023, avec Gwenola, nous avons assisté à une série de conférences par Nathalie Galipeau dont j'ai fait le récit accessible par le lien suivant : [Vermeer](https://github.com/AIREL46/SCAO/wiki/atelier_v3a_carnet_voyages_2023_conference_vermeer), voici les principaux :
+
+![Source : Wikipédia - Johannes_Vermeer (1632-1675) - Diane et ses compagnes (vers 1653-1656) - Mauritshuis, La Haye](https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Johannes_Vermeer_-_Diana_and_her_Nymphs_-_406_-_Mauritshuis.jpg/640px-Johannes_Vermeer_-_Diana_and_her_Nymphs_-_406_-_Mauritshuis.jpg)
+
+[Source : Wikipédia - Johannes_Vermeer (1632-1675) - Diane et ses compagnes (vers 1653-1656) - Mauritshuis, La Haye](https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Johannes_Vermeer_-_Diana_and_her_Nymphs_-_406_-_Mauritshuis.jpg/640px-Johannes_Vermeer_-_Diana_and_her_Nymphs_-_406_-_Mauritshuis.jpg)
+
+![Source : Wikipédia - Johannes_Vermeer (1632-1675) - La jeune fille à la perle (1665) - Mauritshuis, La Haye](https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/1665_Girl_with_a_Pearl_Earring.jpg/640px-1665_Girl_with_a_Pearl_Earring.jpg)
+
+[Source : Wikipédia - Johannes_Vermeer (1632-1675) - La jeune fille à la perle (1665) - Mauritshuis, La Haye](https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/1665_Girl_with_a_Pearl_Earring.jpg/640px-1665_Girl_with_a_Pearl_Earring.jpg)
+
+![Source : Wikipédia - Johannes_Vermeer (1632-1675) - Vue de Delphes - Mauritshuis, La Haye](https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/View_of_Delft%2C_by_Johannes_Vermeer.jpg/640px-View_of_Delft%2C_by_Johannes_Vermeer.jpg)
+
+[Source : Wikipédia - Johannes_Vermeer (1632-1675) - Vue de Delphes - Mauritshuis, La Haye](https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/View_of_Delft%2C_by_Johannes_Vermeer.jpg/640px-View_of_Delft%2C_by_Johannes_Vermeer.jpg)
+
 
