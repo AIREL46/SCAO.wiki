@@ -38,6 +38,7 @@ Trois séjours distincts : chez caroline à Bondues, chez Luisa dans le Borinage
 Troisième séjour du voyage [Caro Borinage Luxembourg](https://github.com/AIREL46/SCAO/wiki/atelier_v2_carnet_voyages_2023_caro_borinage_luxembourg).
 ## 29 - [Expositions : Bruno Leruste - Jean Michel Basquiat - Andy Warhol - du 18 au 21/04/23](https://github.com/AIREL46/SCAO/wiki/atelier_v3_carnet_voyages_2023_expositions_bruno_basquiat_wharhol)
 
+## 29bis - [Saint-Nazaire - Vermeer](https://github.com/AIREL46/SCAO/wiki/atelier_v3a_carnet_voyages_2023_conference_vermeer) Printemps 2023
 ## 30 - [Saint-Nazaire - Coloscopie - du 11 au 12/05/23](https://github.com/AIREL46/SCAO/wiki/atelier_v4_carnet_voyages_2023_coloscopie)
 
 ## 31 - [Paris - Amsterdam - Dublin - du 17/05 au 04/06/23](https://github.com/AIREL46/SCAO/wiki/atelier_v5_carnet_voyages_2023_paris_amsterdam_dublin)
