@@ -145,7 +145,7 @@ Aujourd’hui, nous sommes dans le train à destination de Leiden ou se déroule
 
 ![source : Wikipédia - Canals in Leiden, Province of North Holland, Netherlands](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Leiden_Grachten_28.jpg/1280px-Leiden_Grachten_28.jpg)
 
-![source : Wikipédia - Canals in Leiden, Province of North Holland, Netherlands](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Leiden_Grachten_28.jpg/1280px-Leiden_Grachten_28.jpg)
+[source : Wikipédia - Canals in Leiden, Province of North Holland, Netherlands](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Leiden_Grachten_28.jpg/1280px-Leiden_Grachten_28.jpg)
 
 Aujourd’hui, nous suivons Han, notre guide, qui nous fait visité la ville, en commençant par le Singelpark, suivi d’un déjeuner sur la terrasse d’un restaurant et d’une promenade en bateau sur les canaux. En référence à Wikipédia, _Leyde est actuellement la quatrième ville de [Hollande-Méridionale](https://fr.wikipedia.org/wiki/Hollande-M%C3%A9ridionale) par sa population (après [Rotterdam](https://fr.wikipedia.org/wiki/Rotterdam), [La Haye](https://fr.wikipedia.org/wiki/La_Haye) et [Zoetermeer](https://fr.wikipedia.org/wiki/Zoetermeer)) et la vingt-et-unième au niveau national._ Historiquement, c’est une ville universitaire. C’est en son jardin botanique que fut plantée la première tulipe. Le centre-ville est exclusivement réservé aux piétons et aux cyclistes. Il y a beaucoup de terrasses en particulier aux bords des canaux. Une partie de la famille Van Gogh à habité Leiden.
 ### Le Singelpark (sépultures de la famille Van Gogh)
