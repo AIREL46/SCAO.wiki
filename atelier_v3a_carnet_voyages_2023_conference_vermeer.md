@@ -1,4 +1,5 @@
 # Vermeer (1632 - 1675)
+* Printemps 2023
 * Professeur : Nathalie Galipeau de l'UIA de St Nazaire
 * [Article Wikipédia](https://fr.wikipedia.org/wiki/Johannes_Vermeer)
 ## Diane et ses compagnes
