@@ -160,19 +160,19 @@ Comme c'était souvent le cas à cette époque, le nom s'écrivait de différent
 
 ![Source : https://www.begraafplaatsgroenesteeg.nl/N_B_personen/Van%20Gogh%20-%20artikel.pdf - Arbre généalogique descendant à partir du grand-père maternel de Vincent](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe_a/ag_grand_pere_mat_vincent.png)
 
-[Source : https://www.begraafplaatsgroenesteeg.nl/N_B_personen/Van%20Gogh%20-%20artikel.pdf - Arbre généalogique descendant à partir du grand-père maternel de Vincent](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe_a/ag_grand_pere_mat_vincent.png)
+[Source : https://www.begraafplaatsgroenesteeg.nl/N_B_personen/Van%20Gogh%20-%20artikel.pdf - **Arbre généalogique descendant à partir du grand-père maternel de Vincent**](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe_a/ag_grand_pere_mat_vincent.png)
 
 ![Source : https://www.begraafplaatsgroenesteeg.nl/N_B_personen/Van%20Gogh%20-%20artikel.pdf - Arbre généalogique descendant à partir du grand-père paternel de Vincent](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe_a/ag_grand_pere_pat_vincent.png)
 
-[Source : https://www.begraafplaatsgroenesteeg.nl/N_B_personen/Van%20Gogh%20-%20artikel.pdf - Arbre généalogique descendant à partir du grand-père paternel de Vincent](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe_a/ag_grand_pere_pat_vincent.png)
+[Source : https://www.begraafplaatsgroenesteeg.nl/N_B_personen/Van%20Gogh%20-%20artikel.pdf - **Arbre généalogique descendant à partir du grand-père paternel de Vincent**](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe_a/ag_grand_pere_pat_vincent.png)
 
 ![Source : https://www.begraafplaatsgroenesteeg.nl/N_B_personen/Van%20Gogh%20-%20artikel.pdf - Arbre généalogique descendant de la famille Van Gogh-Carbentus](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe_a/ag_famille_vincent.png)
 
-[Source : https://www.begraafplaatsgroenesteeg.nl/N_B_personen/Van%20Gogh%20-%20artikel.pdf - Arbre généalogique descendant de la famille Van Gogh-Carbentus](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe_a/ag_famille_vincent.png)
+[Source : https://www.begraafplaatsgroenesteeg.nl/N_B_personen/Van%20Gogh%20-%20artikel.pdf - **Arbre généalogique descendant de la famille Van Gogh-Carbentus**](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe_a/ag_famille_vincent.png)
 
 ![Source : https://www.begraafplaatsgroenesteeg.nl/N_B_personen/Van%20Gogh%20-%20artikel.pdf - Photo de Jo Bonger, épouse de Théo et belle-fille d'Anna, Anna et Vincent, petit-fils d'Anna](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe_a/ag_photo_anna_jo_vincent.png)
 
-[Source : https://www.begraafplaatsgroenesteeg.nl/N_B_personen/Van%20Gogh%20-%20artikel.pdf - Photo de Jo Bonger, épouse de Théo et belle-fille d'Anna, Anna et Vincent, petit-fils d'Anna](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe_a/ag_photo_anna_jo_vincent.png)
+[Source : https://www.begraafplaatsgroenesteeg.nl/N_B_personen/Van%20Gogh%20-%20artikel.pdf - **Photo de Jo Bonger, épouse de Théo et belle-fille d'Anna, Anna et Vincent, petit-fils d'Anna**](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe_a/ag_photo_anna_jo_vincent.png)
 
 ## Visite de l’exposition Matthew Wong au Van Gogh muséum d’Amsterdam le 12 juin 2024
 Aujourd’hui c’est la visite de l’exposition "Painting as a Last Resort (La peinture comme dernier recours)" de [Matthew Wong](https://en.wikipedia.org/wiki/Matthew_Wong) (1984-2019) au Van Gogh muséum d’Amsterdam. L'exposition explore l'œuvre de Matthew Wong et son lien artistique et personnel indéniable avec Vincent van Gogh. Wong a rapidement développé un style très personnel avec des peintures et des dessins exubérants et mystiques, acclamés dans le monde entier. Par suicide, les deux peintres sont morts jeunes, Vincent à 37 ans et Matthew Wong à 35 ans.
