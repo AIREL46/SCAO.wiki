@@ -251,3 +251,5 @@ Aujourd’hui, pour la première fois, je suis allé au Mauritshuis à Den Haag.
 ## Retour à Guérande et Saint-Molf le 14 juin 2024
 Hanneke et Han viennent nous chercher à l'hôtel et nous déposent à la gare de Leiden. Après adieux et remerciements, nous prenons un train pour l'aéroport de Schiphol. Un long périple pédestre nous attends pour tout d'abord nous affanchir des contrôles de sécurité. Ensuite rejoindre la porte de l'embarquement vers Nantes. Pour nous éviter de la fatigue, la prochaine fois, nous ferons appel à une voiturette électrique prévue à cet effet. Marie nous accueille à l'aéroport avec ma voiture et nous ramène en presqu'île de Guérande.
 
+En plus de l'agrément apporter par la recontre des amis de Gwenola, ce voyage a permis d'enrichir ma connaissance de Vincent, de découvrir la province de la Drenthe et sa quiètude, où il a séjourné. 
+
