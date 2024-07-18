@@ -257,4 +257,4 @@ En plus de l'agrément apporter par la recontre des amis de Gwenola, ce voyage a
 
 ![Crédit photo : Rob Dammers](https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Varsseveld_Arriva_GTW_373_naar_Winterswijk_%2832723131957%29.jpg/1920px-Varsseveld_Arriva_GTW_373_naar_Winterswijk_%2832723131957%29.jpg)
 
-[Crédit photo : Rob Dammers](https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Varsseveld_Arriva_GTW_373_naar_Winterswijk_%2832723131957%29.jpg/1920px-Varsseveld_Arriva_GTW_373_naar_Winterswijk_%2832723131957%29.jpg)
+[Crédit photo : Rob Dammers - Vue de Varsseveld (Oude IJsselstreek)](https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Varsseveld_Arriva_GTW_373_naar_Winterswijk_%2832723131957%29.jpg/1920px-Varsseveld_Arriva_GTW_373_naar_Winterswijk_%2832723131957%29.jpg)
