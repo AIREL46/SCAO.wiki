@@ -26,9 +26,9 @@ En dehors du fait que nous avons atterri dans un très joli village, il nous fau
 ## Location des vélos et découverte de la Drenthe le 05 juin 2024
 Ce matin, Youp nous a emmené à Westerbork pour louer des vélos électriques. Par ce moyen nous allons pouvoir faire nos approvisionnements de nourriture et effectuer nos différents déplacements, en particulier à Nieuw-Amsterdam pour y visiter la maison Van Gogh. Witteveen est un petit hameau de quelques centaines d'habitants. Il n’y a aucun commerce ni café, ni restaurant. Nous sommes allés nous promener dans la forêt jusqu’aux abords d’un petit lac. La tiny house que nous occupons est proche de l’église du dimanche habitée par nos hôtes, Aleid et Youp. Anciennement, elle était une école où le catéchisme était enseigné. Aujourd'hui réaménagée, elle comporte dès sont entrée la salle de bains et les toilettes. Ensuite une grande salle de quarante mètres carrés constitue la pièce de vie avec : cuisine, coin télévision, table pour les repas et les lits. Elle est ouverte sur la verdure, le jardin et la forêt par de nombreuses fenêtres. L’endroit bénéficie d’un calme absolu propice au recueillement et au repos. Les paysages sont magnifiques et la végétation est belle et d’une fraîcheur inouïe.
 
-![crédit photo : Régis Leruste - Décor de pièce de vie de la tiny house à Witteveen](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe_a/witteveen.JPG)
+![crédit photo : Régis Leruste - Décor de la pièce de vie de la tiny house à Witteveen](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe_a/witteveen.JPG)
 
-[crédit photo : Régis Leruste - Décor de pièce de vie de la tiny house à Witteveen](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe_a/witteveen.JPG)
+[crédit photo : Régis Leruste - Décor de la pièce de vie de la tiny house à Witteveen](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe_a/witteveen.JPG)
 ## La maison Van Gogh à Nieuw-Amsterdam le 06 juin 2024
 
 ![Crédit photo : Régis Leruste - Panneau indicateur de l'un des trois circuits cycliste Van Gogh](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe_a/v_v_g_fietsroute.JPG)
@@ -49,9 +49,9 @@ Je suis accueilli par Leslie, une charmante jeune-femme. Elle me parle de Vincen
 
 Un mois après mon passage à Niew-Amsterdam, j'ai reçu un SMS d’Hanneke m'indiquant l'installation récente d'une nouvelle statue de Vincent à Niew-Amsterdam. Cette statue a été commandée à l'approche de l'exposition "Travel with Vincent" à Assen à laquelle j'ai participé en décembre 2023. Je n'étais pas du tout au courant de l'existence de cette statue dont je n'ai pas entendu parlé ni à Assen, ni à Niew-Amsterdam. Voici le lien communiqué par Hanneke pour accéder à l'article en néerlandais qui en parle : [Standbeeld Van Gogh krijgt vaste plek in Drenthe](https://nos.nl/artikel/2527677-standbeeld-van-gogh-krijgt-vaste-plek-in-drenthe), voici la photo de la statue :
 
-![source : website van NOS - Statue de Vincent Van Gogh (2023)](https://cdn.nos.nl/image/2024/07/06/1105109/1024x576a.jpg)
+![Source : website van NOS - Statue de Vincent Van Gogh (2023)](https://cdn.nos.nl/image/2024/07/06/1105109/1024x576a.jpg)
 
-[source : website van NOS - Statue de Vincent Van Gogh (2023)](https://cdn.nos.nl/image/2024/07/06/1105109/1024x576a.jpg)
+[Source : website van NOS - Statue de Vincent Van Gogh (2023)](https://cdn.nos.nl/image/2024/07/06/1105109/1024x576a.jpg)
 
 ## Expositions Frans Hals et Vincent Van Gogh au Rijksmuseum d'Amsterdam avec Hanneke et Han le 07 juin 2024
 
@@ -118,9 +118,9 @@ Le musée présente une collection d’objets ayant appartenu aux déportés jui
 
 [Crédit photo : Régis Leruste - Camp de Westerbrok - Plaque signalétique du wagon](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe_a/wagon_plaque.JPG)
 
-![source : Wikipédia - General map of deportation routes and camps](https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/WW2-Holocaust-Europe-2007Borders.png/1024px-WW2-Holocaust-Europe-2007Borders.png)
+![Source : Wikipédia - General map of deportation routes and camps](https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/WW2-Holocaust-Europe-2007Borders.png/1024px-WW2-Holocaust-Europe-2007Borders.png)
 
-[source : Wikipédia - General map of deportation routes and camps](https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/WW2-Holocaust-Europe-2007Borders.png/1024px-WW2-Holocaust-Europe-2007Borders.png)
+[Source : Wikipédia - General map of deportation routes and camps](https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/WW2-Holocaust-Europe-2007Borders.png/1024px-WW2-Holocaust-Europe-2007Borders.png)
 
 La carte générale des camps allemands dans le cadre de la « [Solution finale](https://fr.wikipedia.org/wiki/Shoah) », nous renseigne des différents camps d'extermination, en particulier celui de [Cluj Napoca](https://fr.wikipedia.org/wiki/Cluj-Napoca) en Roumanie, ville d'origine d'Edina Czedula, ma belle-fille. Cette carte provient de l'article Wikipedia.en intitulé [Holocaust train](https://en.wikipedia.org/wiki/Holocaust_train?oldid=723060427). Cet article parle de la Roumanie mais le camp de Cluj n'est jamais évoqué.
 
@@ -200,7 +200,7 @@ Le soleil occupe une large place sur le tableau qui est à la limite du figurati
 
 [Crédit photo : Régis Leruste - Mattew Wong (1984-2019) - Le voyage de retour, le matin (2017) - Exposition temporaire au Van Gogh Museum d'Amsterdam](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe_a/wong_tableau.JPG)
 
-Il s’agit d’un triptyque (matin, midi et soir), une barque à voile : le matin, le midi et le soir : le ciel est rouge-orangé, le soleil est rouge-orangé, la mer est de la même couleur que le soleil mais le mouvement de brosse est différent, en cercles, rayonnements et ondulations.
+Il s’agit d’un triptyque, une barque à voile : le matin, le midi et le soir. Sur celui du matin, le ciel est rouge-orangé, le soleil est rouge-orangé, la mer est de la même couleur que le soleil mais le mouvement de brosse est différent, en cercles, rayonnements et ondulations.
 ### Path of the sea (2019)
 
 ![Source : vangoghmuseum.nl - Matthew Wong (Canadian, 1984–2019) - Path of the sea (2019)](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe_a/path_of_the_sea.png)
@@ -208,6 +208,13 @@ Il s’agit d’un triptyque (matin, midi et soir), une barque à voile : le mat
 [Source : vangoghmuseum.nl - Matthew Wong (Canadian, 1984–2019) - Path of the sea (2019)](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe_a/path_of_the_sea.png)
 
 Le commissaire de l’exposition nous invite à regarder ce tableau en silence. Il faut le regarder posément en attendant le moment où il commence à vous parler. Pour vous aider à comprendre son langage, il convient de détailler le contenu de sa composition. Le contenu du message n’est pas forcément intelligible, il convient seulement de l’imprimer dans un coin de votre tête. C’est comme le fiacre de Vincent, il pourra servir par ailleurs, pour vous ou pour les autres.
+
+Pour conclure cette exposition, Nous pouvons nous attarder sur un texte de la main de Mattew Wong :
+
+![Crédit photo : Régis Leruste - Matthew Wong was a cultural omnivore](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe_a/wong_texte.JPG)
+
+![Crédit photo : Régis Leruste - Matthew Wong was a cultural omnivore](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe_a/wong_texte.JPG)
+
 ### Mangeurs de pommes de terres
 ![Source : Noordbrabantsmuseum - Vincent Van Gogh (1853-1890) - Tête de femme (Gordina de Groot), (1885) - Collection privée](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe_a/gordina_de_grotte.png)
 
@@ -221,7 +228,7 @@ Gwenola qui a vécu un peu plus de trente ans aux Pays-Bas a décidé de réunir
 
 [Crédit photo : Régis Leruste - Fresque inspirée de la peinture de Vincent](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe_a/resto_1.JPG)
 
-Le patron, italien pure souche, me fait penser à Aristote Onassis. Il est petit, nerveux, souriant et très affairé. Il se déplace à toute vitesse dans la salle en essayant de contenter au mieux sa clientèle, il est secondé par un grand jeune-homme qui se tient principalement au bar et une jeune-femme déléguée à une autre partie de la salle. À notre arrivée, le restaurant est déjà plein, il ne faut pas oublier qu'aux Pays-Bas, les repas du soir sont servis à partir de 17h30. Les invités de Gwenola sont attablés. Les retrouvailles sont chaleureuses. Tony et Vim, Hanneke et Han, Maguy, Kony, avec Gwenola et Régis, nous sommes huit, belle tablée ! Avec son grand sourire, le patron nous aide dans l'établissement de la commande. Avec Han, je m'occupe de celle du vin, un Bourgogne qui satisfera tout le monde de l'apéro au dessert. Les verres sont pleins, les conversations s'animent. L'attente des plats est importante. Au long du repas, par deux fois, auprès du patron, tout en faisant un clin d’œil complaisant à Gwenola, je commande une bouteille supplémentaire. Pour faciliter la conversation des permutations d'emplacement sont envisagées. Également, je m'assois à côté de Maguy. Elle en profite pour me remercier car mes questions sur Vincent ont fini par mettre en évidence un fait marquant. Anna, la mère de Vincent, peu après la mort de son mari pasteur (décédé au début du printemps 1885) affecté dans le Brabant septentrional, quitte [Nuenen](https://fr.wikipedia.org/wiki/Nuenen), à proximité d'Eindhoven, pour venir habiter Leiden où habite déjà sa fille également prénommée Anna. Elle est accompagnée de ses jeunes enfants, Wil et Cor. Elle revient à proximité de ses origines, elle est issue d'une famille bourgeoise de la ville de la Haye. Elle n'a jamais vraiment apprécié la vie dans le Brabant. À ce moment (à la fin de l'année 1885), le quartier général de la famille Van Gogh devient Leiden. Vincent en parle dans ses lettres. Avec Hanneke et Han, nous l'avons constaté lors de la visite du cimetière Groenesteeg sur le parcours du Singelpark. Nous y découvrons les sépultures d'Anna ainsi que d'autres membres de la famille de Vincent. Après trois bonnes heures le repas se termine sur une note de gaîté. Nous nous sommes régalés, avec la dorade en ce qui me concerne. Merci à Gwenola de son excellente initiative et sa parfaite organisation. Voici les photos que j'ai prises lors cette soirée, elles ne sont pas excellentes mais ont le mérite d'exister.
+Le patron, italien pure souche, me fait penser à Aristote Onassis. Il est petit, nerveux, souriant et très affairé. Il se déplace à toute vitesse dans la salle en essayant de contenter au mieux sa clientèle, il est secondé par un grand jeune-homme qui se tient principalement au bar et une jeune-femme déléguée à une autre partie de la salle. À notre arrivée, le restaurant est déjà plein, il ne faut pas oublier qu'aux Pays-Bas, les repas du soir sont servis à partir de 17h30. Les invités de Gwenola sont attablés. Les retrouvailles sont chaleureuses. Tony et Vim, Hanneke et Han, Maguy, Kony, avec Gwenola et Régis, nous sommes huit, belle tablée ! Avec son grand sourire, le patron nous aide dans l'établissement de la commande. Avec Han, je m'occupe de celle du vin, un Bourgogne qui satisfera tout le monde de l'apéro au dessert. Les verres sont pleins, les conversations s'animent. L'attente des plats est importante. Au long du repas, par deux fois, auprès du patron, tout en faisant un clin d’œil complaisant à Gwenola, je commande une bouteille supplémentaire. Pour faciliter la conversation des permutations d'emplacement sont envisagées. Également, je m'assois à côté de Maguy. Elle en profite pour me remercier car mes questions sur Vincent ont fini par mettre en évidence un fait marquant. Anna, la mère de Vincent, peu après la mort de son mari pasteur (décédé au début du printemps 1885) affecté dans le Brabant septentrional, quitte [Nuenen](https://fr.wikipedia.org/wiki/Nuenen), à proximité d'Eindhoven, pour venir habiter Leiden où habite déjà sa fille également prénommée Anna. Elle est accompagnée de ses jeunes enfants, Wil et Cor. Elle revient à proximité de ses origines, elle est issue d'une famille bourgeoise de la ville de La Haye. Elle n'a jamais vraiment apprécié la vie dans le Brabant. À ce moment (dans le courant de l'année 1885), le quartier général de la famille Van Gogh devient Leiden. Vincent en parle dans ses lettres. Avec Hanneke et Han, nous l'avons constaté lors de la visite du cimetière Groenesteeg sur le parcours du Singelpark. Nous y découvrons les sépultures d'Anna ainsi que d'autres membres de la famille de Vincent. Après trois bonnes heures le repas se termine sur une note de gaîté. Nous nous sommes régalés, avec la dorade en ce qui me concerne. Merci à Gwenola de son excellente initiative et sa parfaite organisation. Voici les photos que j'ai prises lors cette soirée, elles ne sont pas excellentes mais ont le mérite d'exister.
 
 ![Crédit photo : Régis Leruste - De la gauche vers la droite : Han, Vim, Gwenola et Maguy](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe_a/resto_2.JPG)
 
