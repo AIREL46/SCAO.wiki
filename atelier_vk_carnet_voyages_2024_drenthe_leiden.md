@@ -213,7 +213,7 @@ Pour conclure cette exposition, Nous pouvons nous attarder sur un texte de la ma
 
 ![Crédit photo : Régis Leruste - Matthew Wong was a cultural omnivore](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe_a/wong_texte.JPG)
 
-![Crédit photo : Régis Leruste - Matthew Wong was a cultural omnivore](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe_a/wong_texte.JPG)
+[Crédit photo : Régis Leruste - Matthew Wong was a cultural omnivore](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe_a/wong_texte.JPG)
 
 ### Mangeurs de pommes de terres
 ![Source : Noordbrabantsmuseum - Vincent Van Gogh (1853-1890) - Tête de femme (Gordina de Groot), (1885) - Collection privée](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe_a/gordina_de_grotte.png)
