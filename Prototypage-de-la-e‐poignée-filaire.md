@@ -46,3 +46,24 @@ Cette esquise est réalisée à partir des fichiers suivants :
 ##### Tests des leds :
 * Appliquer 3.3V en D5 -> Allumage de la diode D1 verte
 * Appliquer 3.3V en D6 -> Allumage de la diode D4 jaune
+* Appliquer 3.3V en D7 -> Allumage de la diode D3 rouge
+* Appliquer 3.3V en A4 -> Allumage de la diode D2 bleue
+##### Tests de la connectique Ethernet
+* itc en 7 -> A5
+* cde relais en 8 -> A3
+* P230V en 6 -> A6
+* 5V en 5 -> 5V
+* Reset en 4 -> Reset
+* GND en 3 -> 
+* VCC en 2 -> 3.3V
+* GND en 1
+##### Tests de l'interface thermomêtre
+* Vérifier la continuité entre le 2 de J1 et D3
+* Mesurer entre le 2 et le 3 de J1 la présence d'une résistance de 4.7 Kohms
+##### Tests du 5V
+* Appliquer 5V
+* mesurer la tension sur A1
+##### Tests du 3.3V
+* Appliquer 3.3V
+* mesurer la tension sur A0
+* mesurer la tension sur le 3 de J1.
