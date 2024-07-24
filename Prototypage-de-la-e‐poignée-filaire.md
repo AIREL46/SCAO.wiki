@@ -36,3 +36,7 @@ Cette esquise est réalisée à partir des fichiers suivants :
 ![Interface speaker](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-wifi/b_speaker.png)
 [Interface speaker](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-wifi/b_speaker.png)
 
+### Réalisation et test du Shield du MKR wifi 1010
+![Crédit photo : Régis Leruste - Shield du MKR wifi 1010 - Version filaire](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-filaire/shield_mkr_wifi_1010.JPG)
+
+[Crédit photo : Régis Leruste - Shield du MKR wifi 1010 - Version filaire](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-filaire/shield_mkr_wifi_1010.JPG)
