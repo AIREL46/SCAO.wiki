@@ -44,26 +44,27 @@ Cette esquise est réalisée à partir des fichiers suivants :
 
 #### Tests du circuit nu :
 ##### Tests des leds :
-* Appliquer 3.3V en D5 -> Allumage de la diode D1 verte
-* Appliquer 3.3V en D6 -> Allumage de la diode D4 jaune
-* Appliquer 3.3V en D7 -> Allumage de la diode D3 rouge
-* Appliquer 3.3V en A4 -> Allumage de la diode D2 bleue
-##### Tests de la connectique Ethernet
-* itc en 7 -> A5
-* cde relais en 8 -> A3
-* P230V en 6 -> A6
-* 5V en 5 -> 5V
-* Reset en 4 -> Reset
-* GND en 3 -> 
-* VCC en 2 -> 3.3V
-* GND en 1
+* Appliquer 3.3V en D5 → Allumage de la diode D1 verte → OK
+* Appliquer 3.3V en D6 → Allumage de la diode D4 jaune → OK
+* Appliquer 3.3V en D7 → Allumage de la diode D3 rouge → OK
+* Appliquer 3.3V en A4 → Allumage de la diode D2 bleue → OK
+##### Tests de la connectique Ethernet (Prise RJ45 câblée en T568B)
+* 1 GND (blanc-orange) → OK
+* 2 VCC → 3.3V (orange) → OK
+* 3 GND (blanc-vert) → OK
+* 4 Reset → Reset (bleu) → OK
+* 5 5V → 5V (blanc-bleu) → OK
+* 6 P230V → A6 (vert) → OK
+* 7 itc → A5 (blanc-marron) → OK
+* 8 cde relais  → A3 (marron) → OK
+
 ##### Tests de l'interface thermomêtre
-* Vérifier la continuité entre le 2 de J1 et D3
-* Mesurer entre le 2 et le 3 de J1 la présence d'une résistance de 4.7 Kohms
+* Vérifier la continuité entre le 2 de J1 et D3 → OK
+* Mesurer entre le 2 et le 3 de J1 la présence d'une résistance de 4.7 Kohms  → 4.671 kohms
 ##### Tests du 5V
-* Appliquer 5V
-* mesurer la tension sur A1
+* Appliquer 5V 
+* mesurer la tension sur A1 → 2.491 V (pour une valeur théorique de 2.5 V)
 ##### Tests du 3.3V
-* Appliquer 3.3V
-* mesurer la tension sur A0
-* mesurer la tension sur le 3 de J1.
+* Appliquer 3.3V 
+* mesurer la tension sur A0 → 1.649 V (pour une valeur théorique de 1.65 V)
+* mesurer la tension sur le 3 de J1. → 3.291 V (pour une valeur théorique de 3.3 V).
