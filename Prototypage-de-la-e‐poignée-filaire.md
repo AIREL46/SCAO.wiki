@@ -68,3 +68,8 @@ Cette esquise est réalisée à partir des fichiers suivants :
 * Appliquer 3.3V 
 * mesurer la tension sur A0 → 1.649 V (pour une valeur théorique de 1.65 V)
 * mesurer la tension sur le 3 de J1. → 3.291 V (pour une valeur théorique de 3.3 V).
+### Assemblage de la e-poignée filaire
+
+![Assemblage de la e-poignée filaire - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-filaire/e-p-filaire.JPG)
+
+[Assemblage de la e-poignée filaire - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-filaire/e-p-filaire.JPG)
