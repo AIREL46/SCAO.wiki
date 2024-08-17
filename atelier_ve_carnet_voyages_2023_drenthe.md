@@ -45,7 +45,7 @@ _Vincent tente alors de persuader Théo, qui a des soucis professionnels à Pari
 _Au début du mois de novembre, le temps tourne à la pluie et au froid. Vincent ne peut plus peindre en plein air. Il tombe malade. À son sentiment de solitude s'ajoute une grande anxiété. Il se sent "absolument coupé du monde extérieur", comme il l'écrit à Théo. Il faut qu'il quitte la Drenthe. "Mon voyage a commencé par une promenade de plus de six heures - le plus souvent à travers la bruyère - en direction de Hoogeveen", explique-t-il à Théo. "c'était une après-midi de tempête, sous la pluie et la neige". À Hoogeveen, il prend un train pour Utrecht, où il attrape une correspondance vers le Brabant. Vincent retourne chez ses parents, qui ont entre-temps emménagé à Nuenem._ 
 
 
-Les quatre tableaux les plus connus de cette période sont :
+## Les tableaux les plus connus de cette période sont :
 * Deux femmes dans la lande :
 
 ![Source Wikimédia - Vincent van Gogh (1853-1890) - Deux femmes dans la lande - Octobre 1883 - Amsterdam Van Gogh Museum](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe/Twee_vrouwen_in_het_veen_-_s0129V1962_-_Van_Gogh_Museum.jpg)
@@ -69,7 +69,11 @@ Les quatre tableaux les plus connus de cette période sont :
 
 [Source : Wikiart.org - Vincent van Gogh (1853-1890) - Draw-bridge in Nieuw-Amsterdam - Octobre 1883 - Groninger Museum, Groningen, Netherlands](https://uploads7.wikiart.org/images/vincent-van-gogh/drawbridge-in-nieuw-amsterdam-1883(1).jpg!Large.jpg)
 
-![](https://i.regiogroei.cloud/485cde47-3a6c-34d4-a2a6-795a52a83256.jpg?width=1104&height=620&aspect_ratio=1104:620&cb=12e509eddb0cb46a4480a86f7cb75bcd)
+![Vincent Van Gogh (1853-1890) - Aquarelle "Paysage avec une ferme" (1883) - Drents museum, Assen](https://i.regiogroei.cloud/485cde47-3a6c-34d4-a2a6-795a52a83256.jpg?width=1104&height=620&aspect_ratio=1104:620&cb=12e509eddb0cb46a4480a86f7cb75bcd)
+
+[Vincent Van Gogh (1853-1890) - Aquarelle "Paysage avec une ferme" (1883) - Drents museum, Assen](https://i.regiogroei.cloud/485cde47-3a6c-34d4-a2a6-795a52a83256.jpg?width=1104&height=620&aspect_ratio=1104:620&cb=12e509eddb0cb46a4480a86f7cb75bcd)
+
+C'est un SMS D'Hanneke en date du 16 août 2024 qui m'a fait découvrir cette aquarelle. Ce SMS contenait le lien de la [rtv Drenthe](https://www.rtvdrenthe.nl/) : ["Paysage avec une ferme"](https://www.rtvdrenthe.nl/nieuws/16750874/van-gogh-schilderij-maakt-in-september-rondreis-door-drenthe). Cette aquarelle, je l'avais sans doute vue lors de l'exposition "Travelling with Vincent" mais sans y prêter trop attention. Elle a été achetée en juin 2024 et fera le tour de la Drenthe en septembre de cette même année. A l'image de Vincent qui a sillonné cette province à l'automne 1883, l'oeuvre voyage dans différents endroits : Eelde, Niew-Amsterdam, Hoogeveen, etc. Elle a été achetée à des canadiens pour 2,4 M€. 
 
 
 ## Mercredi 13 décembre 2023
