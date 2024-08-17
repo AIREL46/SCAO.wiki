@@ -69,6 +69,8 @@ Les quatre tableaux les plus connus de cette période sont :
 
 [Source : Wikiart.org - Vincent van Gogh (1853-1890) - Draw-bridge in Nieuw-Amsterdam - Octobre 1883 - Groninger Museum, Groningen, Netherlands](https://uploads7.wikiart.org/images/vincent-van-gogh/drawbridge-in-nieuw-amsterdam-1883(1).jpg!Large.jpg)
 
+![](https://i.regiogroei.cloud/485cde47-3a6c-34d4-a2a6-795a52a83256.jpg?width=1104&height=620&aspect_ratio=1104:620&cb=12e509eddb0cb46a4480a86f7cb75bcd)
+
 
 ## Mercredi 13 décembre 2023
 Marie me dépose à l'aéroport de Nantes où je prends un vol à destination de Schiphol, aéroport d'Amsterdam. De là, la liaison ferroviaire est immédiate et je me retrouve  à bord d'un train inter-cités à destination d'Assen. De la fenêtre du train, j'aperçois une campagne désertique entrecoupée de canaux. Quelques éoliennes rappellent que nous sommes au 21ème siècle. La terre regorge d'eau. Les canaux sont à leur plus haut niveau. Les couleurs sont variables : du vert, du jaune, du brun. Par-ci, par-là, quelques animaux, des moutons en particulier, s'alimentent avec ce que la végétation leur donne. Tantôt des terres inondées embellissent le paysage. Le train a du retard, la correspondance à [Zwolle](https://en.wikipedia.org/wiki/Zwolle) prévoit 2 minutes pour effectuer le changement, dans les faits, 45 secondes suffiront car les quais sont en vis-à-vis. Le paysage reste inchangé, nous pénétrons dans la province de la Drenthe et la nuit commence à tomber. Assen est proche, les éclairages s'allument.
