@@ -73,3 +73,5 @@ Cette esquise est réalisée à partir des fichiers suivants :
 ![Assemblage de la e-poignée filaire - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-filaire/e-p-filaire.JPG)
 
 [Assemblage de la e-poignée filaire - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-filaire/e-p-filaire.JPG)
+
+Avant de tester l'assemblage, je fais la [Mise à niveau d'Ubuntu de la 20.04 LTS la 24.04 LTS](https://archive.fablabo.net/wiki/Atelier_logiciel#Mise_.C3.A0_niveau_d.27Ubuntu_de_la_version_20.04_LTS_.C3.A0_la_version_24.04_LTS) ainsi que l'installation des logiciels dont l'Arduino IDE sur l'ordinateur de l'atelier salon. Ensuite, je connecte la plateforme MKR wifi 1010 montée sur le shield. C'est là que je m'aperçois d'une erreur de ma part concernant l'orientation de la plateforme. Pour fonctionner correctement, elle nécessite une rotation de 180°. cette erreur devra être corrigée, par contre, les tests peuvent continuer en montant correctement la plateforme. L'étape suivante est le test du thermomètre digital D18B20.
