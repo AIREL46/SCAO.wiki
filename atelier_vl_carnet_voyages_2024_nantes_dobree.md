@@ -1,5 +1,9 @@
 # Le voyage
-![Source : https://www.levoyageanantes.fr - Fitzcarraldo](https://www.levoyageanantes.fr/wp-content/uploads/2024/05/header-Henrique-Oliveira.-Le-reve-de-Fitzcarraldo-place-Graslin-Le-Voyage-a-Nantes-2024-%C2%A9-Martin-Argyroglo-LVAN-1800x753.jpg)
+Chaque année durant la période estivale, la ville de Nantes organise son [Voyage à Nantes](https://www.levoyageanantes.fr). Les activités proposées sont multiples : arpenter la ligne verte, visiter les musées, les chambres d'artistes, admirer les fontaines Wallace, se détendre au jardin des plantes. Le décor de la place Gralin est inspiré du personnage de [Carlos Fermín Fitzcarrald](https://fr.wikipedia.org/wiki/Carlos_Fitzcarrald) qui lui-même inpiré [le film allemand Fitzcarraldo](https://fr.wikipedia.org/wiki/Fitzcarraldo) du cinéaste [Werner Herzog](https://fr.wikipedia.org/wiki/Werner_Herzog).
+![Source : https://www.levoyageanantes.fr - Le rêve de Fitzcarraldo](https://www.levoyageanantes.fr/wp-content/uploads/2024/05/header-Henrique-Oliveira.-Le-reve-de-Fitzcarraldo-place-Graslin-Le-Voyage-a-Nantes-2024-%C2%A9-Martin-Argyroglo-LVAN-1800x753.jpg)
+
+[Source : https://www.levoyageanantes.fr - Le rêve de Fitzcarraldo](https://www.levoyageanantes.fr/wp-content/uploads/2024/05/header-Henrique-Oliveira.-Le-reve-de-Fitzcarraldo-place-Graslin-Le-Voyage-a-Nantes-2024-%C2%A9-Martin-Argyroglo-LVAN-1800x753.jpg)
+
 ![Billet SNCF](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/nantes_dobree/sncf.png)
 
 # Musée Dobrée
