@@ -12,7 +12,7 @@ Pour nous rendre à Nantes, Gwenola et Régis découvrent une offre originale de
 [Forfait libre circulation SNCF](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/nantes_dobree/sncf.png)
 
 # Musée Dobrée
-La visite du [musée Dobrée]() est la motivation principale de notre voyage. Il est situé place Jean V (duc de Bretagne). Cette place que j'ai connue crasseuse dans les années 1990 est maintenant sérieusement restaurée. La circulation des voitures est restreinte à une voie unique à vitesse réduite. Quel progrès ! Le musée est contitué d'un ensemble composé du bâtiment Voltaire, du manoir de la Touche et du palais Dobrée. L'ensemble se situe au milieu de jardins.
+La visite du [musée Dobrée]() est la motivation principale de notre voyage. Il est situé place Jean V (duc de Bretagne). Cette place que j'ai connue crasseuse dans les années 1990 est maintenant sérieusement restaurée. La circulation des voitures est restreinte à une voie unique à vitesse réduite. Quel progrès ! Le musée est contitué d'un ensemble composé du bâtiment Voltaire, du manoir de la Touche et du palais Dobrée. Cet ensemble se situe au milieu de jardins.
 ![Musée Dobrée](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/nantes_dobree/maison_dobree.png)
 
 [Musée Dobrée](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/nantes_dobree/maison_dobree.png)
