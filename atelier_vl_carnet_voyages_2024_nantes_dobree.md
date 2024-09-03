@@ -19,8 +19,10 @@ La visite du [musée Dobrée](https://fr.wikipedia.org/wiki/Mus%C3%A9e_d%C3%A9pa
 
 [Crédit photo : Régis Leruste - Palais Dobrée](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/nantes_dobree/maison_dobree.JPG)
 
-![Crédit photo : Régis Leruste - Buste de Thomas Dobrée](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/nantes_dobree/buste_dobree.JPG)
 ## Thomas Dobrée
+
+![Crédit photo : Régis Leruste - Buste de Thomas Dobrée](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/nantes_dobree/buste_dobree.JPG)
+
 [Crédit photo : Régis Leruste - Buste de Thomas Dobrée](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/nantes_dobree/buste_dobree.JPG)
 ## Les collections
 # Place Gralin
