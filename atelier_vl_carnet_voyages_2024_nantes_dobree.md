@@ -14,15 +14,15 @@ Pour nous rendre à Nantes, Gwenola et Régis découvrent une offre originale de
 Pour nous rendre au musée Dobrée, nous prenons le tramway jusque la médiathèque. Il est propre, confortable, gratuit le week-end et les places assises sont faciles à trouver. 
 
 # Musée Dobrée
-La visite du [musée Dobrée](https://fr.wikipedia.org/wiki/Mus%C3%A9e_d%C3%A9partemental_Thomas-Dobr%C3%A9e) est la motivation principale de notre voyage. Il est situé place Jean V (duc de Bretagne). Cette place que j'ai connue crasseuse dans les années 1990 est maintenant sérieusement restaurée. La circulation des voitures est restreinte à une voie unique à vitesse réduite. Quel progrès !  Après dix ans de fermeture pour restructuration et agrandissement le [musée Dobrée](https://metropole.nantes.fr/actualites/2024/culture-loisirs-patrimoine/musee-dobree-annonce-reouverture) a inauguré son ouverture le 18 mai 2024. Le musée est aujourd'hui constitué d'un ensemble composé du bâtiment Voltaire, du manoir de la Touche et du palais Dobrée. Cet ensemble se situe au milieu de jardins.
+La visite du [musée Dobrée](https://fr.wikipedia.org/wiki/Mus%C3%A9e_d%C3%A9partemental_Thomas-Dobr%C3%A9e) est la motivation principale de notre voyage. Il est situé place Jean V (duc de Bretagne). Cette place que j'ai connue crasseuse dans les années 1990 est maintenant sérieusement restaurée. La circulation des voitures est restreinte à une voie unique à vitesse réduite. Quel progrès !  Après dix ans de fermeture pour restructuration et agrandissement le [musée Dobrée](https://metropole.nantes.fr/actualites/2024/culture-loisirs-patrimoine/musee-dobree-annonce-reouverture) a inauguré son ouverture le 18 mai 2024. Le musée est aujourd'hui constitué d'un ensemble composé du bâtiment Voltaire, du manoir de la Touche et du palais Dobrée. Cet ensemble se situe au milieu de jardins. + détail des bâtiments
 ![Crédit photo : Régis Leruste - Palais Dobrée](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/nantes_dobree/maison_dobree.JPG)
 
 [Crédit photo : Régis Leruste - Palais Dobrée](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/nantes_dobree/maison_dobree.JPG)
 
 ![Crédit photo : Régis Leruste - Buste de Thomas Dobrée](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/nantes_dobree/buste_dobree.JPG)
-
-[Crédit photo : Régis Leruste - Buste de Thomas Dobree](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/nantes_dobree/buste_dobree.JPG)
-
+## Thomas Dobrée
+[Crédit photo : Régis Leruste - Buste de Thomas Dobrée](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/nantes_dobree/buste_dobree.JPG)
+## Les collections
 # Place Gralin
 ![Crédit photo : Régis Leruste - Place Gralin](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/nantes_dobree/gralin.JPG)
 
