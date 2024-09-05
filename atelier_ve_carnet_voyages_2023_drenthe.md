@@ -70,7 +70,7 @@ _Au début du mois de novembre, le temps tourne à la pluie et au froid. Vincent
 [Source : Wikiart.org - Vincent van Gogh (1853-1890) - Draw-bridge in Nieuw-Amsterdam - Octobre 1883 - Groninger Museum, Groningen, Netherlands](https://uploads7.wikiart.org/images/vincent-van-gogh/drawbridge-in-nieuw-amsterdam-1883(1).jpg!Large.jpg)
 
 ## SMS D'Hanneke
-Un premier SMS d'Hanneke du 08 août 2024 m'informe par l'intermédiaire d'un article de la [rtv Drenthe](https://www.rtvdrenthe.nl/) accessible par le lien [une multitude de tournesols](https://www.rtvdrenthe.nl/nieuws/16724162/nieuw-amsterdam-veenoord-bloeit-nog-steeds-dankzij-vincent-van-gogh) qu'à Nieuw-Amsterdam, devant l'ancien silo à grains, d'une multitude de tournesols en fleurs et que sur ce sur ce silo a été reproduit le pont que Vincent a peint durant son séjour en 1883.
+Un premier SMS d'Hanneke du 08 août 2024 m'informe par l'intermédiaire d'un article de la [rtv Drenthe](https://www.rtvdrenthe.nl/) accessible par le lien [une multitude de tournesols](https://www.rtvdrenthe.nl/nieuws/16724162/nieuw-amsterdam-veenoord-bloeit-nog-steeds-dankzij-vincent-van-gogh) qu'à Nieuw-Amsterdam, devant l'ancien silo à grains, d'une multitude de tournesols en fleurs et que sur ce silo a été reproduit le pont que Vincent a peint durant son séjour en 1883.
 
 ![Source RTV Drenthe - Tournesols en fleurs devant l'ancien silo à grains](https://i.regiogroei.cloud/8b3ba04e-8c2e-38e3-938c-f27d7bbbb7ef.jpg?width=1104&height=620&aspect_ratio=1104:620&cb=01c444a65b6d58ffdcf7258c3050523a)
 
