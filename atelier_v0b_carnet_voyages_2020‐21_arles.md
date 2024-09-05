@@ -7,4 +7,4 @@ Le premier septembre, lors d'un promenade avec Gwenola, dans les environs de Mir
 
 [Crédit photo : Régis Leruste - Tournesol 1](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/arles/tournesol_1.JPG)
 
-il m'a dit : je suis fatigué, ma fin de vie est proche, je vais bientôt être récolté puis des machines me tranformerons pour que je devienne de l'huile. Et en final, je me retrouverai dans une bouteille couleur "jaune tournesol" prête à l'emploi. Je me retrouverai dans la main d'une jolie femme qui j'espère m'utilisera à bon escient.
+il m'a dit : je suis fatigué, ma fin de vie est proche, je vais bientôt être récolté puis des machines me tranformerons pour que je devienne de l'huile. Et en final, je me retrouverai dans une bouteille couleur "jaune tournesol" prête à l'emploi. Puis dans la main d'une jolie femme qui j'espère m'utilisera à bon escient.
