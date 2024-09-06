@@ -19,9 +19,9 @@ C'est à l'occasion du voyage à Buc et Auvers-sur-Oise, en particulier, le 27 d
 ## 13 - Dallas
 ## 14 - Paris 
 ## 15 - La Chapelle-Hermier
-## 16 - Arles
+## 16 - [Arles](https://github.com/AIREL46/SCAO/wiki/atelier_v0b_carnet_voyages_2020%E2%80%9021_arles)
 ## 17 - Les ulis
-## 18 - Arles
+## 18 - [Arles](https://github.com/AIREL46/SCAO/wiki/atelier_v0b_carnet_voyages_2020%E2%80%9021_arles)
 ## 19 - Les Ulis
 ## 20 - Paris
 ## 21 - Les Ulis
@@ -77,8 +77,8 @@ Troisième séjour du voyage [Caro Borinage Luxembourg](https://github.com/AIREL
 
 ## 47 - [La Baule - Frans Hals le 12/04/24](https://github.com/AIREL46/SCAO/wiki/atelier_vj_carnet_voyages_2024_frans_hals)
 
-## 48 - []()
+## 48 - [Voyage aux Pays-Bas du 04 au 14 juin 2024](https://github.com/AIREL46/SCAO/wiki/atelier_vk_carnet_voyages_2024_drenthe_leiden)
 
-## 49 - []()
+## 49 - [Le voyage à Nantes (musée Dobrée)](https://github.com/AIREL46/SCAO/wiki/atelier_vl_carnet_voyages_2024_nantes_dobree)
 
 ## 50 - []()
