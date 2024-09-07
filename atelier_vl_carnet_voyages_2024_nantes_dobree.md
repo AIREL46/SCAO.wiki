@@ -25,8 +25,9 @@ La visite du [musée Dobrée](https://fr.wikipedia.org/wiki/Mus%C3%A9e_d%C3%A9pa
 
 [Crédit photo : Régis Leruste - Buste de Thomas Dobrée](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/nantes_dobree/buste_dobree.JPG)
 
-[Thomas Dobrée](https://fr.wikipedia.org/wiki/Thomas_Dobr%C3%A9e_(1810-1895)) (1810-1895) porte lme même prénom que son père [Thomas Dobrée](https://fr.wikipedia.org/wiki/Thomas_Dobr%C3%A9e_(1781-1828)) (1781-1828), riche armateur. Il a 18 ans à la mort de son père et se trouve à la tête d'une immense fortune. C'est sa mère qui assure la direction de l'affaire familiale. Ensuite, il y travaillera quelques années, puis consacrera le reste de sa vie à sa passion pour l'art et les collections.
+[Thomas Dobrée](https://fr.wikipedia.org/wiki/Thomas_Dobr%C3%A9e_(1810-1895)) (1810-1895) porte le même prénom que son père [Thomas Dobrée](https://fr.wikipedia.org/wiki/Thomas_Dobr%C3%A9e_(1781-1828)) (1781-1828), riche armateur. Il a 18 ans à la mort de son père et se trouve à la tête d'une immense fortune. C'est sa mère qui assure la direction de l'affaire familiale. Ensuite, il y travaillera quelques années, puis consacrera le reste de sa vie à sa passion pour l'art et les collections.
 ## Les collections
+Les collections du musée sont constituées d'oeuvres du Moyen Âge jusqu'au XXe siècle. Thomas Dobrée a 21 ans quand il commence ses premières acquisitions. Il collectionne alors des livres médiévaux, des estampes des écoles flamande et française et des pièces de monnaies locales. En 1861, lors de la vente de la collection du prince [Soltykoff](https://fr.wikipedia.org/wiki/Alexei_Saltykov), il achète des oeuvres prestigieuses. Par testament en date de 1894, Thomas Dobrée légue ses oeuvres d'art et sa propriété au département de Loire-Atlantique. Grace à la passion de nombreux collectionneurs, les collection s'enrichissent au fur et à mesure.
 # Place Gralin
 ![Crédit photo : Régis Leruste - Place Gralin](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/nantes_dobree/gralin.JPG)
 
