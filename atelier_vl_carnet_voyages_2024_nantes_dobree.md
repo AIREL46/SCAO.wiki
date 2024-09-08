@@ -31,9 +31,9 @@ Les collections du musée sont constituées d'oeuvres du Moyen Âge jusqu'au XXe
 ## Le café
 Il est situé dans l'enceinte du bâtiment Voltaire. J'ai eu un excellent contact avec son responsable qui m'a parlé de la démarche qu'il a entreprise pour rendre l'endroit agréable. Le mobilier, est un mélange original de styles différents, acheté sur des brocantes. Il a réalisé, avec son équipe, un important travail de restauration de ce mobilier. A condition de manger une bricole, excellents cookies en particulier, vous pouvez y consommer de la [bière du Bouffay](https://www.brasserie-du-bouffay.com/). Avec Gwenola, nous nous sommes intallés en terrasse pour y déguster pique-nique et bière, sans oublier le cookie.
 # Balade dans la ville
-Nous reprenons notre périple en rejoignant successivement le [cours Cambrone], la place Gralin, la rue Crébillon, la place Royale et en tramway, le jardin des plantes.
+Nous reprenons notre périple en rejoignant successivement le [cours Cambrone](https://fr.wikipedia.org/wiki/Cours_Cambronne), la place Gralin, la rue Crébillon, la place Royale et en tramway, le jardin des plantes.
 ## Le cours Cambronne et les fontaines Walace
-Le [cours Cambrone], où trône une statue de [Pierre Cambronne](https://fr.wikipedia.org/wiki/Pierre_Cambronne), connu pour avoir prononcé le gros mot merde lors de la bataille de Waterloo. Ce qui nous intéresse davantage est la présence sur ce cours de deux fontaines Walace.
+Le [cours Cambrone](https://fr.wikipedia.org/wiki/Cours_Cambronne), où trône une statue de [Pierre Cambronne](https://fr.wikipedia.org/wiki/Pierre_Cambronne), connu pour avoir prononcé le gros mot merde lors de la bataille de Waterloo. Ce qui nous intéresse davantage est la présence sur ce cours d'une fontaine Walace en cours de réalisation et particulièrement réussie sur le plan artistique. Au péalable regardons les cariatides de la fontaine Wallace de la place Moussa-et-Odette-Abadi à Paris 12e :
 
 ![Source Wikipédia - Cariatides de la fontaine Wallace de la place Moussa-et-Odette-Abadi (Paris 12e)](https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Cariatide_Wallace_1.jpg/800px-Cariatide_Wallace_1.jpg)
 
@@ -43,9 +43,6 @@ Le [cours Cambrone], où trône une statue de [Pierre Cambronne](https://fr.wiki
 
 [Crédit photo : Régis Leruste - Fontaine Wallace contemporaine](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/nantes_dobree/wallace_1.JPG)
 
-![Crédit photo : Régis Leruste - Fontaine Wallace traditionnelle](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/nantes_dobree/wallace_2.JPG)
-
-[Crédit photo : Régis Leruste - Fontaine Wallace traditionnelle](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/nantes_dobree/wallace_2.JPG)
 ## Place Gralin
 ![Crédit photo : Régis Leruste - Place Gralin](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/nantes_dobree/gralin.JPG)
 
