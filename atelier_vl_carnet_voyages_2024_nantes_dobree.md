@@ -30,17 +30,15 @@ La visite du [musée Dobrée](https://fr.wikipedia.org/wiki/Mus%C3%A9e_d%C3%A9pa
 Les collections du musée sont constituées d'oeuvres du Moyen Âge jusqu'au XXe siècle. Thomas Dobrée a 21 ans quand il commence ses premières acquisitions. Il collectionne alors des livres médiévaux, des estampes des écoles flamande et française et des pièces de monnaies locales. En 1861, lors de la vente de la collection du prince [Soltykoff](https://fr.wikipedia.org/wiki/Alexei_Saltykov), il achète des oeuvres prestigieuses. Par testament en date de 1894, Thomas Dobrée légue ses oeuvres d'art et sa propriété au département de Loire-Atlantique. Grace à la passion de nombreux collectionneurs, les collections s'enrichissent au fur et à mesure.
 ## Le café
 Il est situé dans l'enceinte du bâtiment Voltaire. J'ai eu un excellent contact avec son responsable qui m'a parlé de la démarche qu'il a entreprise pour rendre l'endroit agréable. Le mobilier, est un mélange original de styles différents, acheté sur des brocantes. Il a réalisé, avec son équipe, un important travail de restauration de ce mobilier. A condition de manger une bricole, excellents cookies en particulier, vous pouvez y consommer de la [bière du Bouffay](https://www.brasserie-du-bouffay.com/). Avec Gwenola, nous nous sommes intallés en terrasse pour y déguster pique-nique et bière, sans oublier le cookie.
-# Place Gralin
-![Crédit photo : Régis Leruste - Place Gralin](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/nantes_dobree/gralin.JPG)
+# Balade dans la ville
+Nous reprenons notre périple en rejoignant successivement le [cours Cambrone], la place Gralin, la rue Crébillon, la place Royale et en tramway, le jardin des plantes.
+## Le cours Cambronne et les fontaines Walace
+Le [cours Cambrone], où trône une statue de [Pierre Cambronne](https://fr.wikipedia.org/wiki/Pierre_Cambronne), connu pour avoir prononcé le gros mot merde lors de la bataille de Waterloo. Ce qui nous intéresse davantage est la présence sur ce cours de deux fontaines Walace.
 
-[Crédit photo : Régis Leruste - Place Gralin](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/nantes_dobree/gralin.JPG)
+![Source Wikipédia - Cariatides de la fontaine Wallace de la place Moussa-et-Odette-Abadi (Paris 12e)](https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Cariatide_Wallace_1.jpg/800px-Cariatide_Wallace_1.jpg)
 
-# Place royale
-![Crédit photo : Régis Leruste - Place royale](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/nantes_dobree/royale.JPG)
+[Source Wikipédia - Cariatides de la fontaine Wallace de la place Moussa-et-Odette-Abadi (Paris 12e)](https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Cariatide_Wallace_1.jpg/800px-Cariatide_Wallace_1.jpg)
 
-[Crédit photo : Régis Leruste - Place royale](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/nantes_dobree/royale.JPG)
-
-# Les fontaines Walace
 ![Crédit photo : Régis Leruste - Fontaine Wallace contemporaine](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/nantes_dobree/wallace_1.JPG)
 
 [Crédit photo : Régis Leruste - Fontaine Wallace contemporaine](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/nantes_dobree/wallace_1.JPG)
@@ -48,4 +46,15 @@ Il est situé dans l'enceinte du bâtiment Voltaire. J'ai eu un excellent contac
 ![Crédit photo : Régis Leruste - Fontaine Wallace traditionnelle](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/nantes_dobree/wallace_2.JPG)
 
 [Crédit photo : Régis Leruste - Fontaine Wallace traditionnelle](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/nantes_dobree/wallace_2.JPG)
+## Place Gralin
+![Crédit photo : Régis Leruste - Place Gralin](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/nantes_dobree/gralin.JPG)
+
+[Crédit photo : Régis Leruste - Place Gralin](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/nantes_dobree/gralin.JPG)
+
+## Place royale
+![Crédit photo : Régis Leruste - Place royale](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/nantes_dobree/royale.JPG)
+
+[Crédit photo : Régis Leruste - Place royale](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/nantes_dobree/royale.JPG)
+
+
 
