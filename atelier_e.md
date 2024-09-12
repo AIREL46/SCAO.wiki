@@ -7,9 +7,9 @@ Le livre numérique est un [livre](https://fr.wikipedia.org/wiki/Livre_(document
 La [liseuse](https://fr.wikipedia.org/wiki/Liseuse) permet la lecture des livres numériques.
 
 ### Format epub
-epub ([acronyme](https://fr.wikipedia.org/wiki/Acronymie) d'electronic publication est le format utilisé pour les livres numériques.
+epub ([acronyme](https://fr.wikipedia.org/wiki/Acronymie)) d'electronic publication est le format utilisé pour les livres numériques.
 ### Outils logiciels
-Les livres numériques, sous la forme de fichiers au format epub, nécessitent des outils logiciels dédiés aux fonctions de validation, gestion, lecture, édition et conversion. J'ai opté pour le logiciel [calibre](https://fr.wikipedia.org/wiki/Calibre_(logiciel))
+Les livres numériques, sous la forme de fichiers au format epub, nécessitent des outils logiciels dédiés aux fonctions de validation, gestion, lecture, édition et conversion. J'ai opté pour le logiciel [calibre](https://fr.wikipedia.org/wiki/Calibre_(logiciel)).
 ## Regroupement chronologique :
 ### Fichier chronologique de la vie de Vincent Van Gogh
 Le fichier chronologique de la vie de Vincent Van Gogh est un fichier de type tableur accessible par la commande :
