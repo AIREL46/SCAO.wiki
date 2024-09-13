@@ -1,5 +1,5 @@
 # Le voyage à Nantes (musée Dobrée)
-Chaque année durant la période estivale, la ville de Nantes organise son [Voyage à Nantes](https://www.levoyageanantes.fr). Les activités proposées sont multiples : arpenter la ligne verte, visiter les musées, les chambres d'artistes, admirer les fontaines Wallace, se détendre au jardin des plantes. Le décor de la place Gralin **"Le rêve de Fitzcarraldo"** est inspiré du personnage de [Carlos Fermín Fitzcarrald](https://fr.wikipedia.org/wiki/Carlos_Fitzcarrald) qui a lui-même inspiré le cinéaste allemand [Werner Herzog](https://fr.wikipedia.org/wiki/Werner_Herzog) lors de la réalisation de son film [Fitzcarraldo](https://fr.wikipedia.org/wiki/Fitzcarraldo).
+Chaque année durant la période estivale, la ville de Nantes organise son [Voyage à Nantes](https://www.levoyageanantes.fr). Les activités proposées sont multiples : arpenter la ligne verte, visiter les musées, les chambres d'artistes, admirer les fontaines Wallace, se détendre au jardin des plantes.
 
 ![Source : https://www.levoyageanantes.fr - Le rêve de Fitzcarraldo](https://www.levoyageanantes.fr/wp-content/uploads/2024/05/header-Henrique-Oliveira.-Le-reve-de-Fitzcarraldo-place-Graslin-Le-Voyage-a-Nantes-2024-%C2%A9-Martin-Argyroglo-LVAN-1800x753.jpg)
 
@@ -44,11 +44,17 @@ Le [cours Cambrone](https://fr.wikipedia.org/wiki/Cours_Cambronne), où trône u
 [Crédit photo : Régis Leruste - Fontaine Wallace contemporaine](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/nantes_dobree/wallace_1.JPG)
 
 ## Place Gralin
+La place Graslin est connue pour son théâtre et sa brasserie La Cigale classée monument historique.
+
 ![Crédit photo : Régis Leruste - Place Gralin](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/nantes_dobree/gralin.JPG)
 
 [Crédit photo : Régis Leruste - Place Gralin](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/nantes_dobree/gralin.JPG)
 
+Dans le cadre du voyage à Nantes, le décor de la place Gralin **"Le rêve de Fitzcarraldo"** est inspiré du personnage de [Carlos Fermín Fitzcarrald](https://fr.wikipedia.org/wiki/Carlos_Fitzcarrald) qui a lui-même inspiré le cinéaste allemand [Werner Herzog](https://fr.wikipedia.org/wiki/Werner_Herzog) lors de la réalisation de son film [Fitzcarraldo](https://fr.wikipedia.org/wiki/Fitzcarraldo).
+
 ## Place royale
+Malgré son nom, la place n'a jamais abrité de statue de monarque, comme les autres [places Royale en France](https://fr.wikipedia.org/wiki/Place_Royale#.C2.A0France), mais elle a une valeur symbolique dans la ville, et est un point prisé de rassemblements artistiques, festifs ou politiques (source Wikipédia).
+
 ![Crédit photo : Régis Leruste - Place royale](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/nantes_dobree/royale.JPG)
 
 [Crédit photo : Régis Leruste - Place royale](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/nantes_dobree/royale.JPG)
