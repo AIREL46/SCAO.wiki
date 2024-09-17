@@ -1,10 +1,6 @@
 # Le voyage à Nantes (musée Dobrée)
 Chaque année durant la période estivale, la ville de Nantes organise son [Voyage à Nantes](https://www.levoyageanantes.fr). Les activités proposées sont multiples : arpenter la ligne verte, visiter les musées et les chambres d’artistes, admirer les fontaines Wallace, se détendre au jardin des plantes.
 
-![Source : https://www.levoyageanantes.fr – Le rêve de Fitzcarraldo](https://www.levoyageanantes.fr/wp-content/uploads/2024/05/header-Henrique-Oliveira.-Le-reve-de-Fitzcarraldo-place-Graslin-Le-Voyage-a-Nantes-2024-%C2 %A9-Martin-Argyroglo-LVAN-1800x753.jpg)
-
-[Source : https://www.levoyageanantes.fr – Le rêve de Fitzcarraldo](https://www.levoyageanantes.fr/wp-content/uploads/2024/05/header-Henrique-Oliveira.-Le-reve-de-Fitzcarraldo-place-Graslin-Le-Voyage-a-Nantes-2024-%C2 %A9-Martin-Argyroglo-LVAN-1800x753.jpg)
-
 Pour nous rendre à Nantes, Gwenola et Régis découvrent une offre originale de la SNCF qui consiste en un forfait de libre circulation en empruntant les TER des Pays de la Loire.
 
 ![Forfait libre circulation SNCF](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/nantes_dobree/sncf.png)
@@ -15,9 +11,9 @@ Pour nous rendre au musée Dobrée, nous prenons le tramway jusque la médiathè
 
 # Musée Dobrée
 La visite du [musée Dobrée](https://fr.wikipedia.org/wiki/Mus%C3 %A9e_d%C3 %A9partemental_Thomas-Dobr%C3 %A9e) est la motivation principale de notre voyage. Il est situé place Jean V (duc de Bretagne). Cette place que j’ai connue crasseuse dans les années 1990 est maintenant propre et accueillante. La circulation des voitures est restreinte à une voie unique à vitesse réduite. Quel progrès ! Après dix ans de fermeture pour restructuration et agrandissement le [musée Dobrée](https://metropole.nantes.fr/actualites/2024/culture-loisirs-patrimoine/musee-dobree-annonce-reouverture) a inauguré son ouverture le 18 mai 2024. Le musée est aujourd’hui constitué d’un ensemble composé du bâtiment Voltaire, du manoir de la Touche et du palais Dobrée. Cet ensemble se situe au milieu de jardins. Le bâtiment Voltaire est dédié à l’accueil et l’auditorium, le manoir de la Touche aux expositions temporaires et le palais Dobrée aux collections permanentes.
-![Crédit photo : Régis Leruste – Palais Dobrée](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/nantes_dobree/maison_dobree. JPG)
+![Crédit photo : Régis Leruste – Palais Dobrée](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/nantes_dobree/maison_dobree.JPG)
 
-[Crédit photo : Régis Leruste – Palais Dobrée](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/nantes_dobree/maison_dobree. JPG)
+[Crédit photo : Régis Leruste – Palais Dobrée](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/nantes_dobree/maison_dobree.JPG)
 
 ## Thomas Dobrée
 
@@ -44,29 +40,29 @@ Le [cours Cambrone](https://fr.wikipedia.org/wiki/Cours_Cambronne), où trône u
 
 ![Crédit photo : Régis Leruste – Fontaine Wallace contemporaine](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/nantes_dobree/wallace_1.JPG)
 
-[Crédit photo : Régis Leruste – Fontaine Wallace contemporaine](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/nantes_dobree/wallace_1. JPG)
+[Crédit photo : Régis Leruste – Fontaine Wallace contemporaine](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/nantes_dobree/wallace_1.JPG)
 
 ## Place Graslin
 La place Graslin est connue pour son théâtre et sa brasserie La Cigale classée monument historique.
 
-![Crédit photo : Régis Leruste – Place Graslin](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/nantes_dobree/gralin. JPG)
+![Crédit photo : Régis Leruste – Place Graslin](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/nantes_dobree/gralin.JPG)
 
-[Crédit photo : Régis Leruste – Place Graslin](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/nantes_dobree/gralin. JPG)
+[Crédit photo : Régis Leruste – Place Graslin](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/nantes_dobree/gralin.JPG)
 
 Dans le cadre du voyage à Nantes, le décor de la place Graslin **"Le rêve de Fitzcarraldo"** est inspiré du personnage de [Carlos Fermín Fitzcarrald](https://fr.wikipedia.org/wiki/Carlos_Fitzcarrald) qui a lui-même inspiré le cinéaste allemand [Werner Herzog](https://fr.wikipedia.org/wiki/Werner_Herzog) lors de la réalisation de son film [Fitzcarraldo](https://fr.wikipedia.org/wiki/Fitzcarraldo).
 
 ## Place royale
 Malgré son nom, la place n’a jamais abrité de statue de monarque, comme les autres [places Royale en France](https://fr.wikipedia.org/wiki/Place_Royale#.C2.A0France), mais elle a une valeur symbolique dans la ville, et est un point prisé de rassemblements artistiques, festifs ou politiques (source Wikipédia).
 
-![Crédit photo : Régis Leruste – Place royale](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/nantes_dobree/royale. JPG)
+![Crédit photo : Régis Leruste – Place royale](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/nantes_dobree/royale.JPG)
 
-[Crédit photo : Régis Leruste – Place royale](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/nantes_dobree/royale. JPG)
+[Crédit photo : Régis Leruste – Place royale](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/nantes_dobree/royale.JPG)
 
 ## Jardin des plantes
 
-![Crédit photo wikipédia – Jardin des plantes de Nantes – Vue du jet d’eau](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/P1040794_Jardin_des_plantes_Nantes. JPG/1024px-P1040794_Jardin_des_plantes_Nantes. JPG)
+![Crédit photo wikipédia – Jardin des plantes de Nantes – Vue du jet d’eau](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/P1040794_Jardin_des_plantes_Nantes. JPG/1024px-P1040794_Jardin_des_plantes_Nantes.JPG)
 
-[Crédit photo wikipédia – Jardin des plantes de Nantes – Vue du jet d’eau](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/P1040794_Jardin_des_plantes_Nantes. JPG/1024px-P1040794_Jardin_des_plantes_Nantes. JPG)
+[Crédit photo wikipédia – Jardin des plantes de Nantes – Vue du jet d’eau](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/P1040794_Jardin_des_plantes_Nantes. JPG/1024px-P1040794_Jardin_des_plantes_Nantes.JPG)
 
 Le [jardin des plantes](https://fr.wikipedia.org/wiki/Jardin_des_plantes_de_Nantes) est toujours aussi agréable et son défilé de valises a roulettes laisse deviner sa fonction annexe de salle des pas perdus. Avec les [jardins de Kermoureau](https://fr.wikipedia.org/wiki/Jardins_de_Kermoureau) à [Herbignac](https://fr.wikipedia.org/wiki/Herbignac), il est l’un des seuls espaces verts du département de la [Loire-Atlantique](https://fr.wikipedia.org/wiki/Loire-Atlantique) à être classé [Jardin remarquable](https://fr.wikipedia.org/wiki/Jardin_remarquable) avec les [jardins de Kermoureau](https://fr.wikipedia.org/wiki/Jardins_de_Kermoureau) à [Herbignac](https://fr.wikipedia.org/wiki/Herbignac). J’admire l’excellent travail des paysagistes et des jardiniers. Les plantes, les arbres, les pièces d’eau, les serres, la palmeraie, la grande porterie, les statues, les deux fontaines Wallace, ici, tout est beau. Les oiseaux sont chez eux. Pour votre plaisir les fleurs vous délivrent leur parfum.
 
