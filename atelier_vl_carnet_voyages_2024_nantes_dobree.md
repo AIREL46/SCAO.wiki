@@ -21,7 +21,7 @@ La visite du [musée Dobrée](https://fr.wikipedia.org/wiki/Mus%C3 %A9e_d%C3 %
 
 ## Thomas Dobrée
 
-![Crédit photo : Régis Leruste – Buste de Thomas Dobrée](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/nantes_dobree/buste_dobree. JPG)
+![Crédit photo : Régis Leruste – Buste de Thomas Dobrée](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/nantes_dobree/buste_dobree.JPG)
 
 [Crédit photo : Régis Leruste – Buste de Thomas Dobrée](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/nantes_dobree/buste_dobree.JPG)
 
@@ -42,7 +42,7 @@ Le [cours Cambrone](https://fr.wikipedia.org/wiki/Cours_Cambronne), où trône u
 
 [Source Wikipédia – Cariatides de la fontaine Wallace de la place Moussa-et-Odette-Abadi (Paris 12e)](https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Cariatide_Wallace_1.jpg/800px-Cariatide_Wallace_1.jpg)
 
-![Crédit photo : Régis Leruste – Fontaine Wallace contemporaine](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/nantes_dobree/wallace_1. JPG)
+![Crédit photo : Régis Leruste – Fontaine Wallace contemporaine](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/nantes_dobree/wallace_1.JPG)
 
 [Crédit photo : Régis Leruste – Fontaine Wallace contemporaine](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/nantes_dobree/wallace_1. JPG)
 
