@@ -1,4 +1,4 @@
-# Le voyage à Nantes (musée Dobrée)
+# Le voyage à Nantes le 31 août 2024 (musée Dobrée)
 Chaque année durant la période estivale, la ville de Nantes organise son [Voyage à Nantes](https://www.levoyageanantes.fr). Les activités proposées sont multiples : arpenter la ligne verte, visiter les musées et les chambres d’artistes, admirer les fontaines Wallace, se détendre au jardin des plantes.
 
 ![Source : www.levoyageanantes.fr - Combi Van](https://www.levoyageanantes.fr/wp-content/uploads/2022/03/combi-van-768x562.jpg)
