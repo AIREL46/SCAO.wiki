@@ -60,9 +60,9 @@ Malgré son nom, la place n’a jamais abrité de statue de monarque, comme les 
 
 ## Jardin des plantes
 
-![Crédit photo wikipédia – Jardin des plantes de Nantes – Vue du jet d’eau](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/P1040794_Jardin_des_plantes_Nantes. JPG/1024px-P1040794_Jardin_des_plantes_Nantes.JPG)
+![Crédit photo wikipédia – Jardin des plantes de Nantes – Vue du jet d’eau](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/P1040794_Jardin_des_plantes_Nantes.JPG/1024px-P1040794_Jardin_des_plantes_Nantes.JPG)
 
-[Crédit photo wikipédia – Jardin des plantes de Nantes – Vue du jet d’eau](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/P1040794_Jardin_des_plantes_Nantes. JPG/1024px-P1040794_Jardin_des_plantes_Nantes.JPG)
+[Crédit photo wikipédia – Jardin des plantes de Nantes – Vue du jet d’eau](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/P1040794_Jardin_des_plantes_Nantes.JPG/1024px-P1040794_Jardin_des_plantes_Nantes.JPG)
 
 Le [jardin des plantes](https://fr.wikipedia.org/wiki/Jardin_des_plantes_de_Nantes) est toujours aussi agréable et son défilé de valises a roulettes laisse deviner sa fonction annexe de salle des pas perdus. Avec les [jardins de Kermoureau](https://fr.wikipedia.org/wiki/Jardins_de_Kermoureau) à [Herbignac](https://fr.wikipedia.org/wiki/Herbignac), il est l’un des seuls espaces verts du département de la [Loire-Atlantique](https://fr.wikipedia.org/wiki/Loire-Atlantique) à être classé [Jardin remarquable](https://fr.wikipedia.org/wiki/Jardin_remarquable) avec les [jardins de Kermoureau](https://fr.wikipedia.org/wiki/Jardins_de_Kermoureau) à [Herbignac](https://fr.wikipedia.org/wiki/Herbignac). J’admire l’excellent travail des paysagistes et des jardiniers. Les plantes, les arbres, les pièces d’eau, les serres, la palmeraie, la grande porterie, les statues, les deux fontaines Wallace, ici, tout est beau. Les oiseaux sont chez eux. Pour votre plaisir les fleurs vous délivrent leur parfum.
 
