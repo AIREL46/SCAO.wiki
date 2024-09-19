@@ -1,4 +1,3 @@
-[Airbnb](https://www.airbnb.fr/rooms/17094230?check_in=2024-06-05&check_out=2024-06-11&source_impression_id=p3_1705840111_vmqRp0mddP9Jg%2Fvf&previous_page_section_name=1000&federated_search_id=bb65c4c4-26df-404d-940f-13256aa2894d)
 # Drenthe du 13/12 au 19/12/2023
 
 ![Source : wikipédia - Carte des douze provinces des Pays-Bas](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Map_provinces_Netherlands-fr.svg/800px-Map_provinces_Netherlands-fr.svg.png)
