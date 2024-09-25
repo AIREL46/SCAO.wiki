@@ -4,16 +4,18 @@ L'objet de l'atelier d'écriture est le regroupement chronologique des différen
 ### Définition de Wikipédia
 Le livre numérique est un [livre](https://fr.wikipedia.org/wiki/Livre_(document)) édité et diffusé en version numérique, disponible sous la forme de [fichiers](https://fr.wikipedia.org/wiki/Fichier_informatique) qui peuvent être téléchargés et stockés pour être lus sur un écran[1](https://fr.wikipedia.org/wiki/Livre_num%C3%A9rique#cite_note-JORF-1),[2](https://fr.wikipedia.org/wiki/Livre_num%C3%A9rique#cite_note-GDT-2) ([ordinateur personnel](https://fr.wikipedia.org/wiki/Ordinateur_personnel), [téléphone portable](https://fr.wikipedia.org/wiki/T%C3%A9l%C3%A9phone_portable), [liseuse](https://fr.wikipedia.org/wiki/Liseuse), [tablette tactile](https://fr.wikipedia.org/wiki/Tablette_tactile)), sur une [plage braille](https://fr.wikipedia.org/wiki/Plage_braille), un dispositif de lecture de [livres audio](https://fr.wikipedia.org/wiki/Livre_audio), ou un [navigateur](https://fr.wikipedia.org/wiki/Navigateur_web).
 ### Liseuse
-La [liseuse](https://fr.wikipedia.org/wiki/Liseuse) permet la lecture des livres numériques.
+La [liseuse](https://fr.wikipedia.org/wiki/Liseuse) permet la lecture des livres numériques. J'ai acheté en septembre 2024 une liseuse française [Vivlio](https://fr.wikipedia.org/wiki/Vivlio)
 
 ### Format epub
-epub ([acronyme](https://fr.wikipedia.org/wiki/Acronymie)) d'electronic publication est le format utilisé pour les livres numériques.
+Le [format epub](https://fr.wikipedia.org/wiki/EPUB_(format)) ([acronyme](https://fr.wikipedia.org/wiki/Acronymie)) d'electronic publication est le format utilisé pour les livres numériques.
 ### Outils logiciels
 Les livres numériques, sous la forme de fichiers au format epub, nécessitent des outils logiciels dédiés aux fonctions de validation, gestion, lecture, édition et conversion. J'ai opté pour le logiciel [calibre](https://fr.wikipedia.org/wiki/Calibre_(logiciel)).
 ### Comment convertir des fichiers Markdown sous Linux
 [Comment convertir des fichiers Markdown sous Linux](https://fr.linux-console.net/?p=15771)
 
 [Pandoc User’s Guide](https://pandoc.org/MANUAL.html)
+### Formation
+[Editer son ebook en ePub sur PC, Mac et Linux avec Sigil ou Calibre](https://www.numipage.com/editer-un-fichier-epub-avec-sigil/)
 ## Regroupement chronologique :
 ### Fichier chronologique de la vie de Vincent Van Gogh
 Le fichier chronologique de la vie de Vincent Van Gogh est un fichier de type tableur accessible par la commande :
