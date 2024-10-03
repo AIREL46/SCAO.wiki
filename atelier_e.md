@@ -14,8 +14,8 @@ Le [format epub](https://fr.wikipedia.org/wiki/EPUB_(format)) ([acronyme](https:
 * Polices : aucun fichier.
 * Mescellaneous (divers) : 1fichier.pdf, calibre_bookmarks.txt, container.xhtml, content.opf, toc.ncx.
 ### Outils logiciels
-Les livres numériques, sous la forme de fichiers au format epub, nécessitent des outils logiciels dédiés aux fonctions de validation, gestion, lecture, édition et conversion. J'ai opté pour le logiciel [calibre](https://fr.wikipedia.org/wiki/Calibre_(logiciel)).
-### Comment convertir des fichiers Markdown sous Linux
+Les livres numériques, sous la forme de fichiers au format epub, nécessitent des outils logiciels dédiés aux fonctions de validation, gestion, lecture, édition et conversion. J'ai opté pour le logiciel [calibre](https://fr.wikipedia.org/wiki/Calibre_(logiciel)). Un autre logiciel, réputé plus complet, est [Sigil](https://fr.wikipedia.org/wiki/Sigil_(logiciel)).
+### Outils logiciels en ligne de commande
 [Comment convertir des fichiers Markdown sous Linux](https://fr.linux-console.net/?p=15771)
 
 [Pandoc User’s Guide](https://pandoc.org/MANUAL.html)
