@@ -7,7 +7,12 @@ Le livre numérique est un [livre](https://fr.wikipedia.org/wiki/Livre_(document
 La [liseuse](https://fr.wikipedia.org/wiki/Liseuse) permet la lecture des livres numériques. J'ai acheté en septembre 2024 une liseuse française [Vivlio](https://fr.wikipedia.org/wiki/Vivlio)
 
 ### Format epub
-Le [format epub](https://fr.wikipedia.org/wiki/EPUB_(format)) ([acronyme](https://fr.wikipedia.org/wiki/Acronymie)) d'electronic publication est le format utilisé pour les livres numériques. Les fichiers e-pub sont [zipés](https://fr.wikipedia.org/wiki/ZIP_(format_de_fichier)), ils englobent plusieurs fichiers. Il convient donc de les "dézipé" pour avoir accès aux différents fichiers.
+Le [format epub](https://fr.wikipedia.org/wiki/EPUB_(format)) ([acronyme](https://fr.wikipedia.org/wiki/Acronymie)) d'electronic publication est le format utilisé pour les livres numériques. Les fichiers e-pub sont [zipés](https://fr.wikipedia.org/wiki/ZIP_(format_de_fichier)), ils englobent plusieurs fichiers. Il convient donc de les "dézipé" pour avoir accès aux différents fichiers :
+* Texte : titlepage.xhtml suivi d'une série de fichiers.xhtml correspondant à l'ensemble du texte du livre.
+* Styles : pages_styles.css et stylesheet.css.
+* Images : un fichier.jpg par image.
+* Polices : aucun fichier.
+* Mescellaneous (divers) : 1fichier.pdf, calibre_bookmarks.txt, container.xhtml, content.opf, toc.ncx.
 ### Outils logiciels
 Les livres numériques, sous la forme de fichiers au format epub, nécessitent des outils logiciels dédiés aux fonctions de validation, gestion, lecture, édition et conversion. J'ai opté pour le logiciel [calibre](https://fr.wikipedia.org/wiki/Calibre_(logiciel)).
 ### Comment convertir des fichiers Markdown sous Linux
