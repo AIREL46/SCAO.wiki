@@ -23,6 +23,8 @@ Les livres numériques, sous la forme de fichiers au format epub, nécessitent d
 [Editer son ebook en ePub sur PC, Mac et Linux avec Sigil ou Calibre](https://www.numipage.com/editer-un-fichier-epub-avec-sigil/)
 ### Correction des erreurs
 La plateforme multiservices [Comeup](https://comeup.com/fr/), en la personne de Laurent Hentz, propose, le service payant mais abordable, [Erreurs-epubcheck](https://comeup.com/service/163739/corriger-vos-erreurs-epubcheck?affiliation=XsHUsW71) sur le logiciel [Sigil.](https://sigil-ebook.com/sigil/).
+
+epubcheck n'est pas disponible dans le logiciel calibre, il est nécessaire de l'exécuter en ligne de commande. La version officielle d’EpubCheck se trouve[ sur Github](https://github.com/w3c/epubcheck).
 ## Regroupement chronologique :
 ### Fichier chronologique de la vie de Vincent Van Gogh
 Le fichier chronologique de la vie de Vincent Van Gogh est un fichier de type tableur accessible par la commande :
