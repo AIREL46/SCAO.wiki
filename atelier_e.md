@@ -15,15 +15,11 @@ Le [format epub](https://fr.wikipedia.org/wiki/EPUB_(format)) ([acronyme](https:
 * Mescellaneous (divers) : 1fichier.pdf, calibre_bookmarks.txt, container.xhtml, content.opf, toc.ncx.
 #### Fichiers texte
 Les fichiers texte utilisent [Langage de balisage](https://fr.wikipedia.org/wiki/Langage_de_balisage) [xhtml](https://fr.wikipedia.org/wiki/Extensible_Hypertext_Markup_Language), dans le cadre de l'édition du livre numérique Souvenirs de jeunesse, un extrait du langage de balisage est donné ci-dessous :
-<code><?xml version='1.0' encoding='utf-8'?>
-<html xmlns="http://www.w3.org/1999/xhtml" class="calibre">
-  <head>
-    <title>Inconnu(e)</title>
-    <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
-  <link rel="stylesheet" type="text/css" href="stylesheet.css"/>
-<link rel="stylesheet" type="text/css" href="page_styles.css"/>
-</head>
-  <body class="calibre1"></code>
+
+![Extrait de titlepage.xhtml](https://github.com/AIREL46/SCAO/blob/master/atelier_e/souvenirs_de_jeunesse/memoires/titlepage.png)
+
+[Extrait de titlepage.xhtml](https://github.com/AIREL46/SCAO/blob/master/atelier_e/souvenirs_de_jeunesse/memoires/titlepage.png)
+
 ### Outils logiciels
 Les livres numériques, sous la forme de fichiers au format epub, nécessitent des outils logiciels dédiés aux fonctions de validation, gestion, lecture, édition et conversion. J'ai opté pour le logiciel [calibre](https://fr.wikipedia.org/wiki/Calibre_(logiciel)). Un autre logiciel, réputé plus complet, est [Sigil](https://fr.wikipedia.org/wiki/Sigil_(logiciel)).
 ### Outils logiciels en ligne de commande
