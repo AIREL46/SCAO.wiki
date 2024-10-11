@@ -14,7 +14,7 @@ Le [format epub](https://fr.wikipedia.org/wiki/EPUB_(format)) ([acronyme](https:
 * Polices : aucun fichier.
 * Mescellaneous (divers) : 1 fichier.pdf, calibre_bookmarks.txt, container.xhtml, content.opf, toc.ncx.
 #### Fichiers texte
-Les fichiers texte utilisent [Langage de balisage](https://fr.wikipedia.org/wiki/Langage_de_balisage) [xhtml](https://fr.wikipedia.org/wiki/Extensible_Hypertext_Markup_Language).Le XHTML se fonde sur la syntaxe définie par [XML](https://fr.wikipedia.org/wiki/Extensible_Markup_Language). Dans le cadre de l'édition du livre numérique "Souvenirs de jeunesse", un extrait du langage de balisage est donné ci-dessous :
+Les fichiers texte utilisent [Langage de balisage](https://fr.wikipedia.org/wiki/Langage_de_balisage) [xhtml](https://fr.wikipedia.org/wiki/Extensible_Hypertext_Markup_Language). Le XHTML se fonde sur la syntaxe définie par [XML](https://fr.wikipedia.org/wiki/Extensible_Markup_Language). Dans le cadre de l'édition du livre numérique "Souvenirs de jeunesse", un extrait du langage de balisage est donné ci-dessous :
 
 ![Extrait de titlepage.xhtml](https://github.com/AIREL46/SCAO/blob/master/atelier_e/souvenirs_de_jeunesse/memoires/titlepage.png)
 
