@@ -22,36 +22,26 @@ Les fichiers texte utilisent [Langage de balisage](https://fr.wikipedia.org/wiki
 
 [Vidéo la syntaxe de base du langage XML](https://www.youtube.com/watch?v=YAAElTfq6Is)
 Texte de la vidéo :
-Salut les jeunes ! Je vais vous présenter dans cette vidéo la syntaxe de base du langage XML : balise ; élément ; attribut.
+Syntaxe de base du langage XML : (balise, élément, attribut.)
 1. Balise :
-Dans un document XML, on doit distinguer généralement entre les balises et le contenu textuel. 
+Dans un document XML, on doit distinguer les balises et le contenu textuel. 
 Les balises sont les composants fondamentaux permettant l'écriture de documents XML. Elles se distinguent du contenu en utilisant les caractères inférieur, slache et supérieur. 
-Elles n'ont pas de présentation ou de signification définie par le langage mais elles auront un sens pour les applications et/ou le lecteur.
 Une balise est un texte commençant par le signe  (inférieur) suivi directement par le nom de la balise et se terminant par le signe (supérieur). Il existe trois types de balises en XML : 
-• Les balises d’ouverture (ou les balises ouvrantes ou les balises de début) : elles commencent un élément ;
-• Les balises de fermeture (ou les balises fermantes ou les balises de fin) : elles terminent un élément ;
-• Les balises d’élément vide .
+* Les balises d’ouverture (ou les balises ouvrantes ou les balises de début) : elles commencent un élément ;
+* Les balises de fermeture (ou les balises fermantes ou les balises de fin) : elles terminent un élément ;
+* Les balises d’élément vide .
 Attention : le nom de la balise ne commence ni par un point d’interrogation(?) ni par  un point d’exclamation(!).
-Ainsi : Les syntaxes suivantes ne sont pas des balises :
-• Une instruction de traitement  ;
-o Une déclaration XML; 
-• Une déclaration de type de document  ;
-• Un commentaire  ;
-• Une région (ou section) CDATA .
-Remarque : cette écriture  n’a pas de signification. 
 2. Élément :
 Un élément est en général un ensemble du texte borné par deux balises, une balise ouvrante et une autre balise fermante portant le même nom. On distingue entre un élément non-vide et un élément vide :
 • Un élément non-vide : lorsqu’il y a un contenu entre ses deux balises  ;
 • Un élément vide : lorsqu’il n’y a pas d’un contenu entre ses deux balises 
-Rq : un élément non-vide est souvent représenté par une balise d’élément vide . 
+Rq : un élément non-vide est souvent représenté par une balise d’élément vide. 
 NB : le contenu, compris entre les deux balises, peut-être du texte et/ou d'autres éléments, ou rien (élément vide).
 3. Attribut :
-Un attribut est une information supplémentaire attachée à un élément, on parle de métadonnée. Il est un pair nom/valeur ajouté à la balise ouvrante ou à une balise vide. La valeur est un texte indiqué entre apostrophes ou guillemets (au choix). Elle peut être vide , mais pas nulle .
+Un attribut est une information supplémentaire attachée à un élément, on parle de métadonnée. Il est un couple nom/valeur ajouté à la balise ouvrante ou à une balise vide. La valeur est un texte indiqué entre apostrophes ou guillemets (au choix). Elle peut être vide , mais pas nulle .
 Un élément peut porter un ou plusieurs attributs. Ces attributs sont uniques. La répétition d'un attribut de même nom sur le même élément provoquera une erreur de l'interpréteur XML. L'ordre des attributs n'est pas significatif, et peut ne pas être conservé dans certains traitements.
-Exemples :
-Les deux éléments sont équivalents pour un interpréteur XML, même s'ils sont écrits différemment.
 4. Conclusion :
-En résumé, Chaque document XML contient un ou plusieurs éléments. Chaque élément a un type, identifié par son nom, parfois appelé son "identifiant générique" (GI), et peut avoir un ensemble d'attributs. Chaque attribut est composé d’un pair nom/valeur.
+En résumé, Chaque document XML contient un ou plusieurs éléments. Chaque élément a un type, identifié par son nom, parfois appelé son "identifiant générique" (GI), et peut avoir un ensemble d'attributs. Chaque attribut est composé d’un couple nom/valeur.
 
 
 ### Outils logiciels
