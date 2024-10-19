@@ -1,12 +1,20 @@
 # Ariane Cohen - Créatrice du centre de Divali
-![Arane Cohen - Crédit photo : Dominique Baratte](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/divali/ariane.jpg)
-En avant propos du récit ci-dessous, j'apprends le 16 octobre 2024 de la part d'Erica, le décès d'Ariane Cohen. Elle a été inhumée le 16 octobre à midi au cimrtière de Pantin et une célébration est prévue le 31 octobre à Divali. De nombreux témoignages ont été échangés entre les participants à la cure ayurvédique qui s'est déroulée à divali en mars 2024. En voici quelques uns :
+
+![Arane Cohen - Crédit photo : Dominique Barotte](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/divali/ariane.jpg)
+
+[Arane Cohen - Crédit photo : Dominique Baratte](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/divali/ariane.jpg)
+
+En avant propos du récit ci-dessous, j'apprends le 16 octobre 2024 de la part d'Erica, le décès d'Ariane Cohen. Elle a été inhumée le 16 octobre à midi au cimetière de Pantin et une célébration est prévue le 31 octobre à Divali. De nombreux témoignages ont été échangés entre les participants à la cure ayurvédique qui s'est déroulée à divali en mars 2024. En voici quelques uns :
 * "Elle souhaitait que ce jour là, toutes les sagesses qu'elle a cultivé se réunissent, quelle que soit votre religion ou culture. Célebrer l'amour". Erica.
 * Ariane était une très belle personne dotée d'un grand charisme. Elle savait lire entre les lignes et grâce à sa sagesse immense savait comment mettre les gens à l'aise. C'est ce que j'ai ressenti lors de la cure en mars. C'est très probablement sa belle personnalité qui aura contribué à rendre notre groupe si uni, nous laissant à tous et toutes ce souvenir de cohésion totale. Ce fut presque douloureux de se laisser partir le jour du départ. Et ça c'est en grande partie, grâce à sa bienveillance. Eva.
 * Je n'ai connu Ariane qu'a l'occasion de ce seul stage, mais j'avais tout de suite aimé son contact assez direct, légèrement bourru mais tellement franc et lumineux.
 En terminant le stage, je m'étais fait la réflexion qu'Ariane était une personne solaire, elle rayonnait ... Elisabeth (de Nice).
 * Je ressens une énorme tristesse du vide qu'elle va laisser dans nos coeurs et garderai d'elle un souvenir lumineux et beaucoup de gratitude pour ce qu'elle nous a apportés. Je peux sentir qu'elle danse vraiment avec les étoiles, dans l'Amour infini. Annabelle.
 * Je suis effondrée avec les larmes aux yeux. Mon Dieu, mon dieu …pourquoi nous l’avoir enlevée si tôt ; nous n’étions pas prêts. J’espérais nous revoir au printemps prochain, j’entends encore sa voix et je vois son sourire. Merci Erica de nous avoir prévenus. Que cette belle étoile Ariane mène la farandole pour nous aider à danser sur cette terre. Gwenola.
+* Ariane – à côté de la tristesse je ressens beaucoup de gratitude. La rencontre avec elle était comme un cadeau. Ses conseils, et le souvenir de son regard bienveillant habitent mon quotidien plus que j’imaginais. Je m’en aperçois maintenant qu’elle n’est plus parmi nous. C’est vrai que je me préparais à la revoir lors du stage l’année prochaine. Adieu Ariane, avec mes profonds regrets.
+Un bonjour à vous toutes, et peut-être nous retrouverons-nous, et danserons-nous ensemble, à Divali. Marcel.
+* Ariane m'a beaucoup apportée. Aujourd'hui je suis triste. Plus tard je l'imaginerai sans doute danser parmi les étoiles. Annick.
+* Certaines vies sont des chemins quand d'autres semblent bien être des "sur-place". La sienne appartenait  à la première catégorie et elle m'a invité à en faire deux petits bouts avec elle. J'essaie de continuer. Avec elle. Dominique. 
 # Cure ayurvédique à Divali
 C'est Gwenola qui a découvert cette cure en lisant un article de l'hebdomadaire [La vie](https://www.lavie.fr/) du mois de décembre 2023. Elle m'a fait lire cet article et j'ai été séduit par le programme proposé. Nous nous sommes inscrit pour la cure Bahvana Satya qui s'est déroulé du 08 au 14 mars à la ferme de Divali. Elle est située en région [Bourgogne-Franche-Conté](https://fr.wikipedia.org/wiki/Bourgogne-Franche-Comt%C3%A9), dans le département de la [Nièvre](https://fr.wikipedia.org/wiki/Ni%C3%A8vre_(d%C3%A9partement)) à cinq kilomètres de [Château-Chinon](https://fr.wikipedia.org/wiki/Ch%C3%A2teau-Chinon_(Ville)) dans la commune de [Saint-Hilaire-en-Morvan](https://fr.wikipedia.org/wiki/Saint-Hilaire-en-Morvan) qui fait partie du [parc naturel régional du Morvan](https://www.parcdumorvan.org/) dont la carte est représentée ci-dessous :
 
