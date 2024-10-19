@@ -1,3 +1,6 @@
+# Ariane Cohen - Créatrice du centre de Divali
+![Arane Cohen - Crédit photo : Dominique Baratte](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/divali/ariane.jpg)
+En avant propos du récit ci-dessous, j'apprends le 16 octobre 2024 de la part d'Erica, le décès d'Ariane Cohen. Elle a été inhumée le 16 octobre à midi et une célébration est prévue le 31 octobre à Divali.
 # Cure ayurvédique à Divali
 C'est Gwenola qui a découvert cette cure en lisant un article de l'hebdomadaire [La vie](https://www.lavie.fr/) du mois de décembre 2023. Elle m'a fait lire cet article et j'ai été séduit par le programme proposé. Nous nous sommes inscrit pour la cure Bahvana Satya qui s'est déroulé du 08 au 14 mars à la ferme de Divali. Elle est située en région [Bourgogne-Franche-Conté](https://fr.wikipedia.org/wiki/Bourgogne-Franche-Comt%C3%A9), dans le département de la [Nièvre](https://fr.wikipedia.org/wiki/Ni%C3%A8vre_(d%C3%A9partement)) à cinq kilomètres de [Château-Chinon](https://fr.wikipedia.org/wiki/Ch%C3%A2teau-Chinon_(Ville)) dans la commune de [Saint-Hilaire-en-Morvan](https://fr.wikipedia.org/wiki/Saint-Hilaire-en-Morvan) qui fait partie du [parc naturel régional du Morvan](https://www.parcdumorvan.org/) dont la carte est représentée ci-dessous :
 
