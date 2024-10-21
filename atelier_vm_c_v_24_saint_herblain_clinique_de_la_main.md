@@ -1,4 +1,5 @@
 # La clinique Jeanne d'Arc - Institut de la Main de Saint-Herblain (Nantes)
+![](https://res.cloudinary.com/void-elsan/image/upload/f_auto/q_90/v1/widgets/images/dji_0021%40g.satre-1-920x554.jpg?_a=BAAASyBs)
 La clinique Jeanne d'Arc - Institut de la Main est plus communément appellée : Clinique de la main. Elle est l'une des cliniques issue du regroupement des cliniques de référence de la région nantaise au sein d'[Elsan Santé Atlantique](https://www.elsan.care/fr/sante-atlantique). Les autres cliniques sont : la Polyclinique de l'Atlantique,  la clinique Saint-Augustin et la Clinique Sourdille.
 ## Le 20 août 2024 - Dr Rouau
 A l'occasion de ma rencontre (tous les quatre mois) avec ma doctoresse Pascale Rouau Perrin pour le renouvellement de mon traitement de l'hypertension artérielle, je lui montre ma main droite atteinte de la [maladie de Dupuytren](https://fr.wikipedia.org/wiki/Maladie_de_Dupuytren) qui entraîne une rétraction et une flexion progressive et irréductible des doigts. Après examen, elle rédige une lettre à l'attention du chirurgien qui me prendra en charge au sein de la clinique de la main.
