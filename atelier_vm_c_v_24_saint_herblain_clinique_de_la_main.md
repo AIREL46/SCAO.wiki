@@ -1,8 +1,8 @@
 # La clinique Jeanne d'Arc - Institut de la Main de Saint-Herblain (Nantes)
 
-![Elsan Santé Atlantique à Saint-Herblin - Crédit photo : Elsan](https://res.cloudinary.com/void-elsan/image/upload/f_auto/q_90/v1/widgets/images/dji_0021%40g.satre-1-920x554.jpg)
+![Elsan Santé Atlantique à Saint-Herblain - Crédit photo : Elsan](https://res.cloudinary.com/void-elsan/image/upload/f_auto/q_90/v1/widgets/images/dji_0021%40g.satre-1-920x554.jpg)
 
-[Elsan Santé Atlantique à Saint-Herblin - Crédit photo : Elsan](https://res.cloudinary.com/void-elsan/image/upload/f_auto/q_90/v1/widgets/images/dji_0021%40g.satre-1-920x554.jpg)
+[Elsan Santé Atlantique à Saint-Herblain - Crédit photo : Elsan](https://res.cloudinary.com/void-elsan/image/upload/f_auto/q_90/v1/widgets/images/dji_0021%40g.satre-1-920x554.jpg)
 
 La clinique Jeanne d'Arc - Institut de la Main est plus communément appellée : Clinique de la main. Elle est l'une des cliniques issue du regroupement des cliniques de référence de la région nantaise au sein d'[Elsan Santé Atlantique](https://www.elsan.care/fr/sante-atlantique). Les autres cliniques sont : la Polyclinique de l'Atlantique,  la clinique Saint-Augustin et la Clinique Sourdille.
 ## Le 20 août 2024 - Dr Rouau
