@@ -51,11 +51,11 @@ Après le petit-déjeuner, lui aussi très léger, je prends ma douche puis pré
 
 Les quatre autres photo sont accessibles en cliquant sur les liens ci-dessous
 
-[Auriculaire de la main droite - Dix jours environs après l'opération - Crédit photo : Eddy Touil infirmier à Guérande](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/saint-herblain/main_1.jpg)
+[Paume et auriculaire de la main droite - Dix jours environs après l'opération - Crédit photo : Eddy Touil infirmier à Guérande](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/saint-herblain/main_1.jpg)
 
-[Auriculaire de la main droite - Dix jours environs après l'opération - Crédit photo : Eddy Touil infirmier à Guérande](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/saint-herblain/main_3.jpg)
+[Paume de la main droite - Dix jours environs après l'opération - Crédit photo : Eddy Touil infirmier à Guérande](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/saint-herblain/main_3.jpg)
 
-[Auriculaire de la main droite - Dix jours environs après l'opération - Crédit photo : Eddy Touil infirmier à Guérande](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/saint-herblain/main_4.jpg)
+[Paume de la main droite - Dix jours environs après l'opération - Crédit photo : Eddy Touil infirmier à Guérande](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/saint-herblain/main_4.jpg)
 
 [Auriculaire de la main droite - Dix jours environs après l'opération - Crédit photo : Eddy Touil infirmier à Guérande](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/saint-herblain/main_5.jpg)
 
