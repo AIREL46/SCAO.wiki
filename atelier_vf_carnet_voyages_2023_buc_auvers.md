@@ -165,7 +165,7 @@ De lui, j'ai recueilli quelques tableaux lors des successions de ma mère et de 
 
 [Source : https://fr.restaurantguru.com/Balto-Auvers-sur-Oise Café Le Balto](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/buc_auvers/Balto.jpg)
 
-Je suis accueilli par un Van Gogh déguisé en père Noël dessiné à même la vitine du café. L'endroit est beaucoup plus décontracté qu'au café de la Paix. Le personnel est attentif. Un groupe d'Arabes discute en dégustant de la bière. Au bar un client assis sur un tabouret se régale d'une assiette de frites. La Française des jeux est reine, en particulier les jeux à gratter ainsi qu'un terminal qui affiche les résultats de courses de chevaux. En écrivant sur mon notebook, je bois une bière. Je retiens l'endroit pour mes prochains séjours à Auvers-sur-Oise, en particulier pour y manger le midi.
+Je suis accueilli par un Van Gogh déguisé en père Noël dessiné à même la vitrine du café. L'endroit est beaucoup plus décontracté qu'au café de la Paix. Le personnel est attentif. Un groupe d'Arabes discute en dégustant de la bière. Au bar un client assis sur un tabouret se régale d'une assiette de frites. La Française des jeux est reine, en particulier les jeux à gratter ainsi qu'un terminal qui affiche les résultats de courses de chevaux. En écrivant sur mon notebook, je bois une bière. Je retiens l'endroit pour mes prochains séjours à Auvers-sur-Oise, en particulier pour y manger le midi.
 
 ## 28 décembre 2023
 ## 29 décembre 2023
