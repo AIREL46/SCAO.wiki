@@ -1,0 +1,12 @@
+# Voyage à Anvers et Auvers-sur-Oise
+L'objet de ce voyage est de continuer à marcher sur les traces de Vincent. Anvers, il y a passé 3 mois de sa vie, de la fin de l'année 1885 et le début de l'année 1886. Ce séjour suit celui de Nuenen et précède celui de Paris où il rejoindra son frère Théo. A Anvers, il a découvert une ville animée (le port, les musées, la cathédrale et les églises, sans oublier les bordels), il a suivi briévement l'enseignement de [Charles Verlat - Source : Wikipédia](https://fr.wikipedia.org/wiki/Charles_Verlat) (1824-1890) de l'[académie royale des beaux arts](https://fr.wikipedia.org/wiki/Acad%C3%A9mie_royale_des_beaux-arts_d%27Anvers). Avec lui, les différences de point de vue artistique ont été rapidement un sujet de désaccord. Il a admiré les tableaux de Rubens.
+
+![Académie royale des beaux arts - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/AntwerpenAcademie.JPG/1024px-AntwerpenAcademie.JPG)
+
+[Académie royale des beaux arts - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/AntwerpenAcademie.JPG/1024px-AntwerpenAcademie.JPG)
+
+Il a loué une chambre [Lange Beeldekensstraat 224](https://www.google.fr/maps/place/Lange+Beeldekensstraat+224,+2060+Antwerpen,+Belgique/@51.2214607,4.4295122,17z/data=!3m1!4b1!4m6!3m5!1s0x47c3f7a789aa0429:0xc1940222196b361!8m2!3d51.2214607!4d4.4320871!16s%2Fg%2F11c5cb14hz?entry=ttu&g_ep=EgoyMDI0MTEyNC4xIKXMDSoASAFQAw%3D%3D) où, il a peint les facades arrières des maisons :
+
+![Vincent Van Gogh (1853-1890) - Arrière-cours de vieilles maisons à Anvers dans la neige (1885-1886) - Van Gogh museum Amsterdam - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Achterkanten_van_huizen_-_s0142V1962_-_Van_Gogh_Museum.jpg/800px-Achterkanten_van_huizen_-_s0142V1962_-_Van_Gogh_Museum.jpg)
+
+[Vincent Van Gogh (1853-1890) - Arrière-cours de vieilles maisons à Anvers dans la neige (1885-1886) - Van Gogh museum Amsterdam - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Achterkanten_van_huizen_-_s0142V1962_-_Van_Gogh_Museum.jpg/800px-Achterkanten_van_huizen_-_s0142V1962_-_Van_Gogh_Museum.jpg)
