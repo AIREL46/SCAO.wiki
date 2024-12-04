@@ -59,7 +59,7 @@ Sur le plan ci-dessus les tableaux sont symbolisés par un petit chevalet numér
 [Source : Wikipédia - Vincent Van Gogh (1853-1890) - L'escalier d'Auvers - Musée d'art de Saint-Louis aux Etats-Unis](https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Van_Gogh_-_Dorfstra%C3%9Fe_und_Treppe_in_Auvers_mit_Figuren.jpeg/1024px-Van_Gogh_-_Dorfstra%C3%9Fe_und_Treppe_in_Auvers_mit_Figuren.jpeg)
 
 * **Le chevalet numéro 3** est le secteur "centre ville" qui comporte plusieurs tableaux:
-![]()
+![Source : Wikipédia - Vincent Van Gogh (1853-1890) - Paysage d'Auvers sous la pluie (1890) - Musée Pouchkine, Moscou](https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Vincent_van_Gogh_-_Landscape_with_Carriage_and_Train_in_the_Background_%281890%29.jpg/1024px-Vincent_van_Gogh_-_Landscape_with_Carriage_and_Train_in_the_Background_%281890%29.jpg)
 
 * **Le chevalet numéro 4** est le secteur "Eglise-Cimetière" qui comporte plusieurs tableaux :
 ![Source : Wikipédia - Vincent van Gogh (1853-1890) - [Eglise d'Auvers](https://fr.wikipedia.org/wiki/L%27%C3%89glise_d%27Auvers-sur-Oise) Juin 1890 - Musée d'Orsay à Paris](https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Vincent_van_Gogh_-_The_Church_in_Auvers-sur-Oise%2C_View_from_the_Chevet_-_Google_Art_Project.jpg/800px-Vincent_van_Gogh_-_The_Church_in_Auvers-sur-Oise%2C_View_from_the_Chevet_-_Google_Art_Project.jpg)
