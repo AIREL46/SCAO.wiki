@@ -61,6 +61,8 @@ Sur le plan ci-dessus les tableaux sont symbolisés par un petit chevalet numér
 * **Le chevalet numéro 3** est le secteur "centre ville" qui comporte plusieurs tableaux:
 ![Source : Wikipédia - Vincent Van Gogh (1853-1890) - Paysage d'Auvers sous la pluie (1890) - Musée Pouchkine, Moscou](https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Vincent_van_Gogh_-_Landscape_with_Carriage_and_Train_in_the_Background_%281890%29.jpg/1024px-Vincent_van_Gogh_-_Landscape_with_Carriage_and_Train_in_the_Background_%281890%29.jpg)
 
+[Source : Wikipédia - Vincent Van Gogh (1853-1890) - Paysage d'Auvers sous la pluie (1890) - Musée Pouchkine, Moscou](https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Vincent_van_Gogh_-_Landscape_with_Carriage_and_Train_in_the_Background_%281890%29.jpg/1024px-Vincent_van_Gogh_-_Landscape_with_Carriage_and_Train_in_the_Background_%281890%29.jpg)
+
 * **Le chevalet numéro 4** est le secteur "Eglise-Cimetière" qui comporte plusieurs tableaux :
 ![Source : Wikipédia - Vincent van Gogh (1853-1890) - [Eglise d'Auvers](https://fr.wikipedia.org/wiki/L%27%C3%89glise_d%27Auvers-sur-Oise) Juin 1890 - Musée d'Orsay à Paris](https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Vincent_van_Gogh_-_The_Church_in_Auvers-sur-Oise%2C_View_from_the_Chevet_-_Google_Art_Project.jpg/800px-Vincent_van_Gogh_-_The_Church_in_Auvers-sur-Oise%2C_View_from_the_Chevet_-_Google_Art_Project.jpg)
 
@@ -133,7 +135,9 @@ Sur le plan ci-dessus les tableaux sont symbolisés par un petit chevalet numér
 
 * **Le chevalet numéro 20** est "Bords d'Oise à Chaponval" - Henri Rousseau dit le douanier : 
 
-![]()
+![Source : irkwi - Henri Rousseau (1844-1910) - Bords d'Oise à Chaponval (1905) - Smith College Museum of art, Northampton (Massachusets).](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/buc_auvers/henri_rousseau.png)
+
+[Source : irkwi - Henri Rousseau (1844-1910) - Bords d'Oise à Chaponval (1905) - Smith College Museum of art, Northampton (Massachusets).](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/buc_auvers/henri_rousseau.png)
 
 ## 27 décembre 2023
 ### Café de la Paix
