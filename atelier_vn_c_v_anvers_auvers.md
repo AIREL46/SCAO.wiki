@@ -34,7 +34,11 @@ Dans le train entre Lille et Anvers, j’abandonne la frappe de mon récit sur m
 ### Vendredi 06 décembre 2024
 * Visite KMSKA et déclaration de vol
 Charles De Groux - The coffee roaster 1857
-Virginie Démont-Breton Into the water wissant
+[Virginie Demont-Breton](https://fr.wikipedia.org/wiki/Virginie_Demont-Breton) Into the water wissant Demont-Breton
+
+![Virginie Demont-Breton (1827-1906) - Into the water (1898) - KMSKA d'Anvers - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Into_the_water%2C_by_Virginie_Demont-Breton.jpg/800px-Into_the_water%2C_by_Virginie_Demont-Breton.jpg)
+
+[Virginie Demont-Breton (1827-1906) - Into the water (1898) - KMSKA d'Anvers - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Into_the_water%2C_by_Virginie_Demont-Breton.jpg/800px-Into_the_water%2C_by_Virginie_Demont-Breton.jpg)
 Peter Bruegel - the wedding dance 
 
 
