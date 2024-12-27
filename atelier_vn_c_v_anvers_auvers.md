@@ -41,6 +41,10 @@ Charles De Groux - The coffee roaster 1857
 [Virginie Demont-Breton (1827-1906) - Into the water (1898) - KMSKA d'Anvers - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Into_the_water%2C_by_Virginie_Demont-Breton.jpg/800px-Into_the_water%2C_by_Virginie_Demont-Breton.jpg)
 Peter Bruegel - the wedding dance 
 
+![Vincent Van Gogh (1853-1890) - Woman digging potatoes (1885) - KMSKA d'Anvers - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Vincent_van_Gogh_-_Aardappelrooister.jpg/1024px-Vincent_van_Gogh_-_Aardappelrooister.jpg)
+
+[Vincent Van Gogh (1853-1890) - Woman digging potatoes (1885) - KMSKA d'Anvers - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Vincent_van_Gogh_-_Aardappelrooister.jpg/1024px-Vincent_van_Gogh_-_Aardappelrooister.jpg)
+
 
 Après ma visite au KMSKA suivie de la dégustation d’un steak tartare dans un restaurant proche du musée, je consacre mon après midi à ma déclaration de vol. Le premier saut d’obstacle est de trouver l’endroit où se trouve le poste de police. La responsable du train m’a précisé qu’il se trouve à une extrémité de la gare. Je reprend donc le métro vers la gare. Y parvenant, j’en profite pour apprécier cette belle architecture. Après dix bonnes minutes de recherche, j’entends enfin la bonne parole auprès d’une agent de la SNCB. Le poste de police se trouve maintenant à proximité de la gare Antwerpen Berchem, il suffi de prendre le train pour s’y rendre, voici donc le deuxième obstacle à franchir. Trente minutes après, dans cette autre gare, c’est madame pipi qui me renseigne très aimablement sur l’endroit où se trouve la police. Je suis impressionné par l’importance du lieu. Je suis accueilli par des agents de sécurité qui contrôlent mon identité et me font ensuite subir le même supplice que dans les aéroports qui se finalise par le passage d’un portillon qui déclenche des bips stridents et allume des lumières rouges si vous avez oublié de déposer votre trousseau de clefs.
 
