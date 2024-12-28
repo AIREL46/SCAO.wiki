@@ -35,6 +35,13 @@ Dans l’espace d’attente de la gare du Mans, je rencontre Myrian étudiant g�
 Dans le train entre Lille et Anvers, j’abandonne la frappe de mon récit sur mon iPhone car je réserve sa batterie pour la fonction GPS. Elle consomme beaucoup et j’en aurais grand besoin à mon arrivée à Anvers pour trouver mon gîte Airb&b. Des ma montée dans le train, le langage de la communication se modifie. L’afficheur de la voiture où je suis installé indique : train vers Anvers et non à destination d’Anvers. Dans un premier temps, le texte ainsi que les messages diffusés par les haut-parleurs sont bilingues français/flamand. Free m’envoie un SMS : Avec ou sans mayo, bienvenue en Belgique, bon séjour, suivi d’un baratin à rallonge qui m’indique les tarifs sur le sol belge. À partir de Courtrai, les messages vocaux et visuels sont maintenant diffusés uniquement en flamand. Voilà, je suis maintenant en pays flamand, plus rien n’est intelligible pour moi à l’exception de ma destination Antwerpen-Centraal le terminus de la ligne. Ce train est un omnibus, il désert toutes les gares entre Lille et Anvers, en particulier, plusieurs gares au travers de la grande ville de Gand. À mon arrivée en gare d’Antwerpen, au moment de rassembler mes bagages, je m’aperçois que la sacoche contenant mon respirateur est disparu, je cherche au alentour, rien! À l’évidence, mon appareil a été volé. Je me rapproche de la responsable du train qui me recommande d’effectuer une déclaration de vol auprès de la police. L’heure est trop tardive pour songer à l’effectuer dans la foulée, j’attendrai le lendemain pour m’en occuper. Maintenant, il s’agit de prendre le métro pour rejoindre mon gîte. Je me sens perturbé après cet événement désagréable. Je cafouille pour trouver la bonne ligne de métro, acheter mon titre de transport, trouver le bon sens sur la ligne. Avec l’aide de mon GPS, je me guide vers le gîte, la batterie faiblie, j’arrive de la maison, je sais que Nicoleta travaille à proximité, je l’appelle, elle me parle en mélangeant l’anglais, le français et l’espagnol dans la même phrase. La teneur de sa phrase est que je dois attendre 5 minutes devant la casa. Je trouve à m’abriter de la pluie. J’aurais aimé m’asseoir, je fais une tentative sur la valise, je n’insiste pas car je me rends vite compte qu’elle n’est pas faite pour cela et que mon poids entraînerait sa destruction. Sans tarder Nicoleta arrive, elle m’aide en portant ma valise puis me présente à son mari et me fait visiter l’appartement. Après une brève conversation, je m’isole dans ma chambre pour me reposer.
 ### Vendredi 06 décembre 2024 - Visite KMSKA et déclaration de vol
 Aujourd'hui, je visite le musée royal des Beaux-Arts d'Anvers (**K**oninklijk **M**useum voor **S**chone **K**unsten **A**ntwerpen), désigné par le sigle **KMSKA**.
+
+Je m'attarde dans la salle où se trouve le seul tableau de Vincent, il est entouré d'autres oeuvres, d'artistes ayant un lien avec lui.
+
+![Vincent Van Gogh (1853-1890) - Woman digging potatoes (1885) - KMSKA d'Anvers - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Vincent_van_Gogh_-_Aardappelrooister.jpg/1024px-Vincent_van_Gogh_-_Aardappelrooister.jpg)
+
+[Vincent Van Gogh (1853-1890) - Woman digging potatoes (1885) - KMSKA d'Anvers - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Vincent_van_Gogh_-_Aardappelrooister.jpg/1024px-Vincent_van_Gogh_-_Aardappelrooister.jpg)
+
 Je découvre un tableau d'un peintre cité par Vincent, [Charles De Groux](https://fr.wikipedia.org/wiki/Charles_de_Groux), il s'agit de _The coffee roaster_.
 
 ![Charles De Groux (1825-1870) - The coffee roaster (1857) - KMSKA museum d'Anvers - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/e/e8/Le_moulin_%C3%A0_caf%C3%A9.jpeg)
@@ -47,17 +54,23 @@ Les tableaux de Degroux se caractérisent par l'objectivité réaliste avec laqu
 
 [Charles De Groux (1825-1870) - Le bénédicité (1860) - Musée d'Orsay à Paris - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/8/81/Charles_de_Groux_-_Saying_Grace.jpeg)
 
-[Virginie Demont-Breton](https://fr.wikipedia.org/wiki/Virginie_Demont-Breton) Into the water wissant Demont-Breton
-
+Une autre artiste qui a inspiré Vincent est [Virginie Demont-Breton (1859-1935)](https://fr.wikipedia.org/wiki/Virginie_Demont-Breton). Elle est la fille de Jules Breton, avec son mari 
+[Adrien Demont](https://fr.wikipedia.org/wiki/Adrien_Demont), à wissant, il font construire la  Villa Le Typhonium. Ils lancent l'[école de Wissant](https://fr.wikipedia.org/wiki/%C3%89cole_de_Wissant) qui était une colonie d'artistes.
 ![Virginie Demont-Breton (1859-1935) - Into the water (1898) - KMSKA d'Anvers - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Into_the_water%2C_by_Virginie_Demont-Breton.jpg/800px-Into_the_water%2C_by_Virginie_Demont-Breton.jpg)
 
 [Virginie Demont-Breton (1827-1906) - Into the water (1898) - KMSKA d'Anvers - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Into_the_water%2C_by_Virginie_Demont-Breton.jpg/800px-Into_the_water%2C_by_Virginie_Demont-Breton.jpg)
-Peter Bruegel - the wedding dance 
 
-![Vincent Van Gogh (1853-1890) - Woman digging potatoes (1885) - KMSKA d'Anvers - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Vincent_van_Gogh_-_Aardappelrooister.jpg/1024px-Vincent_van_Gogh_-_Aardappelrooister.jpg)
+Une reproduction gravée du tableau L'Homme est en mer, exposé au Salon de 1889, servit de modèle à [Vincent van Gogh](https://fr.wikipedia.org/wiki/Vincent_van_Gogh) lors de son séjour à l'asile [Saint-Paul de Mausole](https://fr.wikipedia.org/wiki/Monast%C3%A8re_Saint-Paul-de-Mausole). Voici ci-dessous le tableau de Vincent :
 
-[Vincent Van Gogh (1853-1890) - Woman digging potatoes (1885) - KMSKA d'Anvers - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Vincent_van_Gogh_-_Aardappelrooister.jpg/1024px-Vincent_van_Gogh_-_Aardappelrooister.jpg)
+![Vincent Van Gogh (1853-1890) - L'Homme est en mer (1889) - Collection particulière](https://upload.wikimedia.org/wikipedia/commons/1/1f/%22L%27homme_est_en_mer%22%2C_Vincent_van_Gogh%2C_d%27apr%C3%A8s_Virginie_Demont-Breton.jpg)
 
+[Vincent Van Gogh (1853-1890) - L'Homme est en mer (1889) - Collection particulière](https://upload.wikimedia.org/wikipedia/commons/1/1f/%22L%27homme_est_en_mer%22%2C_Vincent_van_Gogh%2C_d%27apr%C3%A8s_Virginie_Demont-Breton.jpg)
+
+Un autre tableau attire mon attention, c'est [the wedding dance](https://en.wikipedia.org/wiki/The_Wedding_Dance) de [Pieter Bruegel the Elder](https://en.wikipedia.org/wiki/Pieter_Bruegel_the_Elder) :
+
+![Pieter Bruegel the Elder (1525–1530 – 9 September 1569) - the wedding dance (1566) - Detroit Institute of Arts](https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Pieter_Bruegel_de_Oude_-_De_bruiloft_dans_%28Detroit%29.jpg/1280px-Pieter_Bruegel_de_Oude_-_De_bruiloft_dans_%28Detroit%29.jpg)  
+
+[Pieter Bruegel the Elder (1525–1530 – 9 September 1569) - the wedding dance (1566) - Detroit Institute of Arts](https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Pieter_Bruegel_de_Oude_-_De_bruiloft_dans_%28Detroit%29.jpg/1280px-Pieter_Bruegel_de_Oude_-_De_bruiloft_dans_%28Detroit%29.jpg) 
 
 Après ma visite au KMSKA suivie de la dégustation d’un steak tartare dans un restaurant proche du musée, je consacre mon après midi à ma déclaration de vol. Le premier saut d’obstacle est de trouver l’endroit où se trouve le poste de police. La responsable du train m’a précisé qu’il se trouve à une extrémité de la gare. Je reprend donc le métro vers la gare. Y parvenant, j’en profite pour apprécier cette belle architecture. Après dix bonnes minutes de recherche, j’entends enfin la bonne parole auprès d’une agent de la SNCB. Le poste de police se trouve maintenant à proximité de la gare Antwerpen Berchem, il suffi de prendre le train pour s’y rendre, voici donc le deuxième obstacle à franchir. Trente minutes après, dans cette autre gare, c’est madame pipi qui me renseigne très aimablement sur l’endroit où se trouve la police. Je suis impressionné par l’importance du lieu. Je suis accueilli par des agents de sécurité qui contrôlent mon identité et me font ensuite subir le même supplice que dans les aéroports qui se finalise par le passage d’un portillon qui déclenche des bips stridents et allume des lumières rouges si vous avez oublié de déposer votre trousseau de clefs.
 
