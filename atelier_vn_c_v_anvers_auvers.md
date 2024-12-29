@@ -48,7 +48,7 @@ Je découvre un tableau [Charles De Groux](https://fr.wikipedia.org/wiki/Charles
 
 [Charles De Groux (1825-1870) - The coffee roaster (1857) - KMSKA museum d'Anvers - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/e/e8/Le_moulin_%C3%A0_caf%C3%A9.jpeg)
 
-Les tableaux de Degroux se caractérisent par l'objectivité réaliste avec laquelle il décrit les coutumes et les classes sociales, mais aussi par une intensité émotionnelle et spirituelle. Un autre tableau que Vincent admirait beaucoup est _Le bénédicité_, il s'en est inspiré quand il à créé [Les mangeurs de pommes de terre](https://fr.wikipedia.org/wiki/Les_Mangeurs_de_pommes_de_terre).
+Les tableaux de Degroux se caractérisent par l'objectivité réaliste avec laquelle il décrit les coutumes et les classes sociales, mais aussi par une intensité émotionnelle et spirituelle. De ce même peintre, un autre tableau que Vincent admirait beaucoup est _Le bénédicité_, il s'en est inspiré quand il à créé [Les mangeurs de pommes de terre](https://fr.wikipedia.org/wiki/Les_Mangeurs_de_pommes_de_terre).
 
 ![Charles De Groux (1825-1870) - Le bénédicité (1860) - Musée d'Orsay à Paris - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/8/81/Charles_de_Groux_-_Saying_Grace.jpeg)
 
