@@ -42,7 +42,7 @@ Je m'attarde dans la salle où se trouve le seul tableau de Vincent, il est ento
 
 [Vincent Van Gogh (1853-1890) - Woman digging potatoes (1885) - KMSKA d'Anvers - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Vincent_van_Gogh_-_Aardappelrooister.jpg/1024px-Vincent_van_Gogh_-_Aardappelrooister.jpg)
 
-Je découvre un tableau d'un peintre cité par Vincent, [Charles De Groux](https://fr.wikipedia.org/wiki/Charles_de_Groux), il s'agit de _The coffee roaster_.
+Je découvre un tableau [Charles De Groux](https://fr.wikipedia.org/wiki/Charles_de_Groux), un peintre fréquemment cité par Vincent, il s'agit de _The coffee roaster_.
 
 ![Charles De Groux (1825-1870) - The coffee roaster (1857) - KMSKA museum d'Anvers - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/e/e8/Le_moulin_%C3%A0_caf%C3%A9.jpeg)
 
@@ -55,12 +55,12 @@ Les tableaux de Degroux se caractérisent par l'objectivité réaliste avec laqu
 [Charles De Groux (1825-1870) - Le bénédicité (1860) - Musée d'Orsay à Paris - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/8/81/Charles_de_Groux_-_Saying_Grace.jpeg)
 
 Une autre artiste qui a inspiré Vincent est [Virginie Demont-Breton (1859-1935)](https://fr.wikipedia.org/wiki/Virginie_Demont-Breton). Elle est la fille de Jules Breton, avec son mari 
-[Adrien Demont](https://fr.wikipedia.org/wiki/Adrien_Demont), à wissant, il font construire la  Villa Le Typhonium. Ils lancent l'[école de Wissant](https://fr.wikipedia.org/wiki/%C3%89cole_de_Wissant) qui était une colonie d'artistes.
+[Adrien Demont](https://fr.wikipedia.org/wiki/Adrien_Demont), à wissant, il font construire la  Villa du [Typhonium](https://fr.wikipedia.org/wiki/Villa_Le_Typhonium). Ils lancent l'[école de Wissant](https://fr.wikipedia.org/wiki/%C3%89cole_de_Wissant) qui était une colonie d'artistes.
 ![Virginie Demont-Breton (1859-1935) - Into the water (1898) - KMSKA d'Anvers - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Into_the_water%2C_by_Virginie_Demont-Breton.jpg/800px-Into_the_water%2C_by_Virginie_Demont-Breton.jpg)
 
 [Virginie Demont-Breton (1827-1906) - Into the water (1898) - KMSKA d'Anvers - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Into_the_water%2C_by_Virginie_Demont-Breton.jpg/800px-Into_the_water%2C_by_Virginie_Demont-Breton.jpg)
 
-Une reproduction gravée du tableau L'Homme est en mer, exposé au Salon de 1889, servit de modèle à [Vincent van Gogh](https://fr.wikipedia.org/wiki/Vincent_van_Gogh) lors de son séjour à l'asile [Saint-Paul de Mausole](https://fr.wikipedia.org/wiki/Monast%C3%A8re_Saint-Paul-de-Mausole). Voici ci-dessous le tableau de Vincent :
+De cette même artiste, une reproduction gravée du tableau _L'Homme est en mer_, exposé au Salon de 1889, servit de modèle à [Vincent van Gogh](https://fr.wikipedia.org/wiki/Vincent_van_Gogh) lors de son séjour à l'asile [Saint-Paul de Mausole](https://fr.wikipedia.org/wiki/Monast%C3%A8re_Saint-Paul-de-Mausole). Voici ci-dessous le tableau de Vincent :
 
 ![Vincent Van Gogh (1853-1890) - L'Homme est en mer (1889) - Collection particulière](https://upload.wikimedia.org/wikipedia/commons/1/1f/%22L%27homme_est_en_mer%22%2C_Vincent_van_Gogh%2C_d%27apr%C3%A8s_Virginie_Demont-Breton.jpg)
 
