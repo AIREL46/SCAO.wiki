@@ -134,11 +134,19 @@ J’ai repris le métro pour rejoindre l’académie des beaux-arts où Vincent 
 [Chateau du Steen - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Steen.jpg/1024px-Steen.jpg)
 
 Ce château abrite l’office de tourisme. Là, j’ai posé ma question relative à Vincent Van Gogh. Quelles traces ont laissé les trois mois qu’il a passé à Anvers? La réponse est celle que j’avais appréhendée. Pas grand chose, sinon une plaque commémorative et un tableau au KMSKA. Le tableau n’est d’ailleurs pas l’un de ceux peints à Anvers. En allant ensuite boire un verre dans un bar original qui était anciennement les archives d’Anvers, j’en ai appris un peu plus.
-![Bar inhetarchief](https://inhetarchief.be/wp-content/uploads/2023/06/het-archief-antwerpen-0009.jpg)
+
+![Bar Het Archief - Source : inhetarchief.be](https://inhetarchief.be/wp-content/uploads/2023/06/het-archief-antwerpen-0009.jpg)
+
+[Bar Het Archief - Source : inhetarchief.be](https://inhetarchief.be/wp-content/uploads/2023/06/het-archief-antwerpen-0009.jpg)
+
 Le propriétaire du bar avec lequel j’ai parlé brièvement est également propriétaire d’un autre établissement où Theo est passé lors d’un séjour à Anvers. C’est dans ce même bar que j’ai rencontré Rob, journaliste à la retraite qui m’a demandé s’il pouvait partager ma table. J’ai accepté avec grand plaisir et nous avons parlé de nos vies respectives pendant une bonne demi-heure.
 ### Lundi 09 décembre 2024
 * Visite guidée de la cathédrale
 La visite guidée francophone commence à 11 heures, j’arrive avec une petite heure d’avance. À l’aide de la brochure délivrée avec le tickets d’entrée, j’effectue un repérage des lieux, en particulier les tableaux de Rubens. Il y en a quatre et ce sont les plus beaux. À l’approche des onze heures, je scrute le lieu de rendez-vous, aucun Français ne montre le bout du nez. Je vais à la rencontre de Monique, guide de la visite. Nous entamons la conversation. Après quelques minutes, pas de Français à l’horizon, j’ai une chance inouïe, Monique sera ma guide et seule interlocutrice. Je lui fais remarquer et cela ne semble pas la perturber. J’en profite pour lui dire que je marche sur les traces de Vincent qui a beaucoup apprécié Rubens. Elle me montre d’abord une très belle sculpture d’une artiste inconnue. Nous enchaînons ensuite sur les quatre tableaux de Rubens. Son approche est subtile, elle détaille les personnages, commente les couleurs, explique le pourquoi des triptyques. Je lui fais remarquer la beauté des visages féminins. Nous passons ensemble une heure et demie, notre échange culturel est d’un grand intérêt. Je la remercie chaleureusement et reste ensuite un bon moment dans l’enceinte de la cathédrale. Il est rare de visiter un tel lieu qui accueille autant de richesses culturelles.
+
+![Pierre Paul Rubens (1577-1640) - L'élévation de la croix (Vers 1610-1611) - Cathédrale Notre-Dame d'Anvers - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Peter_Paul_Rubens_%281577-1640%29_De_kruisoprichting_-_Onze-Lieve-Vrouwekathedraal_%28Antwerpen%29_12-07-2010_14-49-48.JPG/1280px-Peter_Paul_Rubens_%281577-1640%29_De_kruisoprichting_-_Onze-Lieve-Vrouwekathedraal_%28Antwerpen%29_12-07-2010_14-49-48.JPG)
+
+[Pierre Paul Rubens (1577-1640) - L'élévation de la croix (Vers 1610-1611) - Cathédrale Notre-Dame d'Anvers - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Peter_Paul_Rubens_%281577-1640%29_De_kruisoprichting_-_Onze-Lieve-Vrouwekathedraal_%28Antwerpen%29_12-07-2010_14-49-48.JPG/1280px-Peter_Paul_Rubens_%281577-1640%29_De_kruisoprichting_-_Onze-Lieve-Vrouwekathedraal_%28Antwerpen%29_12-07-2010_14-49-48.JPG)
 
 ### Mardi 10 décembre 2024
 
