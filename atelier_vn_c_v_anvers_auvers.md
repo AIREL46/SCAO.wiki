@@ -93,25 +93,20 @@ Après 2 heures d'attente, je suis reçu par un inspecteur qui parle un peu le f
 ### Samedi 07 décembre 2024
 D'Anvers j'effectue sur la journée, l'aller-retour en train pour Amsterdam. Le but est l'exposition _Vive les impressionnistes_ au Van Gogh Museum.
 
-La première salle présente 7 sculptures d’[Auguste Rodin](https://fr.wikipedia.org/wiki/Auguste_Rodin) dont les Bourgeois de Calais 
 ![Auguste Rodin (1840-1917) - Les bourgeois de Calais (1911) - Londres, Palais de Westminster](https://upload.wikimedia.org/wikipedia/commons/d/da/Auguste_Rodin-Burghers_of_Calais_London_%28photo%29.jpg)
 
-Berthe Morisot
+[Auguste Rodin (1840-1917) - Les bourgeois de Calais (1911) - Londres, Palais de Westminster](https://upload.wikimedia.org/wikipedia/commons/d/da/Auguste_Rodin-Burghers_of_Calais_London_%28photo%29.jpg)
 
-[Edgar Degas](https://fr.wikipedia.org/wiki/Edgar_Degas) - Little fourteen years old dancer 
+L’exposition temporaire présente [Auguste Rodin](https://fr.wikipedia.org/wiki/Auguste_Rodin) (7 sculptures dont les Bourgeois de Calais), Berthe Morisot, [Edgar Degas](https://fr.wikipedia.org/wiki/Edgar_Degas), Camille Pissarro, Claude Monet, Pierre Auguste Renoir (The clown), Gustave Caillebotte. J’ai mieux ressenti les sculptures que les peintures, Rodin et Degas en particuliers. Beaucoup de peintures viennent du musée de Rotterdam. Vincent est peu représenté ce qui me semble normal. Vincent a connu le mouvement impressionniste par son frère Theo qui lui en a beaucoup parlé. Par contre, il était un peu jeune pour faire partie du mouvement. En 1874, lors de la première exposition des impressionnistes, il avait 21 ans et était encore loin de savoir qu’il deviendrait peintre. Ce n’est que 12 ans plus tard qu’il a rencontré des peintres impressionnistes. Il en a subi l’influence que durant sa période (1886-1888) parisienne. Sur quelques-uns de ses tableaux de cette période, je ressens cette influence. En dehors de cela, comme je l’ai déjà écrit, Vincent exprime la réalité et rien d’autre. Il est pour moi définitivement inclassable.
 
 ![Edgar Degas (1834-1917 - Little fourteen years old dance (1880) - Metropolitan Museum of Art, New-York)](https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/The_Little_Fourteen-Year-Old_Dancer_MET_DP-14939-005.jpg/800px-The_Little_Fourteen-Year-Old_Dancer_MET_DP-14939-005.jpg)
 
-Camille Pissarro 
+[Edgar Degas (1834-1917 - Little fourteen years old dance (1880) - Metropolitan Museum of Art, New-York)](https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/The_Little_Fourteen-Year-Old_Dancer_MET_DP-14939-005.jpg/800px-The_Little_Fourteen-Year-Old_Dancer_MET_DP-14939-005.jpg)
 
-Claude Monet
+![Pierre Auguste Renoir (1841-1919) - Le Clown (1909)](https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Pierre-Auguste_Renoir_-_Le_Clown_%28Claude_Renoir%29.jpg/800px-Pierre-Auguste_Renoir_-_Le_Clown_%28Claude_Renoir%29.jpg)
 
-Pierre Auguste Renoir - The clown
+[Pierre Auguste Renoir (1841-1919) - Le Clown (1909)](https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Pierre-Auguste_Renoir_-_Le_Clown_%28Claude_Renoir%29.jpg/800px-Pierre-Auguste_Renoir_-_Le_Clown_%28Claude_Renoir%29.jpg)
 
-Gustave Caillebotte 
-
-L’exposition temporaire 
-J’ai mieux ressenti les sculptures que les peintures, Rodin et Degas en particuliers. Beaucoup de peintures viennent du musée de Rotterdam. Vincent est peu représenté ce qui me semble normal. Vincent a connu le mouvement impressionniste, son frère Theo lui en a beaucoup parlé. Par contre, il était un peu jeune pour faire partie du mouvement. En 1874, lors de la première exposition des impressionnistes, il avait 21 ans et était encore loin de savoir qu’il deviendrait peintre. Ce n’est que 12 ans plus tard qu’il a rencontré des peintres impressionnistes. Il en a subi l’influence que durant sa période (1886-1888) parisienne. Sur quelques-uns de ses tableaux de cette période, je ressens cette influence. En dehors de cela, comme je l’ai déjà écrit, Vincent exprime la réalité et rien d’autre. Il est pour moi définitivement inclassable.
 Exposition permanente 
 Comme d’habitude, je passe un peu de temps avec les mangeurs de pommes de terre et passe 3 bonnes minutes assis devant les racines de la rue Daubigny. Après ce laps de temps les contours du tableau sont plus précis, les couleurs sont plus vives. Je pense que pour regarder de tels tableaux, il faudrait une nuit entière après avoir négocié auprès de la direction du musée une autorisation spéciale. En l’écrivant, je pense à cette auteure qui a passé une nuit dans l’annexe de la maison d’Anne Franck à Amsterdam.
 Pour l’exposition temporaire, mes connaissances du monde des impressionnistes m’ont paru insuffisantes. Pour l’exposition permanente, je m’engouffre de plus en plus dans la l’œuvre de Vincent et cela n’est pas fait pour me déplaire.
