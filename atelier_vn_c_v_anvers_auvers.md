@@ -80,24 +80,36 @@ Après ma visite au KMSKA suivie de la dégustation d’un steak tartare dans un
 
 ![Salle des pas perdus et son escalier vers les quais - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Antwerp_Belgium_Central-Station-main-hall-01.jpg/1024px-Antwerp_Belgium_Central-Station-main-hall-01.jpg)
 
-Je reprend donc le métro vers la gare. Y parvenant, j’en profite pour apprécier cette belle architecture. Après dix bonnes minutes de recherche, j’entends enfin la bonne parole auprès d’une agent de la SNCB. Le poste de police se trouve maintenant à proximité de la gare Antwerpen Berchem, il suffi de prendre le train pour s’y rendre, voici donc le deuxième obstacle à franchir. Trente minutes après, dans cette autre gare, c’est madame pipi qui me renseigne très aimablement sur l’endroit où se trouve la police. Je suis impressionné par l’importance du lieu. Je suis accueilli par des agents de sécurité qui contrôlent mon identité et me font ensuite subir le même supplice que dans les aéroports qui se finalise par le passage d’un portillon qui déclenche des bips stridents et allume des lumières rouges si vous avez oublié de déposer votre trousseau de clefs.
+[Salle des pas perdus et son escalier vers les quais - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Antwerp_Belgium_Central-Station-main-hall-01.jpg/1024px-Antwerp_Belgium_Central-Station-main-hall-01.jpg)
+
+Je reprend donc le métro vers la gare. Y parvenant, j’en profite pour apprécier cette belle architecture. Après dix bonnes minutes de recherche, j’entends enfin la bonne parole auprès d’une agent de la SNCB. Le poste de police se trouve maintenant à proximité de la gare Antwerpen Berchem, il suffit de prendre le train pour s’y rendre, voici donc le deuxième obstacle à franchir. Trente minutes après, dans cette autre gare, c’est madame pipi qui me renseigne très aimablement sur l’endroit où se trouve la police. Je suis impressionné par l’importance du lieu. Je suis accueilli par des agents de sécurité qui contrôlent mon identité et me font ensuite subir le même supplice que dans les aéroports qui se finalise par le passage d’un portillon qui déclenche des bips stridents et allume des lumières rouges si vous avez oublié de déposer votre trousseau de clefs.
 
 ![Logo de la police d'Anvers - Crédit photo ; Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/anvers_auvers/police.JPG)
 
 [Logo de la police d'Anvers - Crédit photo ; Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/anvers_auvers/police.JPG)
 
-Après 2 heures d'attente, je suis reçu par un inspecteur qui parle un peu le français. Je lui résume les circonstance du vol. Il me demande de décliner mon identité et me pose quelques questions. Il rédige une [déclaration](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/anvers_auvers/declaration_de_vol.pdf). A mon retour, muni de la [facture du respirateur](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/anvers_auvers/facture_espirateur.pdf), j'ai une longue conversation avec une charmante dame de mon assureur. Elle épluche toutes les clauses de mon contrat pour en final me déclarer que ce risque n'est pas couvert. Le fait que le vol de la sacoche se soit fait dans un train ne prévoit pas cette couverture. Voilà, les assureurs ont toujours raison, ils leur suffit de prouver que le risque n'est pas couvert par le contrat. Par ailleurs, j'ai fait également un tentative avec l'assurance de master-card. La réponse a été également négative, l'assurance ne couvre que le moyens de paiement. J'ai fait une dernière tentative auprès de ma mutuelle Malakoff-Humanis. J'attends leur réponse sans me faire trop d'illusion.
+Après 2 heures d'attente, je suis reçu par un inspecteur qui parle un peu le français. Je lui résume les circonstances du vol. Il me demande de décliner mon identité et me pose quelques questions. Il rédige une [déclaration](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/anvers_auvers/declaration_de_vol.pdf). A mon retour, muni de la [facture du respirateur](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/anvers_auvers/facture_espirateur.pdf), j'ai une longue conversation avec mon assureur, en la personne d'une charmante dame. Elle épluche toutes les clauses de mon contrat pour en final me déclarer que ce risque n'est pas couvert. C'est le fait que le vol de la sacoche se soit fait dans un train. Cette lause n'est pas prévu au contrat. Voilà, les assureurs ont toujours raison, ils leur suffit de prouver que le risque n'est pas couvert par le contrat. Par ailleurs, j'ai fait également un tentative avec l'assurance de master-card. La réponse a été également négative, l'assurance ne couvre que le moyens de paiement. J'ai fait une dernière tentative auprès de ma mutuelle Malakoff-Humanis. J'attends leur réponse sans me faire trop d'illusion.
 
 ### Samedi 07 décembre 2024
-* Amsterdam Van Gogh Museum
-Exposition Vive les impressionnistes au Van Gogh Museum 
-7 sculptures d’Auguste Rodin dont les Bourgeois de Calais 
+D'Anvers j'effectue sur la journée, l'aller-retour en train pour Amsterdam. Le but est l'exposition _Vive les impressionnistes_ au Van Gogh Museum.
+
+La première salle présente 7 sculptures d’[Auguste Rodin](https://fr.wikipedia.org/wiki/Auguste_Rodin) dont les Bourgeois de Calais 
+![Auguste Rodin (1840-1917) - Les bourgeois de Calais (1911) - Londres, Palais de Westminster](https://upload.wikimedia.org/wikipedia/commons/d/da/Auguste_Rodin-Burghers_of_Calais_London_%28photo%29.jpg)
+
 Berthe Morisot
-Edgar Degas - Little fourteen years old dancer 
+
+[Edgar Degas](https://fr.wikipedia.org/wiki/Edgar_Degas) - Little fourteen years old dancer 
+
+![Edgar Degas (1834-1917 - Little fourteen years old dance (1880) - Metropolitan Museum of Art, New-York)](https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/The_Little_Fourteen-Year-Old_Dancer_MET_DP-14939-005.jpg/800px-The_Little_Fourteen-Year-Old_Dancer_MET_DP-14939-005.jpg)
+
 Camille Pissarro 
+
 Claude Monet
+
 Pierre Auguste Renoir - The clown
+
 Gustave Caillebotte 
+
 L’exposition temporaire 
 J’ai mieux ressenti les sculptures que les peintures, Rodin et Degas en particuliers. Beaucoup de peintures viennent du musée de Rotterdam. Vincent est peu représenté ce qui me semble normal. Vincent a connu le mouvement impressionniste, son frère Theo lui en a beaucoup parlé. Par contre, il était un peu jeune pour faire partie du mouvement. En 1874, lors de la première exposition des impressionnistes, il avait 21 ans et était encore loin de savoir qu’il deviendrait peintre. Ce n’est que 12 ans plus tard qu’il a rencontré des peintres impressionnistes. Il en a subi l’influence que durant sa période (1886-1888) parisienne. Sur quelques-uns de ses tableaux de cette période, je ressens cette influence. En dehors de cela, comme je l’ai déjà écrit, Vincent exprime la réalité et rien d’autre. Il est pour moi définitivement inclassable.
 Exposition permanente 
