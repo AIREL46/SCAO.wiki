@@ -107,8 +107,7 @@ L’exposition temporaire présente [Auguste Rodin](https://fr.wikipedia.org/wik
 
 [Pierre Auguste Renoir (1841-1919) - Le Clown (1909)](https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Pierre-Auguste_Renoir_-_Le_Clown_%28Claude_Renoir%29.jpg/800px-Pierre-Auguste_Renoir_-_Le_Clown_%28Claude_Renoir%29.jpg)
 
-Exposition permanente 
-Comme d’habitude, je passe un peu de temps avec les mangeurs de pommes de terre et également 3 bonnes minutes assis devant son dernier tableau : les [racines d'arbres](https://fr.wikipedia.org/wiki/Racines_d%27arbres) de la rue Daubigny à Auvers-sur-Oise.
+Après une courte pose, comme d’habitude, je consacre le reste de mon temps à l'exposition permanente. Je passe un peu de temps avec les mangeurs de pommes de terre puis trois bonnes minutes assis devant son dernier tableau : les [racines d'arbres](https://fr.wikipedia.org/wiki/Racines_d%27arbres) de la rue Daubigny à Auvers-sur-Oise.
 
 ![Vincent Van Gogh (1852-1890) - Racines d'arbres (1890 - Amsterdam Van Gogh museum](https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Vincent_van_Gogh_-_Tree_Roots_and_Trunks_%28F816%29.jpg/1920px-Vincent_van_Gogh_-_Tree_Roots_and_Trunks_%28F816%29.jpg)
 
@@ -117,9 +116,26 @@ Comme d’habitude, je passe un peu de temps avec les mangeurs de pommes de terr
 Après ce laps de temps les contours du tableau sont plus précis, les couleurs sont plus vives. Je pense que pour regarder de tels tableaux, il faudrait une nuit entière après avoir négocié auprès de la direction du musée une autorisation spéciale. En écrivant cela, je pense à l'autrice [Lola Lafon](https://fr.wikipedia.org/wiki/Lola_Lafon) qui a passé une nuit entière dans l’annexe de la maison d’Anne Franck à Amsterdam. Durant cette nuit, elle s'est imprégné de l'endroit, pris des notes pour ensuite écrire un livre magnifique intitulé _[Quand tu écouteras cette chanson](https://www.babelio.com/livres/Lafon-Quand-tu-ecouteras-cette-chanson/1422853)_.
 
 Pour l’exposition temporaire, mes connaissances du monde des impressionnistes m’ont paru insuffisantes. Pour l’exposition permanente, je m’engouffre de plus en plus dans l’œuvre de Vincent et cela n’est pas fait pour me déplaire.
-### Dimanche 08 décembre 2024
-* Maison VVG et quartier de la cathédrale
-Aujourd’hui dimanche, je m’approche de la cathédrale et appréhende le tourisme de masse. Puis en métro, jusqu’à la station Handel, avec le GPS je trouve la maison de Vincent sur laquelle une plaque commémorative a été apposée.J’ai repris le métro pour rejoindre l’académie des beaux-arts où Vincent a suivi le cours de Verlat. Ensuite, mon GPS m’a emmené sur le quai qui borde l’Escaut là où se trouve le château du Sten qui lui-même abrite l’office de tourisme. Là, j’ai posé ma question relative à Vincent Van Gogh. Quelles traces ont laissé les trois mois qu’il a passé à Anvers. La réponse est celle que j’avais appréhendée. Pas grand chose, sinon une plaque commémorative et un tableau au KMSKA. Le tableau n’est d’ailleurs pas l’un de ceux peints à Anvers. En allant ensuite boire un verre dans un bar original qui était anciennement les archives d’Anvers, j’en ai appris un peu plus. Le propriétaire du bar avec lequel j’ai parlé brièvement est également propriétaire d’un autre établissement où Theo est passé lors d’un séjour à Anvers. C’est dans ce même bar que j’ai rencontré Rob, journaliste à la retraite qui m’a demandé s’il pouvait partager ma table. J’ai accepté avec grand plaisir et nous avons parlé de nos vies respectives pendant une bonne demi-heure.
+### Dimanche 08 décembre 2024 - Maison Van Gogh et quartier de la cathédrale
+Aujourd’hui dimanche, je m’approche de la cathédrale et appréhende le tourisme de masse. Puis en métro, jusqu’à la station Handel, avec le GPS je trouve la maison de Vincent sur laquelle une plaque commémorative a été apposée.
+
+![Maison Van Gogh d'Anvers - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/anvers_auvers/vvg_maison_anvers.JPG)
+
+[Maison Van Gogh d'Anvers - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/anvers_auvers/vvg_maison_anvers.JPG)
+
+![Palque de la maison Van Gogh d'Anvers - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/anvers_auvers/vvg_maison_anvers_plaque.JPG)
+
+[Palque de la maison Van Gogh d'Anvers - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/anvers_auvers/vvg_maison_anvers_plaque.JPG)
+
+J’ai repris le métro pour rejoindre l’académie des beaux-arts où Vincent a suivi le cours de [Charles Verlat (1824-1890) - Source : Wikipédia](https://fr.wikipedia.org/wiki/Charles_Verlat). Ensuite, mon GPS m’a emmené sur le quai qui borde l’Escaut là où se trouve le château du Steen :
+
+![Chateau du Steen - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Steen.jpg/1024px-Steen.jpg)
+
+[Chateau du Steen - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Steen.jpg/1024px-Steen.jpg)
+
+Ce château abrite l’office de tourisme. Là, j’ai posé ma question relative à Vincent Van Gogh. Quelles traces ont laissé les trois mois qu’il a passé à Anvers? La réponse est celle que j’avais appréhendée. Pas grand chose, sinon une plaque commémorative et un tableau au KMSKA. Le tableau n’est d’ailleurs pas l’un de ceux peints à Anvers. En allant ensuite boire un verre dans un bar original qui était anciennement les archives d’Anvers, j’en ai appris un peu plus.
+![Bar inhetarchief](https://inhetarchief.be/wp-content/uploads/2023/06/het-archief-antwerpen-0009.jpg)
+Le propriétaire du bar avec lequel j’ai parlé brièvement est également propriétaire d’un autre établissement où Theo est passé lors d’un séjour à Anvers. C’est dans ce même bar que j’ai rencontré Rob, journaliste à la retraite qui m’a demandé s’il pouvait partager ma table. J’ai accepté avec grand plaisir et nous avons parlé de nos vies respectives pendant une bonne demi-heure.
 ### Lundi 09 décembre 2024
 * Visite guidée de la cathédrale
 La visite guidée francophone commence à 11 heures, j’arrive avec une petite heure d’avance. À l’aide de la brochure délivrée avec le tickets d’entrée, j’effectue un repérage des lieux, en particulier les tableaux de Rubens. Il y en a quatre et ce sont les plus beaux. À l’approche des onze heures, je scrute le lieu de rendez-vous, aucun Français ne montre le bout du nez. Je vais à la rencontre de Monique, guide de la visite. Nous entamons la conversation. Après quelques minutes, pas de Français à l’horizon, j’ai une chance inouïe, Monique sera ma guide et seule interlocutrice. Je lui fais remarquer et cela ne semble pas la perturber. J’en profite pour lui dire que je marche sur les traces de Vincent qui a beaucoup apprécié Rubens. Elle me montre d’abord une très belle sculpture d’une artiste inconnue. Nous enchaînons ensuite sur les quatre tableaux de Rubens. Son approche est subtile, elle détaille les personnages, commente les couleurs, explique le pourquoi des triptyques. Je lui fais remarquer la beauté des visages féminins. Nous passons ensemble une heure et demie, notre échange culturel est d’un grand intérêt. Je la remercie chaleureusement et reste ensuite un bon moment dans l’enceinte de la cathédrale. Il est rare de visiter un tel lieu qui accueille autant de richesses culturelles.
