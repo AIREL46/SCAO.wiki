@@ -164,6 +164,9 @@ La visite guidée francophone commence à 11 heures, j’arrive avec une petite 
 [Pierre Paul Rubens (1577-1640) - Ressurection du Christ (1611-1612) - Cathédrale Notre-Dame d'Anvers - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/6/60/Peter_Paul_Rubens_-_The_Resurrection_of_Christ_-_WGA20209.jpg)
 
 ### Mardi 10 décembre 2024
+![Maison Rubens à Anvers - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Anvers_Maison_Rubens.JPG/1280px-Anvers_Maison_Rubens.JPG)
+
+[Maison Rubens à Anvers - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Anvers_Maison_Rubens.JPG/1280px-Anvers_Maison_Rubens.JPG)
 
 La maison de Rubens est situé dans un quartier chic de la ville. Sa partie intérieure est actuellement en travaux. Les œuvres qu’elle abrite habituellement ne sont donc pas visibles. Je me contente donc de la visite du jardin qui offre la visibilité de l’architecture de l’habitation. C’est très beau mais j’aurais eu besoin de quelques explications pour mieux m’en imprégnée. Voilà, mon séjour à Anvers se termine. Je pense que j’ai vu l’essentiel de ce que je voulais voir par rapport à Vincent. En résumé : le repérage de la maison où il a habité pendant trois mois et la découverte de l’œuvre de Rubens. Le sentiment que j’ai est que son séjour à Anvers n’a laissé quasiment aucune trace dans la mémoire collective des Anversois. Dommage, dans la province de la Drenthe, pour un séjour d’une durée équivalente, il y a laissé davantage de traces.
 
