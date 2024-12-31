@@ -117,7 +117,7 @@ Après ce laps de temps les contours du tableau sont plus précis, les couleurs 
 
 Pour l’exposition temporaire, mes connaissances du monde des impressionnistes m’ont paru insuffisantes. Pour l’exposition permanente, je m’engouffre de plus en plus dans l’œuvre de Vincent et cela n’est pas fait pour me déplaire.
 ### Dimanche 08 décembre 2024 - Maison Van Gogh et quartier de la cathédrale
-Aujourd’hui dimanche, je m’approche de la cathédrale et appréhende le tourisme de masse. Puis en métro, jusqu’à la station Handel, avec le GPS je trouve la maison de Vincent, 224 Lange Beeldekensstraat, sur laquelle une plaque commémorative a été apposée.
+Aujourd’hui dimanche, je m’approche de la cathédrale et appréhende le tourisme de masse. Puis en métro, jusqu’à la station Handel, avec le GPS je trouve la maison de Vincent, 224 Lange Beeldekensstraat, sur laquelle une plaque commémorative a été apposée. Il a occupé la chambre centrale du dernier étage.
 
 ![Maison Van Gogh d'Anvers - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/anvers_auvers/vvg_maison_anvers.JPG)
 
@@ -146,6 +146,22 @@ La visite guidée francophone commence à 11 heures, j’arrive avec une petite 
 ![Pierre Paul Rubens (1577-1640) - L'élévation de la croix (Vers 1610-1611) - Cathédrale Notre-Dame d'Anvers - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Peter_Paul_Rubens_%281577-1640%29_De_kruisoprichting_-_Onze-Lieve-Vrouwekathedraal_%28Antwerpen%29_12-07-2010_14-49-48.JPG/1280px-Peter_Paul_Rubens_%281577-1640%29_De_kruisoprichting_-_Onze-Lieve-Vrouwekathedraal_%28Antwerpen%29_12-07-2010_14-49-48.JPG)
 
 [Pierre Paul Rubens (1577-1640) - L'élévation de la croix (Vers 1610-1611) - Cathédrale Notre-Dame d'Anvers - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Peter_Paul_Rubens_%281577-1640%29_De_kruisoprichting_-_Onze-Lieve-Vrouwekathedraal_%28Antwerpen%29_12-07-2010_14-49-48.JPG/1280px-Peter_Paul_Rubens_%281577-1640%29_De_kruisoprichting_-_Onze-Lieve-Vrouwekathedraal_%28Antwerpen%29_12-07-2010_14-49-48.JPG)
+
+![Pierre Paul Rubens (1577-1640) - Décente de croix (1612) - Cathédrale Notre-Dame d'Anvers - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Peter_Paul_Rubens_-_The_Descent_from_the_Cross_%28Antwerp_Cathedral%29.%2C_c._1613.jpg/800px-Peter_Paul_Rubens_-_The_Descent_from_the_Cross_%28Antwerp_Cathedral%29.%2C_c._1613.jpg)
+
+[Pierre Paul Rubens (1577-1640) - Décente de croix (1612) - Cathédrale Notre-Dame d'Anvers - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Peter_Paul_Rubens_-_The_Descent_from_the_Cross_%28Antwerp_Cathedral%29.%2C_c._1613.jpg/800px-Peter_Paul_Rubens_-_The_Descent_from_the_Cross_%28Antwerp_Cathedral%29.%2C_c._1613.jpg)
+
+![Pierre Paul Rubens (1577-1640) - Triptyque Décente de croix (1612) - Cathédrale Notre-Dame d'Anvers - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/1/12/Descent_From_The_Cross.jpg)
+
+[Pierre Paul Rubens (1577-1640) - Triptyque Décente de croix (1612) - Cathédrale Notre-Dame d'Anvers - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/1/12/Descent_From_The_Cross.jpg)
+
+![Pierre Paul Rubens (1577-1640) - Assomption de la vierge (1626) - Cathédrale Notre-Dame d'Anvers - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/e/ed/Baroque_Rubens_Assumption-of-Virgin-3.jpg)
+
+[Pierre Paul Rubens (1577-1640) - Assomption de la vierge (1626) - Cathédrale Notre-Dame d'Anvers - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/e/ed/Baroque_Rubens_Assumption-of-Virgin-3.jpg)
+
+![Pierre Paul Rubens (1577-1640) - Ressurection du Christ (1611-1612) - Cathédrale Notre-Dame d'Anvers - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/6/60/Peter_Paul_Rubens_-_The_Resurrection_of_Christ_-_WGA20209.jpg)
+
+[Pierre Paul Rubens (1577-1640) - Ressurection du Christ (1611-1612) - Cathédrale Notre-Dame d'Anvers - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/6/60/Peter_Paul_Rubens_-_The_Resurrection_of_Christ_-_WGA20209.jpg)
 
 ### Mardi 10 décembre 2024
 
