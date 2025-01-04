@@ -1,5 +1,9 @@
 # Voyage à Anvers et Auvers-sur-Oise
 ## Objet
+Ce voyage m'a permis de focaliser 3 périodes de la vie de Vincent :
+* Anvers
+* Paris, chez Théo
+* Auvers-sur-Oise où il est entérré à coté de Théo.
 
 ![Les voyages de Vincent en Europe - Source : Le grand atlas de Van Gogh](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/anvers_auvers/vvg_carte.png)
 
