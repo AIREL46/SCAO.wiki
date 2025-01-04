@@ -1,5 +1,10 @@
 # Voyage à Anvers et Auvers-sur-Oise
 ## Objet
+
+![Les voyages de Vincent en Europe - Source : Le grand atlas de Van Gogh](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/anvers_auvers/vvg_carte.png)
+
+[Les voyages de Vincent en Europe - Source : Le grand atlas de Van Gogh](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/anvers_auvers/vvg_carte.png)
+
 Ce voyage ce décompose en deux séjours :
 * à Anvers du 05 au 10 décembre 2024
 * à Auvers-sur-Oise du 10 au 17 décembre 2024.
