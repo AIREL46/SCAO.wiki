@@ -196,9 +196,9 @@ La maison de Rubens est situé dans un quartier chic de la ville. Sa partie int�
 ### Mardi 10 décembre 2024 Trajet Anvers - Auvers-sur-Oise
 La gare d’Anvers est très belle. Je n’ai pas souvenir en avoir vu une aussi belle dans le monde. Avant de repartir pour Lille, je prend mon café au royal café, très beau également.
 
-![Royal café de la gare d'Anvers - Source tripavisor](https://fr.tripadvisor.be/Restaurant_Review-g188636-d7215301-Reviews-Le_Royal_Cafe-Antwerp_Antwerp_Province.html#/media/7215301/?albumid=101&type=ALL_INCLUDING_RESTRICTED&category=101)
+![Royal café de la gare d'Anvers - Source tripavisor](le-royal-cafe.jpg)
 
-[Royal café de la gare d'Anvers - Source tripavisor](https://fr.tripadvisor.be/Restaurant_Review-g188636-d7215301-Reviews-Le_Royal_Cafe-Antwerp_Antwerp_Province.html#/media/7215301/?albumid=101&type=ALL_INCLUDING_RESTRICTED&category=101)
+[Royal café de la gare d'Anvers - Source tripavisor](le-royal-cafe.jpg)
 
 Je prends un train Inter-Cite (IC), il assure la liaison dans les deux sens entre Anvers et Lille-Flandres. Ce n’est pas toujours facile d’interpréter les affichages. À Anvers, je monte dans un train que j’ai précédent prospecté sur la plateforme SNCB, il est à destination de Poperingue. Au moment du contrôle, une charmante jeune-femme me renseigne. En gare de Courtrai, le train se sépare en deux parties, la tête vers Poperingue, la queue vers Moucron. Je change de voiture pour me  conformer à ses indications. À cause de travaux, une correspondance par autocar SNCF est prévue à Moucron. Un passager du train me préviens que le temps de correspondance est extrêmement serré, il me faut donc être vigilant pour ne pas le louper. Effectivement, pour celui qui ne connaît pas ce n’est pas très évident. En conclusion, pour faire ce genre de périple il vaut mieux avoir quelques points de repère, un touriste lambdas a presque toutes les chances de se planter.
 
