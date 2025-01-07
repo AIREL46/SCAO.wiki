@@ -1,17 +1,11 @@
 # Voyage à Anvers et Auvers-sur-Oise
-## Objet
-Ce voyage m'a permis de focaliser 3 périodes de la vie de Vincent :
-* Anvers
-* Paris, chez Théo
-* Auvers-sur-Oise où il est enterré à coté de Théo.
 
 ![Les voyages de Vincent en Europe - Source : Le grand atlas de Van Gogh](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/anvers_auvers/vvg_carte.png)
 
 [Les voyages de Vincent en Europe - Source : Le grand atlas de Van Gogh](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/anvers_auvers/vvg_carte.png)
 
-Ce voyage ce décompose en deux séjours :
-* à Anvers du 05 au 10 décembre 2024
-* à Auvers-sur-Oise du 10 au 17 décembre 2024.
+## Objet
+Au mois de décembre 2024, ce voyage consiste en deux séjours successifs : à Anvers du 05 au 10 et à Auvers-sur-Oise du 10 au 17. Il m'a permis de me focaliser sur trois lieux de vie de Vincent : Anvers, Paris (chez Théo) et Auvers-sur-Oise où il est enterré à coté de Théo.
 ## Préparation
 La feuille de route de ce voyage est accessible par le lien [feuille de route](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/anvers_auvers/feuille_de_route.ods).
 J’ai mis l’accent sur l’optimisation des dépenses de transport. En prospectant sur les sites SNCF et SNCB, je me suis aperçu que sur le parcours La Baule-Escoublac - Anvers qu’il y a de grosses différences de prix en fonction de l’itinéraire choisi. Celui qui consiste, à passer par Paris, puis de prendre l’Eurostar à destination d’Amsterdam et de descendre à Anvers. L’alternative consiste en un changement de TGV au Mans à destination de Lille. L’étape suivante consiste à prendre le train omnibus qui relie Lille à Anvers. C’est ce deuxième itinéraire que j’ai retenu car il s’avère beaucoup plus économique. Il a toutefois l’inconvénient de demander plus de temps de recherche sur Internet. Toutefois, l’ensemble du voyage occupe la journée sans que l’arrivée à destination soit trop tardive. Cet itinéraire m’a été proposé par la SNCB, tandis que la SNCF l’ignore complètement, en particulier le trajet entre Lille et Anvers privilégiant l’Eurostar au départ de Paris beaucoup plus honéreux. Évidemment, une telle optimisation de la dépense nécessite pas mal de temps mais je ne suis pas déçu du résultat.  Avec la carte avantage sénior, les coûts de ces deux itinéraires sont : pour le premier de 196,10 €, pour le deuxième de 93,60 €. C'est donc plus du moitié-prix pour le deuxième. Cette importante différence s'explique d'une part par l'avantage sénior qui s'applique sur un trajet plus long et d'autre part le trajet entre Lille et Anvers acheté à la SNCB qui accorde une réduction proche des 50 % au sénior sans condition préalable sinon la justification de l'age au moment du contrôle.
@@ -206,11 +200,11 @@ La gare d’Anvers est très belle. Je n’ai pas souvenir en avoir vu une aussi
 
 [Royal café de la gare d'Anvers - Source tripavisor](le-royal-cafe.jpg)
 
-Je prends un train Inter-Cite (IC), il assure la liaison dans les deux sens entre Anvers et Lille-Flandres. Ce n’est pas toujours facile d’interpréter les affichages. À Anvers, je monte dans un train que j’ai précédent prospecté sur la plateforme SNCB, il est à destination de Poperingue. Au moment du contrôle, une charmante jeune-femme me renseigne. En gare de Courtrai, le train se sépare en deux parties, la tête vers Poperingue, la queue vers Moucron. Je change de voiture pour me  conformer à ses indications. À cause de travaux, une correspondance par autocar SNCF est prévue à Moucron. Un passager du train me préviens que le temps de correspondance est extrêmement serré, il me faut donc être vigilant pour ne pas le louper. Effectivement, pour celui qui ne connaît pas ce n’est pas très évident. En conclusion, pour faire ce genre de périple il vaut mieux avoir quelques points de repère, un touriste lambdas a presque toutes les chances de se planter.
+Je prends un train Inter-Cite (IC), il assure la liaison dans les deux sens entre Anvers et Lille-Flandres. Ce n’est pas toujours facile d’interpréter les affichages. À Anvers, je monte dans un train que j’ai précédent prospecté sur la plateforme SNCB, il est à destination de Poperingue. Au moment du contrôle, une charmante jeune-femme me renseigne. En gare de Courtrai, le train se sépare en deux parties, la tête vers Poperingue, la queue vers Moucron. Je change de voiture pour me  conformer à ses indications. À cause de travaux, une correspondance par autocar SNCF est prévue à Moucron. Un passager du train me préviens que le temps de correspondance est extrêmement serré, il me faut donc être vigilant pour ne pas le louper. Effectivement, pour celui qui ne connaît pas ce n’est pas très évident. En conclusion, pour faire ce genre de périple il vaut mieux avoir quelques points de repère, un touriste lambda a presque toutes les chances de se planter.
 
 ## Auvers-sur-Oise
 ### Mercredi 11 décembre 2024
-Le café de la Paix a été fermé pour raison sanitaire. Le Balto est maintenant tenu par une famille assyrienne, cinq garçons s’occupent de l’affaire. Ils ont racheté le café de la Paix, des travaux vont y être prochainement réalisés. Les repas de midi, que j’aurais souhaité prendre au Balto, n’y sont plus servis. Il faut attendre la réouverture du café de la Paix pour retrouver une formule brasserie.
+A Auvers-sur-Oise, le café de la Paix a été fermé pour raison sanitaire. Le Balto est maintenant tenu par une famille assyrienne, cinq garçons s’occupent de l’affaire. Ils ont racheté le café de la Paix, des travaux vont y être prochainement réalisés. Les repas de midi, que j’aurais souhaité prendre au Balto, n’y sont plus servis. Il faudra attendre la réouverture du café de la Paix pour retrouver une formule brasserie.
 
 * Chemin des peintres : 
 * Secteur Centre-ville
@@ -224,9 +218,21 @@ Le jardin de Daubigny avec chat
 Vincent Église 
 Charles Francois Daubigny - Paysage le long d’un chemin de campagne 
 Vincent- Champs de blé aux corbeaux 
-### Jeudi 12 décembre 2024
-* Caillebotte
-Aujourd’hui, grève à la SNCF, avec quelques difficultés, j’ai quand même réussi à arriver jusqu’au Musée d’Orsay. Anciennement, un charmant personnel vous accueilliez pour vous prendre votre vestiaire. Les économies faites, par la suppression de ce service, ont permis l’investissement dans un système automatique de consignes. Inutile de préciser qu’il est déjà saturé. Il vous faut repérer quelqu’un qui s’en va pour lui prendre sa place. L’exposition Caillebotte bat son plein. Habituellement, la régulation du flux est effective,  aujourd’hui tout le monde entre comme dans un moulin. L’engorgement est immédiat. Je m’attarde sur deux tableaux en m’asseyant astucieux sur mon tabouret pliant. Le premier est l’homme qui rame. Le second est une régate sur la rivière. Je repense à la conférence que j’ai suivi à La Baule sur le peintre. Gustave est très attaché à son frère XX, il vive ensemble jusqu’au mariage du frère qui les séparera. La famille est propriétaire d’une propriété à Hyeres qu’ils habitent. Gustave achètera ensuite une villa au Petit Gennevilliers. Il affectionne le yachting et navigue sur l’Hyeres affluent de la Seine. Il est issue d’une famille bourgeoise et ne semble pas gêné par l’argent.
+### Jeudi 12 décembre 2024 - Caillebotte
+Aujourd’hui, la SNCF est en grêve. avec quelques difficultés, j’ai quand même réussi à arriver jusqu’au Musée d’Orsay. Anciennement, un charmant personnel vous accueilliez pour vous prendre votre vestiaire. Les économies faites, par la suppression de ce service, ont permis l’investissement dans un système automatique de consignes. Inutile de préciser qu’il est déjà saturé. Il vous faut repérer quelqu’un qui s’en va pour lui prendre sa place. L’exposition Caillebotte bat son plein. Habituellement, la régulation du flux est effective,  aujourd’hui tout le monde entre comme dans un moulin. L’engorgement est immédiat. Je m’attarde sur deux tableaux en m’asseyant astucieux sur mon tabouret pliant. Le premier est _Partie de bateau_.
+
+![Gustave Caillebotte (1848-1891) - Partie de bateau (vers 1877-1878) - Musée d'Orsay](https://cdn.mediatheque.epmoo.fr/link/3c9igq/gkn1b69qpqvsp4w.jpg)
+
+[Gustave Caillebotte (1848-1891) - Partie de bateau (vers 1877-1878) - Musée d'Orsay](https://cdn.mediatheque.epmoo.fr/link/3c9igq/gkn1b69qpqvsp4w.jpg)
+
+Le second est _Voiliers à Argenteuil_ :
+
+![Gustave Caillebotte (1848-1891) - Voiliers à Argenteuil (1888), Paris, musée d'Orsay](https://upload.wikimedia.org/wikipedia/commons/d/db/G._Caillebotte_-_Voiliers_%C3%A0_Argenteuil.jpg)
+
+[Gustave Caillebotte (1848-1891) - Voiliers à Argenteuil (1888), Paris, musée d'Orsay](https://upload.wikimedia.org/wikipedia/commons/d/db/G._Caillebotte_-_Voiliers_%C3%A0_Argenteuil.jpg)
+
+Je repense à la conférence que j’ai suivi à La Baule sur le peintre. Gustave est très attaché à son frère Martial (1853-1910), compositeur et pianiste. Ils vivent ensemble jusqu’au mariage de Martial qui les séparera. La famille est propriétaire d’une propriété à Hyeres qu’ils habitent.
+Gustave achètera ensuite une villa au Petit Gennevilliers. Il affectionne le yachting et navigue sur l’Hyeres affluent de la Seine. Il est issue d’une famille bourgeoise et ne semble pas gêné par l’argent.
 Dans la foulée, je me précipite sur l’exposition permanente qui présente l’avantage d’être moins fréquentée. Je regarde deux tableaux de Jean-Francois Millet, l’Angelus et les Glaneuses. Je termine par Vincent, L’église d’Auvers-sur-Oise et les Chaumes de Cordeville.
 Voilà, inutile de vous dire que je n’ai pas payé mes billets de train. Je sais par habitudes qu’aucun contrôleur ne s’aventurerait à exercer son métier un jour de grève. Il risquerait juste de se faire agresser par un usager. Ce petit gain me semble au moins partiellement équilibrer tous les vols dont j’ai été victime de la part de la SNCF.
 ### Vendredi 13 décembre 2024
