@@ -204,7 +204,7 @@ Je prends un train Inter-Cite (IC), il assure la liaison dans les deux sens entr
 
 ## Auvers-sur-Oise
 ### Mercredi 11 décembre 2024
-A Auvers-sur-Oise, le café de la Paix a été fermé pour raison sanitaire. Le Balto est maintenant tenu par une famille assyrienne, cinq garçons s’occupent de l’affaire. Ils ont racheté le café de la Paix, des travaux vont y être prochainement réalisés. Les repas de midi, que j’aurais souhaité prendre au Balto, n’y sont plus servis. Il faudra attendre la réouverture du café de la Paix pour retrouver une formule brasserie.
+A Auvers-sur-Oise, le café de la Paix a été fermé pour raison sanitaire. Le Balto est maintenant tenu par une famille assyrienne, cinq garçons s’occupent de l’affaire. Ils ont racheté le café de la Paix, des travaux vont y être prochainement réalisés. Les repas de midi, que j’aurais souhaité prendre au Balto, n’y sont plus servis. Il faudra attendre la réouverture du café de la Paix pour retrouver une formule brasserie à Auvers.
 
 * Chemin des peintres : 
 * Secteur Centre-ville
@@ -219,7 +219,7 @@ Vincent Église
 Charles Francois Daubigny - Paysage le long d’un chemin de campagne 
 Vincent- Champs de blé aux corbeaux 
 ### Jeudi 12 décembre 2024 - Caillebotte
-Aujourd’hui, la SNCF est en grêve. avec quelques difficultés, j’ai quand même réussi à arriver jusqu’au Musée d’Orsay. Anciennement, un charmant personnel vous accueilliez pour vous prendre votre vestiaire. Les économies faites, par la suppression de ce service, ont permis l’investissement dans un système automatique de consignes. Inutile de préciser qu’il est déjà saturé. Il vous faut repérer quelqu’un qui s’en va pour lui prendre sa place. L’exposition Caillebotte bat son plein. Habituellement, la régulation du flux est effective,  aujourd’hui tout le monde entre comme dans un moulin. L’engorgement est immédiat. Je m’attarde sur deux tableaux en m’asseyant astucieux sur mon tabouret pliant. Le premier est _Partie de bateau_.
+Aujourd’hui, la SNCF est en grêve. avec quelques difficultés, j’ai quand même réussi à aller jusqu’au Musée d’Orsay. Anciennement, un charmant personnel vous accueilliez pour vous prendre votre vestiaire. Les économies faites, par la suppression de ce service, ont permis l’investissement dans un système automatique de consignes. Inutile de préciser qu’il est déjà saturé. Il vous faut repérer quelqu’un qui s’en va pour lui prendre sa place. L’exposition Caillebotte bat son plein. Habituellement, la régulation du flux est effective,  aujourd’hui tout le monde entre comme dans un moulin. L’engorgement est immédiat. Je m’attarde sur deux tableaux en m’asseyant astucieux sur mon tabouret pliant. Le premier est _Partie de bateau_.
 
 ![Gustave Caillebotte (1848-1891) - Partie de bateau (vers 1877-1878) - Musée d'Orsay](https://cdn.mediatheque.epmoo.fr/link/3c9igq/gkn1b69qpqvsp4w.jpg)
 
@@ -231,9 +231,21 @@ Le second est _Voiliers à Argenteuil_ :
 
 [Gustave Caillebotte (1848-1891) - Voiliers à Argenteuil (1888), Paris, musée d'Orsay](https://upload.wikimedia.org/wikipedia/commons/d/db/G._Caillebotte_-_Voiliers_%C3%A0_Argenteuil.jpg)
 
-Je repense à la conférence que j’ai suivi à La Baule sur le peintre. Gustave est très attaché à son frère Martial (1853-1910), compositeur et pianiste. Ils vivent ensemble jusqu’au mariage de Martial qui les séparera. La famille est propriétaire d’une propriété à Hyeres qu’ils habitent.
-Gustave achètera ensuite une villa au Petit Gennevilliers. Il affectionne le yachting et navigue sur l’Hyeres affluent de la Seine. Il est issue d’une famille bourgeoise et ne semble pas gêné par l’argent.
-Dans la foulée, je me précipite sur l’exposition permanente qui présente l’avantage d’être moins fréquentée. Je regarde deux tableaux de Jean-Francois Millet, l’Angelus et les Glaneuses. Je termine par Vincent, L’église d’Auvers-sur-Oise et les Chaumes de Cordeville.
+Je repense à la conférence que j’ai suivi à La Baule sur le peintre. Gustave est très attaché à son frère Martial (1853-1910), compositeur et pianiste. Ils vivent ensemble jusqu’au mariage de Martial qui les séparera. La famille est propriétaire d’une propriété à [Yerres](https://fr.wikipedia.org/wiki/Yerres) qu’ils habitent.
+Gustave achètera ensuite une villa au Petit Gennevilliers qui est un quartier de [Gennevilliers](https://fr.wikipedia.org/wiki/Gennevilliers). Il affectionne le yachting et navigue sur l’Yerres, rivière affluent de la Seine. Il est issue d’une famille bourgeoise et ne semble pas gêné par l’argent.
+Dans la foulée, je me précipite sur l’exposition permanente qui présente l’avantage d’être moins fréquentée. Je regarde deux tableaux de [Jean-Francois Millet](https://fr.wikipedia.org/wiki/Jean-Fran%C3%A7ois_Millet), l’Angelus et les Glaneuses :
+
+![Jean-Francois Millet (1814-1875) - Des glaneuses (1857) - Paris, musée d'Orsay](https://upload.wikimedia.org/wikipedia/commons/1/1f/Jean-Fran%C3%A7ois_Millet_-_Gleaners_-_Google_Art_Project_2.jpg)
+
+[Jean-Francois Millet (1814-1875) - Des glaneuses (1857) - Paris, musée d'Orsay](https://upload.wikimedia.org/wikipedia/commons/1/1f/Jean-Fran%C3%A7ois_Millet_-_Gleaners_-_Google_Art_Project_2.jpg)
+
+Je termine par Vincent, L’église d’Auvers-sur-Oise et les Chaumes de Cordeville :
+
+![Vincent Van Gogh (1853-1890) - Chaumes de Cordeville (1890) - Paris, musée d'Orsay](https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Vincent_van_Gogh_-_Thatched_Cottages_at_Cordeville_-_Google_Art_Project.jpg/1024px-Vincent_van_Gogh_-_Thatched_Cottages_at_Cordeville_-_Google_Art_Project.jpg)
+
+[Vincent Van Gogh (1853-1890) - Chaumes de Cordeville (1890) - Paris, musée d'Orsay](https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Vincent_van_Gogh_-_Thatched_Cottages_at_Cordeville_-_Google_Art_Project.jpg/1024px-Vincent_van_Gogh_-_Thatched_Cottages_at_Cordeville_-_Google_Art_Project.jpg)
+
+Le musée d'Orsay regorge de merveilles. Si j'étais parisien, j'en ferai un lieu de culte.
 Voilà, inutile de vous dire que je n’ai pas payé mes billets de train. Je sais par habitudes qu’aucun contrôleur ne s’aventurerait à exercer son métier un jour de grève. Il risquerait juste de se faire agresser par un usager. Ce petit gain me semble au moins partiellement équilibrer tous les vols dont j’ai été victime de la part de la SNCF.
 ### Vendredi 13 décembre 2024
 * Chemin des peintres
