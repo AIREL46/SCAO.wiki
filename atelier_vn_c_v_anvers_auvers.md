@@ -235,7 +235,7 @@ Je repense à la conférence que j’ai suivi à La Baule sur le peintre. Gustav
 Gustave achètera ensuite une villa au Petit Gennevilliers qui est un quartier de [Gennevilliers](https://fr.wikipedia.org/wiki/Gennevilliers). Il affectionne le yachting et navigue sur l’Yerres, rivière affluent de la Seine. Il est issue d’une famille bourgeoise et ne semble pas gêné par l’argent.
 Dans la foulée, je me précipite sur l’exposition permanente qui présente l’avantage d’être moins fréquentée. Je regarde deux tableaux de [Jean-Francois Millet](https://fr.wikipedia.org/wiki/Jean-Fran%C3%A7ois_Millet), l’Angelus et les Glaneuses :
 
-![Jean-Francois Millet (1814-1875) - Des glaneuses (1857) - Paris, musée d'Orsay](https://upload.wikimedia.org/wikipedia/commons/1/1f/Jean-Fran%C3%A7ois_Millet_-_Gleaners_-_Google_Art_Project_2.jpg)
+![Jean-Francois Millet (1814-1875) - Des glaneuses (1857) - Paris, musée d'Orsay](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Jean-Fran%C3%A7ois_Millet_-_Gleaners_-_Google_Art_Project_2.jpg/1280px-Jean-Fran%C3%A7ois_Millet_-_Gleaners_-_Google_Art_Project_2.jpg)
 
 [Jean-Francois Millet (1814-1875) - Des glaneuses (1857) - Paris, musée d'Orsay](https://upload.wikimedia.org/wikipedia/commons/1/1f/Jean-Fran%C3%A7ois_Millet_-_Gleaners_-_Google_Art_Project_2.jpg)
 
