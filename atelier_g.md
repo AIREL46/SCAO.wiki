@@ -4,7 +4,7 @@
 
 [Source : Wikipédia - Illustration des degrés de parenté](https://upload.wikimedia.org/wikipedia/commons/a/aa/Cousin-fr.png)
 ## Confidentialité de l'arbre généalogique
-Pour que l'arbre généalogique soit consultable par un visiteur auxquel vous confier un lien, il faut entrer dans "Menu de l'arbre en ligne" - Paraméter mon arbre" - "Confidentialité" - "Affichage de vos individus aux visiteurs de votre arbre" et cocher "Contemporains semi-masqués". 
+Pour que l'arbre généalogique soit consultable par un visiteur auquel vous confier un lien, il faut entrer dans "Menu de l'arbre en ligne" - "Paraméter mon arbre" - "Confidentialité" - "Affichage de vos individus aux visiteurs de votre arbre" et cocher "Contemporains semi-masqués". 
 ## Création de l'arbre généalogique de la famille Leruste-Delescluse
 J'ai créé l'arbre généalogique de la famille Leruste-Delescluse à partir de celui établi par Emanuelle Leruste (Manu).
 Je l'ai ensuite complété, dans la mesure où les informations m'aient été connues, (faire-part, bouche à oreilles, recherche sur Internet, etc.), par :
