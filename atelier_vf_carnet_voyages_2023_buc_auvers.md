@@ -48,92 +48,92 @@ Les tableaux sont reproduits sur des [plaques émaillées](https://fr.wikipedia.
 [Source : office de tourisme - Plaque émaillée du tableau de Vincent Van Gogh - Champ de blé aux corbeaux](https://i2.wp.com/tourisme-auverssuroise.fr/wp-content/uploads/2023/09/Plaque-tableau-Champ-de-ble-aux-corbeaux-%C2%A9Auvers-Tourisme-5-768x1024.jpg?strip=info&w=1734&ssl=1)
 
 Sur le plan ci-dessus les tableaux sont symbolisés par un petit chevalet numéroté. Dans l'exemple ci-dessus, il s'agit du numéro cinq. Le plan touristique sur lequel l'entièreté du chemin des peintres est représenté est accessible sur le site de [office de tourisme](https://tourisme-auverssuroise.fr/#top) ainsi que par le lien [plan touristique](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/buc_auvers/Plan-Touristique-Auvers-2023-2.pdf). Pour pendre connaissance de l'ensemble des ressources touristiques d'Auvers-sur-Oise, plusieurs jours sont nécessaires et une semaine ne me paraît pas surdimensionnée. Il faut l'organiser par secteurs géographiques, le plus évident pour commencer est celui que j'intitule "la petite boucle centre du village". En suivant la numérotation des chevalets :
-* **Le chevalet numéro 1** est "La mairie d'Auvers" :
+#### Le chevalet numéro 1 - "La mairie d'Auvers" :
 ![Source : Wikipédia - Vincent Van Gogh (1853-1890) - La mairie d'Auvers - Juillet 1890 - collection privée Leigh B. Block, Chicago](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Van_Gogh_-_Das_Rathaus_in_Auvers_am_14._Juli_1890.jpeg/1024px-Van_Gogh_-_Das_Rathaus_in_Auvers_am_14._Juli_1890.jpeg)
 
 [Source : Wikipédia - Vincent Van Gogh (1853-1890) - La mairie d'Auvers-sur-Oise le 14 juillet - Juillet 1890 - collection privée Leigh B. Block, Chicago](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Van_Gogh_-_Das_Rathaus_in_Auvers_am_14._Juli_1890.jpeg/1024px-Van_Gogh_-_Das_Rathaus_in_Auvers_am_14._Juli_1890.jpeg)
 
-* **Le chevalet numéro 2** est l'escalier d'Auvers :
+#### Le chevalet numéro 2 - L'escalier d'Auvers :
 ![Source : Wikipédia - Vincent Van Gogh (1853-1890) - L'escalier d'Auvers - Musée d'art de Saint-Louis aux Etats-Unis](https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Van_Gogh_-_Dorfstra%C3%9Fe_und_Treppe_in_Auvers_mit_Figuren.jpeg/1024px-Van_Gogh_-_Dorfstra%C3%9Fe_und_Treppe_in_Auvers_mit_Figuren.jpeg)
 
 [Source : Wikipédia - Vincent Van Gogh (1853-1890) - L'escalier d'Auvers - Musée d'art de Saint-Louis aux Etats-Unis](https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Van_Gogh_-_Dorfstra%C3%9Fe_und_Treppe_in_Auvers_mit_Figuren.jpeg/1024px-Van_Gogh_-_Dorfstra%C3%9Fe_und_Treppe_in_Auvers_mit_Figuren.jpeg)
 
-* **Le chevalet numéro 3** est le secteur "centre ville" qui comporte plusieurs tableaux:
+#### Le chevalet numéro 3 - Secteur "centre ville" qui comporte plusieurs tableaux:
 ![Source : Wikipédia - Vincent Van Gogh (1853-1890) - Paysage d'Auvers sous la pluie (1890) - Musée Pouchkine, Moscou](https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Vincent_van_Gogh_-_Landscape_with_Carriage_and_Train_in_the_Background_%281890%29.jpg/1024px-Vincent_van_Gogh_-_Landscape_with_Carriage_and_Train_in_the_Background_%281890%29.jpg)
 
 [Source : Wikipédia - Vincent Van Gogh (1853-1890) - Paysage d'Auvers sous la pluie (1890) - Musée Pouchkine, Moscou](https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Vincent_van_Gogh_-_Landscape_with_Carriage_and_Train_in_the_Background_%281890%29.jpg/1024px-Vincent_van_Gogh_-_Landscape_with_Carriage_and_Train_in_the_Background_%281890%29.jpg)
 
-* **Le chevalet numéro 4** est le secteur "Eglise-Cimetière" qui comporte plusieurs tableaux :
+#### Le chevalet numéro 4 - Secteur "Eglise-Cimetière" qui comporte plusieurs tableaux :
 ![Source : Wikipédia - Vincent van Gogh (1853-1890) - [Eglise d'Auvers](https://fr.wikipedia.org/wiki/L%27%C3%89glise_d%27Auvers-sur-Oise) Juin 1890 - Musée d'Orsay à Paris](https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Vincent_van_Gogh_-_The_Church_in_Auvers-sur-Oise%2C_View_from_the_Chevet_-_Google_Art_Project.jpg/800px-Vincent_van_Gogh_-_The_Church_in_Auvers-sur-Oise%2C_View_from_the_Chevet_-_Google_Art_Project.jpg)
 
 [Source : Wikipédia - Vincent van Gogh (1853-1890) - Eglise d'Auvers - Juin 1890 - Musée d'Orsay à Paris](https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Vincent_van_Gogh_-_The_Church_in_Auvers-sur-Oise%2C_View_from_the_Chevet_-_Google_Art_Project.jpg/800px-Vincent_van_Gogh_-_The_Church_in_Auvers-sur-Oise%2C_View_from_the_Chevet_-_Google_Art_Project.jpg)
 
-* **Le chevalet numéro 5** est le "Le champ de blé aux corbeaux" :
+#### Le chevalet numéro 5 - "Le champ de blé aux corbeaux" :
 ![Source : Wikipédia - Vincent van Gogh (1853-1890) - Le champ de blé aux corbeaux - Juillet 1890 - Musée van Gogh, Amsterdam](https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Vincent_van_Gogh_-_Wheatfield_with_crows_-_Google_Art_Project.jpg/1920px-Vincent_van_Gogh_-_Wheatfield_with_crows_-_Google_Art_Project.jpg)
 
-* **Le chevalet numéro 6** est le secteur "Bords de l'Oise" qui comporte plusieurs tableaux :
+#### Le chevalet numéro 6 - Secteur "Bords de l'Oise" qui comporte plusieurs tableaux :
 
 ![Source : Wikipédia - Vincent Van Gogh (1853-1890) - Bords de l'Oise à Auvers - Detroit Institute of Arts](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Vincent_van_Gogh_-_Bank_of_the_Oise_at_Auvers_-_70.159_-_Detroit_Institute_of_Arts.jpg/1024px-Vincent_van_Gogh_-_Bank_of_the_Oise_at_Auvers_-_70.159_-_Detroit_Institute_of_Arts.jpg)
 
 [Source : Wikipédia - Vincent Van Gogh (1853-1890) - Bords de l'Oise à Auvers - Detroit Institute of Arts](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Vincent_van_Gogh_-_Bank_of_the_Oise_at_Auvers_-_70.159_-_Detroit_Institute_of_Arts.jpg/1024px-Vincent_van_Gogh_-_Bank_of_the_Oise_at_Auvers_-_70.159_-_Detroit_Institute_of_Arts.jpg)
 
-* **Le chevalet numéro 7** est "La vigne" : 
+#### Le chevalet numéro 7 - "La vigne" : 
 
 ![]()
 
-* **Le chevalet numéro 8** est "Secteur Gare" : 
+#### Le chevalet numéro 8 - "Secteur Gare" : 
 
 ![]()
 
-* **Le chevalet numéro 9** est "Le jardin de Daubigny" : 
+#### Le chevalet numéro 9 - "Le jardin de Daubigny" : 
 ![Source : Wikipédia - Vincent Van Gogh (1853-1890) - Le jardin de Daubigny (1re version) - Juin 1890 - Musée Van Gogh, Amsterdam](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/De_tuin_van_Daubigny_-_s0104V1962_-_Van_Gogh_Museum.jpg/800px-De_tuin_van_Daubigny_-_s0104V1962_-_Van_Gogh_Museum.jpg)
 [Source : Wikipédia - Vincent Van Gogh (1853-1890) - Le jardin de Daubigny (1re version) - Juin 1890 - Musée Van Gogh, Amsterdam](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/De_tuin_van_Daubigny_-_s0104V1962_-_Van_Gogh_Museum.jpg/800px-De_tuin_van_Daubigny_-_s0104V1962_-_Van_Gogh_Museum.jpg)
 
-* **Le chevalet numéro 10** est "Secteur Les Vallées" : 
+#### Le chevalet numéro 10 - "Secteur Les Vallées" : 
 
 ![]()
-* **Le chevalet numéro 11** est "Autoportrait" : 
+#### Le chevalet numéro 11 - "Autoportrait" : 
 
 ![]()
-* **Le chevalet numéro 12** est "Secteur La Plaine" : 
+#### Le chevalet numéro 12 - "Secteur La Plaine" : 
 
 ![]()
 
-* **Le chevalet numéro 13** est "Portrait du Dr Gachet" : 
+#### Le chevalet numéro 13 - "Portrait du Dr Gachet" : 
 ![Source : Wikipédia - Vincent Van Gogh (1853-1890) - Portrait du docteur Gachet avec branche de digitale - Juin 1890 - Musée Van Gogh, Amsterdam](https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Vincent_van_Gogh_-_Dr_Paul_Gachet_-_Google_Art_Project.jpg/800px-Vincent_van_Gogh_-_Dr_Paul_Gachet_-_Google_Art_Project.jpg)
 [Source : Wikipédia - Vincent Van Gogh (1853-1890) - Portrait du docteur Gachet avec branche de digitale - Juin 1890 - Musée Van Gogh, Amsterdam](https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Vincent_van_Gogh_-_Dr_Paul_Gachet_-_Google_Art_Project.jpg/800px-Vincent_van_Gogh_-_Dr_Paul_Gachet_-_Google_Art_Project.jpg)
 
 
-* **Le chevalet numéro 14** est "Secteur Les Rémys" : 
+#### Le chevalet numéro 14 - "Secteur Les Rémys" : 
 
 ![]()
-* **Le chevalet numéro 15** est "Maisons à Auvers" : 
+#### Le chevalet numéro 15 - "Maisons à Auvers" : 
 ![Source : Wikipédia - Vincent Van Gogh (1853-1890) - Maisons à Auvers - Mai 1890 - Musée des Beaux-Arts de Boston](https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Van_Gogh_-_H%C3%A4user_in_Auvers.jpeg/800px-Van_Gogh_-_H%C3%A4user_in_Auvers.jpeg)
 
 [Source : Wikipédia - Vincent Van Gogh (1853-1890) - Maisons à Auvers - Mai 1890 - Musée des Beaux-Arts de Boston](https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Van_Gogh_-_H%C3%A4user_in_Auvers.jpeg/800px-Van_Gogh_-_H%C3%A4user_in_Auvers.jpeg)
 
-* **Le chevalet numéro 16** est "La maison du pendu" : 
+#### Le chevalet numéro 16 - "La maison du pendu" : 
 
 ![Source : Wikipédia - Paul Cézanne (1839-1906) - La maison du pendu (1873) - Paris, Musée d'Orsay](https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/La_Maison_du_pendu%2C_Auvers-sur-Oise%2C_par_Paul_C%C3%A9zanne%2C_FWN_81.jpg/1024px-La_Maison_du_pendu%2C_Auvers-sur-Oise%2C_par_Paul_C%C3%A9zanne%2C_FWN_81.jpg)
 
 [Source : Wikipédia - Paul Cézanne (1839-1906) - La maison du pendu (1873) - Paris, Musée d'Orsay](https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/La_Maison_du_pendu%2C_Auvers-sur-Oise%2C_par_Paul_C%C3%A9zanne%2C_FWN_81.jpg/1024px-La_Maison_du_pendu%2C_Auvers-sur-Oise%2C_par_Paul_C%C3%A9zanne%2C_FWN_81.jpg)
 
-* **Le chevalet numéro 17** est "Maison d'Auvers - Les chaumes du Gré à Chaponval" : 
+#### Le chevalet numéro 17 - "Maison d'Auvers - Les chaumes du Gré à Chaponval" : 
 ![Source : Wikipédia - Vincent van Gogh (1853-1890) - Les chaumes en grès à Chaponval - juillet 1890 - Kunsthaus de Zurich](https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Vincent_van_Gogh_-_Rietgedekte_zandstenen_huisjes_in_Chaponval_%281890%29.jpg/1024px-Vincent_van_Gogh_-_Rietgedekte_zandstenen_huisjes_in_Chaponval_%281890%29.jpg)
 
 [Source : Wikipédia - Vincent van Gogh (1853-1890) - Les chaumes en grès à Chaponval - juillet 1890 - Kunsthaus de Zurich](https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Vincent_van_Gogh_-_Rietgedekte_zandstenen_huisjes_in_Chaponval_%281890%29.jpg/1024px-Vincent_van_Gogh_-_Rietgedekte_zandstenen_huisjes_in_Chaponval_%281890%29.jpg)
 
 
-* **Le chevalet numéro 18** est "Secteur Valhermeil" : 
+#### Le chevalet numéro 18 - "Secteur Valhermeil" : 
 
 ![]()
 
-* **Le chevalet numéro 19** est "La ferme en été" : 
+#### Le chevalet numéro 19 - "La ferme en été" : 
 ![Source : Wikipédia - Vincent Van Gogh (1853-1890) - Fermes avec personnages - Mai-juin 1890 - Musée Van Gogh, Amsterdam](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Boerderij_-_s0108V1962_-_Van_Gogh_Museum.jpg/1024px-Boerderij_-_s0108V1962_-_Van_Gogh_Museum.jpg)
 
 [Source : Wikipédia - Vincent Van Gogh (1853-1890) - Fermes avec personnages - Mai-juin 1890 - Musée Van Gogh, Amsterdam](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Boerderij_-_s0108V1962_-_Van_Gogh_Museum.jpg/1024px-Boerderij_-_s0108V1962_-_Van_Gogh_Museum.jpg)
 
-* **Le chevalet numéro 20** est "Bords d'Oise à Chaponval" - Henri Rousseau dit le douanier : 
+#### Le chevalet numéro 20 - "Bords d'Oise à Chaponval" - Henri Rousseau dit le douanier : 
 
 ![Source : irkwi - Henri Rousseau (1844-1910) - Bords d'Oise à Chaponval (1905) - Smith College Museum of art, Northampton (Massachusets).](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/buc_auvers/henri_rousseau.png)
 
