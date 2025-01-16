@@ -33,7 +33,7 @@ Légérement plus prés de l'endroit où Vincent a posé son chevalet, J'ai pris
 
 [Crédit photo : Régis Leruste - Photo du studio](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/buc_auvers/rue_d_auvers.JPG)
 ### Le chemin des peintres
-Le chemin des peintres est un circuit pédestre (ou cycliste) au long duquel les tableaux de Vincent ainsi que d'autres artistes sont matérialisés.
+_Le chemin des peintres est un itinéraire historique et culturel qui met en regard le patrimoine paysager d'Auvers et les oeuvres des plus grands peintres du XIXe siècle._ (Office de tourisme d'Auver-sur-Oise). C'est un circuit pédestre (ou cycliste) au long duquel les tableaux de Vincent ainsi que d'autres artistes sont matérialisés.
 Le visiteur est invité à suivre le chemin en s'aidant du plan mis à disposition par l'[office de tourisme](https://tourisme-auverssuroise.fr/#top). La ville de Arles utilise le même principe touristique. Voici ci-dessous un scan partiel du plan d'Auvers-sur-Oise sur lequel le chemin est représenté en rouge :
 
 ![Source : Office de tourisme - Scan partiel du chemin des peintres](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/buc_auvers/carte_auvers.png)
@@ -58,7 +58,11 @@ Sur le plan ci-dessus les tableaux sont symbolisés par un petit chevalet numér
 
 [Source : Wikipédia - Vincent Van Gogh (1853-1890) - L'escalier d'Auvers - Musée d'art de Saint-Louis aux Etats-Unis](https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Van_Gogh_-_Dorfstra%C3%9Fe_und_Treppe_in_Auvers_mit_Figuren.jpeg/1024px-Van_Gogh_-_Dorfstra%C3%9Fe_und_Treppe_in_Auvers_mit_Figuren.jpeg)
 
-#### Le chevalet numéro 3 - Secteur "centre ville" qui comporte plusieurs tableaux:
+#### Le chevalet numéro 3 - Secteur "centre ville" qui comporte quatre tableaux:
+* [La mairie](https://github.com/AIREL46/SCAO/wiki/atelier_vf_carnet_voyages_2023_buc_auvers#le-chevalet-num%C3%A9ro-1---la-mairie-dauvers-) de Vincent
+* [L’escalier d’Auvers](https://github.com/AIREL46/SCAO/wiki/atelier_vf_carnet_voyages_2023_buc_auvers#le-chevalet-num%C3%A9ro-2---lescalier-dauvers-) de Vincent
+* Rue de la Sansonne de Leonide Bourges
+* Le jardin de Daubigny avec chat de Vincent
 
 ![Secteur "centre ville"](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/anvers_auvers/secteur_centre_ville.JPG)
 
