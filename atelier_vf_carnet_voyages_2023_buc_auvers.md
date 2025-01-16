@@ -59,6 +59,11 @@ Sur le plan ci-dessus les tableaux sont symbolisés par un petit chevalet numér
 [Source : Wikipédia - Vincent Van Gogh (1853-1890) - L'escalier d'Auvers - Musée d'art de Saint-Louis aux Etats-Unis](https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Van_Gogh_-_Dorfstra%C3%9Fe_und_Treppe_in_Auvers_mit_Figuren.jpeg/1024px-Van_Gogh_-_Dorfstra%C3%9Fe_und_Treppe_in_Auvers_mit_Figuren.jpeg)
 
 #### Le chevalet numéro 3 - Secteur "centre ville" qui comporte plusieurs tableaux:
+
+![Secteur "centre ville"](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/anvers_auvers/secteur_centre_ville.JPG)
+
+[Secteur "centre ville"](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/anvers_auvers/secteur_centre_ville.JPG)
+
 ![Source : Wikipédia - Vincent Van Gogh (1853-1890) - Paysage d'Auvers sous la pluie (1890) - Musée Pouchkine, Moscou](https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Vincent_van_Gogh_-_Landscape_with_Carriage_and_Train_in_the_Background_%281890%29.jpg/1024px-Vincent_van_Gogh_-_Landscape_with_Carriage_and_Train_in_the_Background_%281890%29.jpg)
 
 [Source : Wikipédia - Vincent Van Gogh (1853-1890) - Paysage d'Auvers sous la pluie (1890) - Musée Pouchkine, Moscou](https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Vincent_van_Gogh_-_Landscape_with_Carriage_and_Train_in_the_Background_%281890%29.jpg/1024px-Vincent_van_Gogh_-_Landscape_with_Carriage_and_Train_in_the_Background_%281890%29.jpg)
@@ -73,6 +78,10 @@ Sur le plan ci-dessus les tableaux sont symbolisés par un petit chevalet numér
 
 #### Le chevalet numéro 6 - Secteur "Bords de l'Oise" qui comporte plusieurs tableaux :
 
+![Secteur "Bords de l'Oise"](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/anvers_auvers/secteur_bords_de_oise.JPG)
+
+[Secteur "Bords de l'Oise"](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/anvers_auvers/secteur_bords_de_oise.JPG)
+
 ![Source : Wikipédia - Vincent Van Gogh (1853-1890) - Bords de l'Oise à Auvers - Detroit Institute of Arts](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Vincent_van_Gogh_-_Bank_of_the_Oise_at_Auvers_-_70.159_-_Detroit_Institute_of_Arts.jpg/1024px-Vincent_van_Gogh_-_Bank_of_the_Oise_at_Auvers_-_70.159_-_Detroit_Institute_of_Arts.jpg)
 
 [Source : Wikipédia - Vincent Van Gogh (1853-1890) - Bords de l'Oise à Auvers - Detroit Institute of Arts](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Vincent_van_Gogh_-_Bank_of_the_Oise_at_Auvers_-_70.159_-_Detroit_Institute_of_Arts.jpg/1024px-Vincent_van_Gogh_-_Bank_of_the_Oise_at_Auvers_-_70.159_-_Detroit_Institute_of_Arts.jpg)
@@ -83,7 +92,9 @@ Sur le plan ci-dessus les tableaux sont symbolisés par un petit chevalet numér
 
 #### Le chevalet numéro 8 - "Secteur Gare" : 
 
-![]()
+!["Secteur Gare"](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/anvers_auvers/secteur_gare.JPG)
+
+["Secteur Gare"](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/anvers_auvers/secteur_gare.JPG)
 
 #### Le chevalet numéro 9 - "Le jardin de Daubigny" : 
 ![Source : Wikipédia - Vincent Van Gogh (1853-1890) - Le jardin de Daubigny (1re version) - Juin 1890 - Musée Van Gogh, Amsterdam](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/De_tuin_van_Daubigny_-_s0104V1962_-_Van_Gogh_Museum.jpg/800px-De_tuin_van_Daubigny_-_s0104V1962_-_Van_Gogh_Museum.jpg)
@@ -97,7 +108,9 @@ Sur le plan ci-dessus les tableaux sont symbolisés par un petit chevalet numér
 ![]()
 #### Le chevalet numéro 12 - "Secteur La Plaine" : 
 
-![]()
+!["Secteur La Plaine"](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/anvers_auvers/secteur_plaine.JPG)
+
+["Secteur La Plaine"](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/anvers_auvers/secteur_plaine.JPG)
 
 #### Le chevalet numéro 13 - "Portrait du Dr Gachet" : 
 ![Source : Wikipédia - Vincent Van Gogh (1853-1890) - Portrait du docteur Gachet avec branche de digitale - Juin 1890 - Musée Van Gogh, Amsterdam](https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Vincent_van_Gogh_-_Dr_Paul_Gachet_-_Google_Art_Project.jpg/800px-Vincent_van_Gogh_-_Dr_Paul_Gachet_-_Google_Art_Project.jpg)
@@ -106,7 +119,10 @@ Sur le plan ci-dessus les tableaux sont symbolisés par un petit chevalet numér
 
 #### Le chevalet numéro 14 - "Secteur Les Rémys" : 
 
-![]()
+!["Secteur Les Rémys"](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/anvers_auvers/secteur_chaponval_les_remys.JPG)
+
+["Secteur Les Rémys"](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/anvers_auvers/secteur_chaponval_les_remys.JPG)
+
 #### Le chevalet numéro 15 - "Maisons à Auvers" : 
 ![Source : Wikipédia - Vincent Van Gogh (1853-1890) - Maisons à Auvers - Mai 1890 - Musée des Beaux-Arts de Boston](https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Van_Gogh_-_H%C3%A4user_in_Auvers.jpeg/800px-Van_Gogh_-_H%C3%A4user_in_Auvers.jpeg)
 
@@ -126,7 +142,9 @@ Sur le plan ci-dessus les tableaux sont symbolisés par un petit chevalet numér
 
 #### Le chevalet numéro 18 - "Secteur Valhermeil" : 
 
-![]()
+!["Secteur Valhermeil"](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/anvers_auvers/secteur_valhermeil.JPG)
+
+["Secteur Valhermeil"](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/anvers_auvers/secteur_valhermeil.JPG)
 
 #### Le chevalet numéro 19 - "La ferme en été" : 
 ![Source : Wikipédia - Vincent Van Gogh (1853-1890) - Fermes avec personnages - Mai-juin 1890 - Musée Van Gogh, Amsterdam](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Boerderij_-_s0108V1962_-_Van_Gogh_Museum.jpg/1024px-Boerderij_-_s0108V1962_-_Van_Gogh_Museum.jpg)
