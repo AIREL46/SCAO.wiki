@@ -205,8 +205,8 @@ Je prends un train Inter-Cite (IC), il assure la liaison dans les deux sens entr
 ## Auvers-sur-Oise
 ### Mercredi 11 décembre 2024
 A Auvers-sur-Oise, le café de la Paix a été fermé pour raison sanitaire. Le Balto est maintenant tenu par une famille assyrienne, cinq garçons s’occupent de l’affaire. Ils ont racheté le café de la Paix, des travaux vont y être prochainement réalisés. Les repas de midi, que j’aurais souhaité prendre au Balto, n’y sont plus servis. Il faudra attendre la réouverture du café de la Paix pour retrouver une formule brasserie à Auvers.
-
-* Chemin des peintres : 
+[Le chemin des peintres](https://github.com/AIREL46/SCAO/wiki/atelier_vf_carnet_voyages_2023_buc_auvers#le-chemin-des-peintres) a été traité lors d'un précédent séjour à Auvers, il convient d'utiliser le lien ci-dessus pour s'y reporter.
+ 
 * Secteur Centre-ville
 La mairie 
 L’escalier d’Auvers
@@ -248,11 +248,11 @@ Je termine par Vincent, L’église d’Auvers-sur-Oise et les Chaumes de Cordev
 Le musée d'Orsay regorge de merveilles. Si j'étais parisien, j'en ferai un lieu de culte.
 Voilà, inutile de vous dire que je n’ai pas payé mes billets de train. Je sais par habitudes qu’aucun contrôleur ne s’aventurerait à exercer son métier un jour de grève. Il risquerait juste de se faire agresser par un usager. Ce petit gain me semble au moins partiellement équilibrer tous les vols dont j’ai été victime de la part de la SNCF.
 ### Vendredi 13 décembre 2024
-* Chemin des peintres
+[Le chemin des peintres](https://github.com/AIREL46/SCAO/wiki/atelier_vf_carnet_voyages_2023_buc_auvers#le-chemin-des-peintres) a été traité lors d'un précédent séjour à Auvers, il convient d'utiliser le lien ci-dessus pour s'y reporter.
 ### Samedi 14 décembre 2024
 * Bruno
 ### Dimanche 15 décembre 2024
-* Chemin des peintres
+[Le chemin des peintres](https://github.com/AIREL46/SCAO/wiki/atelier_vf_carnet_voyages_2023_buc_auvers#le-chemin-des-peintres) a été traité lors d'un précédent séjour à Auvers, il convient d'utiliser le lien ci-dessus pour s'y reporter.
 ### Lundi 16 décembre 2024 - Montmartre
 
 ![Vincent Van Gogh (1853-1890) - Le moulin de Blute (1886) - Pays-Bas,Fundatie museum in Zwolle](https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Vincent_van_Gogh_-_Le_Moulin_de_blute-fin%281886%29.jpg/800px-Vincent_van_Gogh_-_Le_Moulin_de_blute-fin%281886%29.jpg)
