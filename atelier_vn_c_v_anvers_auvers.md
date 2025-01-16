@@ -265,7 +265,7 @@ Voilà, inutile de vous dire que je n’ai pas payé mes billets de train. Je sa
 
 [Un artiste à l'oeuvre - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Artist_at_Place_du_Tertre_in_November_2019.jpg/1280px-Artist_at_Place_du_Tertre_in_November_2019.jpg)
 
-Traditionnellement, les chevalets sont installés tout autour. Malgré la froidure, les touristes donnent la préférence aux terrasses pour se restaurer. Le tour de la place est cadré au millimètre entre magasins à souvenirs et de restaurants. Après avoir dégusté un paleron de bœuf, je descends la rue Lepic, je m’arrête au numéro 54 :
+Traditionnellement, les chevalets sont installés tout autour. Malgré la froidure, les touristes donnent la préférence aux terrasses pour se restaurer. Le tour de la place est cadré au millimètre entre magasins à souvenirs et restaurants. Après avoir dégusté un paleron de bœuf, je descends la rue Lepic, je m’arrête au numéro 54 :
 
 ![Immeuble du 54 rue Lepic - Appartement de Théo - Dernier étage, deux fenêtres droites - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/anvers_auvers/vvg_54_rue_lepic.JPG)
 
