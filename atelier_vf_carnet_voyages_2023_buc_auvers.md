@@ -61,7 +61,8 @@ Sur le plan ci-dessus les tableaux sont symbolisés par un petit chevalet numér
 #### Le chevalet numéro 3 - Secteur "centre ville" qui comporte quatre tableaux:
 * [La mairie](https://github.com/AIREL46/SCAO/wiki/atelier_vf_carnet_voyages_2023_buc_auvers#le-chevalet-num%C3%A9ro-1---la-mairie-dauvers-) de Vincent
 * [L’escalier d’Auvers](https://github.com/AIREL46/SCAO/wiki/atelier_vf_carnet_voyages_2023_buc_auvers#le-chevalet-num%C3%A9ro-2---lescalier-dauvers-) de Vincent
-* Rue de la Sansonne de Leonide Bourges
+* Rue de la Sanssonne de [Léonide Bourges](https://fr.wikipedia.org/wiki/L%C3%A9onide_Bourges)
+![Léonide Bourges (1838-1909) - Rue de la Sanssonne - Musée Daubigny, Auvers-sur-Oise - Source : http://www.van-gogh.fr/leonide-bourges.php](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/anvers_auvers/rue-de-la-sanssonne-auvers-sur-oise.jpg)
 * Le jardin de Daubigny avec chat de Vincent
 
 ![Secteur "centre ville"](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/anvers_auvers/secteur_centre_ville.JPG)
