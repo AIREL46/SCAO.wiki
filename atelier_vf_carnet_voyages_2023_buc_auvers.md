@@ -59,8 +59,11 @@ Sur le plan ci-dessus les tableaux sont symbolisés par un petit chevalet numér
 [Source : Wikipédia - Vincent Van Gogh (1853-1890) - L'escalier d'Auvers - Musée d'art de Saint-Louis aux Etats-Unis](https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Van_Gogh_-_Dorfstra%C3%9Fe_und_Treppe_in_Auvers_mit_Figuren.jpeg/1024px-Van_Gogh_-_Dorfstra%C3%9Fe_und_Treppe_in_Auvers_mit_Figuren.jpeg)
 
 #### Le chevalet numéro 3 - Secteur "centre ville" qui comporte quatre tableaux:
-* [La mairie](https://github.com/AIREL46/SCAO/wiki/atelier_vf_carnet_voyages_2023_buc_auvers#le-chevalet-num%C3%A9ro-1---la-mairie-dauvers-) de Vincent
-* [L’escalier d’Auvers](https://github.com/AIREL46/SCAO/wiki/atelier_vf_carnet_voyages_2023_buc_auvers#le-chevalet-num%C3%A9ro-2---lescalier-dauvers-) de Vincent
+_C'est autour de la mairie peinte par Vincent Van Gogh en juillet 1890 que l'on trouve le "coeur" du village, cher aux peintres depuis le XIXe siècle. Ici se situe l'[auberge Ravoux](https://fr.wikipedia.org/wiki/Auberge_Ravoux) qui accueillit Van Gogh lors de son séjour à Auvers et où il mourut le 29 juillet 1890._
+
+_A quelques mètres de la mairie, rue de la Sansonne, se trouve le manoir des colombières qui abrite le [musée Daubigny](https://museedaubigny.com/)._ Les tableaux de ce secteur sont :
+* [La mairie](https://github.com/AIREL46/SCAO/wiki/atelier_vf_carnet_voyages_2023_buc_auvers#le-chevalet-num%C3%A9ro-1---la-mairie-dauvers-) de Vincent.
+* [L’escalier d’Auvers](https://github.com/AIREL46/SCAO/wiki/atelier_vf_carnet_voyages_2023_buc_auvers#le-chevalet-num%C3%A9ro-2---lescalier-dauvers-) de Vincent.
 * Rue de la Sanssonne de [Léonide Bourges](https://fr.wikipedia.org/wiki/L%C3%A9onide_Bourges)
 
 ![Léonide Bourges (1838-1909) - Rue de la Sanssonne - Musée Daubigny, Auvers-sur-Oise - Source : http://www.van-gogh.fr/leonide-bourges.php](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/anvers_auvers/rue-de-la-sanssonne-auvers-sur-oise.jpg)
@@ -68,6 +71,10 @@ Sur le plan ci-dessus les tableaux sont symbolisés par un petit chevalet numér
 [Léonide Bourges (1838-1909) - Rue de la Sanssonne - Musée Daubigny, Auvers-sur-Oise - Source : http://www.van-gogh.fr/leonide-bourges.php](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/anvers_auvers/rue-de-la-sanssonne-auvers-sur-oise.jpg)
 
 * Le jardin de Daubigny avec chat de Vincent
+
+![Vincent Van Gogh (1853-1890) - Le jardin de Daubigny avec chat bleu (1890) - collection privée Rudolf Staechelin](https://upload.wikimedia.org/wikipedia/commons/6/6d/VanGogh_Daubigny.jpg)
+
+[Vincent Van Gogh (1853-1890) - Le jardin de Daubigny avec chat bleu (1890) - collection privée Rudolf Staechelin](https://upload.wikimedia.org/wikipedia/commons/6/6d/VanGogh_Daubigny.jpg)
 
 ![Secteur "centre ville"](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/anvers_auvers/secteur_centre_ville.JPG)
 
