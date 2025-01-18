@@ -61,7 +61,7 @@ Sur le plan ci-dessus les tableaux sont symbolisés par un petit chevalet numér
 #### Le chevalet numéro 3 - Secteur "centre ville"
 _C'est autour de la mairie peinte par Vincent Van Gogh en juillet 1890 que l'on trouve le "coeur" du village, cher aux peintres depuis le XIXe siècle. Ici se situe l'[auberge Ravoux](https://fr.wikipedia.org/wiki/Auberge_Ravoux) qui accueillit Van Gogh lors de son séjour à Auvers et où il mourut le 29 juillet 1890._
 
-_A quelques mètres de la mairie, rue de la Sansonne, se trouve le manoir des colombières qui abrite le [musée Daubigny](https://museedaubigny.com/) (office de tourisme d'Auvers._ Les tableaux de ce secteur sont :
+_A quelques mètres de la mairie, rue de la Sansonne, se trouve le manoir des Colombières qui abrite le [musée Daubigny](https://museedaubigny.com/) (office de tourisme d'Auvers)._ Les tableaux de ce secteur sont :
 * [La mairie](https://github.com/AIREL46/SCAO/wiki/atelier_vf_carnet_voyages_2023_buc_auvers#le-chevalet-num%C3%A9ro-1---la-mairie-dauvers-) de Vincent.
 * [L’escalier d’Auvers](https://github.com/AIREL46/SCAO/wiki/atelier_vf_carnet_voyages_2023_buc_auvers#le-chevalet-num%C3%A9ro-2---lescalier-dauvers-) de Vincent.
 * Rue de la Sanssonne de [Léonide Bourges](https://fr.wikipedia.org/wiki/L%C3%A9onide_Bourges)
