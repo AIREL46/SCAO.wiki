@@ -33,7 +33,7 @@ Légérement plus prés de l'endroit où Vincent a posé son chevalet, J'ai pris
 
 [Crédit photo : Régis Leruste - Photo du studio](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/buc_auvers/rue_d_auvers.JPG)
 ### Le chemin des peintres
-_Le chemin des peintres est un itinéraire historique et culturel qui met en regard le patrimoine paysager d'Auvers et les oeuvres des plus grands peintres du XIXe siècle._ (Office de tourisme d'Auver-sur-Oise). C'est un circuit pédestre (ou cycliste) au long duquel les tableaux de Vincent ainsi que d'autres artistes sont matérialisés.
+_Le chemin des peintres est un itinéraire historique et culturel qui met en regard le patrimoine paysager d'Auvers et les oeuvres des plus grands peintres du XIXe siècle._ (Office de tourisme d'Auvers-sur-Oise). C'est un circuit pédestre (ou cycliste) au long duquel les tableaux de Vincent ainsi que d'autres artistes sont matérialisés.
 Le visiteur est invité à suivre le chemin en s'aidant du plan mis à disposition par l'[office de tourisme](https://tourisme-auverssuroise.fr/#top). La ville de Arles utilise le même principe touristique. Voici ci-dessous un scan partiel du plan d'Auvers-sur-Oise sur lequel le chemin est représenté en rouge :
 
 ![Source : Office de tourisme - Scan partiel du chemin des peintres](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/buc_auvers/carte_auvers.png)
