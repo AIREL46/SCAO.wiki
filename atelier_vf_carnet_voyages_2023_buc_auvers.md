@@ -99,6 +99,12 @@ _Vincent séjournera en 1890 à Auvers où il peindra plus de 80 toiles parmi le
 
 [Source : Wikipédia - Vincent van Gogh (1853-1890) - Eglise d'Auvers - Juin 1890 - Musée d'Orsay à Paris](https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Vincent_van_Gogh_-_The_Church_in_Auvers-sur-Oise%2C_View_from_the_Chevet_-_Google_Art_Project.jpg/800px-Vincent_van_Gogh_-_The_Church_in_Auvers-sur-Oise%2C_View_from_the_Chevet_-_Google_Art_Project.jpg)
 
+![Charles Sprague Pearce (1851-1914) - Soir à Auvers - Source : https://www.fineartphotographyvideoart.com](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhY2fnTLh6U55xOwgZRWBtHUirutuWPvnfyb6vbfdj3tXgg-SdkHIXMoBnUc0nE9uHsfUjbBRRmZUDzbpdFlCySwfUDN4tliunVt_jp0apG98cQVAxOEXF0KKrDj029UN_y3mmih4gNm708/s1600/Charles+Sprague+Pearce+evening+auvers+sur+oise.jpg)
+
+[Charles Sprague Pearce (1851-1914) - Soir à Auvers - Source : https://www.fineartphotographyvideoart.com](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhY2fnTLh6U55xOwgZRWBtHUirutuWPvnfyb6vbfdj3tXgg-SdkHIXMoBnUc0nE9uHsfUjbBRRmZUDzbpdFlCySwfUDN4tliunVt_jp0apG98cQVAxOEXF0KKrDj029UN_y3mmih4gNm708/s1600/Charles+Sprague+Pearce+evening+auvers+sur+oise.jpg)
+
+
+
 #### Le chevalet numéro 5 - "Le champ de blé aux corbeaux" :
 ![Source : Wikipédia - Vincent van Gogh (1853-1890) - Le champ de blé aux corbeaux - Juillet 1890 - Musée van Gogh, Amsterdam](https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Vincent_van_Gogh_-_Wheatfield_with_crows_-_Google_Art_Project.jpg/1920px-Vincent_van_Gogh_-_Wheatfield_with_crows_-_Google_Art_Project.jpg)
 
