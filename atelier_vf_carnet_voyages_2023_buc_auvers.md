@@ -85,9 +85,21 @@ _A quelques mètres de la mairie, rue de la Sansonne, se trouve le manoir des Co
 [Source : Wikipédia - Vincent Van Gogh (1853-1890) - Paysage d'Auvers sous la pluie (1890) - Musée Pouchkine, Moscou](https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Vincent_van_Gogh_-_Landscape_with_Carriage_and_Train_in_the_Background_%281890%29.jpg/1024px-Vincent_van_Gogh_-_Landscape_with_Carriage_and_Train_in_the_Background_%281890%29.jpg)
 
 #### Le chevalet numéro 4 - Secteur "Eglise-Cimetière"
+
+![Église Notre-Dame-de-l'Assomption à Auvers-sur-Oise - Source Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/L%E2%80%99%C3%A9glise_d%E2%80%99Auvers-sur-Oise_cadr%C3%A9e_fa%C3%A7on_Van_Gogh.jpg/800px-L%E2%80%99%C3%A9glise_d%E2%80%99Auvers-sur-Oise_cadr%C3%A9e_fa%C3%A7on_Van_Gogh.jpg)
+
+[Église Notre-Dame-de-l'Assomption à Auvers-sur-Oise - Source Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/L%E2%80%99%C3%A9glise_d%E2%80%99Auvers-sur-Oise_cadr%C3%A9e_fa%C3%A7on_Van_Gogh.jpg/800px-L%E2%80%99%C3%A9glise_d%E2%80%99Auvers-sur-Oise_cadr%C3%A9e_fa%C3%A7on_Van_Gogh.jpg)
+
 _Au XIe siècle, [Louis VI le gros](https://fr.wikipedia.org/wiki/Louis_VI_le_Gros) (1081-1137) possède un manoir à Auvers où il séjourne pour chasser. Son fils Philippe, le prince héritier, y meure en 1131, à 14 ans, des suites d'une chute de cheval. On érige alors une église pour son repos : la future église d'Auvers._ (office du tourisme d'Auvers). Du manoir dont il est question, il n'en reste que des ruines [La municipalité espérait obtenir le classement des vestiges](https://www.leparisien.fr/val-d-oise-95/auvers-sur-oise-le-manoir-ne-peut-pas-etre-classe-22-02-2018-7574004.php). En effet, la ville a déposé en 2018 une demande de classement de ce site unique qu'on appelle « le manoir ». Mais une visite de la Drac (direction régionale des affaires culturelles) a mis un terme aux espoirs de la municipalité.
 
 _L'église est classée Monument Historique en 1915, elle constitue avec le Manoir Royal un seul et même site historique patrimonial que de très grands peintres du XIXe siècle ont fréquenté : Daubigny, Bourges, Bernard, Pearce, Bastard, Boggio, Wickerden..._
+L'escalier d'accès montant depuis la rue Daubigny vers le portail occidental de l'église date de 1615 et il est également classé monument historique.
+
+![Escalier d'accès à l'église vers son portail occidental - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Auvers-sur-Oise_%2895%29%2C_%C3%A9glise_Notre-Dame%2C_escalier_de_1615%2C_rue_Daubigny.jpg/800px-Auvers-sur-Oise_%2895%29%2C_%C3%A9glise_Notre-Dame%2C_escalier_de_1615%2C_rue_Daubigny.jpg)
+
+[Escalier d'accès à l'église vers son portail occidental - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Auvers-sur-Oise_%2895%29%2C_%C3%A9glise_Notre-Dame%2C_escalier_de_1615%2C_rue_Daubigny.jpg/800px-Auvers-sur-Oise_%2895%29%2C_%C3%A9glise_Notre-Dame%2C_escalier_de_1615%2C_rue_Daubigny.jpg)
+
+[](https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Auvers-sur-Oise_%2895%29%2C_%C3%A9glise_Notre-D![](https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Auvers-sur-Oise_%2895%29%2C_%C3%A9glise_Notre-ame%2C_escalier_de_1615%2C_rue_Daubigny.jpg/800px-Auvers-sur-Oise_%2895%29%2C_%C3%A9glise_Notre-Dame%2C_escalier_de_1615%2C_rue_Daubigny.jpg)
 
 _Vincent séjournera en 1890 à Auvers où il peindra plus de 80 toiles parmi lesquelles les plus importantes de son oeuvre. Son ultime voyage s'achévera au cimetière d'Auvers où il repose aujourd'hui à côté de son frère Théo, sous un tapis de lierre qui les unit à jamais._(office de tourisme d'Auvers).
 
