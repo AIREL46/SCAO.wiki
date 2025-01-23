@@ -124,6 +124,11 @@ _Vincent séjournera en 1890 à Auvers où il peindra plus de 80 toiles parmi le
 
 #### Le chevalet numéro 6 - Secteur "Bords de l'Oise" qui comporte plusieurs tableaux :
 L'[Oise](https://fr.wikipedia.org/wiki/Oise_(rivi%C3%A8re)) prend sa sorce en Belgique à Chimay. Vers 1850-1860 les artistes sortent de leurs ateliers. Ils pratiquent davantage et plus aisément la [peinture sur motif](https://fr.wikipedia.org/wiki/Peinture_sur_le_motif) grâce aux couleurs en tubes. Aussi les jeux de lumière à la surface de l'eau présente un intérêt technique particulier et innovant. [Charles-François Daubigny](https://fr.wikipedia.org/wiki/Charles-Fran%C3%A7ois_Daubigny) s'installe à Auvers dès 1861 et fait construire le "Botin", le premier bateau atelier de l'histoire qui lui permet de peindre depuis l'Oise elle-même. A son instar, Van Gogh, Boggio, Bastard, Pissaro et Le Douanier Rousseau seront sensibles aux charmes du fleuve.
+
+![Charles-François Daubigny (1817-1878) - Un Mot de Cambronne (1861), gravure. Autoportrait de Daubigny à bord de son bateau-atelier Le Botin - Metropolitan Museum of Art](https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Calling_to_Shore_MET_DP822248.jpg/1024px-Calling_to_Shore_MET_DP822248.jpg)
+
+[Charles-François Daubigny (1817-1878) - Un Mot de Cambronne (1861), gravure. Autoportrait de Daubigny à bord de son bateau-atelier Le Botin - Metropolitan Museum of Art](https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Calling_to_Shore_MET_DP822248.jpg/1024px-Calling_to_Shore_MET_DP822248.jpg)
+
 ![Secteur "Bords de l'Oise"](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/anvers_auvers/secteur_bords_de_oise.JPG)
 
 [Secteur "Bords de l'Oise"](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/anvers_auvers/secteur_bords_de_oise.JPG)
