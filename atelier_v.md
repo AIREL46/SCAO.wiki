@@ -26,7 +26,7 @@ C'est à l'occasion du voyage à Buc et Auvers-sur-Oise, en particulier, le 27 d
 ## 20 - Les Ulis
 ## 21 - Paris
 ## 22 - Les Ulis
-## 23 - [Bruxelles et Mons du 11 au 15/05/2022](https://github.com/AIREL46/SCAO/wiki/atelier_v1_voyages-2022_bruxelles)
+## 23 - [Bruxelles et Mons du 11 au 15/05/2022](https://github.com/AIREL46/SCAO/wiki/atelier_v1_voyages_2022_bruxelles)
 Avec Gwenola, nous séjournons chez son fils Damien, partons une première excursion dans le Borinage, visitons l'Atonium, passons une soirée au théâtre de la monaie, visitons la grand place et les galeries Saint-Hubert.
 ## 24 - Paris
 ## 25 - Mons et Amsterdam
