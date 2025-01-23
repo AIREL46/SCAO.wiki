@@ -99,8 +99,6 @@ L'escalier d'accès montant depuis la rue Daubigny vers le portail occidental de
 
 [Escalier d'accès à l'église vers son portail occidental - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Auvers-sur-Oise_%2895%29%2C_%C3%A9glise_Notre-Dame%2C_escalier_de_1615%2C_rue_Daubigny.jpg/800px-Auvers-sur-Oise_%2895%29%2C_%C3%A9glise_Notre-Dame%2C_escalier_de_1615%2C_rue_Daubigny.jpg)
 
-[](https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Auvers-sur-Oise_%2895%29%2C_%C3%A9glise_Notre-D![](https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Auvers-sur-Oise_%2895%29%2C_%C3%A9glise_Notre-ame%2C_escalier_de_1615%2C_rue_Daubigny.jpg/800px-Auvers-sur-Oise_%2895%29%2C_%C3%A9glise_Notre-Dame%2C_escalier_de_1615%2C_rue_Daubigny.jpg)
-
 _Vincent séjournera en 1890 à Auvers où il peindra plus de 80 toiles parmi lesquelles les plus importantes de son oeuvre. Son ultime voyage s'achévera au cimetière d'Auvers où il repose aujourd'hui à côté de son frère Théo, sous un tapis de lierre qui les unit à jamais._(office de tourisme d'Auvers).
 
 ![Tombes des deux frères Van Gogh, recouvertes d'un simple lierre, à Auvers-sur-Oise - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Tombe_de_Vincent_Van_Gogh_-_Auvers_sur_Oise_-_Septembre_2022.jpg/1024px-Tombe_de_Vincent_Van_Gogh_-_Auvers_sur_Oise_-_Septembre_2022.jpg)
