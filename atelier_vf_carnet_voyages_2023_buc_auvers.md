@@ -129,6 +129,10 @@ _L'[Oise](https://fr.wikipedia.org/wiki/Oise_(rivi%C3%A8re)) prend sa sorce en B
 
 [Charles-François Daubigny (1817-1878) - Un Mot de Cambronne (1861), gravure. Autoportrait de Daubigny à bord de son bateau-atelier Le Botin - Metropolitan Museum of Art](https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Calling_to_Shore_MET_DP822248.jpg/1024px-Calling_to_Shore_MET_DP822248.jpg)
 
+![Charles-François Daubigny (1817-1878)- Bateau atelier (le botin) (1867-1872) - Paris, Musée d'Orsay](https://cdn.mediatheque.epmoo.fr/link/3c9igq/vlc1auljhzmfkcg.jpg)
+
+[Charles-François Daubigny (1817-1878)- Bateau atelier (le botin) (1867-1872) - Paris, Musée d'Orsay](https://cdn.mediatheque.epmoo.fr/link/3c9igq/vlc1auljhzmfkcg.jpg)
+
 ![Secteur "Bords de l'Oise"](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/anvers_auvers/secteur_bords_de_oise.JPG)
 
 [Secteur "Bords de l'Oise"](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/anvers_auvers/secteur_bords_de_oise.JPG)
