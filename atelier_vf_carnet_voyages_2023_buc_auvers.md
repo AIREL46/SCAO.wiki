@@ -166,6 +166,10 @@ A l'angle de la rue Daubigny et de la rue Léry (photo manquante).
 
 [Léonide Bourges (1838-1909) - L'atelier de Daubigny - Collection privée)](http://www.atelier-daubigny.com/Files/Image/CFD/villa%20%20Vallees%20LeonideEKTA%20-640x480-.jpg)
 
+![La maison-atelier - Atelier - Source : http://atelier-daubigny.com/laMaison.htm](http://atelier-daubigny.com/Files/Image/MAISON/WEB_fil/13_Atelier%20de%20Daubigny_WEB.jpg)
+
+[La maison-atelier - Atelier - Source : http://atelier-daubigny.com/laMaison.htm](http://atelier-daubigny.com/Files/Image/MAISON/WEB_fil/13_Atelier%20de%20Daubigny_WEB.jpg)
+
 #### Le chevalet numéro 11 - "Autoportrait" : 
 
 ![]()
