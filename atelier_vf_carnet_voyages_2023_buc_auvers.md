@@ -156,7 +156,10 @@ _L'[Oise](https://fr.wikipedia.org/wiki/Oise_(rivi%C3%A8re)) prend sa sorce en B
 [Source : Wikipédia - Vincent Van Gogh (1853-1890) - Le jardin de Daubigny (1re version) - Juin 1890 - Musée Van Gogh, Amsterdam](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/De_tuin_van_Daubigny_-_s0104V1962_-_Van_Gogh_Museum.jpg/800px-De_tuin_van_Daubigny_-_s0104V1962_-_Van_Gogh_Museum.jpg)
 
 #### Le chevalet numéro 10 - "Secteur Les Vallées" : 
-A l'angle de la rue Daubigny et de la rue Léry (photo manquante).
+
+![Extrait de la brochure "Le chemin des peintres" éditée par l'office de tourisme d'Auvers-sur-Oise](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/anvers_auvers/ch_peintres_p30.png)
+
+[Extrait de la brochure "Le chemin des peintres" éditée par l'office de tourisme d'Auvers-sur-Oise](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/anvers_auvers/ch_peintres_p30.png)
 
 ![Emile Boggio (1857-1920) - La maison Daubigny - Collection particulière](https://lesateliersboggio.fr/wp-content/uploads/photo-gallery/Emile-Boggio-392_la_maison_daubigny_50x61.jpg?bwg=1524155775)
 
