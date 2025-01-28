@@ -157,7 +157,15 @@ _L'[Oise](https://fr.wikipedia.org/wiki/Oise_(rivi%C3%A8re)) prend sa sorce en B
 
 #### Le chevalet numéro 10 - "Secteur Les Vallées" : 
 A l'angle de la rue Daubigny et de la rue Léry (photo manquante).
-![Les vallées](https://lesateliersboggio.fr/wp-content/uploads/photo-gallery/Emile-Boggio-392_la_maison_daubigny_50x61.jpg?bwg=1524155775)
+
+![Emile Boggio (1857-1920) - La maison Daubigny - Collection particulière](https://lesateliersboggio.fr/wp-content/uploads/photo-gallery/Emile-Boggio-392_la_maison_daubigny_50x61.jpg?bwg=1524155775)
+
+[Emile Boggio (1857-1920) - La maison Daubigny - Collection particulière](https://lesateliersboggio.fr/wp-content/uploads/photo-gallery/Emile-Boggio-392_la_maison_daubigny_50x61.jpg?bwg=1524155775)
+
+![Léonide Bourges (1838-1909) - L'atelier de Daubigny - Collection privée)](http://www.atelier-daubigny.com/Files/Image/CFD/villa%20%20Vallees%20LeonideEKTA%20-640x480-.jpg)
+
+[Léonide Bourges (1838-1909) - L'atelier de Daubigny - Collection privée)](http://www.atelier-daubigny.com/Files/Image/CFD/villa%20%20Vallees%20LeonideEKTA%20-640x480-.jpg)
+
 #### Le chevalet numéro 11 - "Autoportrait" : 
 
 ![]()
