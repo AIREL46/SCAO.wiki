@@ -178,6 +178,18 @@ _L'[Oise](https://fr.wikipedia.org/wiki/Oise_(rivi%C3%A8re)) prend sa sorce en B
 ![]()
 #### Le chevalet numéro 12 - "Secteur La Plaine" : 
 
+![Vincent Van Gogh (1853-1890) - Champs de blé sous l'orage (1890) - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Vincent_van_Gogh_-_Wheatfield_under_thunderclouds_-_Google_Art_Project.jpg/1920px-Vincent_van_Gogh_-_Wheatfield_under_thunderclouds_-_Google_Art_Project.jpg)
+
+[Vincent Van Gogh (1853-1890) - Champs de blé sous l'orage (1890) - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Vincent_van_Gogh_-_Wheatfield_under_thunderclouds_-_Google_Art_Project.jpg/1920px-Vincent_van_Gogh_-_Wheatfield_under_thunderclouds_-_Google_Art_Project.jpg)
+
+![Vincent Van Gogh (1853-1890) - Champs aux coquelicots (31/12/1889) - Musée d'Art de La Haye - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Vincent_van_Gogh_-_Poppy_field_-_Google_Art_Project.jpg/1024px-Vincent_van_Gogh_-_Poppy_field_-_Google_Art_Project.jpg)
+
+[Vincent Van Gogh (1853-1890) - Champs aux coquelicots (31/12/1889) - Musée d'Art de La Haye - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Vincent_van_Gogh_-_Poppy_field_-_Google_Art_Project.jpg/1024px-Vincent_van_Gogh_-_Poppy_field_-_Google_Art_Project.jpg)
+
+![Auguste Renoir (1841-1919) - Vers le haut des carrières Notre-Dame à Auvers (vers 1901) - Collection privée - Source : https://www.christies.com](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/anvers_auvers/pierre-auguste_renoir_auvers.png)
+
+[Auguste Renoir (1841-1919) - Vers le haut des carrières Notre-Dame à Auvers (vers 1901) - Collection privée - Source : https://www.christies.com](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/anvers_auvers/pierre-auguste_renoir_auvers.png)
+
 !["Secteur La Plaine"](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/anvers_auvers/secteur_plaine.JPG)
 
 ["Secteur La Plaine"](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/anvers_auvers/secteur_plaine.JPG)
