@@ -201,15 +201,21 @@ _L'[Oise](https://fr.wikipedia.org/wiki/Oise_(rivi%C3%A8re)) prend sa sorce en B
 
 #### Le chevalet numéro 14 - "Secteur Chaponval Les Rémys" : 
 
-![Camille Corot (1796-1875) - Rue du village à Auvers]()
+![Camille Corot (1796-1875) - Rue du village à Auvers - Source : https://www.flickr.com](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/anvers_auvers/corot_auvers.jpg)
 
-![]()
+[Camille Corot (1796-1875) - Rue du village à Auvers - Source : https://www.flickr.com](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/anvers_auvers/corot_auvers.jpg)
+
+![Secteur Chaponval Les Rémys - Extrait de la brochure Le chemin des peintres - Source : Office de tourisme d'Auvers-sur-Oise](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/anvers_auvers/secteur_chaponval_remys.png)
+
+[Secteur Chaponval Les Rémys - Extrait de la brochure Le chemin des peintres - Source : Office de tourisme d'Auvers-sur-Oise](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/anvers_auvers/secteur_chaponval_remys.png)
 
 ![Vincen Van Gogh (1853-1890) - Les chaumes du Gré à Chaponval (1890) - Kunsthaus Zürich, Suisse](https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Vincent_van_Gogh_-_Rietgedekte_zandstenen_huisjes_in_Chaponval_%281890%29.jpg/1024px-Vincent_van_Gogh_-_Rietgedekte_zandstenen_huisjes_in_Chaponval_%281890%29.jpg)
 
 [Vincen Van Gogh (1853-1890) - Les chaumes du Gré à Chaponval (1890) - Kunsthaus Zürich, Suisse](https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Vincent_van_Gogh_-_Rietgedekte_zandstenen_huisjes_in_Chaponval_%281890%29.jpg/1024px-Vincent_van_Gogh_-_Rietgedekte_zandstenen_huisjes_in_Chaponval_%281890%29.jpg)
 
-![Paul Van Ryssel/Docteur Gachet (1828-1909) - Auvers, la maison du docteur Gachet]()
+![Paul Van Ryssel/Docteur Gachet (1828-1909) - Auvers, la maison du docteur Gachet](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/anvers_auvers/paul_van_ryssel.png)
+
+[Paul Van Ryssel/Docteur Gachet (1828-1909) - Auvers, la maison du docteur Gachet](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/anvers_auvers/paul_van_ryssel.png)
 
 [Paul Cézanne - La maison du pendu](https://github.com/AIREL46/SCAO/wiki/atelier_vf_carnet_voyages_2023_buc_auvers#le-chevalet-num%C3%A9ro-16---la-maison-du-pendu-)
 
@@ -217,9 +223,14 @@ _L'[Oise](https://fr.wikipedia.org/wiki/Oise_(rivi%C3%A8re)) prend sa sorce en B
 
 ["Secteur Les Rémys"](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/anvers_auvers/secteur_chaponval_les_remys.JPG)
 ##### Patrimone Chaponval Les Rémys
-Scan OT1
 
-Scan OT2
+![Patrimoine Les Rémys - Extrait de la brochure Le chemin des peintres - Source : Office de tourisme d'Auvers-sur-Oise](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/anvers_auvers/remys.png)
+
+[Patrimoine Les Rémys - Extrait de la brochure Le chemin des peintres - Source : Office de tourisme d'Auvers-sur-Oise](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/anvers_auvers/remys.png)
+
+![Patrimoine Chaponval - Extrait de la brochure Le chemin des peintres - Source : Office de tourisme d'Auvers-sur-Oise](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/anvers_auvers/chaponval.png)
+
+[Patrimoine Chaponval - Extrait de la brochure Le chemin des peintres - Source : Office de tourisme d'Auvers-sur-Oise](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/anvers_auvers/chaponval.png)
 
 ![Le Castel Val (1903-1904) - Architecte : Hector Guimard](https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Auvers-sur-Oise_%2895%29%2C_le_Castel_Val%2C_4_rue_des_Meuli%C3%A8res_%286%29.jpg/1024px-Auvers-sur-Oise_%2895%29%2C_le_Castel_Val%2C_4_rue_des_Meuli%C3%A8res_%286%29.jpg)
 
