@@ -255,6 +255,10 @@ _L'[Oise](https://fr.wikipedia.org/wiki/Oise_(rivi%C3%A8re)) prend sa sorce en B
 
 #### Le chevalet numéro 18 - "Secteur Valhermeil" : 
 
+![Paul Cézanne (1839-1906) - La route tournante au Valhermeil (vers 1881) - ](https://www.societe-cezanne.fr/wp-content/uploads/2016/12/R488-La-Route-tournante-au-Valhermeil-Auvers-sur-Oise-c81.jpg)
+
+[Paul Cézanne (1839-1906) - La route tournante au Valhermeil (vers 1881) - ](https://www.societe-cezanne.fr/wp-content/uploads/2016/12/R488-La-Route-tournante-au-Valhermeil-Auvers-sur-Oise-c81.jpg)
+
 !["Secteur Valhermeil"](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/anvers_auvers/secteur_valhermeil.JPG)
 
 ["Secteur Valhermeil"](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/anvers_auvers/secteur_valhermeil.JPG)
