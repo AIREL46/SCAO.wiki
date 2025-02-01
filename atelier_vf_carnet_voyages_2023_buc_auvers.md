@@ -255,9 +255,13 @@ _L'[Oise](https://fr.wikipedia.org/wiki/Oise_(rivi%C3%A8re)) prend sa sorce en B
 
 #### Le chevalet numéro 18 - "Secteur Valhermeil" : 
 
-![Camille Pissaro (1830-1903) - Paysage au valhermeil - Source : valhermeil.fr](https://www.valhermeil.fr/local/cache-vignettes/L580xH471/paysage-au-valhermeil-auvers-sur-oise-camille-pissarro-prds-624-9025a.jpg?1629569806)
+![Vincent Van Gogh (1853-1890) - Fermes avec personnages (1890) - Amsterdam Van Gogh Museum - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Boerderij_-_s0108V1962_-_Van_Gogh_Museum.jpg/1024px-Boerderij_-_s0108V1962_-_Van_Gogh_Museum.jpg)
 
-[Camille Pissaro (1830-1903) - Paysage au valhermeil - Source : valhermeil.fr](https://www.valhermeil.fr/local/cache-vignettes/L580xH471/paysage-au-valhermeil-auvers-sur-oise-camille-pissarro-prds-624-9025a.jpg?1629569806)
+[Vincent Van Gogh (1853-1890) - Fermes avec personnages (1890) - Amsterdam Van Gogh Museum - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Boerderij_-_s0108V1962_-_Van_Gogh_Museum.jpg/1024px-Boerderij_-_s0108V1962_-_Van_Gogh_Museum.jpg)
+
+![Camille Pissaro (1830-1903) - Paysage au valhermeil - Musée d'Orsay - Source : valhermeil.fr](https://www.valhermeil.fr/local/cache-vignettes/L580xH471/paysage-au-valhermeil-auvers-sur-oise-camille-pissarro-prds-624-9025a.jpg?1629569806)
+
+[Camille Pissaro (1830-1903) - Paysage au valhermeil - Musée d'Orsay - Source : valhermeil.fr](https://www.valhermeil.fr/local/cache-vignettes/L580xH471/paysage-au-valhermeil-auvers-sur-oise-camille-pissarro-prds-624-9025a.jpg?1629569806)
 
 ![Paul Cézanne (1839-1906) - La route tournante au Valhermeil (vers 1881) - ](https://www.societe-cezanne.fr/wp-content/uploads/2016/12/R488-La-Route-tournante-au-Valhermeil-Auvers-sur-Oise-c81.jpg)
 
