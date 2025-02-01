@@ -255,9 +255,17 @@ _L'[Oise](https://fr.wikipedia.org/wiki/Oise_(rivi%C3%A8re)) prend sa sorce en B
 
 #### Le chevalet numéro 18 - "Secteur Valhermeil" : 
 
+![Camille Pissaro (1830-1903) - Paysage au valhermeil - Source : valhermeil.fr](https://www.valhermeil.fr/local/cache-vignettes/L580xH471/paysage-au-valhermeil-auvers-sur-oise-camille-pissarro-prds-624-9025a.jpg?1629569806)
+
+[Camille Pissaro (1830-1903) - Paysage au valhermeil - Source : valhermeil.fr](https://www.valhermeil.fr/local/cache-vignettes/L580xH471/paysage-au-valhermeil-auvers-sur-oise-camille-pissarro-prds-624-9025a.jpg?1629569806)
+
 ![Paul Cézanne (1839-1906) - La route tournante au Valhermeil (vers 1881) - ](https://www.societe-cezanne.fr/wp-content/uploads/2016/12/R488-La-Route-tournante-au-Valhermeil-Auvers-sur-Oise-c81.jpg)
 
 [Paul Cézanne (1839-1906) - La route tournante au Valhermeil (vers 1881) - ](https://www.societe-cezanne.fr/wp-content/uploads/2016/12/R488-La-Route-tournante-au-Valhermeil-Auvers-sur-Oise-c81.jpg)
+
+![Victor Vignon (1847-1909) - Le hameau du Valhermeil (1880) - Musée Léon Bonnat, Bayonne - Source : cdn.mediatheque.epmoo.fr](https://cdn.mediatheque.epmoo.fr/link/3c9igq/roe1bbyk03e1mjk.jpg)
+
+[Victor Vignon (1847-1909) - Le hameau du Valhermeil (1880) - Musée Léon Bonnat, Bayonne - Source : cdn.mediatheque.epmoo.fr](https://cdn.mediatheque.epmoo.fr/link/3c9igq/roe1bbyk03e1mjk.jpg)
 
 !["Secteur Valhermeil"](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/anvers_auvers/secteur_valhermeil.JPG)
 
