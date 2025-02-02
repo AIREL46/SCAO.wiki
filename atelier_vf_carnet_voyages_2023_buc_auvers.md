@@ -16,6 +16,12 @@ Le déjeuner de Noël se déroule en présence de Martine mon ex-épouse et de l
 ## 26 décembre 2023
 ### Arrivée à Auvers-sur-Oise chez Michel Jabot
 Arnaud me dépose à la gare de Versailles-Chantier où j'emprunte les transports en commun pour rejoindre Auvers-sur-Oise. 
+
+Auvers-sur-Oise est un village du [parc naturel régional](https://fr.wikipedia.org/wiki/Parc_naturel_r%C3%A9gional_du_Vexin_fran%C3%A7ais) du [Vexin français](https://fr.wikipedia.org/wiki/Vexin_fran%C3%A7ais). Il est constitué d'un plateau calcaire dont l'altitude varie entre 100 et 140 mètres. Sa vocation est essentiellement agricole et touristique. La carte topographique ci-dessous en dessine en rouge le contour. Les sites touristiques sont principalement : La Roche Guyon, Pontoise
+![Carte_topographique_du_Vexin_français - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Carte_topographique_du_Vexin_fran%C3%A7ais.jpg/1280px-Carte_topographique_du_Vexin_fran%C3%A7ais.jpg)
+
+[Carte_topographique_du_Vexin_français - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Carte_topographique_du_Vexin_fran%C3%A7ais.jpg/1280px-Carte_topographique_du_Vexin_fran%C3%A7ais.jpg)
+
 ![Source : Wikipédia - Carte de la commune d'Auvers-sur-Oise](https://upload.wikimedia.org/wikipedia/commons/0/0d/Map_commune_FR_insee_code_95039.png)
 
 [Source : Wikipédia - Carte de la commune d'Auvers-sur-Oise](https://upload.wikimedia.org/wikipedia/commons/0/0d/Map_commune_FR_insee_code_95039.png)
