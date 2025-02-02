@@ -261,6 +261,8 @@ _L'[Oise](https://fr.wikipedia.org/wiki/Oise_(rivi%C3%A8re)) prend sa sorce en B
 
 ![Le hameau du Val-Hermer - Source : Brochure Le chemin des peintres de l'office de tourisme d'Auvers-sur-Oise](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/anvers_auvers/valhermeil_1.png)
 
+[Le hameau du Val-Hermer - Source : Brochure Le chemin des peintres de l'office de tourisme d'Auvers-sur-Oise](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/anvers_auvers/valhermeil_1.png)
+
 ![Camille Pissaro (1830-1903) - Paysage au valhermeil - Musée d'Orsay - Source : valhermeil.fr](https://www.valhermeil.fr/local/cache-vignettes/L580xH471/paysage-au-valhermeil-auvers-sur-oise-camille-pissarro-prds-624-9025a.jpg?1629569806)
 
 [Camille Pissaro (1830-1903) - Paysage au valhermeil - Musée d'Orsay - Source : valhermeil.fr](https://www.valhermeil.fr/local/cache-vignettes/L580xH471/paysage-au-valhermeil-auvers-sur-oise-camille-pissarro-prds-624-9025a.jpg?1629569806)
@@ -282,9 +284,9 @@ _L'[Oise](https://fr.wikipedia.org/wiki/Oise_(rivi%C3%A8re)) prend sa sorce en B
 
 [La Chapelle Saint-Nicolas (1222) - Source : Brochure Le chemin des peintres de l'office de tourisme d'Auvers-sur-Oise](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/anvers_auvers/valhermeil_2.png)
 
-![Les maisons troglodytes - Source : Brochure Le chemin des peintres de l'office de tourisme d'Auvers-sur-Oise]([La Chapelle Saint-Nicolas (1222) - Source : Brochure Le chemin des peintres de l'office de tourisme d'Auvers-sur-Oise](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/anvers_auvers/valhermeil_3.png))
+![Les maisons troglodytes - Source : Brochure Le chemin des peintres de l'office de tourisme d'Auvers-sur-Oise](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/anvers_auvers/valhermeil_3.png)
 
-[Les maisons troglodytes - Source : Brochure Le chemin des peintres de l'office de tourisme d'Auvers-sur-Oise]([La Chapelle Saint-Nicolas (1222) - Source : Brochure Le chemin des peintres de l'office de tourisme d'Auvers-sur-Oise](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/anvers_auvers/valhermeil_3.png))
+[Les maisons troglodytes - Source : Brochure Le chemin des peintres de l'office de tourisme d'Auvers-sur-Oise](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/anvers_auvers/valhermeil_3.png)
 
 #### Le chevalet numéro 19 - "La ferme en été" : 
 ![Source : Wikipédia - Vincent Van Gogh (1853-1890) - Fermes avec personnages - Mai-juin 1890 - Musée Van Gogh, Amsterdam](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Boerderij_-_s0108V1962_-_Van_Gogh_Museum.jpg/1024px-Boerderij_-_s0108V1962_-_Van_Gogh_Museum.jpg)
