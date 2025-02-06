@@ -21,13 +21,13 @@ Arnaud me dépose à la gare de Versailles-Chantier où j'emprunte les transport
 
 [Logo du parc régional du Vexin français - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Parc_naturel_r%C3%A9gional_du_Vexin_Fran%C3%A7ais.svg/800px-Parc_naturel_r%C3%A9gional_du_Vexin_Fran%C3%A7ais.svg.png)
 
-Le [parc naturel régional](https://fr.wikipedia.org/wiki/Parc_naturel_r%C3%A9gional_du_Vexin_fran%C3%A7ais) du [Vexin français](https://fr.wikipedia.org/wiki/Vexin_fran%C3%A7ais) depuis 1995. Il est constitué d'un plateau calcaire dont l'altitude varie entre 100 et 140 mètres.  Sa capitale historique est Pontoise. Sa vocation est essentiellement agricole et touristique. La carte topographique ci-dessous en dessine en rouge le contour. Les sites touristiques sont principalement : La Roche Guyon, Pontoise et Auvers-sur-Oise notre destination.
+Le [parc naturel régional (depuis 1995)](https://fr.wikipedia.org/wiki/Parc_naturel_r%C3%A9gional_du_Vexin_fran%C3%A7ais) du [Vexin français](https://fr.wikipedia.org/wiki/Vexin_fran%C3%A7ais) est constitué d'un plateau calcaire dont l'altitude varie entre 100 et 140 mètres.  Sa capitale historique est Pontoise. Sa vocation est essentiellement agricole et touristique. La carte topographique ci-dessous en dessine en rouge le contour. Les sites touristiques sont principalement : La Roche Guyon, Pontoise et Auvers-sur-Oise notre destination.
 
 ![Carte_topographique_du_Vexin_français - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Carte_topographique_du_Vexin_fran%C3%A7ais.jpg/1280px-Carte_topographique_du_Vexin_fran%C3%A7ais.jpg)
 
 [Carte_topographique_du_Vexin_français - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Carte_topographique_du_Vexin_fran%C3%A7ais.jpg/1280px-Carte_topographique_du_Vexin_fran%C3%A7ais.jpg)
 
-Depuis la première partie du XIXe siècle, l'avénement du chemin de fer et de la peinture en tubes, beaucoup de peintres ont été attirés par cette région. En particulier, par le village d'Auvers-sur-Oise.
+Depuis la première partie du XIXe siècle, l'avénement du chemin de fer et de la peinture en tubes, beaucoup de peintres ont été attirés par cette région.
 
 ![Source : Wikipédia - Carte de la commune d'Auvers-sur-Oise](https://upload.wikimedia.org/wikipedia/commons/0/0d/Map_commune_FR_insee_code_95039.png)
 
