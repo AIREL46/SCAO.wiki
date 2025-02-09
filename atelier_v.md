@@ -68,7 +68,9 @@ Troisième séjour du voyage [Caro Borinage Luxembourg](https://github.com/AIREL
 
 ## 43 - [Drenthe - Travel with Vincent - du 13 au 19/12/23](https://github.com/AIREL46/SCAO/wiki/atelier_ve_carnet_voyages_2023_drenthe)
 
-## 44 - [Buc - Auvers-sur-Oise - Vincent du 24 au 29/12/23](https://github.com/AIREL46/SCAO/wiki/atelier_vf_carnet_voyages_2023_buc_auvers)
+## 44 - Buc - Auvers-sur-Oise - Vincent du 24 au 29/12/23 :
+* [Buc](https://github.com/AIREL46/SCAO/wiki/atelier_vf_carnet_voyages_2023_1_buc)
+* [Auvers-sur-Oise](https://github.com/AIREL46/SCAO/wiki/atelier_vf_carnet_voyages_2023_2_auvers)
 
 ## 45 - [Saint-Molf - Déjeuner avec les Ukrainiens - le 03/02/24](https://github.com/AIREL46/SCAO/wiki/atelier_vg_carnet_voyages_2024_ukraine)
 
@@ -84,4 +86,7 @@ Troisième séjour du voyage [Caro Borinage Luxembourg](https://github.com/AIREL
 
 ## 51 - [Clinique de la main](https://github.com/AIREL46/SCAO/wiki/atelier_vm_c_v_24_saint_herblain_clinique_de_la_main)
 
-## 52 - [Anvers et Auvers-sur-Oise](https://github.com/AIREL46/SCAO/wiki/atelier_vn_c_v_anvers_auvers)
+## 52 - Anvers et Auvers-sur-Oise :
+* [Préparation du voyage](https://github.com/AIREL46/SCAO/wiki/atelier_vn1_c_v_anvers_auvers)
+* [Anvers](https://github.com/AIREL46/SCAO/wiki/atelier_vn2_c_v_anvers)
+* [Auvers-sur-Oise](https://github.com/AIREL46/SCAO/wiki/atelier_vn3_c_v_auvers)
