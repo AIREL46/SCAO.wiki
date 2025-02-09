@@ -164,4 +164,13 @@ La maison de Rubens est situé dans un quartier chic de la ville. Sa partie int�
 [Gâteau cuisiné par Nicoleta - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/anvers_auvers/gateau.JPG)
 
 Pour ce qui est de mon hébergement, j’ai été reçu par Nicoleta et son mari Adrien. Ils sont roumains et ont été charmants avec moi. Elle cuisine très bien. Au fil des quatre jours, elle m’a fait goûter un gâteau, des sushis au butternut et du potage. Tout était excellent. J’apprécie le concept de partage de l’appartement, cuisine et salle de bain principalement. Ce concept conduit à l’optimisation, des dépenses, qui m’est indispensable en regard de la durée annuelle importante (environ 30 jours) que je consacre à ces voyages culturels.
+### Mardi 10 décembre 2024 Trajet Anvers - Auvers-sur-Oise
+La gare d’Anvers est très belle. Je n’ai pas souvenir en avoir vu une aussi belle dans le monde. Avant de repartir pour Lille, je prends mon café au royal café, très beau également.
+
+![Royal café de la gare d'Anvers - Source tripavisor](le-royal-cafe.jpg)
+
+[Royal café de la gare d'Anvers - Source tripavisor](le-royal-cafe.jpg)
+
+Je prends un train Inter-Cite (IC), il assure la liaison dans les deux sens entre Anvers et Lille-Flandres. Ce n’est pas toujours facile d’interpréter les affichages. À Anvers, je monte dans un train que j’ai précédent prospecté sur la plateforme SNCB, il est à destination de Poperingue. Au moment du contrôle, une charmante jeune-femme me renseigne. En gare de Courtrai, le train se sépare en deux parties, la tête vers Poperingue, la queue vers Moucron. Je change de voiture pour me  conformer à ses indications. À cause de travaux, une correspondance par autocar SNCF est prévue à Moucron. Un passager du train me préviens que le temps de correspondance est extrêmement serré, il me faut donc être vigilant pour ne pas le louper. Effectivement, pour celui qui ne connaît pas ce n’est pas très évident. En conclusion, pour faire ce genre de périple il vaut mieux avoir quelques points de repère, un touriste lambda a presque toutes les chances de se planter.
+
 
