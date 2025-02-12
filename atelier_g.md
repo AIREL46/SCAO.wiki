@@ -73,6 +73,28 @@ De mes souvenirs de jeunesse, Jacques Delpierre habitait Paris et y est décéd�
 
 [Acte de décès de Jacques Delpierre](https://github.com/AIREL46/SCAO/blob/master/atelier_e/genealogie/actes/jacques_delpierre_acte_deces.png)
 
+### Exemple pour Amand Leruste, né à Tourcoing, département du Nord, 05 septembre 1881, pour lequel je cherche à vérifier la date de sa naissance, de son mariage et de son décès
+#### Matricule miltaire
+* [archives départementales](https://archives-departementales.com/)
+* cliquer sur _Consulter_ puis _Matricules militaires_ 
+* décendre en bas de la page jusqu'à Accès aux formulaires de recherche
+* cliquer sur l'onglet : _Les tables des états signalétiques_
+* dans le champ bureau sélectionner **Lille**
+* dans le champ _Ou année précise_ renseigner **1901** (correspondant à sa date de naissance + 20 ans = la classe d'age)
+* cliquer sur **rechercher**
+* un document de 165 médias apparait
+* cliquer pour ouvrir le document, le premier média apparaît, sélectionner le **deuxième**, il s'agit d'un répertoire alphabétique des hommes inscrits au registre matricule
+* cliquer sur le média 3 pour constater le début du répertoire qui renseigne en 3 colonnes : nom, prénoms et numéro de matricule
+* un menu au dessus du média affiché permet de se déplacé dans le document : +1, +10, Fin
+* se déplacer jusqu'à pointer le média 103/165 où se trouve 3 Leruste ayants des prénoms différents
+* **Leruste - Amand Louis Joseph - 4191**
+
+
+#### Naissance d'Amand Leruste
+* trouver la confirmation de sa naissance aux [archives départementales](https://archives-departementales.com/)
+* sur la carte de France, cliquez sur Nord,
+* un portail s'affiche, cliquer sur le [lien](https://archivespasdecalais.fr/)
+
 ## Lien inter arbre
 J'ai expérimenté la mise en place d'un lien inter arbre (LIA) entre mon arbre à l'emplacement de [Caroline Debieuvre](https://gw.geneanet.org/airel46_w?lang=fr&p=caroline&n=debieuvre&oc=0&type=tree) et celui de [Loïc Pénet](https://gw.geneanet.org/lpenet?lang=fr&n=debieuvre&oc=0&p=caroline&type=tree) pour visualiser l'ascendance de caroline. J'ai installé ce LIA à l'aide du [mode d'emploi Geneanet](https://www.geneanet.org/forum/viewtopic.php?t=556121). Ce LIA n'a pas fonctionné, j'ai établi une requête sur le forum Geneanet, voici leur réponse : "Plusieurs possibilités, mais celle qui me semble la plus "plausible" : vous avez mis un lien sur une personne contemporaine. Or le mode d'emploi https://www.geneanet.org/forum/viewtopic.php?t=556121 précise qu'il faut choisir une personne non "semi masquée". Comme les règles de confidentialité ont évolué, pas mal de fiches se retrouvent passée de fait de public à "semi-masqué" et là, ben ca marche peut être pas ( les LIA sont toujours en version "test" depuis 2017 et pas forcément completement débugée ...) autre possiblité : la personne propriétaire de l'arbre "visé" a "bloqué" les LIA...
 ou encore : la fiche sur laquelle vous avez "pointé" a été modifiée entre temps, a été ré-indexée et votre LIA a perdu la trace (l'ancienne indexation renvoyant "fiche inconnue"... ). à voir avec d'autres avis ou la technique..."
