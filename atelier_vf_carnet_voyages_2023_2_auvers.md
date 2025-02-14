@@ -122,7 +122,7 @@ _Vincent séjournera en 1890 à Auvers où il peindra plus de 80 toiles parmi le
 ![Source : Wikipédia - Vincent van Gogh (1853-1890) - Le champ de blé aux corbeaux - Juillet 1890 - Musée van Gogh, Amsterdam](https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Vincent_van_Gogh_-_Wheatfield_with_crows_-_Google_Art_Project.jpg/1920px-Vincent_van_Gogh_-_Wheatfield_with_crows_-_Google_Art_Project.jpg)
 
 #### Le chevalet numéro 6 - Secteur "Bords de l'Oise" qui comporte plusieurs tableaux :
-_L'[Oise](https://fr.wikipedia.org/wiki/Oise_(rivi%C3%A8re)) prend sa sorce en Belgique à Chimay. Vers 1850-1860 les artistes sortent de leurs ateliers. Ils pratiquent davantage et plus aisément la [peinture sur motif](https://fr.wikipedia.org/wiki/Peinture_sur_le_motif) grâce aux couleurs en tubes. Aussi les jeux de lumière à la surface de l'eau présente un intérêt technique particulier et innovant. [Charles-François Daubigny](https://fr.wikipedia.org/wiki/Charles-Fran%C3%A7ois_Daubigny) s'installe à Auvers dès 1861 et fait construire le "Botin", le premier bateau atelier de l'histoire qui lui permet de peindre depuis l'Oise elle-même. A son instar, Van Gogh, Boggio, Bastard, Pissaro et Le Douanier Rousseau seront sensibles aux charmes du fleuve._ (Source : Office de tourisme d'Auvers)
+_L'[Oise](https://fr.wikipedia.org/wiki/Oise_(rivi%C3%A8re)) prend sa source en Belgique à Chimay. Vers 1850-1860 les artistes sortent de leurs ateliers. Ils pratiquent davantage et plus aisément la [peinture sur motif](https://fr.wikipedia.org/wiki/Peinture_sur_le_motif) grâce aux couleurs en tubes. Aussi les jeux de lumière à la surface de l'eau présente un intérêt technique particulier et innovant. [Charles-François Daubigny](https://fr.wikipedia.org/wiki/Charles-Fran%C3%A7ois_Daubigny) s'installe à Auvers dès 1861 et fait construire le "Botin", le premier bateau atelier de l'histoire qui lui permet de peindre depuis l'Oise elle-même. A son instar, Van Gogh, Boggio, Bastard, Pissaro et Le Douanier Rousseau seront sensibles aux charmes du fleuve._ (Source : Office de tourisme d'Auvers)
 
 ![Charles-François Daubigny (1817-1878) - Un Mot de Cambronne (1861), gravure. Autoportrait de Daubigny à bord de son bateau-atelier Le Botin - Metropolitan Museum of Art](https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Calling_to_Shore_MET_DP822248.jpg/1024px-Calling_to_Shore_MET_DP822248.jpg)
 
@@ -174,7 +174,7 @@ _L'[Oise](https://fr.wikipedia.org/wiki/Oise_(rivi%C3%A8re)) prend sa sorce en B
 
 #### Le chevalet numéro 11 - "Autoportrait" : 
 
-![]()
+![Vincent Van Gogh (1853-1890) - Portrait de l'artiste, 1889, Paris, musée d'Orsay](https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/SelbstPortrait_VG2.jpg/800px-SelbstPortrait_VG2.jpg)
 #### Le chevalet numéro 12 - "Secteur La Plaine" : 
 
 ![Vincent Van Gogh (1853-1890) - Champs de blé sous l'orage (1890) - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Vincent_van_Gogh_-_Wheatfield_under_thunderclouds_-_Google_Art_Project.jpg/1920px-Vincent_van_Gogh_-_Wheatfield_under_thunderclouds_-_Google_Art_Project.jpg)
