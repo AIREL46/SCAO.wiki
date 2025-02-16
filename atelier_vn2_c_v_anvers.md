@@ -33,7 +33,7 @@ Une autre artiste qui a inspiré Vincent est [Virginie Demont-Breton (1859-1935)
 [Adrien Demont](https://fr.wikipedia.org/wiki/Adrien_Demont), à Wissant, il font construire la  Villa du [Typhonium](https://fr.wikipedia.org/wiki/Villa_Le_Typhonium). Ils lancent l'[école de Wissant](https://fr.wikipedia.org/wiki/%C3%89cole_de_Wissant) qui était une colonie d'artistes.
 ![Virginie Demont-Breton (1859-1935) - Into the water (1898) - KMSKA d'Anvers - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Into_the_water%2C_by_Virginie_Demont-Breton.jpg/800px-Into_the_water%2C_by_Virginie_Demont-Breton.jpg)
 
-[Virginie Demont-Breton (1827-1906) - Into the water (1898) - KMSKA d'Anvers - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Into_the_water%2C_by_Virginie_Demont-Breton.jpg/800px-Into_the_water%2C_by_Virginie_Demont-Breton.jpg)
+[Virginie Demont-Breton (1827-1935) - Into the water (1898) - KMSKA d'Anvers - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Into_the_water%2C_by_Virginie_Demont-Breton.jpg/800px-Into_the_water%2C_by_Virginie_Demont-Breton.jpg)
 
 De cette même artiste, une reproduction gravée du tableau _L'Homme est en mer_, exposé au Salon de 1889, servit de modèle à [Vincent van Gogh](https://fr.wikipedia.org/wiki/Vincent_van_Gogh) lors de son séjour à l'asile [Saint-Paul de Mausole](https://fr.wikipedia.org/wiki/Monast%C3%A8re_Saint-Paul-de-Mausole). Voici ci-dessous le tableau de Vincent :
 
