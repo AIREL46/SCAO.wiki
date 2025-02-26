@@ -100,7 +100,7 @@ De mes souvenirs de jeunesse, Jacques Delpierre habitait Paris et y est décéd�
 * après un texte d'introduction, décendre vers le bas de la page pour cliquer sur le _formulaire de recherche_
 * remplir les champs du formulaire : Commune ou paroisse : **Tourcoing**, Types d'actes : **Naissance**, Année précise (facultatif) : **1881**, puis cliquer sur **Rechercher**
 * deux documents apparaissent, cliquer sur celui du bas **1881-1881**
-* se déplacer dans le document parmi les 510 médias, jusqu'à trouver la date du [06 septembre 1881](https://archivesdepartementales.lenord.fr/ark:/33518/n1zkl9xcp4r2/7ef471a1-0f02-4166-9717-9424b35b5988)
+* se déplacer dans le document parmi les 510 médias, jusqu'à trouver la date du ![06 septembre 1881](https://archivesdepartementales.lenord.fr/ark:/33518/n1zkl9xcp4r2/7ef471a1-0f02-4166-9717-9424b35b5988)
 * nous avons donc trouver l'acte de naissance de **Amand Louis Joseph Leruste** qui nous confirme ses prénoms, la date de sa naissance, le prénom de son père : **Henri**, les prénoms et nom de sa mère : **Elisa Joseph Vandekerkove**, en mentions marginales, nous obtenons, la date et le lieu de son mariage avec Marie-Louise Delescluse : **23/10/1871 à Tourcoing**, la date et le lieu de son décès : **24/12/1945 à Tulle**, par contre, nous n'avons pas d'information sur les dates et lieux de naissance et de mariage de ses parents.
 
 ## Lien inter arbre
