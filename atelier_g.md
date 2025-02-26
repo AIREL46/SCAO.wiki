@@ -73,7 +73,8 @@ De mes souvenirs de jeunesse, Jacques Delpierre habitait Paris et y est décéd�
 
 [Acte de décès de Jacques Delpierre](https://github.com/AIREL46/SCAO/blob/master/atelier_e/genealogie/actes/jacques_delpierre_acte_deces.png)
 
-### Exemple pour Amand Leruste, né à Tourcoing, département du Nord, 05 septembre 1881, pour lequel je cherche à vérifier la date de sa naissance, de son mariage et de son décès
+### Exemple pour Amand Leruste :
+* né à Tourcoing, département du Nord, 06 septembre 1881, pour lequel je cherche à vérifier la date de sa naissance, de son mariage et de son décès
 #### Matricule miltaire
 * [archives départementales](https://archives-departementales.com/)
 * cliquer sur _Consulter_ puis _Matricules militaires_ 
@@ -93,7 +94,14 @@ De mes souvenirs de jeunesse, Jacques Delpierre habitait Paris et y est décéd�
 #### Naissance d'Amand Leruste
 * trouver la confirmation de sa naissance aux [archives départementales](https://archives-departementales.com/)
 * sur la carte de France, cliquez sur Nord,
-* un portail s'affiche, cliquer sur le [lien](https://archivespasdecalais.fr/)
+* un portail s'affiche, cliquer sur le [lien](https://www.archives-departementales.com/index.php?article61/archives-en-ligne-du-nord-numerisees)
+* cliquer sur le [lien](https://archivesdepartementales.lenord.fr/?id=archives_online)
+* cliquer sur l'onglet _Consulter_ et choisir _Registres paroissiaux et d'états civils_
+* après un texte d'introduction, décendre vers le bas de la page pour cliquer sur le _formulaire de recherche_
+* remplir les champs du formulaire : Commune ou paroisse : **Tourcoing**, Types d'actes : **Naissance**, Année précise (facultatif) : **1881**, puis cliquer sur **Rechercher**
+* deux documents apparaissent, cliquer sur celui du bas **1881-1881**
+* se déplacer dans le document parmi les 510 médias, jusqu'à trouver la date du [06 septembre 1881](https://archivesdepartementales.lenord.fr/ark:/33518/n1zkl9xcp4r2/7ef471a1-0f02-4166-9717-9424b35b5988)
+* nous avons donc trouver l'acte de naissance de **Amand Louis Joseph Leruste** qui nous confirme ses prénoms, la date de sa naissance, le prénom de son père : **Henri**, les prénoms et nom de sa mère : **Elisa Joseph Vandekerkove**, en mentions marginales, nous obtenons, la date et le lieu de son mariage avec Marie-Louise Delescluse : **23/10/1871 à Tourcoing**, la date et le lieu de son décès : **24/12/1945 à Tulle**, par contre, nous n'avons pas d'information sur les dates et lieux de naissance et de mariage de ses parents.
 
 ## Lien inter arbre
 J'ai expérimenté la mise en place d'un lien inter arbre (LIA) entre mon arbre à l'emplacement de [Caroline Debieuvre](https://gw.geneanet.org/airel46_w?lang=fr&p=caroline&n=debieuvre&oc=0&type=tree) et celui de [Loïc Pénet](https://gw.geneanet.org/lpenet?lang=fr&n=debieuvre&oc=0&p=caroline&type=tree) pour visualiser l'ascendance de caroline. J'ai installé ce LIA à l'aide du [mode d'emploi Geneanet](https://www.geneanet.org/forum/viewtopic.php?t=556121). Ce LIA n'a pas fonctionné, j'ai établi une requête sur le forum Geneanet, voici leur réponse : "Plusieurs possibilités, mais celle qui me semble la plus "plausible" : vous avez mis un lien sur une personne contemporaine. Or le mode d'emploi https://www.geneanet.org/forum/viewtopic.php?t=556121 précise qu'il faut choisir une personne non "semi masquée". Comme les règles de confidentialité ont évolué, pas mal de fiches se retrouvent passée de fait de public à "semi-masqué" et là, ben ca marche peut être pas ( les LIA sont toujours en version "test" depuis 2017 et pas forcément completement débugée ...) autre possiblité : la personne propriétaire de l'arbre "visé" a "bloqué" les LIA...
