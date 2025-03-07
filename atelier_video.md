@@ -1,0 +1,2 @@
+# Atelier vidéo
+Cet atelier fait référence au document rédigé par Clément Ortiz accessible par le lien [Téléchargements des vidéos sur arte.tv](https://github.com/AIREL46/SCAO/blob/master/atelier_e/outils_logiciels/Livrable-TelechargementArte.pdf)
