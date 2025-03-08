@@ -15,6 +15,8 @@ Je l'ai ensuite complété, dans la mesure où les informations m'aient été co
 * des archives départementales ou de Paris (tables décénales, mentions marginales)
 * du site de l'[INSEE](https://arbre.app/insee) qui indique les dates et les lieux des décès depuis 1970
 * du site du ministère de la culture, légion d'honneur, la grande chancellerie, base Léonore
+### Tables décénales
+Les [tables décennales](https://fr.wikipedia.org/w/index.php?title=Document_g%C3%A9n%C3%A9alogique_en_France&veaction=edit&section=5) sont des listes établies tous les dix ans depuis 1792, regroupant les naissances, mariages et décès d'une commune, facilitant ainsi les recherches généalogiques en permettant de retrouver rapidement les actes d'état civil correspondants.
 ### Exemple pour Jacques Delpierre, né à Saint-Omer, département du Pas de Calais, en 1904, pour lequel je recherche la date de son décès
 #### Naissance de Jacques Delpierre
 * trouver la confirmation de sa naissance aux [archives départementales](https://archives-departementales.com/)
