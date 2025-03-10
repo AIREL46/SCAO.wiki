@@ -17,6 +17,11 @@ Je l'ai ensuite complété, dans la mesure où les informations m'aient été co
 * du site du ministère de la culture, légion d'honneur, la grande chancellerie, base Léonore
 ### Tables décénales
 Les [tables décennales](https://fr.wikipedia.org/w/index.php?title=Document_g%C3%A9n%C3%A9alogique_en_France&veaction=edit&section=5) sont des listes établies tous les dix ans depuis 1792, regroupant les naissances, mariages et décès d'une commune, facilitant ainsi les recherches généalogiques en permettant de retrouver rapidement les actes d'état civil correspondants.
+
+Dans ces listes, la répartition en pourcentage des nombres de médias utilisées respectivement par les naissances, les mariages et les décès est inégale. Sur la base de l'exemple de la table décénales [TOURCOING / 1873-1882](https://archivesdepartementales.lenord.fr/ark:/33518/l3b9rh4085jc/dc57a252-0e93-4382-9d8d-348635bbff16). Elle contient 1437 médias répartis en :
+* **47,5 %** pour les naissances,
+* **20 %** pour les mariages,
+* **32,5 %** pour les décès. 
 ### Exemple pour Jacques Delpierre, né à Saint-Omer, département du Pas de Calais, en 1904, pour lequel je recherche la date de son décès
 #### Naissance de Jacques Delpierre
 * trouver la confirmation de sa naissance aux [archives départementales](https://archives-departementales.com/)
