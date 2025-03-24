@@ -46,7 +46,14 @@ Les tableaux sont reproduits sur des [plaques émaillées](https://fr.wikipedia.
 
 [Source : office de tourisme - Plaque émaillée du tableau de Vincent Van Gogh - Champ de blé aux corbeaux](https://i2.wp.com/tourisme-auverssuroise.fr/wp-content/uploads/2023/09/Plaque-tableau-Champ-de-ble-aux-corbeaux-%C2%A9Auvers-Tourisme-5-768x1024.jpg?strip=info&w=1734&ssl=1)
 
-Ci-dessus, d'une part sur le plan les tableaux sont symbolisés par un petit chevalet numéroté et d'autre part dans l'exemple, il s'agit du numéro cinq. Le plan touristique sur lequel l'entièreté du chemin des peintres est représenté est accessible sur le site de [office de tourisme](https://tourisme-auverssuroise.fr/#top) ainsi que par le lien [plan touristique](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/buc_auvers/Plan-Touristique-Auvers-2023-2.pdf). Pour pendre connaissance de l'ensemble des ressources touristiques d'Auvers-sur-Oise, plusieurs jours sont nécessaires et une semaine ne me paraît pas surdimensionnée. Il faut l'organiser par secteurs géographiques, le plus évident pour commencer est celui que j'intitule "la petite boucle" qui démarre du centre du village". Elle emprunte la rue Daubigny à partir de son intersection avec la Sente de Montier, puis l'escalier qui mêne à l'église Notre-Dame, l'avenue du cimentière et à nouveau la Sente du Montier pour boucler la boucle.  En suivant la numérotation des chevalets :
+Les deux illustrations ci-dessus, d'une part le plan sur lequel les tableaux sont symbolisés par un petit chevalet numéroté et d'autre part l'exemple de l'un de ces tableaux correspondant au chevalet numéro cinq "[Champ de blé aux corbeaux](https://fr.wikipedia.org/wiki/Champ_de_bl%C3%A9_aux_corbeaux)". Le plan touristique sur lequel l'entièreté du chemin des peintres est représenté est accessible sur le site de [office de tourisme](https://tourisme-auverssuroise.fr/#top) ainsi que par le lien [plan touristique](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/buc_auvers/Plan-Touristique-Auvers-2023-2.pdf). Pour pendre connaissance de l'ensemble des ressources touristiques d'Auvers-sur-Oise, plusieurs jours sont nécessaires et une semaine ne me paraît pas surdimensionnée. Il faut l'organiser par secteurs géographiques :
+* Le centre du village
+* "La petite boucle" qui démarre du centre du village". Elle emprunte la rue Daubigny à partir de son intersection avec la Sente de Montier, puis l'escalier qui mêne à l'église Notre-Dame, l'avenue du cimentière et à nouveau la Sente du Montier pour boucler la boucle.
+* Cordeville.
+* Les bords de l'Oise.
+* Chaponval
+
+En suivant la numérotation des chevalets :
 #### Le chevalet numéro 1 - "La mairie d'Auvers" :
 ![Source : Wikipédia - Vincent Van Gogh (1853-1890) - La mairie d'Auvers - Juillet 1890 - collection privée Leigh B. Block, Chicago](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Van_Gogh_-_Das_Rathaus_in_Auvers_am_14._Juli_1890.jpeg/1024px-Van_Gogh_-_Das_Rathaus_in_Auvers_am_14._Juli_1890.jpeg)
 
