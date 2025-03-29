@@ -9,11 +9,11 @@
     * Installer libimobiledevice : Cela peut être fait via le terminal avec la commande suivante :
       <code>sudo apt install libimobiledevice-utils</code>
     * Connecter l'iPhone : Branchez votre iPhone à l'ordinateur Ubuntu.
-    * Accéder aux fichiers : Utilisez des commandes comme <code>ifuse<code> pour monter le système de fichiers de l'iPhone et accéder aux photos et vidéos.
+    * Accéder aux fichiers : Utilisez des commandes comme <code>ifuse</code> pour monter le système de fichiers de l'iPhone et accéder aux photos et vidéos.
 Pour des fonctionnalités avancées de récupération de données, des logiciels tiers peuvent être nécessaires, mais leur compatibilité avec Ubuntu peut varier.
 * Pour plus de détails, accéder au site : <code>https://docs.libimobiledevice.org/libimobiledevice/latest/</code>
 * En ligne de commande, il faut, après avoir pensé à déverrouiller l'iphone (si oubli, il suffit de recommencer la commande) : <code>idevicepair pair</code>, Il faut aussi accepter sur le lecteur le message de confiance en votre propre PC et recommencer encore l'instruction ci-dessus.
-* Enfin, créer un nouveau répertoire ipod avec la commande sudo mkdir /media/$USER/ipod
+* Enfin, créer un nouveau répertoire ipod avec la commande <code>sudo mkdir /media/$USER/ipod</code>
 * Si le propriétaire est sudo, exécuter la commande : <code>sudo chown -R $USER /media/$USER/ipod</code>
-* Exécuter la commande : <code>ifuse /media/$USER/ipod/</code>
+* Pour monter le volume <code>ipod</code>, exécuter la commande : <code>ifuse /media/$USER/ipod/</code>
 * Dans ce dossier ipod (/media/$USER/ipod), se trouve ce qui est présent dans l'appareil. L'ipod est maintenant accessible comme un lecteur usb quelconque. Pour démonter correctement votre Iphone, exécuter la commande : <code>fusermount -u /media/$USER/ipod/</code>.
