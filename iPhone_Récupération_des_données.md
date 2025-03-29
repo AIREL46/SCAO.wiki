@@ -1,4 +1,5 @@
-# Récupération des données de l'iPhone :
+# Récupération des données de l'iPhone
+## Accéder aux données de l'iPhone :
 * Connecter l'iPhone sur l'une des entrées USB de l'ordinateur
 * Exécuter la commande <code>lsusb</code>
 * Parmi les différents résultats, celui de l'iPhone est : <code>Bus 001 Device 006: ID 05ac:12a8 Apple, Inc. iPhone5/5C/5S/6</code>
@@ -17,3 +18,24 @@ Pour des fonctionnalités avancées de récupération de données, des logiciels
 * Si le propriétaire est sudo, exécuter la commande : <code>sudo chown -R $USER /media/$USER/ipod</code>
 * Pour monter le système de fichiers de l'iPhone, exécuter la commande : <code>ifuse /media/$USER/ipod/</code>
 * Dans ce dossier ipod (/media/$USER/ipod), se trouve ce qui est présent dans l'appareil. L'ipod est maintenant accessible comme un lecteur usb quelconque. Pour démonter correctement votre Iphone, exécuter la commande : <code>fusermount -u /media/$USER/ipod/</code>.
+## Copier les données de l'iPhone sur le disque dur de l'ordinateur :
+* Créer un mouveau répertoire sous le dossier personnel en exécutant la commande <code>sudo mkdir iphone</code>
+* Copier l'ensemble des fichiers du répertoire ipod vers le nouveau répertoire iphone.
+## Analyse des données de l'iPhone :
+* Pour lister les répertoires, exécuter la commande <code>ls -l iphone</code>, le résultat est :
+  * <code>ls -l iphone
+total 44
+drwxr-xr-x  3 airel airel 4096 déc.  28  2023 AirFair
+drwxr-xr-x  5 airel airel 4096 mars  27 18:57 Books
+drwxr-xr-x  6 airel airel 4096 déc.  28  2023 DCIM
+drwxr-xr-x  2 airel airel 4096 févr. 26 14:23 Downloads
+drwxr-xr-x  6 airel airel 4096 déc.  28  2023 iTunes_Control
+drwxr-xr-x  2 airel airel 4096 déc.  28  2023 iTunesRestore
+drwxr-xr-x  3 airel airel 4096 mars  25 08:05 MediaAnalysis
+drwxr-xr-x 12 airel airel 4096 mars  16 22:09 PhotoData
+drwxr-xr-x  2 airel airel 4096 janv.  2  2024 Purchases
+drwxr-xr-x  2 airel airel 4096 janv.  6  2024 Radio
+drwxr-xr-x  5 airel airel 4096 déc.  28  2023 Recordings</code>
+
+
+
