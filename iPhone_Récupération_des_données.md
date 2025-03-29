@@ -27,7 +27,7 @@ Pour des fonctionnalités avancées de récupération de données, des logiciels
 total 44
 drwxr-xr-x  3 airel airel 4096 déc.  28  2023 AirFair
 drwxr-xr-x  5 airel airel 4096 mars  27 18:57 Books
-drwxr-xr-x  6 airel airel 4096 déc.  28  2023 DCIM
+drwxr-xr-x  6 airel airel 4096 déc.  28  2023 **DCIM**
 drwxr-xr-x  2 airel airel 4096 févr. 26 14:23 Downloads
 drwxr-xr-x  6 airel airel 4096 déc.  28  2023 iTunes_Control
 drwxr-xr-x  2 airel airel 4096 déc.  28  2023 iTunesRestore
@@ -36,6 +36,8 @@ drwxr-xr-x 12 airel airel 4096 mars  16 22:09 PhotoData
 drwxr-xr-x  2 airel airel 4096 janv.  2  2024 Purchases
 drwxr-xr-x  2 airel airel 4096 janv.  6  2024 Radio
 drwxr-xr-x  5 airel airel 4096 déc.  28  2023 Recordings</code>
+* L'ensemble de ces répertoires et leur contenu constitue une [base de données SQL](https://fr.wikipedia.org/wiki/Structured_Query_Language)
+* Le répertoire **DCIM** contient les photos.
 
 
 
