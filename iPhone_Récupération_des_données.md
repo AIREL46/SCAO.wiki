@@ -23,7 +23,7 @@ Pour des fonctionnalités avancées de récupération de données, des logiciels
 * Copier l'ensemble des fichiers du répertoire ipod vers le nouveau répertoire iphone.
 ## Analyse des données de l'iPhone :
 * Pour lister les répertoires, exécuter la commande <code>ls -l iphone</code>, le résultat est :
-  * <code>ls -l iphone
+<code>ls -l iphone
 total 44
 drwxr-xr-x  3 airel airel 4096 déc.  28  2023 AirFair
 drwxr-xr-x  5 airel airel 4096 mars  27 18:57 Books
