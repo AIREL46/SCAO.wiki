@@ -40,9 +40,9 @@ drwxr-xr-x  5 airel airel 4096 déc.  28  2023 Recordings</code>
 * Le répertoire **DCIM** contient les photos.
 
 ### Contenu du répertoire AirFair :
-* ls -l iphone/AirFair/sync : le répertoire est vide
+* <code>ls -l iphone/AirFair/sync</code> : le répertoire est vide
 ### Contenu du répertoire Books :
-* ls -l iphone/Books
+* <code>ls -l iphone/Books
 total 28
 -rw-r--r-- 1 airel airel  216 déc.  28  2023 Backup-Books**.plist**
 -rw-r--r-- 1 airel airel  216 déc.  28  2023 Books.plist
@@ -50,7 +50,7 @@ total 28
 -rw-r--r-- 1 airel airel 1772 déc.  28  2023 iBooksData2.plist
 drwxr-xr-x 2 airel airel 4096 déc.  28  2023 Managed
 drwxr-xr-x 3 airel airel 4096 mars  27 18:57 Purchases
-drwxr-xr-x 4 airel airel 4096 janv.  6  2024 Sync
+drwxr-xr-x 4 airel airel 4096 janv.  6  2024 Sync</code>
 * Ce répertoire contient 4 fickiers .plist. Un fichier PLIST (Property List) est un format de fichier utilisé principalement par les systèmes d'exploitation macOS et iOS pour stocker des données structurées sous forme de listes et de dictionnaires.
 * Pour connaitre le contenu du sous-répertoire Managed <code>ls -l iphone/Books/Managed</code>
 * Le résultat est : <code>ls -l iphone/Books/Managed
