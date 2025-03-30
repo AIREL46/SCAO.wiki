@@ -39,5 +39,26 @@ drwxr-xr-x  5 airel airel 4096 déc.  28  2023 Recordings</code>
 * L'ensemble de ces répertoires et leur contenu constitue une [base de données SQL](https://fr.wikipedia.org/wiki/Structured_Query_Language)
 * Le répertoire **DCIM** contient les photos.
 
-
-
+### Contenu du répertoire AirFair :
+* ls -l iphone/AirFair/sync : le répertoire est vide
+### Contenu du répertoire Books :
+* ls -l iphone/Books
+total 28
+-rw-r--r-- 1 airel airel  216 déc.  28  2023 Backup-Books**.plist**
+-rw-r--r-- 1 airel airel  216 déc.  28  2023 Books.plist
+-rw-r--r-- 1 airel airel  326 mars  14  2024 com.apple.ibooks-sync.plist
+-rw-r--r-- 1 airel airel 1772 déc.  28  2023 iBooksData2.plist
+drwxr-xr-x 2 airel airel 4096 déc.  28  2023 Managed
+drwxr-xr-x 3 airel airel 4096 mars  27 18:57 Purchases
+drwxr-xr-x 4 airel airel 4096 janv.  6  2024 Sync
+* Ce répertoire contient 4 fickiers .plist. Un fichier PLIST (Property List) est un format de fichier utilisé principalement par les systèmes d'exploitation macOS et iOS pour stocker des données structurées sous forme de listes et de dictionnaires.
+* Pour connaitre le contenu du sous-répertoire Managed <code>ls -l iphone/Books/Managed</code>
+* Le résultat est : <code>ls -l iphone/Books/Managed
+total 0</code>, le répertoire est vide.
+* Le sous-répertoire <code>iphone/Books/Purchases</code> contient également des fichiers .plist.
+* Le sous-répertoire <code>iphone/Books/Sync/Database<code> contient des fichiers **.sqlite**. Un fichier .sqlite est un fichier de base de données utilisé par SQLite, un moteur de base de données relationnelle léger et embarqué.
+* Le sous-répertoire <code>ls -l iphone/DCIM</code>. Le dossier DCIM (Digital Camera Images) est un répertoire où sont stockées les photos et vidéos prises par un appareil photo numérique ou un smartphone.
+* Le sous-répertoire <code>ls -l iphone/Downloads</code> contient également des fichiers **.sqlite**.
+* Le sous-répertoire <code>ls -l iphone/Recordings</code> contient également des fichiers **.db**. Un fichier .db est un fichier de base de données qui peut contenir des informations structurées, souvent utilisé par des applications comme Skype pour stocker l'historique des chats et des appels, et peut être ouvert avec des outils comme SQLite Database Browser ou FileViewPro.
+* Pour installer SQLite Browser sur Ubuntu, ouvrez le terminal et exécutez les commandes suivantes : sudo apt update puis sudo apt install sqlitebrowser. Une fois l'installation terminée, vous pouvez lancer l'application en recherchant "sqlitebrowser" dans le menu.
+* Après l'installation de sqlitebrowser, l'exploitation semble difficile, où se trouve les données des contacts que je souhaite récupérer ? c'est plus que ténébreux !
