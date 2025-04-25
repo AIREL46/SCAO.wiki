@@ -2,3 +2,5 @@
 * [Réservation airbnb](https://www.airbnb.com/l/E6jhxbP9?s=2&unique_share_id=2074ac88-d9b8-4bf9-9678-680bfee7871a)
 * [Van_Abbemuseum](https://en.wikipedia.org/wiki/Van_Abbemuseum)
 * [Le musée Van Gogh Village à Nuenen](https://www.holland.com/fr/tourisme/laissez-vous-inspirer/en-ce-moment/van-gogh/le-musee-van-gogh-village-a-nuenen)
+* [Design Academy Eindhoven](https://www.qwant.com/?client=brz-moz&q=eindhoven+design+academy&t=web)
+* [Philips Museum Evoluon](https://en.wikipedia.org/wiki/Evoluon)
