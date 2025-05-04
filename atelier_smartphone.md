@@ -2,9 +2,10 @@
 ## Importation des contacts
 Les données de l'iphone ont été exportées manuellement vers la messagerie Thunderbird de l'ordinateur ASUS. Thunderbird permet l'exportation des contacts selon plusieurs formats :
 * séparé par des virgules (UTF-8) dans un fichier.csv
-délimité par des tabulations (UTF-8)
+* délimité par des tabulations (UTF-8)
 * vcard dans un fichier.vcf
 * LDIF.
+
 Le format [vcard](https://fr.wikipedia.org/wiki/VCard) est le plus courant et il existe selon trois version :
 * 1.0
 * **2.1** utilisé sur le S24
