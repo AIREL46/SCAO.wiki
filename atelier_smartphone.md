@@ -19,6 +19,8 @@ L'objet est donc de convertir le fichier.vcf, en version 4.0, généré lors de 
 Avant d'écrire ce script il convient au préalable d'analyser le formatage de chaque fichier. La première ligne du fichier texte contact.csv qui résulte de l'exportation des **"adresses personnelles"** de Thunderbird donne la liste des désignations des colonnes :
 * <code>**Prénom,Nom de famille,Nom à afficher,Surnom,Adresse e-mail principale,Adresse e-mail secondaire,Nom de l’écran,Tél. professionnel,Tél. personnel,Fax,Pager,Portable,Adresse privée,Adresse privée 2,Ville,Pays/État,Code postal,Pays/Région (domicile),Adresse professionnelle,Adresse professionnelle 2,Ville,Pays/État,Code postal,Pays/Région (bureau),Profession,Service,Société,Site web 1,Site web 2,Année de naissance,Mois,Jour,Divers 1,Divers 2,Divers 3,Divers 4,Notes**</code>
 
+Cette première ligne est suivie de 150 autres lignes correspondant à mes 150 contacts. Pour donner l'exemple d'un contact : 
+* <code>**,,LERUSTE Arnaud,,leruste11@yahoo.fr,,,0611950274,,,,,,,,,,,Rue Louis Blériot 304,,Buc,,78530,France,,,,,,,,,,,,,**</code>
 # Récupération des données de l'iPhone
 ## Accéder aux données de l'iPhone :
 * Connecter l'iPhone sur l'une des entrées USB de l'ordinateur
