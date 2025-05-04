@@ -10,7 +10,8 @@ Le format [vcard](https://fr.wikipedia.org/wiki/VCard) est le plus courant et il
 * 1.0
 * **2.1** utilisé sur le S24
 * 3.0
-* **4.0** utilisé sur Thunderbird.
+* **4.0** utilisé par la messagerie Thunderbird.
+
 L'objet est donc de convertir le fichier.vcf, en version 4.0, généré lors de l'exportation du carnet d'adresse de Thunderbird, en un autre fichier conforme à la version 2.1 du S24.
 # Récupération des données de l'iPhone
 ## Accéder aux données de l'iPhone :
