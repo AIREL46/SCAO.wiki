@@ -1,5 +1,16 @@
 # Samsung S24
-
+## Importation des contacts
+Les données de l'iphone ont été exportées manuellement vers la messagerie Thunderbird de l'ordinateur ASUS. Thunderbird permet l'exportation des contacts selon plusieurs formats :
+* séparé par des virgules (UTF-8) dans un fichier.csv
+délimité par des tabulations (UTF-8)
+* vcard dans un fichier.vcf
+* LDIF.
+Le format [vcard](https://fr.wikipedia.org/wiki/VCard) est le plus courant et il existe selon trois version :
+* 1.0
+* **2.1** utilisé sur le S24
+* 3.0
+* **4.0** utilisé sur Thunderbird.
+L'objet est donc de convertir le fichier.vcf, en version 4.0, généré lors de l'exportation du carnet d'adresse de Thunderbird, en un autre fichier conforme à la version 2.1 du S24.
 # Récupération des données de l'iPhone
 ## Accéder aux données de l'iPhone :
 * Connecter l'iPhone sur l'une des entrées USB de l'ordinateur
