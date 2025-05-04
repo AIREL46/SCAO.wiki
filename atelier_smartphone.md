@@ -12,7 +12,13 @@ Le format [vcard](https://fr.wikipedia.org/wiki/VCard) est le plus courant et il
 * 3.0
 * **4.0** utilisé par la messagerie Thunderbird.
 
-L'objet est donc de convertir le fichier.vcf, en version 4.0, généré lors de l'exportation du carnet d'adresse de Thunderbird, en un autre fichier conforme à la version 2.1 du S24.
+L'objet est donc de convertir le fichier.vcf, en version 4.0, généré lors de l'exportation du carnet d'adresse de Thunderbird, en un autre fichier conforme à la version 2.1 du S24. Il existe de nombreux convertisseurs, mais aucun n'est compatible à l'environnement Ubuntu. Je m'oriente vers une solution qui consiste en :
+* exportation du carnet d'adresses de Tunderbird en un fichier.csv
+* conversion du fichier.csv en un fichier.vcf conforme à la version 2.1 à l'aide d'un script écrit en langage Python.
+
+Avant d'écrire ce script il convient au préalable d'analyser le formatage de chaque fichier. La première ligne du fichier texte contact.csv qui résulte de l'exportation des **"adresses personnelles"** de Thunderbird donne la liste des désignations des colonnes :
+* <code>**Prénom,Nom de famille,Nom à afficher,Surnom,Adresse e-mail principale,Adresse e-mail secondaire,Nom de l’écran,Tél. professionnel,Tél. personnel,Fax,Pager,Portable,Adresse privée,Adresse privée 2,Ville,Pays/État,Code postal,Pays/Région (domicile),Adresse professionnelle,Adresse professionnelle 2,Ville,Pays/État,Code postal,Pays/Région (bureau),Profession,Service,Société,Site web 1,Site web 2,Année de naissance,Mois,Jour,Divers 1,Divers 2,Divers 3,Divers 4,Notes**</code>
+
 # Récupération des données de l'iPhone
 ## Accéder aux données de l'iPhone :
 * Connecter l'iPhone sur l'une des entrées USB de l'ordinateur
