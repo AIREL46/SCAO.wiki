@@ -4,7 +4,7 @@ En cette année 2015, en Belgique, la ville de Mons est élue capitale européen
 * Yves Vasseur, commissaire général de Mons 2015,
 * Sjraar Van Heugten, commissaire de l'exposition "_Van Gogh au Borinage. La naissance d'un artiste_".
 
-Cette même année, Olivia Cramet Leruste, met au monde une fille prénommée Méline le XX/XX/2015 (à préciser).
+Cette même année, Olivia Cramet Leruste, met au monde une fille prénommée Méline le 07/03/2015 (à préciser).
 Quelques semaines plus tard, je séjourne chez Caroline, ma belle soeur et grand-mère de Méline. Et dans la foulée, j'organise une visite familiale de l'exposition. Les participants sont Caroline, sa fille Olivia, Méline et Moi-même. Le trajet est d'environ soixante kilomêtres au départ de Bondues en région Liloise, lieu de résidence de Caroline. C'est Olivia qui nous emmène avec sa voiture. Elle y installe Méline dans le lit d'enfant. A la mi-journée, nous arrivons à Mons et rejoignons le BAM. Méline est installée dans le porte-bébé sur le ventre de sa maman. Elle dormira en permanence tout au long de l'exposition. Nous nous joignons à un groupe guidé. Les commentaires du guide sont extrémement intéressants. Il est visiblement imprégné et passionné de la vie de Vincent. En commentant les tableaux, il nous fait ressentir toutes les subtilités de l'oeuvre de l'artiste. Il souligne le parcours de Vincent au Borinage et la naissance de son oeuvre. En particulier nous admirons trois tableaux : Usine de coke au Borinage, Les Bêcheurs et les mangeurs de pommes de terre.
 ![Source : Wikipédia - Vincent Van Gogh (1853-1890) d'après Jean-François Millet- Les bêcheurs (1880) - Arthothèque de Mons](https://upload.wikimedia.org/wikipedia/commons/6/69/Les_b%C3%AAcheurs%2C_Vincent_Van_Gogh.jpg)
 
