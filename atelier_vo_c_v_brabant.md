@@ -1,4 +1,10 @@
 # Voyage à [Eindhoven]() du 27/05 au 04/06/2025 :
+## Préparation du voyage
+Grâce à l’acquisition de mon nouveau smartphone, offert par Gwenola pour mes 78 ans, j’ai mis l’accent sur les points suivants 👍 
+* dématérialiser les documents tels que les titres de transport, billets des musées, etc.
+* supprimer la feuille de route et remplacer par la gestion des différentes étapes du voyage par l’appli Samsung calendrier 📅 
+* améliorer de l’utilisation du GPS Google map.
+## Liens utiles 
 * [schiphol.nl/en/assistance](https://www.schiphol.nl/en/assistance/)
 * [Réservation airbnb](https://www.airbnb.com/l/E6jhxbP9?s=2&unique_share_id=2074ac88-d9b8-4bf9-9678-680bfee7871a)
 * [Van_Abbemuseum](https://en.wikipedia.org/wiki/Van_Abbemuseum)
