@@ -18,6 +18,22 @@ Grâce à l’acquisition de mon nouveau smartphone, offert par Gwenola pour mes
 ## 31 mai 2025 - Vélo – Nuenen – Van Gogh village museum
 ## 01 juin 2025 - Hanneke 
 ## 02 juin 2025 - Amsterdam Van Gogh mueum
-![Anselm Kiefer](https://www.vangoghmuseum.nl/assets/b9f507d5-5a29-4eb6-bc47-2453cb79c151?w=2000&format=webp&c=cea4f63ff98c653cc63f18e773a5da60f9121e376fc6f123352c2df89b6c13f6)
+### Exposition Anselm Kiefer (1945)
+![Anselm Kiefer (1945) - Photo: Waltraud Forelli](https://www.vangoghmuseum.nl/assets/b9f507d5-5a29-4eb6-bc47-2453cb79c151?w=2000&format=webp&c=cea4f63ff98c653cc63f18e773a5da60f9121e376fc6f123352c2df89b6c13f6)
+
+[Anselm Kiefer (1945) - Photo: Waltraud Forelli](https://www.vangoghmuseum.nl/assets/b9f507d5-5a29-4eb6-bc47-2453cb79c151?w=2000&format=webp&c=cea4f63ff98c653cc63f18e773a5da60f9121e376fc6f123352c2df89b6c13f6)
+
+Kiefer et Van Gogh partagent une profonde admiration pour la nature. Kiefer représente souvent des paysages, qu'il considère comme des témoins de l'histoire humaine. Les paysages de Van Gogh, eux aussi, sont vivants ; ils expriment des sentiments et des émotions. Le blé, ou ses représentations, est présent dans les œuvres des deux artistes, faisant référence au cycle de la vie.
+
+![Anselm Kiefer (1945), Sol Invictus, 1995. Collection of the artist © Anselm Kiefer. Photo: Charles Duprat](https://www.vangoghmuseum.nl/assets/3d394d96-ed87-44e7-9ffb-11100387d4fd?w=1600&format=webp&c=22e503951784b630f6968356da70e07705059870251fd9797d726b396145ef40)
+
+[Anselm Kiefer (1945), Sol Invictus, 1995. Collection of the artist © Anselm Kiefer. Photo: Charles Duprat](https://www.vangoghmuseum.nl/assets/3d394d96-ed87-44e7-9ffb-11100387d4fd?w=1600&format=webp&c=22e503951784b630f6968356da70e07705059870251fd9797d726b396145ef40)
+
+Van Gogh a toujours été une source d'inspiration importante pour Kiefer. À dix-huit ans, Kiefer a voyagé sur les traces de Vincent. Il a visité les Pays-Bas, la Belgique et la France où Van Gogh a travaillé. Au cours de ses voyages, Kiefer a réalisé de nombreux dessins.
+
+![Anselm Kiefer (1945), drawing, 17 x 24 cm, graphite on paper © Anselm Kiefer. Photo: Georges Poncet](https://www.vangoghmuseum.nl/assets/0c48e557-ea95-4020-b0bd-1d4e05e32a2a?w=800&x=754&y=1044&cropWidth=10130&cropHeight=7018&format=webp&c=5639e6e7374e1565b0f8c7d5b1f7471d7fbf0a348f16712e10821a50b5546972)
+
+[Anselm Kiefer (1945), drawing, 17 x 24 cm, graphite on paper © Anselm Kiefer. Photo: Georges Poncet](https://www.vangoghmuseum.nl/assets/0c48e557-ea95-4020-b0bd-1d4e05e32a2a?w=800&x=754&y=1044&cropWidth=10130&cropHeight=7018&format=webp&c=5639e6e7374e1565b0f8c7d5b1f7471d7fbf0a348f16712e10821a50b5546972)
+
 ## 03 juin 2025 - Philips Museum
 ## 04 juin 2025 - Trajet Eindhoven -> Saint-Molf
