@@ -18,6 +18,6 @@ Grâce à l’acquisition de mon nouveau smartphone, offert par Gwenola pour mes
 ## 31 mai 2025 - Vélo – Nuenen – Van Gogh village museum
 ## 01 juin 2025 - Hanneke 
 ## 02 juin 2025 - Amsterdam Van Gogh mueum
-[Anselm Kiefer](https://www.vangoghmuseum.nl/assets/b9f507d5-5a29-4eb6-bc47-2453cb79c151?w=2000&format=webp&c=cea4f63ff98c653cc63f18e773a5da60f9121e376fc6f123352c2df89b6c13f6)
+![Anselm Kiefer](https://www.vangoghmuseum.nl/assets/b9f507d5-5a29-4eb6-bc47-2453cb79c151?w=2000&format=webp&c=cea4f63ff98c653cc63f18e773a5da60f9121e376fc6f123352c2df89b6c13f6)
 ## 03 juin 2025 - Philips Museum
 ## 04 juin 2025 - Trajet Eindhoven -> Saint-Molf
