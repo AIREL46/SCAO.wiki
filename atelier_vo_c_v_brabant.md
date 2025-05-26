@@ -4,18 +4,18 @@ Grâce à l’acquisition de mon nouveau smartphone, offert par Gwenola pour mes
 * dématérialisation des documents tels que les titres de transport, billets des musées, etc.
 * suppression de la feuille de route et remplacement par la gestion des différentes étapes du voyage à l’aide de l’appli Samsung calendrier 📅 
 * amélioration de l’utilisation du GPS Google map.
-## Liens utiles 
+## Liens utiles :
 * [schiphol.nl/en/assistance](https://www.schiphol.nl/en/assistance/)
 * [Réservation airbnb](https://www.airbnb.com/l/E6jhxbP9?s=2&unique_share_id=2074ac88-d9b8-4bf9-9678-680bfee7871a)
-* [Van_Abbemuseum](https://en.wikipedia.org/wiki/Van_Abbemuseum)
-* [Le musée Van Gogh Village à Nuenen](https://www.holland.com/fr/tourisme/laissez-vous-inspirer/en-ce-moment/van-gogh/le-musee-van-gogh-village-a-nuenen)
 * [Design Academy Eindhoven](https://www.qwant.com/?client=brz-moz&q=eindhoven+design+academy&t=web)
-* [Philips Museum Evoluon](https://en.wikipedia.org/wiki/Evoluon)
 ## 27 mai 2025 - Trajet Saint-Molf -> Eindhoven
-## 28 mai 2025 - Zundert – Van Vogh huis 
+## 28 mai 2025 - Zundert – Van Vogh huis
+[Van Gogh huis à Zundert](https://www.vangoghhuis.com/)
 ## 29 mai 2025 - Van Abbe museum
+[Van_Abbemuseum](https://en.wikipedia.org/wiki/Van_Abbemuseum)
 ## 30 mai 2025 - Vélo – Nuenen
 ## 31 mai 2025 - Vélo – Nuenen – Van Gogh village museum
+[Le musée Van Gogh Village à Nuenen](https://www.holland.com/fr/tourisme/laissez-vous-inspirer/en-ce-moment/van-gogh/le-musee-van-gogh-village-a-nuenen)
 ## 01 juin 2025 - Hanneke 
 ## 02 juin 2025 - Amsterdam Van Gogh mueum
 ### Exposition Anselm Kiefer (1945)
@@ -36,4 +36,5 @@ Van Gogh a toujours été une source d'inspiration importante pour Kiefer. À di
 [Anselm Kiefer (1945), drawing, 17 x 24 cm, graphite on paper © Anselm Kiefer. Photo: Georges Poncet](https://www.vangoghmuseum.nl/assets/0c48e557-ea95-4020-b0bd-1d4e05e32a2a?w=800&x=754&y=1044&cropWidth=10130&cropHeight=7018&format=webp&c=5639e6e7374e1565b0f8c7d5b1f7471d7fbf0a348f16712e10821a50b5546972)
 
 ## 03 juin 2025 - Philips Museum
+[Philips Museum Evoluon](https://en.wikipedia.org/wiki/Evoluon)
 ## 04 juin 2025 - Trajet Eindhoven -> Saint-Molf
