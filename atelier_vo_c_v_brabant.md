@@ -10,7 +10,7 @@ Grâce à l’acquisition de mon nouveau smartphone, offert par Gwenola pour mes
 * [Design Academy Eindhoven](https://www.qwant.com/?client=brz-moz&q=eindhoven+design+academy&t=web)
 ## 27 mai 2025 - Trajet Saint-Molf -> Eindhoven
 ## 28 mai 2025 - Zundert – Van Vogh huis
-[Van Gogh huis à Zundert](https://www.vangoghhuis.com/)
+[Van Gogh huis à Zundert](https://www.vangoghhuis.com/en/vincent-van-gogh-house/)
 ## 29 mai 2025 - Van Abbe museum
 [Van_Abbemuseum](https://en.wikipedia.org/wiki/Van_Abbemuseum)
 ## 30 mai 2025 - Vélo – Nuenen
