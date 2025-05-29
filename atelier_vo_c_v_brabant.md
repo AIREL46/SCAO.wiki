@@ -13,10 +13,11 @@ Gwenola et moi arrivons en gare d’Eindhoven vers 18 heures. L’étape ultime 
 ## 28 mai 2025 - Zundert – Van Vogh huis
 Après un trajet d’environ deux heures au départ d’Eindhoven nous atteignons l’église a côté de laquelle se trouve la très belle statue du sculpteur Zadkine, puis la [Van Gogh huis à Zundert](https://www.vangoghhuis.com/en/vincent-van-gogh-house/). 
 ## 29 mai 2025 - Van Abbe museum
-La visite du 
-[Van Abbemuseum](https://en.wikipedia.org/wiki/Van_Abbemuseum) mon attention est attirée par deux peintres 👍 
+Lors de la visite du 
+[Van Abbemuseum](https://en.wikipedia.org/wiki/Van_Abbemuseum) mon attention est attirée par 👍 
+* dans la salle dédiée aux œuvres de Picasso, une mediatrice qui vient spontanément vers moi pour me donner des explications 
 * Isaac Israëls pour son tableau "Da se javanaise"
-* [Constant Permeke]() pour son tableau "Le semeur"
+* [Constant Permeke]() pour son tableau "Le semeur", une carte parfumée permet d’apprécier l’odeur associée au tableau 
 ## 30 mai 2025 - Vélo – Nuenen
 ## 31 mai 2025 - Vélo – Nuenen – Van Gogh village museum
 [Le musée Van Gogh Village à Nuenen](https://www.holland.com/fr/tourisme/laissez-vous-inspirer/en-ce-moment/van-gogh/le-musee-van-gogh-village-a-nuenen)
