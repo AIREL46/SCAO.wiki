@@ -16,10 +16,14 @@ Après un trajet d’environ deux heures au départ d’Eindhoven nous atteignon
 Lors de la visite du 
 [Van Abbemuseum](https://en.wikipedia.org/wiki/Van_Abbemuseum) mon attention est attirée par 👍 
 * dans la salle dédiée aux œuvres de Picasso, une mediatrice qui vient spontanément vers moi pour me donner des explications 
-* Isaac Israëls pour son tableau "Da se javanaise"
+* Isaac Israëls pour son tableau "Danse javanaise"
 * [Constant Permeke]() pour son tableau "Le semeur", une carte parfumée permet d’apprécier l’odeur associée au tableau 
 ## 30 mai 2025 - Vélo – Nuenen
-## 31 mai 2025 - Vélo – Nuenen – Van Gogh village museum
+La location des vélos électriques est une étape pénible car le vendeur se montre exigeant et intransigeant. Malgré le paiement préalable du coût de la location, il demande 👍 
+* une carte ID
+* une caution de 200€ en cash.
+La présentation de ma carte de banque ne le convainc pas et il exige du cash. En plus, je ne comprends pas la signification de carte ID. Il m’aurait dit, passeport ou identité card, j’aurais compris. Gwenola insiste pour s’occuper d'aller à la billetterie, j’ai peur qu’elle se perde, elle y vas quand même. Une bonne heure est finalement consacrée à résoudre le problème. Après un parcours compliqué, Gwenola chute de son vélo, ses blessures sont superficielles mais gênantes,un doigt est enflé et son genoux est égratigné. Avec de l’aide, elle remonte sur le vélo. La découverte de Nuenen, nous fait oublier ces déconvenues.
+# 31 mai 2025 - Vélo – Nuenen – Van Gogh village museum
 [Le musée Van Gogh Village à Nuenen](https://www.holland.com/fr/tourisme/laissez-vous-inspirer/en-ce-moment/van-gogh/le-musee-van-gogh-village-a-nuenen)
 ## 01 juin 2025 - Hanneke 
 ## 02 juin 2025 - Amsterdam Van Gogh mueum
