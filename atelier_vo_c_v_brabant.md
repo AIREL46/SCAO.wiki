@@ -3,7 +3,8 @@
 Grâce à l’acquisition de mon nouveau smartphone, offert par Gwenola pour mes 78 ans, j’ai mis l’accent sur les points suivants 👍 
 * dématérialisation des documents tels que les titres de transport, billets des musées, etc.
 * suppression de la feuille de route et remplacement par la gestion des différentes étapes du voyage à l’aide de l’appli Samsung calendrier 📅 
-* amélioration de l’utilisation du GPS Google map.
+* amélioration de l’utilisation du GPS Google map
+* accès à Github et en particulier au présent carnet de voyage.
 ## Liens utiles :
 * [schiphol.nl/en/assistance](https://www.schiphol.nl/en/assistance/)
 * [Réservation airbnb](https://www.airbnb.com/l/E6jhxbP9?s=2&unique_share_id=2074ac88-d9b8-4bf9-9678-680bfee7871a)
