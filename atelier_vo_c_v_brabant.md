@@ -30,6 +30,7 @@ Gwenola n’est pas suffisamment remise de sa chute et elle préfère me laisser
 les pommes de terre. Il observe, il regarde, il enregistre. Il entre dans un processus créatif en en respectant ses étapes : croquis. esquisse, étude, etc. Il reproduit ce qu’il voit en y insérant jusqu'aux : sentiments, ambiances, odeurs. Il a un don qui nous permet en regardant ses tableaux de vivre ce qu’il a véçu. Ce don, en comparaison à la musique, est comme avoir l’oreille absolue. Il donne l’impression que rien ne lui échappe et que tout son ressenti est intégré dans son oeuvre.
 
 ## 01 juin 2025 - Hanneke 
+Hanneke et Ann sont arrivés en fin de matinée. Nous sommes allés à la pharmacie de l’hôpital Ste Catherine pour y acheter les médicaments. Nous avons ensuite rejoint l’abbaye bénédictine située à la frontière entre les Pays-Bas et la Belgique pour y déjeuner. Nous nous sommes ensuite promenés. Et en final, nous avons rejoins notre studio à Eindhoven pour boire le Champagne et y terminer agréablement la journée.
 ## 02 juin 2025 - Amsterdam Van Gogh mueum
 ### Exposition Anselm Kiefer (1945)
 ![Anselm Kiefer (1945) - Photo: Waltraud Forelli](https://www.vangoghmuseum.nl/assets/b9f507d5-5a29-4eb6-bc47-2453cb79c151?w=2000&format=webp&c=cea4f63ff98c653cc63f18e773a5da60f9121e376fc6f123352c2df89b6c13f6)
