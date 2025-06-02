@@ -12,7 +12,10 @@ Grâce à l’acquisition de mon nouveau smartphone, offert par Gwenola pour mes
 ## 27 mai 2025 - Trajet Saint-Molf -> Eindhoven
 Gwenola et moi arrivons en gare d’Eindhoven vers 18 heures. L’étape ultime consiste à prendre le bus 11 ou le 17 pour rejoindre Floris, notre loueur airbnb. Après 15 minutes d’attente, nous montons dans le bus n°11. Gwenola demande au chauffeur du bus confirmation de notre destination. Au préalable, j’ai payé le trajet avec ma carte bancaire. Le chauffeur nous dissuade de rester dans ce bus car celui-ci n’est pas le bon. En désespoir de cause, nous rassemblons les bagages, quittons le bus et prenons un taxi. Nous apprendrons par la suite que le bus était bien le bon et que visiblement le chauffeur nous a embrouillé pour une raison que nous avons du mal à  expliquer.
 ## 28 mai 2025 - Zundert – Van Vogh huis
-Après un trajet d’environ deux heures au départ d’Eindhoven nous atteignons l’église de Zundert à côté de laquelle se trouve la très belle statue du sculpteur Zadkine, puis la [Van Gogh huis à Zundert](https://www.vangoghhuis.com/en/vincent-van-gogh-house/). Comme celui de Nuenen, ce musée ne conserve pas d’œuvres de Van Gogh, son but est la reconstitution de la vie de Vincent.
+Après un trajet d’environ deux heures au départ d’Eindhoven nous atteignons l’église de Zundert à côté de laquelle se trouve la très belle statue du sculpteur Zadkine, puis la [Van Gogh huis à Zundert](https://www.vangoghhuis.com/en/vincent-van-gogh-house/). Comme celui de Nuenen, ce musée ne conserve pas d’œuvres de Van Gogh, ses objectifs sont : 
+* la mise en valeur des faits marquants qui ont jalonnes la vie de Vincent sous la forme d’une exposition permanente 
+* l’accueil en résidence de peintres qui exposent temporairement leurs œuvres à la fin de leur séjour.
+C’est à Zundert, que les parents de Vincent s’etablissent à  l’issue de le leur mariage. Vincent naitra le 30 mars 1853 et il y passera les seize premières années de sa vie. Son père y exerce la fonction de pasteur protestant et Zundert est sa première affectation.
 
 ## 29 mai 2025 - Van Abbe museum
 Lors de la visite du 
