@@ -2,7 +2,7 @@
 ## Préparation du voyage
 Grâce à l’acquisition de mon nouveau smartphone, offert par Gwenola pour mes 78 ans, j’ai mis l’accent sur les points suivants 👍 
 * dématérialisation des documents tels que les titres de transport, billets des musées, etc.
-* suppression de la feuille de route et remplacement par la gestion des différentes étapes du voyage à l’aide de l’appli Samsung calendrier 📅 
+* simplification de la feuille de route et gestion des différentes étapes du voyage à l’aide de l’appli Samsung calendrier 📅 
 * amélioration de l’utilisation du GPS Google map
 * accès à Github et en particulier au présent carnet de voyage.
 ## Liens utiles :
