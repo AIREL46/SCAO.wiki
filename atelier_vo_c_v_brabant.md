@@ -49,6 +49,8 @@ Van Gogh a toujours été une source d'inspiration importante pour Kiefer. À di
 ![Anselm Kiefer (1945), drawing, 17 x 24 cm, graphite on paper © Anselm Kiefer. Photo: Georges Poncet](https://www.vangoghmuseum.nl/assets/0c48e557-ea95-4020-b0bd-1d4e05e32a2a?w=800&x=754&y=1044&cropWidth=10130&cropHeight=7018&format=webp&c=5639e6e7374e1565b0f8c7d5b1f7471d7fbf0a348f16712e10821a50b5546972)
 
 [Anselm Kiefer (1945), drawing, 17 x 24 cm, graphite on paper © Anselm Kiefer. Photo: Georges Poncet](https://www.vangoghmuseum.nl/assets/0c48e557-ea95-4020-b0bd-1d4e05e32a2a?w=800&x=754&y=1044&cropWidth=10130&cropHeight=7018&format=webp&c=5639e6e7374e1565b0f8c7d5b1f7471d7fbf0a348f16712e10821a50b5546972)
+# Kiefer 
+Les tableaux gigantesque, quand on connaît l’œuvre de Vincent, on pénétre instantanément dans celle Kiefer. Rester toute une nuit devant de tels tableaux me semble évident !
 
 ## 03 juin 2025 - Philips Museum
 [Philips Museum Evoluon](https://en.wikipedia.org/wiki/Evoluon)
