@@ -58,5 +58,12 @@ Van Gogh a toujours été une source d'inspiration importante pour Kiefer. À di
 Les tableaux gigantesques, quand on connaît l’œuvre de Vincent, on pénétre instantanément dans celle Kiefer. Rester toute une nuit devant de tels tableaux me semble envisageable !
 
 ## 03 juin 2025 - Philips Museum
-[Philips Museum Evoluon](https://en.wikipedia.org/wiki/Evoluon)
+La visite du [Philips Museum Evoluon](https://en.wikipedia.org/wiki/Evoluon) attire mon attention sur l’évolution technologique de 👍 
+* la lampe d’éclairage 
+* les tubes électroniques, les transistors, les circuits intégrés, les calculateurs, les microprocesseurs, jusqu'aux chips fabriqués par ASML (Advenced Semiconductor Matérials Lythography)
+* les ordinateurs, les micro-ordinateurs
+* la radio, la télévision, le tourne-disques, l’electrophone 
+* le matériel médical
+* l’intelligence artificielle.
+
 ## 04 juin 2025 - Trajet Eindhoven -> Saint-Molf
