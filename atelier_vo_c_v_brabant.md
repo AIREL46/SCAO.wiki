@@ -1,18 +1,22 @@
 # Voyage à [Eindhoven]() du 27/05 au 04/06/2025 :
 ## Préparation du voyage
-Grâce à l’acquisition de mon nouveau smartphone, offert par Gwenola pour mes 78 ans, j’ai mis l’accent sur les points suivants 👍 
+Grâce à l’acquisition de mon nouveau smartphone, offert par Gwenola pour mes 78 ans, j’ai mis l’accent sur les points suivants :
 * dématérialisation des documents tels que les titres de transport, billets des musées, etc.
-* simplification de la feuille de route et gestion des différentes étapes du voyage à l’aide de l’appli Samsung calendrier 📅 
+* simplification de la feuille de route et gestion des différentes étapes du voyage à l’aide de l’appli Samsung calendrier
 * amélioration de l’utilisation du GPS Google map
 * accès à Github et en particulier au présent carnet de voyage.
 ## Liens utiles :
-* [schiphol.nl/en/assistance](https://www.schiphol.nl/en/assistance/)
-* [Réservation airbnb](https://www.airbnb.com/l/E6jhxbP9?s=2&unique_share_id=2074ac88-d9b8-4bf9-9678-680bfee7871a)
 * [Design Academy Eindhoven](https://www.qwant.com/?client=brz-moz&q=eindhoven+design+academy&t=web)
 ## 27 mai 2025 - Trajet Saint-Molf -> Eindhoven
-Gwenola et moi arrivons en gare d’Eindhoven vers 18 heures. L’étape ultime consiste à prendre le bus 11 ou le 17 pour rejoindre Floris, notre loueur airbnb. Après 15 minutes d’attente, nous montons dans le bus n°17. Gwenola demande au chauffeur du bus confirmation de notre destination. Au préalable, j’ai payé le trajet avec ma carte bancaire. Le chauffeur nous dissuade de rester dans ce bus car celui-ci n’est pas le bon. En désespoir de cause, nous rassemblons les bagages, quittons le bus et prenons un taxi. Nous apprendrons par la suite que le bus était bien le bon et que visiblement le chauffeur nous a embrouillé pour une raison que nous avons du mal à  expliquer.
+Gwenola et moi arrivons en gare d’Eindhoven vers 18 heures. L’étape ultime consiste à prendre le bus 11 ou le 17 pour rejoindre Floris, notre loueur airbnb. Après 15 minutes d’attente, nous montons dans le bus n°17. Gwenola demande au chauffeur du bus confirmation de notre destination. Au préalable, j’ai payé le trajet avec ma carte bancaire. Le chauffeur nous dissuade de rester dans ce bus car celui-ci selon lui n’est pas le bon. En désespoir de cause, nous rassemblons les bagages, quittons le bus et prenons un taxi. Nous apprendrons par la suite que le bus était bien le bon et que visiblement le chauffeur nous a embrouillé pour une raison que nous avons du mal à  expliquer.
 ## 28 mai 2025 - Zundert – Van Vogh huis
-Après un trajet d’environ deux heures au départ d’Eindhoven nous atteignons l’église de Zundert. La très belle statue de Théo et Vincent Van Gogh du sculpteur Zadkine se trouve à proximité. Un peu plus loin, nous découvrons la [Van Gogh huis à Zundert](https://www.vangoghhuis.com/en/vincent-van-gogh-house/). Comme pour le musée de Nuenen, la maison Van Gogh ne conserve pas d’œuvres de Vincent. Ses objectifs sont : 
+Après un trajet (train et bus) d’environ deux heures au départ d’Eindhoven nous atteignons l’église de Zundert. La très belle statue de Théo et Vincent Van Gogh du sculpteur [Zadkine](https://fr.wikipedia.org/wiki/Ossip_Zadkine) se trouve à proximité.
+
+![Crédit photo : G.Lanting - Monument aux frères Van Gogh (1964) - de Ossip Zadkine (1888-1967)](https://fr.wikipedia.org/wiki/Ossip_Zadkine#/media/Fichier:P1040677Beeld_Vincent_en_Theo_van_Gogh.JPG)
+
+[Crédit photo : G.Lanting - Monument aux frères Van Gogh (1964) - de Ossip Zadkine (1888-1967)](https://fr.wikipedia.org/wiki/Ossip_Zadkine#/media/Fichier:P1040677Beeld_Vincent_en_Theo_van_Gogh.JPG)
+
+Un peu plus loin, nous découvrons la [Van Gogh huis à Zundert](https://www.vangoghhuis.com/en/vincent-van-gogh-house/). Comme pour le musée de [[Nuenen]], la maison Van Gogh ne conserve pas d’œuvres de Vincent. Ses objectifs sont : 
 * la mise en valeur des faits marquants qui ont jalonnes la vie de Vincent sous la forme d’une exposition permanente 
 * l’accueil en résidence de peintres qui exposent temporairement leurs œuvres à la fin de leur séjour
 * une exposition temporaire de deux tableau de la collection personelle du peintre allemand Anselm Kiefer en parallèle de celle qui se déroule au Van Gogh museum d’Amsterdam.
