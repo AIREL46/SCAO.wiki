@@ -12,9 +12,9 @@ Gwenola et moi arrivons en gare d’Eindhoven vers 18 heures. L’étape ultime 
 ## 28 mai 2025 - Zundert – Van Vogh huis
 Après un trajet (train et bus) d’environ deux heures au départ d’Eindhoven nous atteignons l’église de Zundert. La très belle statue de Théo et Vincent Van Gogh du sculpteur [Zadkine](https://fr.wikipedia.org/wiki/Ossip_Zadkine) se trouve à proximité.
 
-![Crédit photo : G.Lanting - Monument aux frères Van Gogh (1964) - de Ossip Zadkine (1888-1967)](https://fr.wikipedia.org/wiki/Ossip_Zadkine#/media/Fichier:P1040677Beeld_Vincent_en_Theo_van_Gogh.JPG)
+![Crédit photo : G.Lanting - Monument aux frères Van Gogh (1964) - de Ossip Zadkine (1888-1967)](https://upload.wikimedia.org/wikipedia/commons/1/14/P1040677Beeld_Vincent_en_Theo_van_Gogh.JPG)
 
-[Crédit photo : G.Lanting - Monument aux frères Van Gogh (1964) - de Ossip Zadkine (1888-1967)](https://fr.wikipedia.org/wiki/Ossip_Zadkine#/media/Fichier:P1040677Beeld_Vincent_en_Theo_van_Gogh.JPG)
+[Crédit photo : G.Lanting - Monument aux frères Van Gogh (1964) - de Ossip Zadkine (1888-1967)](https://upload.wikimedia.org/wikipedia/commons/1/14/P1040677Beeld_Vincent_en_Theo_van_Gogh.JPG)
 
 Un peu plus loin, nous découvrons la [Van Gogh huis à Zundert](https://www.vangoghhuis.com/en/vincent-van-gogh-house/). Comme pour le musée de [[Nuenen]], la maison Van Gogh ne conserve pas d’œuvres de Vincent. Ses objectifs sont : 
 * la mise en valeur des faits marquants qui ont jalonnes la vie de Vincent sous la forme d’une exposition permanente 
