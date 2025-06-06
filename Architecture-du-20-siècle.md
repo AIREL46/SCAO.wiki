@@ -1,3 +1,5 @@
+# Visite en mémoire de Philippe Gros
+[Visite du 26 mai 2025](https://github.com/AIREL46/SCAO/blob/master/atelier_e/architecture/visite%20SN.pdf)
 ![Cauchie](https://upload.wikimedia.org/wikipedia/commons/a/a7/Mais.Cauchie_sgraf._2e_%C3%A9t.JPG)
 **Maison Cauchie, architecte Paul Cauchie**, 1905 - Etterbeek (Bruxelles) Détail sgraffite 2e étage
 # I Introduction : Les prémisses du modernisme
