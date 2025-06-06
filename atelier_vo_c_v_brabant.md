@@ -21,6 +21,10 @@ Un peu plus loin, nous découvrons la [Van Gogh huis à Zundert](https://www.van
 * l’accueil en résidence de peintres qui exposent temporairement leurs œuvres à la fin de leur séjour
 * une exposition temporaire de deux tableaux de la collection personnelle du peintre allemand [Anselm Kiefer](https://fr.wikipedia.org/wiki/Anselm_Kiefer) en parallèle de celle qui se déroule au Van Gogh museum d’Amsterdam.
 
+![Marc Mulders (1958) - Sunflower (2022) - Collection : Kunstfonds Vincent Van GoghHuis - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/zundert_7.jpg)
+
+[Marc Mulders (1958) - Sunflower (2022) - Collection : Kunstfonds Vincent Van GoghHuis - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/zundert_7.jpg)
+
 C’est à Zundert, que les parents de Vincent s’établissent à  l’issue de le leur mariage. Vincent naitra le 30 mars 1853 et il y passera les seize premières années de sa vie. Son père y exerce la fonction de pasteur protestant et Zundert est sa première affectation.
 
 ## 29 mai 2025 - Van Abbe museum
