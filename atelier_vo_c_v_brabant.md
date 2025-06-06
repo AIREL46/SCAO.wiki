@@ -10,7 +10,7 @@ Grâce à l’acquisition de mon nouveau smartphone, offert par Gwenola pour mes
 ## 27 mai 2025 - Trajet Saint-Molf -> Eindhoven
 Gwenola et moi arrivons en gare d’Eindhoven vers 18 heures. L’étape ultime consiste à prendre le bus 11 ou le 17 pour rejoindre Floris, notre loueur airbnb. Après 15 minutes d’attente, nous montons dans le bus n°17. Gwenola demande au chauffeur du bus confirmation de notre destination. Au préalable, j’ai payé le trajet avec ma carte bancaire. Le chauffeur nous dissuade de rester dans ce bus car celui-ci selon lui n’est pas le bon. En désespoir de cause, nous rassemblons les bagages, quittons le bus et prenons un taxi. Nous apprendrons par la suite que le bus était bien le bon et que visiblement le chauffeur nous a embrouillé pour une raison que nous avons du mal à  expliquer.
 ## 28 mai 2025 - Zundert – Van Vogh huis
-Après un trajet (train et bus) d’environ deux heures au départ d’Eindhoven nous atteignons l’église de Zundert. Dans le cimetière qui entourt l'église, le découvre la tombe de Vincent (mort-né en 1852). 
+Après un trajet (train et bus) d’environ deux heures au départ d’Eindhoven nous atteignons l’église de Zundert. Dans le cimetière qui entourt l'église, je découvre la tombe de Vincent (mort-né en 1852). 
 
 ![Tombe de Vincent Van Gogh mort-né en 1852 - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/zundert_1.jpg)
 
