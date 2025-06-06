@@ -10,7 +10,13 @@ Grâce à l’acquisition de mon nouveau smartphone, offert par Gwenola pour mes
 ## 27 mai 2025 - Trajet Saint-Molf -> Eindhoven
 Gwenola et moi arrivons en gare d’Eindhoven vers 18 heures. L’étape ultime consiste à prendre le bus 11 ou le 17 pour rejoindre Floris, notre loueur airbnb. Après 15 minutes d’attente, nous montons dans le bus n°17. Gwenola demande au chauffeur du bus confirmation de notre destination. Au préalable, j’ai payé le trajet avec ma carte bancaire. Le chauffeur nous dissuade de rester dans ce bus car celui-ci selon lui n’est pas le bon. En désespoir de cause, nous rassemblons les bagages, quittons le bus et prenons un taxi. Nous apprendrons par la suite que le bus était bien le bon et que visiblement le chauffeur nous a embrouillé pour une raison que nous avons du mal à  expliquer.
 ## 28 mai 2025 - Zundert – Van Vogh huis
-Après un trajet (train et bus) d’environ deux heures au départ d’Eindhoven nous atteignons l’église de Zundert. La très belle statue de Théo et Vincent Van Gogh du sculpteur [Zadkine](https://fr.wikipedia.org/wiki/Ossip_Zadkine) se trouve à proximité.
+Après un trajet (train et bus) d’environ deux heures au départ d’Eindhoven nous atteignons l’église de Zundert. Dans le cimetière qui entourt l'église, le découvre la tombe de Vincent (mort-né en 1852). 
+
+![Tombe de Vincent Van Gogh mort-né en 1852 - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/zundert_1.jpg)
+
+[Tombe de Vincent Van Gogh mort-né en 1852 - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/zundert_1.jpg)
+
+La très belle statue de Théo et Vincent Van Gogh du sculpteur [Zadkine](https://fr.wikipedia.org/wiki/Ossip_Zadkine) se trouve à proximité.
 
 ![Crédit photo : G.Lanting - Monument aux frères Van Gogh (1964) - de Ossip Zadkine (1888-1967)](https://upload.wikimedia.org/wikipedia/commons/1/14/P1040677Beeld_Vincent_en_Theo_van_Gogh.JPG)
 
@@ -20,6 +26,7 @@ Un peu plus loin, nous découvrons la [Van Gogh huis à Zundert](https://www.van
 * la mise en valeur des faits marquants qui ont jalonnés la vie de Vincent sous la forme d’une exposition permanente 
 * l’accueil en résidence de peintres qui exposent temporairement leurs œuvres à la fin de leur séjour
 * une exposition temporaire de deux tableaux de la collection personnelle du peintre allemand [Anselm Kiefer](https://fr.wikipedia.org/wiki/Anselm_Kiefer) en parallèle de celle qui se déroule au Van Gogh museum d’Amsterdam.
+[Marc Mulders](https://nl.wikipedia.org/wiki/Marc_Mulders) (né en 1958 à Tilburg) est un peintre et vitrailliste néerlandais, connu pour ses œuvres colorées et abondantes, mêlant thèmes classiques et techniques contemporaines, notamment ses vitraux pour des églises et musées, ainsi que ses collages inspirés de la tradition hollandaise du XVIIe siècle.
 
 ![Marc Mulders (1958) - Sunflower (2022) - Collection : Kunstfonds Vincent Van GoghHuis - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/zundert_7.jpg)
 
