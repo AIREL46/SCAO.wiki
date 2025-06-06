@@ -26,6 +26,7 @@ Un peu plus loin, nous découvrons la [Van Gogh huis à Zundert](https://www.van
 * la mise en valeur des faits marquants qui ont jalonnés la vie de Vincent sous la forme d’une exposition permanente 
 * l’accueil en résidence de peintres qui exposent temporairement leurs œuvres à la fin de leur séjour
 * une exposition temporaire de deux tableaux de la collection personnelle du peintre allemand [Anselm Kiefer](https://fr.wikipedia.org/wiki/Anselm_Kiefer) en parallèle de celle qui se déroule au Van Gogh museum d’Amsterdam.
+
 [Marc Mulders](https://nl.wikipedia.org/wiki/Marc_Mulders) (né en 1958 à Tilburg) est un peintre et vitrailliste néerlandais, connu pour ses œuvres colorées et abondantes, mêlant thèmes classiques et techniques contemporaines, notamment ses vitraux pour des églises et musées, ainsi que ses collages inspirés de la tradition hollandaise du XVIIe siècle.
 
 ![Marc Mulders (1958) - Sunflower (2022) - Collection : Kunstfonds Vincent Van GoghHuis - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/zundert_7.jpg)
