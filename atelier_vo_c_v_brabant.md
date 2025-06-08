@@ -33,6 +33,8 @@ Un peu plus loin, nous découvrons la [Van Gogh huis à Zundert](https://www.van
 
 [Marc Mulders (1958) - Sunflower (2022) - Collection : Kunstfonds Vincent Van GoghHuis - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/zundert_7.jpg)
 
+Un texte de [Gabriel-Albert Aurier](https://fr.wikipedia.org/wiki/Gabriel-Albert_Aurier), l'un des fondateurs de la revue [Le mercure de France](https://fr.wikipedia.org/wiki/Mercure_de_France) est mis en évidence : "**_Ce robuste et vrai artiste, très de race,... connaitra-t-il un jour les joies de la réabilitation, les cajoleries repenties de la vogue ? Peut-être. Il ne sera jamais pleinement compris que de ses frères, les artistes très artistes ... et des heureux du petit peuple, du tout petit peuple.(janvier 1890)_**"
+
 C’est à Zundert, que les parents de Vincent s’établissent à  l’issue de le leur mariage. Vincent naitra le 30 mars 1853 et il y passera les seize premières années de sa vie. Son père y exerce la fonction de pasteur protestant et Zundert est sa première affectation.
 
 ## 29 mai 2025 - Van Abbe museum
