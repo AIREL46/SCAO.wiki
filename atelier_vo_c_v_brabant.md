@@ -16,6 +16,8 @@ Après un trajet (train et bus) d’environ deux heures au départ d’Eindhoven
 
 [Tombe de Vincent Van Gogh mort-né en 1852 - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/zundert_1.jpg)
 
+La phrase inscrite en néerlandais sur la sépulture est la suivante : "**_Laat de kinderkens tot mijkomen want der zuikiy is het koningrijk gods_**", sa traduction est la suivante : "**_Laissez venir à moi les petits enfants, car le royaume de Dieu est à eux._**"
+
 La très belle statue de Théo et Vincent Van Gogh du sculpteur [Zadkine](https://fr.wikipedia.org/wiki/Ossip_Zadkine) se trouve à proximité.
 
 ![Crédit photo : G.Lanting - Monument aux frères Van Gogh (1964) - de Ossip Zadkine (1888-1967)](https://upload.wikimedia.org/wikipedia/commons/1/14/P1040677Beeld_Vincent_en_Theo_van_Gogh.JPG)
