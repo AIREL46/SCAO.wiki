@@ -46,7 +46,7 @@ Un texte de [Gabriel-Albert Aurier](https://fr.wikipedia.org/wiki/Gabriel-Albert
 
 [Vincent van Gogh (1853-1890) - Champs de blé avec Cyprès (juin 1899) - New-York Metropolitan Museum of Art - Source : Google art & Culture](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/Vincent_van_Gogh_-_Wheat_Field_with_Cypresses_-_Google_Art_Project.jpg)
 
-Le peintre, sculpteur et photographe allemand [Rainer Fetting](https://fr.wikipedia.org/wiki/Rainer_Fetting) (1949) est influencé par Vincent Van Gogh. Il est connu por sa statue de Willy Brandt exposé à Stockholm :
+Le peintre, sculpteur et photographe allemand [Rainer Fetting](https://fr.wikipedia.org/wiki/Rainer_Fetting) (1949) est influencé par Vincent Van Gogh. Il est connu pour sa statue de Willy Brandt exposée à Stockholm :
 
 ![Willy Brandts Park - Stockholm - Sweden - Crédit photo : Vattkoppa](https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Willy.Brandt.Stockholm.2007.jpg/800px-Willy.Brandt.Stockholm.2007.jpg)
 
