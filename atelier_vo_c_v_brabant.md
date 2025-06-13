@@ -49,19 +49,20 @@ Un texte de [Gabriel-Albert Aurier](https://fr.wikipedia.org/wiki/Gabriel-Albert
 
 Le peintre, sculpteur et photographe allemand [Rainer Fetting](https://fr.wikipedia.org/wiki/Rainer_Fetting) (1949) est influencé par Vincent Van Gogh. Il est connu pour sa statue de Willy Brandt exposée à Stockholm :
 
-![Willy Brandts Park - Stockholm - Sweden - Crédit photo : Vattkoppa](https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Willy.Brandt.Stockholm.2007.jpg/800px-Willy.Brandt.Stockholm.2007.jpg)
+![Rainer Fetting (1949) - Willy Brandts Park - Stockholm - Sweden - Crédit photo : Vattkoppa](https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Willy.Brandt.Stockholm.2007.jpg/800px-Willy.Brandt.Stockholm.2007.jpg)
 
-[Willy Brandts Park - Stockholm - Sweden - Crédit photo : Vattkoppa](https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Willy.Brandt.Stockholm.2007.jpg/800px-Willy.Brandt.Stockholm.2007.jpg)
+[Rainer Fetting (1949) - Willy Brandts Park - Stockholm - Sweden - Crédit photo : Vattkoppa](https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Willy.Brandt.Stockholm.2007.jpg/800px-Willy.Brandt.Stockholm.2007.jpg)
 
 Dans le cadre de la Van Gogh Huis, il expose deux œuvres, une peinture en hommage à Vincent et une sculpture exposée dans le jardin.
 
-![Rainer Fetting (1949) ](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/zundert_4.jpg)
+![Rainer Fetting (1949) - Zundert, Hommage à Vincent (2021) - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/zundert_4.jpg)
 
-[Rainer Fetting (1949) ](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/zundert_4.jpg)
+[Rainer Fetting (1949) - Zundert, Hommage à Vincent (2021) - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/zundert_4.jpg)
 
-![Rainer Fetting (1949) ](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/zundert_2.jpg)
 
-[Rainer Fetting (1949) ](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/zundert_2.jpg)
+![Rainer Fetting (1949) - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/zundert_2.jpg)
+
+[Rainer Fetting (1949) - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/zundert_2.jpg)
 
 C’est à Zundert, que les parents de Vincent s’établissent à  l’issue de le leur mariage. Vincent naitra le 30 mars 1853 et il y passera les seize premières années de sa vie. Son père y exerce la fonction de pasteur protestant et Zundert est sa première affectation.
 
