@@ -1,4 +1,9 @@
-# Voyage à [Eindhoven]() du 27/05 au 04/06/2025 :
+# Voyage dans le Brabant septentional (Eindhoven) du 27/05 au 04/06/2025 :
+
+![Brabant septentrional - Source : Google map modifié par Régis Leruste avec le logiciel Inkscape](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/nord_brabant.png)
+
+[Brabant septentrional - Source : Google map modifié par Régis Leruste avec le logiciel Inkscape](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/nord_brabant.png)
+
 ## Préparation du voyage
 Grâce à l’acquisition de mon nouveau smartphone, offert par Gwenola pour mes 78 ans, j’ai mis l’accent sur les points suivants :
 * dématérialisation des documents tels que les titres de transport, billets des musées, etc.
