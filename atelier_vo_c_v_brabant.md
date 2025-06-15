@@ -4,10 +4,10 @@
 
 [Brabant septentrional - Source : Google map modifié par Régis Leruste avec le logiciel Inkscape](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/nord_brabant.png)
 
-Les quatre lieux d'affectation du père de Vincent, Théodorus Van Gogh dans le Brabant septentrional son chronologiquement :
+Les quatre lieux d'affectation du père de Vincent, Théodorus Van Gogh dans le Brabant septentrional sont chronologiquement :
 * en 1851 à Zundert, à l'issue de son mariage avec Anna Carbentus
+* en 1871 à Helvoirt
 * en 1875 à Etten-Leur
-* en 18xx à Helvoirt
 * en 1882 à Nuenem où il meurt au printemps 1885, son épouse Anna rejoindra Leiden à la fin de cette même année et Vincent la précédera pour partir au mois de novembre à Anvers.
 ## Préparation du voyage
 Grâce à l’acquisition de mon nouveau smartphone, offert par Gwenola pour mes 78 ans, j’ai mis l’accent sur les points suivants :
