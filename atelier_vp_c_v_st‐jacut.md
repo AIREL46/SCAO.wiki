@@ -26,6 +26,8 @@ Régis Leruste
 Tél : 06 71 28 39 36
 
 [abuse@proxad.net](mailto:abuse@proxad.net)
+# Réveiller son souffle de vie 
+C’est le thème d’un séminaire auquel nous allons participé au sein de l’abbaye de Saint-Jacut-de-la-mer. Il est organisé et animé par Élisabeth Marshall journaliste et chroniqueuse retraitée de l’hebdomadaire La Vie. Elle est accompagnée de trois thérapeutes, Isabelle Morin-Larbey pour le yoga, Jean-Gerard Bloch pour la méditation et Sébastien Fourier pour le chant.
 # Saint-Jacut-de-la-mer
 ## 19 juin 2025 - voyage aller - séminaire Arts et vie
 ## 20 juin 2025 - séminaire Arts et vie
