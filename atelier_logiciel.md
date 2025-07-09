@@ -6,8 +6,8 @@ de ce clonage, je me retrouve avec une version dégradé de mon projet. Par cont
 intégrale.
 
 Les 2 numéros de commits successifs en date du 30/06/2025 qui ont induit cette dégradation sont : 
-*** 1 : 4095c99**
-*** 2 : ef8fcc6**
+* **1 : 4095c99**
+* **2 : ef8fcc6**
 
 J'ai contacté Clément Ortiz qui m'a dépanné en me proposant la procédure suivante qui commence par l'installation de git-lfs que j'avais ommis de faire :
 * <code>sudo apt update</code>
