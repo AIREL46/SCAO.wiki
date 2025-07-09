@@ -19,5 +19,8 @@ J'ai contacté Clément Ortiz qui m'a dépanné en me proposant la procédure su
 * <code>git revert ef8fcc6 --no-commit</code>
 * <code>git commit -m "Revert suppression"</code>
 * <code>git push origin master</code>
+Les deux e-mails échangés avec Clément Ortiz sont :
+* [1-Version dégradé de mon projet sur Github](https://github.com/AIREL46/SCAO/blob/master/atelier_logiciel/Version%20d%C3%A9grad%C3%A9%20de%20mon%20projet%20sur%20Github_1.pdf)
+* [2-Version dégradé de mon projet sur Github](https://github.com/AIREL46/SCAO/blob/master/atelier_logiciel/Version%20d%C3%A9grad%C3%A9%20de%20mon%20projet%20sur%20Github_2.pdf)
 
 
