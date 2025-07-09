@@ -15,10 +15,10 @@ Réveiller son souffle de vie, C’est le thème d’un séminaire auquel nous a
 
 ![Saint-Cast-le-Guildo - Maison de Jacqueline Trochut - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/st_jacut/maison_jacqueline_trochut.jpg)
 
-![Saint-Cast-le-Guildo - Maison de Jacqueline Trochut - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/st_jacut/maison_jacqueline_trochut.jpg)
+[Saint-Cast-le-Guildo - Maison de Jacqueline Trochut - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/st_jacut/maison_jacqueline_trochut.jpg)
 
 ### Dinard
 
 ![Statue d'Alfred Hitchcock du sculpteur Lionel Ducos - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/st_jacut/dinard.jpg)
 
-![Statue d'Alfred Hitchcock du sculpteur Lionel Ducos - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/st_jacut/dinard.jpg)
+[Statue d'Alfred Hitchcock du sculpteur Lionel Ducos - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/st_jacut/dinard.jpg)
