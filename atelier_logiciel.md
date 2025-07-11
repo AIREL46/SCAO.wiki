@@ -22,5 +22,16 @@ J'ai contacté Clément Ortiz qui m'a dépanné en me proposant la procédure su
 Les deux e-mails échangés avec Clément Ortiz sont :
 * [1-Version dégradé de mon projet sur Github](https://github.com/AIREL46/SCAO/blob/master/atelier_logiciel/Version%20d%C3%A9grad%C3%A9%20de%20mon%20projet%20sur%20Github_1.pdf)
 * [2-Version dégradé de mon projet sur Github](https://github.com/AIREL46/SCAO/blob/master/atelier_logiciel/Version%20d%C3%A9grad%C3%A9%20de%20mon%20projet%20sur%20Github_2.pdf)
+## Restauration déjà-dup
+[Voir la documentation Ubuntu](https://doc.ubuntu-fr.org/sauvegarde)
+
+[Voir également sur Fablabo l'atelier logiciel](https://fablabo.net/index.php/Atelier_logiciel)
+
+Lors de la restauration, il y a un risque (frauduleux) d'être orienté vers [google drive](https://fr.wikipedia.org/wiki/Google_Drive) qui consiste en un stockage sur le [cloud](https://fr.wikipedia.org/wiki/Cloud_computing). Pour l'éviter lors de la sauvegarde :
+* choisir fichier local comme lieu de stockage
+* désigner le répertoire : /media/airel/Elements
+* sélectionner les répertoires et les fichiers
+* lancer la sauvegarde.
+
 
 
