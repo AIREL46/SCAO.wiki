@@ -82,12 +82,32 @@ Lors de la visite du
 * dans la salle dédiée aux œuvres de Picasso, une mediatrice qui vient spontanément vers moi pour me donner des explications 
 * Isaac Israëls (à ne pas confondre avec Joseph Israëls) pour son tableau "Danse javanaise"
 * [Constant Permeke]() pour son tableau "Le semeur", une carte parfumée permet d’apprécier l’odeur associée au tableau. Ce dernier point m’apparaît comme une évolution notable de l’accueil au sein du musée au même titre que le rôle de la mediatrice évoqué ci-dessus.
+
+### Stadswandelpark
+Radiomonument, au-dessus de l'étang qui commémore la première connexion radiophonique avec les indes. 
+
+Le [Monument de la Radio](https://nl.wikipedia.org/wiki/Radiomonument) est une sculpture d'Eindhoven, conçue en 1936 par [Dirk Roosenburg](https://nl.wikipedia.org/wiki/Dirk_Roosenburg) et le sculpteur [Albert Termote](https://nl.wikipedia.org/wiki/Albert_Termote).
+
+La sculpture commémore la première liaison radio, PCJJ, établie par Philips entre les Pays-Bas et les Indes orientales néerlandaises le 11 mars 1927. L'émission radio est symbolisée par une femme qui crie, semblant se détacher horizontalement d'un globe à grande vitesse.[1] Elle tient une main devant elle comme une trompette sur sa bouche ouverte.[2] La sculpture mesure 5 mètres de haut et surplombe un étang en forme de cœur dans le Stadswandelpark.
+
+La sculpture a été créée à la suite d'un concours organisé par l'Association catholique romaine de la radio d'Eindhoven pour un monument radiophonique. 55 candidatures ont été retenues. La sculpture « Semper Tangens » (Toujours en contact) a été déclarée lauréate par le jury en 1930 ; aucun deuxième ni troisième prix n'a été décerné.[3] Les dessins furent exposés en novembre 1933. La femme nue originale fut modifiée pour des raisons de décence et revêtue d'un pagne.[4] La statue fut inaugurée par la princesse Juliana le 28 novembre 1936.[5] Le même jour, le prince Bernhard posa la première pierre de l'observatoire Dr. A.F. Philips, situé à proximité. La statue fut inscrite au registre des monuments nationaux en 2001.[6]
+
 ## 30 mai 2025 - Vélo – Nuenen
 La location des vélos électriques est une étape pénible car le vendeur se montre exigeant et intransigeant. Malgré le paiement préalable du coût de la location, il demande 👍 
 * une ID card
 * une caution de 200€ en cash.
 
-La présentation de ma carte de banque ne le convainc pas et il exige du cash. En plus, je ne comprends pas la signification de ID card. Il m’aurait dit, passeport ou identity card, j’aurais compris. Gwenola insiste pour s’occuper d'aller à la billetterie, j’ai peur qu’elle se perde, elle y vas quand même. Une bonne heure est finalement consacrée à résoudre le problème. Après un parcours compliqué vers Nuenen, Gwenola chute de son vélo, ses blessures sont superficielles mais gênantes,un doigt est enflé et son genoux est égratigné. Avec de l’aide, elle remonte sur le vélo. La découverte de Nuenen, nous fait oublier cette matinée pleine déconvenues. Ensuite, nous découvrons la maison Nuen Ville, propriété de la famille Begemann dont la fille Margot fut l’amoureuse de Vincent. Puis la maison de la fille de Vincent, où il a véçu partiellement entre la fin de l’année 1883, après son séjour dans la Drenthe, et la fin de l’année 1885, moment où il part pour Anvers. En face de ces deux maisons se situe le Van Vogh Village museum. Nous y entrons tout en sachant que nous le visiterons que demain. Nous y rencontrons un guide avec lequel nous parlons de Vincent.
+La présentation de ma carte de banque ne le convainc pas et il exige du cash. En plus, je ne comprends pas la signification de ID card. Il m’aurait dit, passeport ou identity card, j’aurais compris. Gwenola insiste pour s’occuper d'aller à la billetterie, j’ai peur qu’elle se perde, elle y vas quand même. Une bonne heure est finalement consacrée à résoudre le problème. Après un parcours compliqué vers Nuenen, Gwenola chute de son vélo, ses blessures sont superficielles mais gênantes,un doigt est enflé et son genoux est égratigné. Avec de l’aide, elle remonte sur le vélo. 
+
+La découverte de Nuenen, nous fait oublier cette matinée pleine déconvenues. Ensuite, nous découvrons la maison Nuen Ville, propriété de la famille Begemann dont la fille Margot fut l’amoureuse de Vincent. Puis la maison de la fille de Vincent, où il a véçu partiellement entre la fin de l’année 1883, après son séjour dans la Drenthe, et la fin de l’année 1885, moment où il part pour Anvers. En face de ces deux maisons se situe le Van Vogh Village museum. Nous y entrons tout en sachant que nous le visiterons que demain. Nous y rencontrons un guide avec lequel nous parlons de Vincent.
+
+![Statue de Vincent Van Gogh réalisé par le sculpteur Klaas van Rosmalen (1926-2008) - Crédit photo : Jan Weijers pour Wikipédia](https://upload.wikimedia.org/wikipedia/commons/0/0c/Nuenen_Standbeeld_Vincent_van_Gogh_Klaas_van_Rosmalen.jpg)
+
+[Statue de Vincent Van Gogh réalisé par le sculpteur Klaas van Rosmalen (1926-2008) - Crédit photo : Jan Weijers pour Wikipédia](https://upload.wikimedia.org/wikipedia/commons/0/0c/Nuenen_Standbeeld_Vincent_van_Gogh_Klaas_van_Rosmalen.jpg)
+
+La statue de Vincent Van Gogh à Nuenen, installée dans le parc central de la ville, a été réalisée par le sculpteur néerlandais [Klaas van Rosmalen](https://nl.wikipedia.org/wiki/Klaas_van_Rosmalen). Elle a été inaugurée le 30 mars 1984, à l’occasion du centenaire de son séjour à Nuenen de 1883 à 1885 .
+
+Klaas van Rosmalen a choisi de représenter Van Gogh dans une posture naturelle, s’inspirant d’un de ses autoportraits : coiffé d’un chapeau gris, carnet de croquis sous le bras, comme s’il parcourait les paysages brabançons à la recherche d’inspiration .
 
 # 31 mai 2025 - Vélo – Nuenen – Van Gogh village museum
 Gwenola n’est pas suffisamment remise de sa chute et elle préfère me laisser aller seul au [Nuenen Van Village museum](https://www.holland.com/fr/tourisme/laissez-vous-inspirer/en-ce-moment/van-gogh/le-musee-van-gogh-village-a-nuenen). À mon arrivée à Nuenen, en vélo, j’explore les alentours, en particulier, la chapelle où son père a prêché et la chaumière.  Le musée reconstitue plusieurs choses de la vie de Vincent et de son œuvre, en particulier la nature, les paysans, les tisserands, les visages, les ambiances, les odeurs des
