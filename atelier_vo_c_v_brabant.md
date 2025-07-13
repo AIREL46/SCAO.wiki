@@ -18,6 +18,10 @@ Grâce à l’acquisition de mon nouveau smartphone, offert par Gwenola pour mes
 ## Liens utiles :
 * [Design Academy Eindhoven](https://www.qwant.com/?client=brz-moz&q=eindhoven+design+academy&t=web)
 ## 27 mai 2025 - Trajet Saint-Molf -> Eindhoven
+![Terminus nord](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/terminus_nord.jpg)
+
+[Terminus nord](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/terminus_nord.jpg)
+
 Gwenola et moi arrivons en gare d’Eindhoven vers 18 heures. L’étape ultime consiste à prendre le bus 11 ou le 17 pour rejoindre Floris, notre loueur airbnb. Après 15 minutes d’attente, nous montons dans le bus n°17. Gwenola demande au chauffeur du bus confirmation de notre destination. Au préalable, j’ai payé le trajet avec ma carte bancaire. Le chauffeur nous dissuade de rester dans ce bus car celui-ci selon lui n’est pas le bon. En désespoir de cause, nous rassemblons les bagages, quittons le bus et prenons un taxi. Nous apprendrons par la suite que le bus était bien le bon et que visiblement le chauffeur nous a embrouillé pour une raison que nous avons du mal à  expliquer.
 ## 28 mai 2025 - Zundert – Van Vogh huis
 C'est à Zundert que Vincent est né le 30 mars 1853. En 1852, un an plus tôt, est né un enfant du même prénom, mort-né dont la sépulture est mentionné ci-dessous. Le village de [Zundert](https://fr.wikipedia.org/wiki/Zundert) est jumelé au village d'[Auvers-sur-Oise](https://fr.wikipedia.org/wiki/Auvers-sur-Oise) depuis 1982.
@@ -101,9 +105,10 @@ La présentation de ma carte de banque ne le convainc pas et il exige du cash. E
 
 La découverte de Nuenen, nous fait oublier cette matinée pleine déconvenues. Ensuite, nous découvrons la maison Nuen Ville, propriété de la famille Begemann dont la fille Margot fut l’amoureuse de Vincent. Puis la maison de la fille de Vincent, où il a véçu partiellement entre la fin de l’année 1883, après son séjour dans la Drenthe, et la fin de l’année 1885, moment où il part pour Anvers. En face de ces deux maisons se situe le Van Vogh Village museum. Nous y entrons tout en sachant que nous le visiterons que demain. Nous y rencontrons un guide avec lequel nous parlons de Vincent.
 
-![Statue de Vincent Van Gogh réalisé par le sculpteur Klaas van Rosmalen (1926-2008) - Crédit photo : Jan Weijers pour Wikipédia](https://upload.wikimedia.org/wikipedia/commons/0/0c/Nuenen_Standbeeld_Vincent_van_Gogh_Klaas_van_Rosmalen.jpg)
+![Statue de Vincent Van Gogh réalisé par le sculpteur Klaas van Rosmalen (1926-2008) - Crédit photo : Jan Weijers pour Wikipédia](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/Nuenen_Standbeeld_Vincent_van_Gogh_Klaas_van_Rosmalen.jpg)
 
-[Statue de Vincent Van Gogh réalisé par le sculpteur Klaas van Rosmalen (1926-2008) - Crédit photo : Jan Weijers pour Wikipédia](https://upload.wikimedia.org/wikipedia/commons/0/0c/Nuenen_Standbeeld_Vincent_van_Gogh_Klaas_van_Rosmalen.jpg)
+[Statue de Vincent Van Gogh réalisé par le sculpteur Klaas van Rosmalen (1926-2008) - Crédit photo : Jan Weijers pour Wikipédia](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/Nuenen_Standbeeld_Vincent_van_Gogh_Klaas_van_Rosmalen.jpg)
+
 
 La statue de Vincent Van Gogh à Nuenen, installée dans le parc central de la ville, a été réalisée par le sculpteur néerlandais [Klaas van Rosmalen](https://nl.wikipedia.org/wiki/Klaas_van_Rosmalen). Elle a été inaugurée le 30 mars 1984, à l’occasion du centenaire de son séjour à Nuenen de 1883 à 1885 .
 
