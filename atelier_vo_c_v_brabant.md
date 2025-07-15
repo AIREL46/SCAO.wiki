@@ -103,7 +103,19 @@ La location des vélos électriques est une étape pénible car le vendeur se mo
 
 La présentation de ma carte de banque ne le convainc pas et il exige du cash. En plus, je ne comprends pas la signification de ID card. Il m’aurait dit, passeport ou identity card, j’aurais compris. Gwenola insiste pour s’occuper d'aller à la billetterie, j’ai peur qu’elle se perde, elle y vas quand même. Une bonne heure est finalement consacrée à résoudre le problème. Après un parcours compliqué vers Nuenen, Gwenola chute de son vélo, ses blessures sont superficielles mais gênantes,un doigt est enflé et son genoux est égratigné. Avec de l’aide, elle remonte sur le vélo. 
 
-La découverte de [Nuenen](https://fr.wikipedia.org/wiki/Nuenen), nous fait oublier cette matinée pleine de déconvenues. Ensuite, nous découvrons la maison Nuen Ville, propriété de la famille Begemann dont la fille Margot (1841-1907) fut l’amoureuse de Vincent. elle est la fille du pasteur réformé [Willem Lodewijk Begemann](https://nl.wikipedia.org/wiki/Willem_Begemann) (1804-1876) qui a précédé le père de Vincent dans cette fonction. Durant l'été 1884, Vincent et Margot eurent une liaison. La famille de Margot désapprouva leur projet de mariage. La tentative de suicide de Margot (avec de la strychnine) donna un tournant dramatique à leur relation.
+La découverte de [Nuenen](https://fr.wikipedia.org/wiki/Nuenen), nous fait oublier cette matinée pleine de déconvenues. 
+![Statue de Vincent Van Gogh réalisé par le sculpteur Klaas van Rosmalen (1926-2008) - Crédit photo : Jan Weijers pour Wikipédia](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/Nuenen_Standbeeld_Vincent_van_Gogh_Klaas_van_Rosmalen.jpg)
+
+[Statue de Vincent Van Gogh réalisé par le sculpteur Klaas van Rosmalen (1926-2008) - Crédit photo : Jan Weijers pour Wikipédia](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/Nuenen_Standbeeld_Vincent_van_Gogh_Klaas_van_Rosmalen.jpg)
+
+La statue de Vincent Van Gogh à Nuenen, installée dans le parc central de la ville, a été réalisée par le sculpteur néerlandais [Klaas van Rosmalen](https://nl.wikipedia.org/wiki/Klaas_van_Rosmalen). Elle a été inaugurée le 30 mars 1984, à l’occasion du centenaire de son séjour à Nuenen de 1883 à 1885. Klaas van Rosmalen a choisi de représenter Van Gogh dans une posture naturelle, s’inspirant d’un de ses autoportraits : coiffé d’un chapeau gris, carnet de croquis sous le bras, comme s’il parcourait les paysages brabançons à la recherche d’inspiration. Voici le tableau de Vincent qui a pû inspiré Klaas van Rosmalen :
+
+![Vincent Van Gogh (1853-1890) - Autoportrait au chapeau de feutre gris (1887) - Amsterdam Van Gogh museum - Crédit photo : BotMultichill pour le musée Van Gogh](https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Zelfportret_met_grijze_vilthoed_-_s0016V1962_-_Van_Gogh_Museum.jpg/800px-Zelfportret_met_grijze_vilthoed_-_s0016V1962_-_Van_Gogh_Museum.jpg)
+
+[Vincent Van Gogh (1853-1890) - Autoportrait au chapeau de feutre gris (1887) - Amsterdam Van Gogh museum - Crédit photo : BotMultichill pour le musée Van Gogh](https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Zelfportret_met_grijze_vilthoed_-_s0016V1962_-_Van_Gogh_Museum.jpg/800px-Zelfportret_met_grijze_vilthoed_-_s0016V1962_-_Van_Gogh_Museum.jpg)
+
+
+Ensuite, nous découvrons la maison Nuen Ville, propriété de la famille Begemann dont la fille Margot (1841-1907) fut l’amoureuse de Vincent. elle est la fille du pasteur réformé [Willem Lodewijk Begemann](https://nl.wikipedia.org/wiki/Willem_Begemann) (1804-1876) qui a précédé le père de Vincent dans cette fonction. Durant l'été 1884, Vincent et Margot eurent une liaison. La famille de Margot désapprouva leur projet de mariage. La tentative de suicide de Margot (avec de la strychnine) donna un tournant dramatique à leur relation.
 
 ![Statue de Margot Begemann ](https://upload.wikimedia.org/wikipedia/commons/f/f9/Margot_Begemann_Statue_in_Nuenen.jpg)
 
@@ -114,19 +126,6 @@ En 1845, Begemann ouvrit une manufacture de lin et de [damas](https://fr.wikiped
 Puis le presbytère, maison de la famille de Vincent, où il a véçu partiellement entre la fin de l’année 1883, après son séjour dans la Drenthe, et la fin de l’année 1885, moment où il part pour Anvers (ajouter photo du presbytère).
 ![Presbytère](https://assets.plaece.nl/thumb/p2fsfkqZculW28E68L532nsGB25wdqies5rdRG2WCVk/resizing_type:fit/width:1280/height:0/gravity:sm/enlarge:0/aHR0cHM6Ly9hc3NldHMucGxhZWNlLm5sL2t1bWEtdmFuZ29naC91cGxvYWRzL21lZGlhLzVhYThlODFlODg2OTQvZGUtcGFzdG9yaWUtdmFuLW51ZW5lbi12b29ya2FudC0yLTEtdmFuLTEtc2l0ZS5qcGc.webp)
 En face de ces deux maisons se situe le Van Vogh Village museum. Nous y entrons tout en sachant que nous le visiterons que demain. Nous y rencontrons un guide avec lequel nous parlons de Vincent.
-
-![Statue de Vincent Van Gogh réalisé par le sculpteur Klaas van Rosmalen (1926-2008) - Crédit photo : Jan Weijers pour Wikipédia](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/Nuenen_Standbeeld_Vincent_van_Gogh_Klaas_van_Rosmalen.jpg)
-
-[Statue de Vincent Van Gogh réalisé par le sculpteur Klaas van Rosmalen (1926-2008) - Crédit photo : Jan Weijers pour Wikipédia](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/Nuenen_Standbeeld_Vincent_van_Gogh_Klaas_van_Rosmalen.jpg)
-
-
-La statue de Vincent Van Gogh à Nuenen, installée dans le parc central de la ville, a été réalisée par le sculpteur néerlandais [Klaas van Rosmalen](https://nl.wikipedia.org/wiki/Klaas_van_Rosmalen). Elle a été inaugurée le 30 mars 1984, à l’occasion du centenaire de son séjour à Nuenen de 1883 à 1885. Klaas van Rosmalen a choisi de représenter Van Gogh dans une posture naturelle, s’inspirant d’un de ses autoportraits : coiffé d’un chapeau gris, carnet de croquis sous le bras, comme s’il parcourait les paysages brabançons à la recherche d’inspiration. Voici le tableau de Vincent qui a pû inspiré Klaas van Rosmalen :
-
-![Vincent Van Gogh (1853-1890) - Autoportrait au chapeau de feutre gris (1887) - Amsterdam Van Gogh museum - Crédit photo : BotMultichill pour le musée Van Gogh](https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Zelfportret_met_grijze_vilthoed_-_s0016V1962_-_Van_Gogh_Museum.jpg/800px-Zelfportret_met_grijze_vilthoed_-_s0016V1962_-_Van_Gogh_Museum.jpg)
-
-[Vincent Van Gogh (1853-1890) - Autoportrait au chapeau de feutre gris (1887) - Amsterdam Van Gogh museum - Crédit photo : BotMultichill pour le musée Van Gogh](https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Zelfportret_met_grijze_vilthoed_-_s0016V1962_-_Van_Gogh_Museum.jpg/800px-Zelfportret_met_grijze_vilthoed_-_s0016V1962_-_Van_Gogh_Museum.jpg)
-
-
 # 31 mai 2025 - Vélo – Nuenen – Van Gogh village museum
 Gwenola n’est pas suffisamment remise de sa chute et elle préfère me laisser aller seul au [Nuenen Van Village museum](https://www.holland.com/fr/tourisme/laissez-vous-inspirer/en-ce-moment/van-gogh/le-musee-van-gogh-village-a-nuenen). À mon arrivée à Nuenen, en vélo, j’explore les alentours, en particulier, la chapelle où son père a prêché et la chaumière.  Le musée reconstitue plusieurs choses de la vie de Vincent et de son œuvre, en particulier la nature, les paysans, les tisserands, les visages, les ambiances, les odeurs des
 pommes de terre. Vincent observe, regarde, enregistre puis entre dans un processus créatif en en respectant les différentes étapes tapes : croquis. esquisse, étude, etc. Il reproduit ce qu’il voit en y insérant ses sentiments, les ambiances, les odeurs. Il a un don qui lui permet de communiquer ses sentiments par l’intermédiaire de son œuvre. Regarder ses tableaux permet de vivre ce qu’il a véçu. Son langage est d’une grande précision. L’interprétation de son œuvre est éternelle. Ce don, en comparaison à la musique, est comme avoir l’oreille absolue. Il donne l’impression que rien ne lui échappe et que tout son ressenti est intégré dans son oeuvre.
