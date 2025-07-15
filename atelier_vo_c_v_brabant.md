@@ -109,10 +109,10 @@ La découverte de [Nuenen](https://fr.wikipedia.org/wiki/Nuenen), nous fait oubl
 
 [Statue de Margot Begemann ](https://upload.wikimedia.org/wikipedia/commons/f/f9/Margot_Begemann_Statue_in_Nuenen.jpg)
 
-En 1845, Begemann ouvrit une manufacture de lin et de damas à Nuenen. Son objectif était de fournir de l'emploi aux tisserands réformés.
+En 1845, Begemann ouvrit une manufacture de lin et de [damas](https://fr.wikipedia.org/wiki/Damas_(tissu)) à Nuenen. Son objectif était de fournir de l'emploi aux tisserands réformés. Le musée de Nuenen montre un métier à tisser (ajouter photo).
 
-Puis le presbitère, maison de la famille de Vincent, où il a véçu partiellement entre la fin de l’année 1883, après son séjour dans la Drenthe, et la fin de l’année 1885, moment où il part pour Anvers.
-
+Puis le presbytère, maison de la famille de Vincent, où il a véçu partiellement entre la fin de l’année 1883, après son séjour dans la Drenthe, et la fin de l’année 1885, moment où il part pour Anvers (ajouter photo du presbytère).
+![Presbytère](https://assets.plaece.nl/thumb/p2fsfkqZculW28E68L532nsGB25wdqies5rdRG2WCVk/resizing_type:fit/width:1280/height:0/gravity:sm/enlarge:0/aHR0cHM6Ly9hc3NldHMucGxhZWNlLm5sL2t1bWEtdmFuZ29naC91cGxvYWRzL21lZGlhLzVhYThlODFlODg2OTQvZGUtcGFzdG9yaWUtdmFuLW51ZW5lbi12b29ya2FudC0yLTEtdmFuLTEtc2l0ZS5qcGc.webp)
 En face de ces deux maisons se situe le Van Vogh Village museum. Nous y entrons tout en sachant que nous le visiterons que demain. Nous y rencontrons un guide avec lequel nous parlons de Vincent.
 
 ![Statue de Vincent Van Gogh réalisé par le sculpteur Klaas van Rosmalen (1926-2008) - Crédit photo : Jan Weijers pour Wikipédia](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/Nuenen_Standbeeld_Vincent_van_Gogh_Klaas_van_Rosmalen.jpg)
