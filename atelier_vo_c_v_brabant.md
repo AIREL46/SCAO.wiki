@@ -103,7 +103,17 @@ La location des vélos électriques est une étape pénible car le vendeur se mo
 
 La présentation de ma carte de banque ne le convainc pas et il exige du cash. En plus, je ne comprends pas la signification de ID card. Il m’aurait dit, passeport ou identity card, j’aurais compris. Gwenola insiste pour s’occuper d'aller à la billetterie, j’ai peur qu’elle se perde, elle y vas quand même. Une bonne heure est finalement consacrée à résoudre le problème. Après un parcours compliqué vers Nuenen, Gwenola chute de son vélo, ses blessures sont superficielles mais gênantes,un doigt est enflé et son genoux est égratigné. Avec de l’aide, elle remonte sur le vélo. 
 
-La découverte de Nuenen, nous fait oublier cette matinée pleine déconvenues. Ensuite, nous découvrons la maison Nuen Ville, propriété de la famille Begemann dont la fille Margot fut l’amoureuse de Vincent. Puis la maison de la fille de Vincent, où il a véçu partiellement entre la fin de l’année 1883, après son séjour dans la Drenthe, et la fin de l’année 1885, moment où il part pour Anvers. En face de ces deux maisons se situe le Van Vogh Village museum. Nous y entrons tout en sachant que nous le visiterons que demain. Nous y rencontrons un guide avec lequel nous parlons de Vincent.
+La découverte de [Nuenen](https://fr.wikipedia.org/wiki/Nuenen), nous fait oublier cette matinée pleine de déconvenues. Ensuite, nous découvrons la maison Nuen Ville, propriété de la famille Begemann dont la fille Margot (1841-1907) fut l’amoureuse de Vincent. elle est la fille du pasteur réformé [Willem Lodewijk Begemann](https://nl.wikipedia.org/wiki/Willem_Begemann) (1804-1876) qui a précédé le père de Vincent dans cette fonction. Durant l'été 1884, Vincent et Margot eurent une liaison. La famille de Margot désapprouva leur projet de mariage. La tentative de suicide de Margot (avec de la strychnine) donna un tournant dramatique à leur relation.
+
+![Statue de Margot Begemann ](https://upload.wikimedia.org/wikipedia/commons/f/f9/Margot_Begemann_Statue_in_Nuenen.jpg)
+
+[Statue de Margot Begemann ](https://upload.wikimedia.org/wikipedia/commons/f/f9/Margot_Begemann_Statue_in_Nuenen.jpg)
+
+En 1845, Begemann ouvrit une manufacture de lin et de damas à Nuenen. Son objectif était de fournir de l'emploi aux tisserands réformés.
+
+Puis le presbitère, maison de la famille de Vincent, où il a véçu partiellement entre la fin de l’année 1883, après son séjour dans la Drenthe, et la fin de l’année 1885, moment où il part pour Anvers.
+
+En face de ces deux maisons se situe le Van Vogh Village museum. Nous y entrons tout en sachant que nous le visiterons que demain. Nous y rencontrons un guide avec lequel nous parlons de Vincent.
 
 ![Statue de Vincent Van Gogh réalisé par le sculpteur Klaas van Rosmalen (1926-2008) - Crédit photo : Jan Weijers pour Wikipédia](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/Nuenen_Standbeeld_Vincent_van_Gogh_Klaas_van_Rosmalen.jpg)
 
