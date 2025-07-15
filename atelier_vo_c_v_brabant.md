@@ -110,9 +110,12 @@ La découverte de Nuenen, nous fait oublier cette matinée pleine déconvenues. 
 [Statue de Vincent Van Gogh réalisé par le sculpteur Klaas van Rosmalen (1926-2008) - Crédit photo : Jan Weijers pour Wikipédia](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/Nuenen_Standbeeld_Vincent_van_Gogh_Klaas_van_Rosmalen.jpg)
 
 
-La statue de Vincent Van Gogh à Nuenen, installée dans le parc central de la ville, a été réalisée par le sculpteur néerlandais [Klaas van Rosmalen](https://nl.wikipedia.org/wiki/Klaas_van_Rosmalen). Elle a été inaugurée le 30 mars 1984, à l’occasion du centenaire de son séjour à Nuenen de 1883 à 1885 .
+La statue de Vincent Van Gogh à Nuenen, installée dans le parc central de la ville, a été réalisée par le sculpteur néerlandais [Klaas van Rosmalen](https://nl.wikipedia.org/wiki/Klaas_van_Rosmalen). Elle a été inaugurée le 30 mars 1984, à l’occasion du centenaire de son séjour à Nuenen de 1883 à 1885. Klaas van Rosmalen a choisi de représenter Van Gogh dans une posture naturelle, s’inspirant d’un de ses autoportraits : coiffé d’un chapeau gris, carnet de croquis sous le bras, comme s’il parcourait les paysages brabançons à la recherche d’inspiration. Voici le tableau de Vincent qui a pû inspiré Klaas van Rosmalen :
 
-Klaas van Rosmalen a choisi de représenter Van Gogh dans une posture naturelle, s’inspirant d’un de ses autoportraits : coiffé d’un chapeau gris, carnet de croquis sous le bras, comme s’il parcourait les paysages brabançons à la recherche d’inspiration .
+![Vincent Van Gogh (1853-1890) - Autoportrait au chapeau de feutre gris (1887) - Amsterdam Van Gogh museum - Crédit photo : BotMultichill pour le musée Van Gogh](https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Zelfportret_met_grijze_vilthoed_-_s0016V1962_-_Van_Gogh_Museum.jpg/800px-Zelfportret_met_grijze_vilthoed_-_s0016V1962_-_Van_Gogh_Museum.jpg)
+
+[Vincent Van Gogh (1853-1890) - Autoportrait au chapeau de feutre gris (1887) - Amsterdam Van Gogh museum - Crédit photo : BotMultichill pour le musée Van Gogh](https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Zelfportret_met_grijze_vilthoed_-_s0016V1962_-_Van_Gogh_Museum.jpg/800px-Zelfportret_met_grijze_vilthoed_-_s0016V1962_-_Van_Gogh_Museum.jpg)
+
 
 # 31 mai 2025 - Vélo – Nuenen – Van Gogh village museum
 Gwenola n’est pas suffisamment remise de sa chute et elle préfère me laisser aller seul au [Nuenen Van Village museum](https://www.holland.com/fr/tourisme/laissez-vous-inspirer/en-ce-moment/van-gogh/le-musee-van-gogh-village-a-nuenen). À mon arrivée à Nuenen, en vélo, j’explore les alentours, en particulier, la chapelle où son père a prêché et la chaumière.  Le musée reconstitue plusieurs choses de la vie de Vincent et de son œuvre, en particulier la nature, les paysans, les tisserands, les visages, les ambiances, les odeurs des
