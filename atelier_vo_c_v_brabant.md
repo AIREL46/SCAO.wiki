@@ -103,7 +103,7 @@ La location des vélos électriques est une étape pénible car le vendeur se mo
 
 La présentation de ma carte de banque ne le convainc pas et il exige du cash. En plus, je ne comprends pas la signification de ID card. Il m’aurait dit, passeport ou identity card, j’aurais compris. Gwenola insiste pour s’occuper d'aller à la billetterie, j’ai peur qu’elle se perde, elle y vas quand même. Une bonne heure est finalement consacrée à résoudre le problème. Après un parcours compliqué vers Nuenen, Gwenola chute de son vélo, ses blessures sont superficielles mais gênantes,un doigt est enflé et son genoux est égratigné. Avec de l’aide, elle remonte sur le vélo. 
 
-La découverte de [Nuenen](https://fr.wikipedia.org/wiki/Nuenen), nous fait oublier cette matinée pleine de déconvenues. Le centre historique débute par une place triangulaire, le Park, et se prolonge par le Berg.
+La découverte de [Nuenen](https://fr.wikipedia.org/wiki/Nuenen), nous fait oublier cette matinée pleine de déconvenues. Le centre historique débute par une place triangulaire, le "Park", et se prolonge par le Berg. Le tableau le plus important de Vincent créé à Nuenen en 1885 est "Les mangeurs de pommes de terre". Dans ce parc, un hommage lui est rendu par le sculpteur néerlandais Peter Nagelkerke par son oeuvre inspiré du tableau :
 
 ![Peter Nagelkerke (né le 20 septembre 1942) - D'après Les mangeurs de pommes de terre de Vincent Van Gogh - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/mangeurs_de_pdt.jpg)
 
