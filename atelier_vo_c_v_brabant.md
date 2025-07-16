@@ -103,7 +103,7 @@ La location des vélos électriques est une étape pénible car le vendeur se mo
 
 La présentation de ma carte de banque ne le convainc pas et il exige du cash. En plus, je ne comprends pas la signification de ID card. Il m’aurait dit, passeport ou identity card, j’aurais compris. Gwenola insiste pour s’occuper d'aller à la billetterie, j’ai peur qu’elle se perde, elle y vas quand même. Une bonne heure est finalement consacrée à résoudre le problème. Après un parcours compliqué vers Nuenen, Gwenola chute de son vélo, ses blessures sont superficielles mais gênantes,un doigt est enflé et son genoux est égratigné. Avec de l’aide, elle remonte sur le vélo. 
 
-La découverte de [Nuenen](https://fr.wikipedia.org/wiki/Nuenen), nous fait oublier cette matinée pleine de déconvenues. 
+La découverte de [Nuenen](https://fr.wikipedia.org/wiki/Nuenen), nous fait oublier cette matinée pleine de déconvenues. Le centre historique débute par une place triangulaire, le Park, et se prolonge par le Berg.
 ![Statue de Vincent Van Gogh réalisé par le sculpteur Klaas van Rosmalen (1926-2008) - Crédit photo : Jan Weijers pour Wikipédia](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/Nuenen_Standbeeld_Vincent_van_Gogh_Klaas_van_Rosmalen.jpg)
 
 [Statue de Vincent Van Gogh réalisé par le sculpteur Klaas van Rosmalen (1926-2008) - Crédit photo : Jan Weijers pour Wikipédia](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/Nuenen_Standbeeld_Vincent_van_Gogh_Klaas_van_Rosmalen.jpg)
@@ -115,7 +115,7 @@ La statue de Vincent Van Gogh à Nuenen, installée dans le parc central de la v
 [Vincent Van Gogh (1853-1890) - Autoportrait au chapeau de feutre gris (1887) - Amsterdam Van Gogh museum - Crédit photo : BotMultichill pour le musée Van Gogh](https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Zelfportret_met_grijze_vilthoed_-_s0016V1962_-_Van_Gogh_Museum.jpg/800px-Zelfportret_met_grijze_vilthoed_-_s0016V1962_-_Van_Gogh_Museum.jpg)
 
 
-Ensuite, nous découvrons la maison Nuen Ville, propriété de la famille Begemann dont la fille Margot (1841-1907) fut l’amoureuse de Vincent. elle est la fille du pasteur réformé [Willem Lodewijk Begemann](https://nl.wikipedia.org/wiki/Willem_Begemann) (1804-1876) qui a précédé le père de Vincent dans cette fonction. Durant l'été 1884, Vincent et Margot eurent une liaison. La famille de Margot désapprouva leur projet de mariage. La tentative de suicide de Margot (avec de la strychnine) donna un tournant dramatique à leur relation.
+Ensuite, en parcourant le Berg, nous découvrons la maison Nuen Ville, propriété de la famille Begemann dont la fille Margot (1841-1907) fut l’amoureuse de Vincent. elle est la fille du pasteur réformé [Willem Lodewijk Begemann](https://nl.wikipedia.org/wiki/Willem_Begemann) (1804-1876) qui a précédé le père de Vincent dans cette fonction. Durant l'été 1884, Vincent et Margot eurent une liaison. La famille de Margot désapprouva leur projet de mariage. La tentative de suicide de Margot (avec de la strychnine) donna un tournant dramatique à leur relation.
 
 ![Statue de Margot Begemann ](https://upload.wikimedia.org/wikipedia/commons/f/f9/Margot_Begemann_Statue_in_Nuenen.jpg)
 
