@@ -118,19 +118,26 @@ Dans ce parc, un hommage lui est rendu par le sculpteur néerlandais Peter Nagel
 ![Peter Nagelkerke (né le 20 septembre 1942) - D'après Les mangeurs de pommes de terre de Vincent Van Gogh (détail) - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/mangeurs_de_pdt_detail.jpg)
 
 [Peter Nagelkerke (né le 20 septembre 1942) - D'après Les mangeurs de pommes de terre de Vincent Van Gogh (détail) - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/mangeurs_de_pdt_detail.jpg)
-
+Dans ce même parc, La statue de Vincent Van Gogh à Nuenen, a été réalisée par le sculpteur néerlandais [Klaas van Rosmalen](https://nl.wikipedia.org/wiki/Klaas_van_Rosmalen). Elle a été inaugurée le 30 mars 1984, à l’occasion du centenaire de son séjour à Nuenen de 1883 à 1885. Klaas van Rosmalen a choisi de représenter Van Gogh dans une posture naturelle, s’inspirant d’un de ses autoportraits : coiffé d’un chapeau gris, carnet de croquis sous le bras, comme s’il parcourait les paysages brabançons à la recherche d’inspiration.
 ![Statue de Vincent Van Gogh réalisé par le sculpteur Klaas van Rosmalen (1926-2008) - Crédit photo : Jan Weijers pour Wikipédia](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/Nuenen_Standbeeld_Vincent_van_Gogh_Klaas_van_Rosmalen.jpg)
 
 [Statue de Vincent Van Gogh réalisé par le sculpteur Klaas van Rosmalen (1926-2008) - Crédit photo : Jan Weijers pour Wikipédia](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/Nuenen_Standbeeld_Vincent_van_Gogh_Klaas_van_Rosmalen.jpg)
 
-La statue de Vincent Van Gogh à Nuenen, installée dans le parc central de la ville, a été réalisée par le sculpteur néerlandais [Klaas van Rosmalen](https://nl.wikipedia.org/wiki/Klaas_van_Rosmalen). Elle a été inaugurée le 30 mars 1984, à l’occasion du centenaire de son séjour à Nuenen de 1883 à 1885. Klaas van Rosmalen a choisi de représenter Van Gogh dans une posture naturelle, s’inspirant d’un de ses autoportraits : coiffé d’un chapeau gris, carnet de croquis sous le bras, comme s’il parcourait les paysages brabançons à la recherche d’inspiration. Voici le tableau de Vincent qui a pû inspiré Klaas van Rosmalen :
+Voici le tableau de Vincent qui a pû inspiré Klaas van Rosmalen :
 
 ![Vincent Van Gogh (1853-1890) - Autoportrait au chapeau de feutre gris (1887) - Amsterdam Van Gogh museum - Crédit photo : BotMultichill pour le musée Van Gogh](https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Zelfportret_met_grijze_vilthoed_-_s0016V1962_-_Van_Gogh_Museum.jpg/800px-Zelfportret_met_grijze_vilthoed_-_s0016V1962_-_Van_Gogh_Museum.jpg)
 
 [Vincent Van Gogh (1853-1890) - Autoportrait au chapeau de feutre gris (1887) - Amsterdam Van Gogh museum - Crédit photo : BotMultichill pour le musée Van Gogh](https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Zelfportret_met_grijze_vilthoed_-_s0016V1962_-_Van_Gogh_Museum.jpg/800px-Zelfportret_met_grijze_vilthoed_-_s0016V1962_-_Van_Gogh_Museum.jpg)
 
 
-Ensuite, en parcourant le Berg, nous découvrons la maison Nuen Ville, propriété de la famille Begemann dont la fille Margot (1841-1907) fut l’amoureuse de Vincent. elle est la fille du pasteur réformé [Willem Lodewijk Begemann](https://nl.wikipedia.org/wiki/Willem_Begemann) (1804-1876) qui a précédé le père de Vincent dans cette fonction. Durant l'été 1884, Vincent et Margot eurent une liaison. La famille de Margot désapprouva leur projet de mariage. La tentative de suicide de Margot (avec de la strychnine) donna un tournant dramatique à leur relation.
+Ensuite, en parcourant le Berg, nous découvrons la maison Nuen Ville, propriété de la famille Begemann dont la fille Margot (1841-1907) fut l’amoureuse de Vincent.
+
+![Nune Ville - Maison de la famille Begemann](https://assets.plaece.nl/thumb/lj8mtatoT6paNEjJo7oEYatNy2eYUZpsUw0-6JURUzw/resizing_type:fit/width:1900/height:0/gravity:sm/enlarge:0/aHR0cHM6Ly9hc3NldHMucGxhZWNlLm5sL29kcC12aXNpdGJyYWJhbnQvaW1hZ2UvMDEtbGFyZ2VfNzY2NjE1ODY1LmpwZWc.webp)
+
+[Nune Ville - Maison de la famille Begemann](https://assets.plaece.nl/thumb/lj8mtatoT6paNEjJo7oEYatNy2eYUZpsUw0-6JURUzw/resizing_type:fit/width:1900/height:0/gravity:sm/enlarge:0/aHR0cHM6Ly9hc3NldHMucGxhZWNlLm5sL29kcC12aXNpdGJyYWJhbnQvaW1hZ2UvMDEtbGFyZ2VfNzY2NjE1ODY1LmpwZWc.webp)
+
+Margot est la fille du pasteur réformé [Willem Lodewijk Begemann](http
+Margot est la fille du pasteur réformé [Willem Lodewijk Begemann](https://nl.wikipedia.org/wiki/Willem_Begemann) (1804-1876) qui a précédé le père de Vincent dans cette fonction. Durant l'été 1884, Vincent et Margot eurent une liaison. La famille de Margot désapprouva leur projet de mariage. La tentative de suicide de Margot (avec de la strychnine) donna un tournant dramatique à leur relation.
 
 ![Statue de Margot Begemann ](https://upload.wikimedia.org/wikipedia/commons/f/f9/Margot_Begemann_Statue_in_Nuenen.jpg)
 
