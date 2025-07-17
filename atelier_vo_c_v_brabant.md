@@ -130,7 +130,7 @@ Voici le tableau de Vincent qui a pû inspiré Klaas van Rosmalen :
 [Vincent Van Gogh (1853-1890) - Autoportrait au chapeau de feutre gris (1887) - Amsterdam Van Gogh museum - Crédit photo : BotMultichill pour le musée Van Gogh](https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Zelfportret_met_grijze_vilthoed_-_s0016V1962_-_Van_Gogh_Museum.jpg/800px-Zelfportret_met_grijze_vilthoed_-_s0016V1962_-_Van_Gogh_Museum.jpg)
 
 
-Ensuite, en parcourant le Berg, nous découvrons la maison Nuen Ville, propriété de la famille Begemann dont la fille Margot (1841-1907) fut l’amoureuse de Vincent.
+Ensuite, en parcourant le Berg, nous découvrons la maison [Nune Ville](https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.visitbrabant.com/fr/emplacements/2540828340/salon-nune-ville&ved=2ahUKEwjGpeLN3cOOAxXkTaQEHdg5BVMQFnoECBgQAQ&usg=AOvVaw17OA8c3kztxBtKpMHdBBW-), propriété de la famille Begemann dont la fille Margot (1841-1907) fut l’amoureuse de Vincent.
 
 ![Nune Ville - Maison de la famille Begemann](https://assets.plaece.nl/thumb/lj8mtatoT6paNEjJo7oEYatNy2eYUZpsUw0-6JURUzw/resizing_type:fit/width:1900/height:0/gravity:sm/enlarge:0/aHR0cHM6Ly9hc3NldHMucGxhZWNlLm5sL29kcC12aXNpdGJyYWJhbnQvaW1hZ2UvMDEtbGFyZ2VfNzY2NjE1ODY1LmpwZWc.webp)
 
