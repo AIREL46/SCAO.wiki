@@ -139,14 +139,22 @@ Ensuite, en parcourant le Berg, nous découvrons la maison [Nune Ville](https://
 
 Margot est la fille du pasteur réformé [Willem Lodewijk Begemann](https://nl.wikipedia.org/wiki/Willem_Begemann) (1804-1876) qui a précédé le père de Vincent dans cette fonction. Durant l'été 1884, Vincent et Margot eurent une liaison. La famille de Margot désapprouva leur projet de mariage. La tentative de suicide de Margot (avec de la strychnine) donna un tournant dramatique à leur relation.
 
-![Statue de Margot Begemann ](https://upload.wikimedia.org/wikipedia/commons/f/f9/Margot_Begemann_Statue_in_Nuenen.jpg)
+![Peter Nagelkerke (né le 20 septembre 1942) -  Buste de Margot Begemann (2016)](https://upload.wikimedia.org/wikipedia/commons/f/f9/Margot_Begemann_Statue_in_Nuenen.jpg)
 
-[Statue de Margot Begemann ](https://upload.wikimedia.org/wikipedia/commons/f/f9/Margot_Begemann_Statue_in_Nuenen.jpg)
+[Peter Nagelkerke (né le 20 septembre 1942) -  Buste de Margot Begemann ](https://upload.wikimedia.org/wikipedia/commons/f/f9/Margot_Begemann_Statue_in_Nuenen.jpg)
 
 En 1845, Begemann ouvrit une manufacture de lin et de [damas](https://fr.wikipedia.org/wiki/Damas_(tissu)) à Nuenen. Son objectif était de fournir de l'emploi aux tisserands réformés. Le musée de Nuenen montre un métier à tisser (ajouter photo).
 
-Puis le presbytère, maison de la famille de Vincent, où il a véçu partiellement entre la fin de l’année 1883, après son séjour dans la Drenthe, et la fin de l’année 1885, moment où il part pour Anvers (ajouter photo du presbytère).
-![Presbytère](https://assets.plaece.nl/thumb/p2fsfkqZculW28E68L532nsGB25wdqies5rdRG2WCVk/resizing_type:fit/width:1280/height:0/gravity:sm/enlarge:0/aHR0cHM6Ly9hc3NldHMucGxhZWNlLm5sL2t1bWEtdmFuZ29naC91cGxvYWRzL21lZGlhLzVhYThlODFlODg2OTQvZGUtcGFzdG9yaWUtdmFuLW51ZW5lbi12b29ya2FudC0yLTEtdmFuLTEtc2l0ZS5qcGc.webp)
+![Métier à tisser - Source : Van Gogh Village Museum Nuenen - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/metier_a_tisser.jpg)
+
+[Métier à tisser - Source : Van Gogh Village Museum Nuenen - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/metier_a_tisser.jpg)
+
+Puis le presbytère, maison de la famille de Vincent, où il a véçu partiellement entre la fin de l’année 1883, après son séjour dans la Drenthe, et la fin de l’année 1885, moment où il part pour Anvers.
+
+![Presbytère de Nuenen où la famille du père de Vincent vécue entre 1882 et 1885](https://assets.plaece.nl/thumb/p2fsfkqZculW28E68L532nsGB25wdqies5rdRG2WCVk/resizing_type:fit/width:1280/height:0/gravity:sm/enlarge:0/aHR0cHM6Ly9hc3NldHMucGxhZWNlLm5sL2t1bWEtdmFuZ29naC91cGxvYWRzL21lZGlhLzVhYThlODFlODg2OTQvZGUtcGFzdG9yaWUtdmFuLW51ZW5lbi12b29ya2FudC0yLTEtdmFuLTEtc2l0ZS5qcGc.webp)
+
+[Presbytère de Nuenen où la famille du père de Vincent vécue entre 1882 et 1885](https://assets.plaece.nl/thumb/p2fsfkqZculW28E68L532nsGB25wdqies5rdRG2WCVk/resizing_type:fit/width:1280/height:0/gravity:sm/enlarge:0/aHR0cHM6Ly9hc3NldHMucGxhZWNlLm5sL2t1bWEtdmFuZ29naC91cGxvYWRzL21lZGlhLzVhYThlODFlODg2OTQvZGUtcGFzdG9yaWUtdmFuLW51ZW5lbi12b29ya2FudC0yLTEtdmFuLTEtc2l0ZS5qcGc.webp)
+
 En face de ces deux maisons se situe le Van Vogh Village museum. Nous y entrons tout en sachant que nous le visiterons que demain. Nous y rencontrons un guide avec lequel nous parlons de Vincent.
 # 31 mai 2025 - Vélo – Nuenen – Van Gogh village museum
 Gwenola n’est pas suffisamment remise de sa chute et elle préfère me laisser aller seul au [Nuenen Van Village museum](https://www.holland.com/fr/tourisme/laissez-vous-inspirer/en-ce-moment/van-gogh/le-musee-van-gogh-village-a-nuenen). À mon arrivée à Nuenen, en vélo, j’explore les alentours, en particulier, la chapelle où son père a prêché et la chaumière.  Le musée reconstitue plusieurs choses de la vie de Vincent et de son œuvre, en particulier la nature, les paysans, les tisserands, les visages, les ambiances, les odeurs des
