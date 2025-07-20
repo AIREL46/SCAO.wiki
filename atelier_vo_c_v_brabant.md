@@ -155,7 +155,20 @@ Puis le presbytère, maison de la famille de Vincent, où il a véçu partiellem
 
 [Presbytère de Nuenen où la famille du père de Vincent vécue entre 1882 et 1885](https://assets.plaece.nl/thumb/p2fsfkqZculW28E68L532nsGB25wdqies5rdRG2WCVk/resizing_type:fit/width:1280/height:0/gravity:sm/enlarge:0/aHR0cHM6Ly9hc3NldHMucGxhZWNlLm5sL2t1bWEtdmFuZ29naC91cGxvYWRzL21lZGlhLzVhYThlODFlODg2OTQvZGUtcGFzdG9yaWUtdmFuLW51ZW5lbi12b29ya2FudC0yLTEtdmFuLTEtc2l0ZS5qcGc.webp)
 
-En face de ces deux maisons se situe le Van Vogh Village museum. Nous y entrons tout en sachant que nous le visiterons que demain. Nous y rencontrons un guide avec lequel nous parlons de Vincent.
+![Peter Nagelkerke (né le 20 septembre 1942) -  Buste de Anna Cornélia van Gogh - La mère de Vincent - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/nuenen_buste_anna_cornelia_van_gogh.jpg)
+
+[Peter Nagelkerke (né le 20 septembre 1942) -  Buste de Anna Cornélia van Gogh - La mère de Vincent - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/nuenen_buste_anna_cornelia_van_gogh.jpg)
+
+![Annexe du Presbytère - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/nuenen_presbytere_annexe.jpg)
+
+[Annexe du Presbytère - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/nuenen_presbytere_annexe.jpg)
+
+En face de ces deux maisons se situe le [Van Vogh Village museum](https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.vangoghvillagenuenen.nl/en&ved=2ahUKEwisntT4pMuOAxX9VqQEHVeTLnAQFnoECFQQAQ&usg=AOvVaw3eiWgFmo0XNkzPIoglSyoh). Nous y entrons tout en sachant que nous le visiterons que demain. Nous y rencontrons un guide avec lequel nous parlons de Vincent.
+
+![Guide du Van Vogh Village museum - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/nuenen_guide_musee.jpg)
+
+[Guide du Van Vogh Village museum - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/nuenen_guide_musee.jpg)
+
 # 31 mai 2025 - Vélo – Nuenen – Van Gogh village museum
 Gwenola n’est pas suffisamment remise de sa chute et elle préfère me laisser aller seul au [Nuenen Van Village museum](https://www.holland.com/fr/tourisme/laissez-vous-inspirer/en-ce-moment/van-gogh/le-musee-van-gogh-village-a-nuenen). À mon arrivée à Nuenen, en vélo, j’explore les alentours, en particulier, la chapelle où son père a prêché et la chaumière.  Le musée reconstitue plusieurs choses de la vie de Vincent et de son œuvre, en particulier la nature, les paysans, les tisserands, les visages, les ambiances, les odeurs des
 pommes de terre. Vincent observe, regarde, enregistre puis entre dans un processus créatif en en respectant les différentes étapes tapes : croquis. esquisse, étude, etc. Il reproduit ce qu’il voit en y insérant ses sentiments, les ambiances, les odeurs. Il a un don qui lui permet de communiquer ses sentiments par l’intermédiaire de son œuvre. Regarder ses tableaux permet de vivre ce qu’il a véçu. Son langage est d’une grande précision. L’interprétation de son œuvre est éternelle. Ce don, en comparaison à la musique, est comme avoir l’oreille absolue. Il donne l’impression que rien ne lui échappe et que tout son ressenti est intégré dans son oeuvre.
