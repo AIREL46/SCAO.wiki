@@ -120,6 +120,7 @@ Dans ce parc, un hommage lui est rendu par le sculpteur néerlandais Peter Nagel
 [Peter Nagelkerke (né le 20 septembre 1942) - D'après Les mangeurs de pommes de terre de Vincent Van Gogh (détail) - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/mangeurs_de_pdt_detail.jpg)
 
 Dans ce même parc, la statue de Vincent Van Gogh à Nuenen, a été réalisée par le sculpteur néerlandais [Klaas van Rosmalen](https://nl.wikipedia.org/wiki/Klaas_van_Rosmalen). Elle a été inaugurée le 30 mars 1984, à l’occasion du centenaire de son séjour à Nuenen de 1883 à 1885. Klaas van Rosmalen a choisi de représenter Van Gogh dans une posture naturelle, s’inspirant d’un de ses autoportraits : coiffé d’un chapeau gris, carnet de croquis sous le bras, comme s’il parcourait les paysages brabançons à la recherche d’inspiration.
+
 ![Statue de Vincent Van Gogh réalisé par le sculpteur Klaas van Rosmalen (1926-2008) - Crédit photo : Jan Weijers pour Wikipédia](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/Nuenen_Standbeeld_Vincent_van_Gogh_Klaas_van_Rosmalen.jpg)
 
 [Statue de Vincent Van Gogh réalisé par le sculpteur Klaas van Rosmalen (1926-2008) - Crédit photo : Jan Weijers pour Wikipédia](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/Nuenen_Standbeeld_Vincent_van_Gogh_Klaas_van_Rosmalen.jpg)
@@ -137,13 +138,13 @@ Ensuite, en parcourant le Berg, nous découvrons la maison [Nune Ville](https://
 
 [Nune Ville - Maison de la famille Begemann](https://assets.plaece.nl/thumb/lj8mtatoT6paNEjJo7oEYatNy2eYUZpsUw0-6JURUzw/resizing_type:fit/width:1900/height:0/gravity:sm/enlarge:0/aHR0cHM6Ly9hc3NldHMucGxhZWNlLm5sL29kcC12aXNpdGJyYWJhbnQvaW1hZ2UvMDEtbGFyZ2VfNzY2NjE1ODY1LmpwZWc.webp)
 
-Margot est la fille du pasteur réformé [Willem Lodewijk Begemann](https://nl.wikipedia.org/wiki/Willem_Begemann) (1804-1876) qui a précédé le père de Vincent dans cette fonction. Durant l'été 1884, Vincent et Margot eurent une liaison. La famille de Margot désapprouva leur projet de mariage. La tentative de suicide de Margot (avec de la strychnine) donna un tournant dramatique à leur relation.
+Margot Begemann (1841-1907) est la fille du pasteur réformé [Willem Lodewijk Begemann](https://nl.wikipedia.org/wiki/Willem_Begemann) (1804-1876) qui a précédé le père de Vincent dans cette fonction. Durant l'été 1884, Vincent et Margot, lui quatorze ans plus jeune qu'elle, eurent une liaison. La famille de Margot désapprouva leur projet de mariage. La tentative de suicide de Margot (avec de la strychnine) donna un tournant dramatique à leur relation.
 
-![Peter Nagelkerke (né le 20 septembre 1942) -  Buste de Margot Begemann (2016)](https://upload.wikimedia.org/wikipedia/commons/f/f9/Margot_Begemann_Statue_in_Nuenen.jpg)
+![Peter Nagelkerke (né le 20 septembre 1942) -  Buste de Margot Begemann (2016) - Crédit photo : Daan0416 pour Wikipédia](https://upload.wikimedia.org/wikipedia/commons/f/f9/Margot_Begemann_Statue_in_Nuenen.jpg)
 
-[Peter Nagelkerke (né le 20 septembre 1942) -  Buste de Margot Begemann ](https://upload.wikimedia.org/wikipedia/commons/f/f9/Margot_Begemann_Statue_in_Nuenen.jpg)
+[Peter Nagelkerke (né le 20 septembre 1942) -  Buste de Margot Begemann (2016) - Crédit photo : Daan0416 pour Wikipédia](https://upload.wikimedia.org/wikipedia/commons/f/f9/Margot_Begemann_Statue_in_Nuenen.jpg)
 
-En 1845, Begemann ouvrit une manufacture de lin et de [damas](https://fr.wikipedia.org/wiki/Damas_(tissu)) à Nuenen. Son objectif était de fournir de l'emploi aux tisserands réformés. Le musée de Nuenen montre un métier à tisser (ajouter photo).
+En 1845, Begemann ouvrit une manufacture de lin et de [damas](https://fr.wikipedia.org/wiki/Damas_(tissu)) à Nuenen. Son objectif était de fournir de l'emploi aux tisserands réformés. Le musée de Nuenen montre un métier à tisser.
 
 ![Métier à tisser - Source : Van Gogh Village Museum Nuenen - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/metier_a_tisser.jpg)
 
