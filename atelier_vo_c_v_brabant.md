@@ -138,7 +138,7 @@ Ensuite, en parcourant le Berg, nous découvrons la maison [Nune Ville](https://
 
 [Nune Ville - Maison de la famille Begemann](https://assets.plaece.nl/thumb/lj8mtatoT6paNEjJo7oEYatNy2eYUZpsUw0-6JURUzw/resizing_type:fit/width:1900/height:0/gravity:sm/enlarge:0/aHR0cHM6Ly9hc3NldHMucGxhZWNlLm5sL29kcC12aXNpdGJyYWJhbnQvaW1hZ2UvMDEtbGFyZ2VfNzY2NjE1ODY1LmpwZWc.webp)
 
-Margot Begemann (1841-1907) est la fille du pasteur réformé [Willem Lodewijk Begemann](https://nl.wikipedia.org/wiki/Willem_Begemann) (1804-1876) qui a précédé le père de Vincent dans cette fonction. Durant l'été 1884, Vincent et Margot, lui quatorze ans plus jeune qu'elle, eurent une liaison. La famille de Margot désapprouva leur projet de mariage. La tentative de suicide de Margot (avec de la strychnine) donna un tournant dramatique à leur relation.
+Margot Begemann (1841-1907) est la fille du pasteur réformé [Willem Lodewijk Begemann](https://nl.wikipedia.org/wiki/Willem_Begemann) (1804-1876) qui a précédé le père de Vincent dans cette fonction. Durant l'été 1884, Vincent et Margot, lui douze ans plus jeune qu'elle, eurent une liaison. La famille de Margot désapprouva leur projet de mariage. La tentative de suicide de Margot (avec de la strychnine) donna un tournant dramatique à leur relation.
 
 ![Peter Nagelkerke (né le 20 septembre 1942) -  Buste de Margot Begemann (2016) - Crédit photo : Daan0416 pour Wikipédia](https://upload.wikimedia.org/wikipedia/commons/f/f9/Margot_Begemann_Statue_in_Nuenen.jpg)
 
