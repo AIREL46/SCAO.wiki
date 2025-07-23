@@ -199,7 +199,11 @@ Hanneke et Ann sont arrivés en fin de matinée. Nous sommes allés à la pharma
 [Abbaye Notre-Dame de Saint-Benoît d'Achel - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/abbaye.jpg)
 
 Nous nous sommes ensuite promenés au [Château de Heeze](https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Heeze).
-![Château de Heeze](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/kastel_heeze.jpg)
+
+![Château de Heeze - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/kastel_heeze.jpg)
+
+[Château de Heeze - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/kastel_heeze.jpg)
+
 Et en final, nous avons rejoins notre studio à Eindhoven pour boire le Champagne et y terminer agréablement la journée.
 ## 02 juin 2025 - Amsterdam Van Gogh museum 
 ### Exposition Anselm Kiefer (1945)
