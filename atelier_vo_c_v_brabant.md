@@ -237,13 +237,13 @@ Les tableaux sont gigantesques, quand on connaît l’œuvre de Vincent, on pén
 
 [Anselm Kiefer (1945) - Sol invictus (détail) (1995) - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/anselm_kiefer_3.jpg)
 
-![Anselm Kiefer (1945) - Non identifié (détails) - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/anselm_kiefer_4.jpg)
+![Anselm Kiefer (1945) - Une gamine - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/anselm_kiefer_4.jpg)
 
-[Anselm Kiefer (1945) - Non identifié (détails) - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/anselm_kiefer_4.jpg)
+[Anselm Kiefer (1945) - Une gamine - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/anselm_kiefer_4.jpg)
 
-![Anselm Kiefer (1945) -  - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/anselm_kiefer_5.jpg)
+![Anselm Kiefer (1945) - Non identifié (détails) - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/anselm_kiefer_5.jpg)
 
-[Anselm Kiefer (1945) -  - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/anselm_kiefer_5.jpg)
+[Anselm Kiefer (1945) - Non identifié (détails) - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/anselm_kiefer_5.jpg)
 
 ## 03 juin 2025 - Philips Museum
 La visite du [Philips Museum Evoluon](https://en.wikipedia.org/wiki/Evoluon) attire mon attention sur l’évolution technologique de 👍 
