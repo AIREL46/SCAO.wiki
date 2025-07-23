@@ -225,25 +225,25 @@ Van Gogh a toujours été une source d'inspiration importante pour Kiefer. À di
 ### La visite de l’exposition Kiefer 
 Les tableaux sont gigantesques, quand on connaît l’œuvre de Vincent, on pénétre instantanément dans celle Kiefer. Rester toute une nuit devant de tels tableaux me semble vraiement envisageable !
 
-Photo 1
+![Anselm Kiefer (1945) - Field of cloth of gold (2019-2020) - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/anselm_kiefer_1.jpg)
 
-![Anselm Kiefer (1945) -  - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/anselm_kiefer_1.jpg)
+[Anselm Kiefer (1945) - Field of cloth of gold (2019-2020) - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/anselm_kiefer_1.jpg)
 
-Photo 2
+![Anselm Kiefer (1945) - The seven bowls of wrath (2019-2020) - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/anselm_kiefer_2.jpg)
 
-![Anselm Kiefer (1945) -  - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/anselm_kiefer_2.jpg)
+[Anselm Kiefer (1945) - The seven bowls of wrath (2019-2020) - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/anselm_kiefer_2.jpg)
 
-Photo 3
+![Anselm Kiefer (1945) - Non identifié - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/anselm_kiefer_3.jpg)
 
-![Anselm Kiefer (1945) -  - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/anselm_kiefer_3.jpg)
+[Anselm Kiefer (1945) - Non identifié - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/anselm_kiefer_3.jpg)
 
-Photo 4
+![Anselm Kiefer (1945) - Non identifié (détails) - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/anselm_kiefer_4.jpg)
 
-![Anselm Kiefer (1945) -  - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/anselm_kiefer_4.jpg)
-
-Photo 5
+[Anselm Kiefer (1945) - Non identifié (détails) - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/anselm_kiefer_4.jpg)
 
 ![Anselm Kiefer (1945) -  - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/anselm_kiefer_5.jpg)
+
+[Anselm Kiefer (1945) -  - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/anselm_kiefer_5.jpg)
 
 ## 03 juin 2025 - Philips Museum
 La visite du [Philips Museum Evoluon](https://en.wikipedia.org/wiki/Evoluon) attire mon attention sur l’évolution technologique de 👍 
