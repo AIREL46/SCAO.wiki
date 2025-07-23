@@ -229,29 +229,25 @@ Photo 1
 
 ![Anselm Kiefer (1945) -  - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/anselm_kiefer_1.jpg)
 
-Photo 1
-
-![Anselm Kiefer (1945) -  - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/anselm_kiefer_1.jpg)
-
 Photo 2
 
-![Anselm Kiefer (1945) -  - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/anselm_kiefer_2.jpg)
+![Anselm Kiefer (1945) -  - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/ansel_kiefer_2.jpg)
 
 Photo 3
 
-![Anselm Kiefer (1945) -  - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/anselm_kiefer_3.jpg)
+![Anselm Kiefer (1945) -  - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/ansel_kiefer_3.jpg)
 
 Photo 4
 
-![Anselm Kiefer (1945) -  - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/anselm_kiefer_4.jpg)
+![Anselm Kiefer (1945) -  - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/ansel_kiefer_4.jpg)
 
 Photo 5
 
-![Anselm Kiefer (1945) -  - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/anselm_kiefer_5.jpg)
+![Anselm Kiefer (1945) -  - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/ansel_kiefer_5.jpg)
 
 Photo 6
 
-![Anselm Kiefer (1945) -  - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/anselm_kiefer_6.jpg)
+![Anselm Kiefer (1945) -  - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/ansel_kiefer_6.jpg)
 
 
 ## 03 juin 2025 - Philips Museum
