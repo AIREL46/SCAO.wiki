@@ -188,7 +188,19 @@ A l'issue de mon périple solitaire à Nuenen, je rentre tôt à Eindhoven pour 
 
 Après les premiers diagnostics, elle est emmenée pour faire plusieurs radios : de l’épaule gauche, du bras gauche. Une doctoresse intervient. Elle test les différents membres. Une radio supplémentaire est réalisée au niveau du pouce droit atteint lors de la première chute. L’accueil dans cet hôpital est excellent. Une dame m’a même proposée quelque chose à manger. Je lui ai juste demandé un verre d’eau. Le diagnostic final est une cassure de l’épaule gauche. Une ordonnance sévère de médicaments (paracétamol et morphine) est établie par la doctoresse. Le but est de calmer la douleur.
 ## 01 juin 2025 - Hanneke 
-Hanneke et Ann sont arrivés en fin de matinée. Nous sommes allés à la pharmacie de l’hôpital Ste Catherine pour y acheter les médicaments. Nous avons ensuite rejoint l’abbaye bénédictine située à la frontière entre les Pays-Bas et la Belgique pour y déjeuner. Nous nous sommes ensuite promenés. Et en final, nous avons rejoins notre studio à Eindhoven pour boire le Champagne et y terminer agréablement la journée.
+Hanneke et Ann sont arrivés en fin de matinée. Nous sommes allés à la pharmacie de l’hôpital Ste Catherine pour y acheter les médicaments. Nous avons ensuite rejoint l’abbaye bénédictine [Notre-Dame de Saint-Benoît d'Achel](https://fr.wikipedia.org/wiki/Abbaye_Notre-Dame_de_Saint-Beno%C3%AEt_d%27Achel) située à la frontière entre les Pays-Bas et la Belgique pour y déjeuner.
+
+![Frontière entre les Pays-Bas et la Belgique - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/nl_be.jpg)
+
+[Frontière entre les Pays-Bas et la Belgique - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/nl_be.jpg)
+
+![Abbaye Notre-Dame de Saint-Benoît d'Achel - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/abbaye.jpg)
+
+[Abbaye Notre-Dame de Saint-Benoît d'Achel - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/abbaye.jpg)
+
+Nous nous sommes ensuite promenés au [Château de Heeze](https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Heeze).
+![Château de Heeze](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/kastel_heeze.jpg)
+Et en final, nous avons rejoins notre studio à Eindhoven pour boire le Champagne et y terminer agréablement la journée.
 ## 02 juin 2025 - Amsterdam Van Gogh museum 
 ### Exposition Anselm Kiefer (1945)
 ![Anselm Kiefer (1945) - Photo: Waltraud Forelli](https://www.vangoghmuseum.nl/assets/b9f507d5-5a29-4eb6-bc47-2453cb79c151?w=2000&format=webp&c=cea4f63ff98c653cc63f18e773a5da60f9121e376fc6f123352c2df89b6c13f6)
