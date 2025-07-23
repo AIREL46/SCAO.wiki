@@ -233,9 +233,9 @@ Les tableaux sont gigantesques, quand on connaît l’œuvre de Vincent, on pén
 
 [Anselm Kiefer (1945) - The seven bowls of wrath (2019-2020) - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/anselm_kiefer_2.jpg)
 
-![Anselm Kiefer (1945) - Non identifié - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/anselm_kiefer_3.jpg)
+![Anselm Kiefer (1945) - Sol invictus (détail) (1995) - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/anselm_kiefer_3.jpg)
 
-[Anselm Kiefer (1945) - Non identifié - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/anselm_kiefer_3.jpg)
+[Anselm Kiefer (1945) - Sol invictus (détail) (1995) - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/anselm_kiefer_3.jpg)
 
 ![Anselm Kiefer (1945) - Non identifié (détails) - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/anselm_kiefer_4.jpg)
 
