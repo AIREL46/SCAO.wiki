@@ -84,8 +84,18 @@ C’est à Zundert, que les parents de Vincent s’établissent à  l’issue de
 Lors de la visite du 
 [Van Abbemuseum](https://en.wikipedia.org/wiki/Van_Abbemuseum) mon attention est attirée par 👍 
 * dans la salle dédiée aux œuvres de Picasso, une mediatrice qui vient spontanément vers moi pour me donner des explications 
-* Isaac Israëls (à ne pas confondre avec Joseph Israëls) pour son tableau "Danse javanaise"
-* [Constant Permeke]() pour son tableau "Le semeur", une carte parfumée permet d’apprécier l’odeur associée au tableau. Ce dernier point m’apparaît comme une évolution notable de l’accueil au sein du musée au même titre que le rôle de la mediatrice évoqué ci-dessus.
+* [Isaac Israëls](https://fr.wikipedia.org/wiki/Isaac_Isra%C3%ABls) (à ne pas confondre avec Joseph Israëls) pour son tableau "Danse javanaise"
+
+![Isaac Israëls (1865-1934) - Danse javanaise (ca. 1921-1922) - Abbe museum Eindhoven - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/danse_javanaise.jpg)
+
+[Isaac Israëls (1865-1934) - Danse javanaise (ca. 1921-1922) - Abbe museum Eindhoven - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/danse_javanaise.jpg)
+
+
+* [Constant Permeke](https://fr.wikipedia.org/wiki/Constant_Permeke) (1856-1952) pour son tableau "Le semeur", une carte parfumée permet d’apprécier l’odeur associée au tableau. Ce dernier point m’apparaît comme une évolution notable de l’accueil au sein du musée au même titre que le rôle de la mediatrice évoqué ci-dessus.
+
+![Constant Permeke (1856-1952) - Le semeur (1936) - Abbe museum Eindhoven - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/le_semeur.jpg)
+
+[Constant Permeke (1856-1952) - Le semeur (1936) - Abbe museum Eindhoven - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/le_semeur.jpg)
 
 ### Stadswandelpark
 Radiomonument, au-dessus de l'étang qui commémore la première connexion radiophonique avec les indes. 
