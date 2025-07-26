@@ -18,9 +18,13 @@ Grâce à l’acquisition de mon nouveau smartphone, offert par Gwenola pour mes
 ## Liens utiles :
 * [Design Academy Eindhoven](https://www.qwant.com/?client=brz-moz&q=eindhoven+design+academy&t=web)
 ## 27 mai 2025 - Trajet Saint-Molf -> Eindhoven
-![Terminus nord](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/terminus_nord.jpg)
+![Terminus nord] - Crédit photo : Régis Leruste(https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/terminus_nord.jpg)
 
-[Terminus nord](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/terminus_nord.jpg)
+[Terminus nord - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/terminus_nord.jpg)
+
+![Terminus nord - Détail du carrelage - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/terminus_nord_carrelage.jpg)
+
+[Terminus nord - Détail du carrelage - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/terminus_nord_carrelage.jpg)
 
 Gwenola et moi arrivons en gare d’Eindhoven vers 18 heures. L’étape ultime consiste à prendre le bus 11 ou le 17 pour rejoindre Floris, notre loueur airbnb. Après 15 minutes d’attente, nous montons dans le bus n°17. Gwenola demande au chauffeur du bus confirmation de notre destination. Au préalable, j’ai payé le trajet avec ma carte bancaire. Le chauffeur nous dissuade de rester dans ce bus car celui-ci selon lui n’est pas le bon. En désespoir de cause, nous rassemblons les bagages, quittons le bus et prenons un taxi. Nous apprendrons par la suite que le bus était bien le bon et que visiblement le chauffeur nous a embrouillé pour une raison que nous avons du mal à  expliquer.
 ## 28 mai 2025 - Zundert – Van Vogh huis
@@ -196,6 +200,10 @@ Gwenola n’est pas suffisamment remise de sa chute et elle préfère me laisser
 
 [Chaumière - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/chaumiere.jpg)
 
+![Van Gogh village museum - Source : Van Gogh village museum](https://assets.plaece.nl/thumb/RED2eM6LhkIJoHzvi0y2iXGfzKzjc-cRIFu5F3CUN8I/resizing_type:fit/width:1280/height:0/gravity:sm/enlarge:0/aHR0cHM6Ly9hc3NldHMucGxhZWNlLm5sL2t1bWEtdmFuZ29naC91cGxvYWRzL21lZGlhLzY2Y2NlMTNlN2JlYjkvdmFuLWdvZ2gtdmlsbGFnZS1udWVuZW4tZnZ3LWltZy03NzA5LmpwZWc.webp)
+
+[Van Gogh village museum - Source : Van Gogh village museum](https://assets.plaece.nl/thumb/RED2eM6LhkIJoHzvi0y2iXGfzKzjc-cRIFu5F3CUN8I/resizing_type:fit/width:1280/height:0/gravity:sm/enlarge:0/aHR0cHM6Ly9hc3NldHMucGxhZWNlLm5sL2t1bWEtdmFuZ29naC91cGxvYWRzL21lZGlhLzY2Y2NlMTNlN2JlYjkvdmFuLWdvZ2gtdmlsbGFnZS1udWVuZW4tZnZ3LWltZy03NzA5LmpwZWc.webp)
+
 Le musée reconstitue plusieurs choses de la vie de Vincent et de son œuvre, en particulier la nature, les paysans, les tisserands, les visages, les ambiances, les odeurs des
 pommes de terre. Vincent observe, regarde, enregistre puis entre dans un processus créatif en en respectant les différentes étapes : croquis. esquisse, étude, etc. Il reproduit ce qu’il voit en y insérant ses sentiments, les ambiances et les odeurs. Plutôt que par la parole, Vincent communique ses sentiments par l’intermédiaire de son œuvre. Regarder ses tableaux permet de vivre ce qu’il a véçu. Son langage est d’une grande précision. Cette qualité, en comparaison à la musique, est comme avoir l’oreille absolue. Il donne l’impression que rien ne lui échappe et que tout son ressenti est intégré dans son oeuvre.
 
@@ -271,7 +279,12 @@ Les tableaux sont gigantesques, quand on connaît l’œuvre de Vincent, on pén
 [Anselm Kiefer (1945) - Non identifié (détails) - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/anselm_kiefer_5.jpg)
 
 ## 03 juin 2025 - Philips Museum
-La visite du [Philips Museum Evoluon](https://en.wikipedia.org/wiki/Evoluon) attire mon attention sur l’évolution technologique de 👍 
+
+![Musée Philips - Source : Musée Philips - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/philips.jpg)
+
+[Musée Philips - Source : Musée Philips - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/philips.jpg)
+
+La visite du [Philips Museum Evoluon](https://en.wikipedia.org/wiki/Evoluon) attire mon attention sur l’évolution technologique de :
 * la lampe d’éclairage 
 * les tubes électroniques, les transistors, les circuits intégrés, les calculateurs, les microprocesseurs, jusqu'aux chips fabriqués par ASML (Advenced Semiconductor Matérials Lythography)
 * les ordinateurs, les micro-ordinateurs
