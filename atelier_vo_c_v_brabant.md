@@ -97,14 +97,19 @@ Lors de la visite du
 
 [Constant Permeke (1856-1952) - Le semeur (1936) - Abbe museum Eindhoven - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/le_semeur.jpg)
 
+[Café 100 W](https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://100watt.nl/&ved=2ahUKEwjOn52Y7dqOAxUSRaQEHQuSATkQFnoECEsQAQ&usg=AOvVaw3jDZjD8sZ9m2hDUB61Nteo)
+![Café 100 W - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/100w.jpg)
 ### Stadswandelpark
 Radiomonument, au-dessus de l'étang qui commémore la première connexion radiophonique avec les indes. 
 
 Le [Monument de la Radio](https://nl.wikipedia.org/wiki/Radiomonument) est une sculpture d'Eindhoven, conçue en 1936 par [Dirk Roosenburg](https://nl.wikipedia.org/wiki/Dirk_Roosenburg) et le sculpteur [Albert Termote](https://nl.wikipedia.org/wiki/Albert_Termote).
 
-La sculpture commémore la première liaison radio, PCJJ, établie par Philips entre les Pays-Bas et les Indes orientales néerlandaises le 11 mars 1927. L'émission radio est symbolisée par une femme qui crie, semblant se détacher horizontalement d'un globe à grande vitesse.[1] Elle tient une main devant elle comme une trompette sur sa bouche ouverte.[2] La sculpture mesure 5 mètres de haut et surplombe un étang en forme de cœur dans le Stadswandelpark.
+La sculpture commémore la première liaison radio, PCJJ, établie par Philips entre les Pays-Bas et les Indes orientales néerlandaises le 11 mars 1927. L'émission radio est symbolisée par une femme qui crie, semblant se détacher horizontalement d'un globe à grande vitesse. Elle tient une main devant elle comme une trompette sur sa bouche ouverte. La sculpture mesure 5 mètres de haut et surplombe un étang en forme de cœur dans le Stadswandelpark.
+![Albert Termote (1887-1978) - Sculpture du monument de la radio (1936) - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/onde_radio.jpg)
 
-La sculpture a été créée à la suite d'un concours organisé par l'Association catholique romaine de la radio d'Eindhoven pour un monument radiophonique. 55 candidatures ont été retenues. La sculpture « Semper Tangens » (Toujours en contact) a été déclarée lauréate par le jury en 1930 ; aucun deuxième ni troisième prix n'a été décerné.[3] Les dessins furent exposés en novembre 1933. La femme nue originale fut modifiée pour des raisons de décence et revêtue d'un pagne.[4] La statue fut inaugurée par la princesse Juliana le 28 novembre 1936.[5] Le même jour, le prince Bernhard posa la première pierre de l'observatoire Dr. A.F. Philips, situé à proximité. La statue fut inscrite au registre des monuments nationaux en 2001.[6]
+[Albert Termote (1887-1978) - Sculpture du monument de la radio (1936) - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/onde_radio.jpg)
+
+La sculpture a été créée à la suite d'un concours organisé par l'Association catholique romaine de la radio d'Eindhoven pour un monument radiophonique. 55 candidatures ont été retenues. La sculpture « Semper Tangens » (Toujours en contact) a été déclarée lauréate par le jury en 1930 ; aucun deuxième ni troisième prix n'a été décerné. Les dessins furent exposés en novembre 1933. La femme nue originale fut modifiée pour des raisons de décence et revêtue d'un pagne. La statue fut inaugurée par la princesse Juliana le 28 novembre 1936. Le même jour, le prince Bernhard posa la première pierre de l'observatoire Dr. A.F. Philips, situé à proximité. La statue fut inscrite au registre des monuments nationaux en 2001.[6]
 
 ## 30 mai 2025 - Vélo – Nuenen
 La location des vélos électriques est une étape pénible car le vendeur se montre exigeant et intransigeant. Malgré le paiement préalable du coût de la location, il demande 👍 
@@ -187,6 +192,10 @@ Gwenola n’est pas suffisamment remise de sa chute et elle préfère me laisser
 
 [Eglise réformée de Nuenen - Source : https://www.visitbrabant.com](https://assets.plaece.nl/thumb/6C22TJmGe1CE_8tQN6NBx9MFfaUNnQaCdIvpMKBLbhQ/resizing_type:fit/width:1900/height:0/gravity:sm/enlarge:0/aHR0cHM6Ly9hc3NldHMucGxhZWNlLm5sL29kcC12aXNpdGJyYWJhbnQvaW1hZ2UvMjAyMC1hcHJpbC1rZXJramVfODEwMTU5ODc0LmpwZWc.webp)
 
+![Chaumière - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/chaumiere.jpg)
+
+[Chaumière - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/chaumiere.jpg)
+
 Le musée reconstitue plusieurs choses de la vie de Vincent et de son œuvre, en particulier la nature, les paysans, les tisserands, les visages, les ambiances, les odeurs des
 pommes de terre. Vincent observe, regarde, enregistre puis entre dans un processus créatif en en respectant les différentes étapes : croquis. esquisse, étude, etc. Il reproduit ce qu’il voit en y insérant ses sentiments, les ambiances et les odeurs. Plutôt que par la parole, Vincent communique ses sentiments par l’intermédiaire de son œuvre. Regarder ses tableaux permet de vivre ce qu’il a véçu. Son langage est d’une grande précision. Cette qualité, en comparaison à la musique, est comme avoir l’oreille absolue. Il donne l’impression que rien ne lui échappe et que tout son ressenti est intégré dans son oeuvre.
 
@@ -198,7 +207,13 @@ A l'issue de mon périple solitaire à Nuenen, je rentre tôt à Eindhoven pour 
 
 Après les premiers diagnostics, elle est emmenée pour faire plusieurs radios : de l’épaule gauche, du bras gauche. Une doctoresse intervient. Elle test les différents membres. Une radio supplémentaire est réalisée au niveau du pouce droit atteint lors de la première chute. L’accueil dans cet hôpital est excellent. Une dame m’a même proposée quelque chose à manger. Je lui ai juste demandé un verre d’eau. Le diagnostic final est une cassure de l’épaule gauche. Une ordonnance sévère de médicaments (paracétamol et morphine) est établie par la doctoresse. Le but est de calmer la douleur.
 ## 01 juin 2025 - Hanneke 
-Hanneke et Ann sont arrivés en fin de matinée. Nous sommes allés à la pharmacie de l’hôpital Ste Catherine pour y acheter les médicaments. Nous avons ensuite rejoint l’abbaye bénédictine [Notre-Dame de Saint-Benoît d'Achel](https://fr.wikipedia.org/wiki/Abbaye_Notre-Dame_de_Saint-Beno%C3%AEt_d%27Achel) située à la frontière entre les Pays-Bas et la Belgique pour y déjeuner.
+Hanneke et Ann sont arrivés en fin de matinée. Nous sommes allés à la pharmacie de l’hôpital Ste Catherine pour y acheter les médicaments.
+
+![Pharmacie de l’hôpital Ste Catherine - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/pharmacie_hopital.jpg)
+
+[Pharmacie de l’hôpital Ste Catherine - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/pharmacie_hopital.jpg)
+
+Nous avons ensuite rejoint l’abbaye bénédictine [Notre-Dame de Saint-Benoît d'Achel](https://fr.wikipedia.org/wiki/Abbaye_Notre-Dame_de_Saint-Beno%C3%AEt_d%27Achel) située à la frontière entre les Pays-Bas et la Belgique pour y déjeuner.
 
 ![Frontière entre les Pays-Bas et la Belgique - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/nl_be.jpg)
 
