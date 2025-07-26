@@ -18,6 +18,7 @@ Grâce à l’acquisition de mon nouveau smartphone, offert par Gwenola pour mes
 ## Liens utiles :
 * [Design Academy Eindhoven](https://www.qwant.com/?client=brz-moz&q=eindhoven+design+academy&t=web)
 ## 27 mai 2025 - Trajet Saint-Molf -> Eindhoven
+
 ![Terminus nord] - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/terminus_nord.jpg)
 
 [Terminus nord - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/terminus_nord.jpg)
