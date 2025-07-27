@@ -4,7 +4,7 @@
 
 [Brabant septentrional - Source : Google map modifié par Régis Leruste avec le logiciel Inkscape](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/nord_brabant.png)
 
-Les quatre lieux d'affectation du père de Vincent, Théodorus Van Gogh dans le Brabant septentrional sont chronologiquement :
+En référence à la carte du Brabant septentrional représentée ci-dessus, les quatre lieux d'affectation du père de Vincent, Théodorus Van Gogh dans le Brabant septentrional sont chronologiquement :
 * en 1851 à Zundert, à l'issue de son mariage avec Anna Carbentus
 * en 1871 à Helvoirt
 * en 1875 à Etten-Leur
@@ -87,7 +87,7 @@ C’est à Zundert, que les parents de Vincent s’établissent à  l’issue de
 
 ## 29 mai 2025 - Van Abbe museum
 Lors de la visite du 
-[Van Abbemuseum](https://en.wikipedia.org/wiki/Van_Abbemuseum) mon attention est attirée par 👍 
+[Van Abbemuseum](https://en.wikipedia.org/wiki/Van_Abbemuseum) mon attention est attirée par : 
 * dans la salle dédiée aux œuvres de Picasso, une mediatrice qui vient spontanément vers moi pour me donner des explications 
 * [Isaac Israëls](https://fr.wikipedia.org/wiki/Isaac_Isra%C3%ABls) (à ne pas confondre avec Joseph Israëls) pour son tableau "Danse javanaise"
 
@@ -114,10 +114,10 @@ La sculpture commémore la première liaison radio, PCJJ, établie par Philips e
 
 [Albert Termote (1887-1978) - Sculpture du monument de la radio (1936) - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/onde_radio.jpg)
 
-La sculpture a été créée à la suite d'un concours organisé par l'Association catholique romaine de la radio d'Eindhoven pour un monument radiophonique. 55 candidatures ont été retenues. La sculpture « Semper Tangens » (Toujours en contact) a été déclarée lauréate par le jury en 1930 ; aucun deuxième ni troisième prix n'a été décerné. Les dessins furent exposés en novembre 1933. La femme nue originale fut modifiée pour des raisons de décence et revêtue d'un pagne. La statue fut inaugurée par la princesse Juliana le 28 novembre 1936. Le même jour, le prince Bernhard posa la première pierre de l'observatoire Dr. A.F. Philips, situé à proximité. La statue fut inscrite au registre des monuments nationaux en 2001.[6]
+La sculpture a été créée à la suite d'un concours organisé par l'Association catholique romaine de la radio d'Eindhoven pour un monument radiophonique. 55 candidatures ont été retenues. La sculpture « Semper Tangens » (Toujours en contact) a été déclarée lauréate par le jury en 1930 ; aucun deuxième ni troisième prix n'a été décerné. Les dessins furent exposés en novembre 1933. La femme nue originale fut modifiée pour des raisons de décence et revêtue d'un pagne. La statue fut inaugurée par la princesse Juliana le 28 novembre 1936. Le même jour, le prince Bernhard posa la première pierre de l'observatoire Dr. A.F. Philips, situé à proximité. La statue fut inscrite au registre des monuments nationaux en 2001.
 
 ## 30 mai 2025 - Vélo – Nuenen
-La location des vélos électriques est une étape pénible car le vendeur se montre exigeant et intransigeant. Malgré le paiement préalable du coût de la location, il demande 👍 
+La location des vélos électriques est une étape pénible car le vendeur se montre exigeant et intransigeant. Malgré le paiement préalable du coût de la location, il demande :
 * une ID card
 * une caution de 200€ en cash.
 
