@@ -204,7 +204,9 @@ Vervolgens gingen we naar de benedictijnenabdij
 
 ![Abdij van Onze-Lieve-Vrouw van Sint-Benedictus van Achel - Foto: Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/abbaye.jpg) 
 
-[Abdij van Onze-Lieve-Vrouw van Sint-Benedictus van Achel - Foto: Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/abbaye.jpg) Vervolgens zijn we naar [Kasteel Heeze](https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Heeze) gelopen. 
+[Abdij van Onze-Lieve-Vrouw van Sint-Benedictus van Achel - Foto: Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/abbaye.jpg) 
+
+Vervolgens zijn we naar [Kasteel Heeze](https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Heeze) gelopen. 
 
 ![Kasteel Heeze - Fotocredit: Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/kastel_heeze.jpg) 
 
