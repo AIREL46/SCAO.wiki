@@ -192,7 +192,9 @@ Na de eerste diagnose werden er verschillende röntgenfoto's gemaakt: van haar l
 
 ![Apotheek van het Sint-Catharinaziekenhuis - Foto: Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/pharmacie_hopital.jpg) 
 
-[Apotheek van het Sint-Catharinaziekenhuis - Foto: Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/pharmacie_hopital.jpg) Vervolgens gingen we naar de benedictijnenabdij 
+[Apotheek van het Sint-Catharinaziekenhuis - Foto: Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/pharmacie_hopital.jpg) 
+
+Vervolgens gingen we naar de benedictijnenabdij 
 
 [Notre-Dame de Saint-Benoît d'Achel](https://fr.wikipedia.org/wiki/Abbaye_Notre-Dame_de_Saint-Beno%C3%AEt_d%27Achel) op de grens tussen Nederland en België voor de lunch. 
 
@@ -213,23 +215,21 @@ En tot slot gingen we terug naar onze studio in Eindhoven om champagne te drinke
 ## 2 juni 2025 - Amsterdams Van Gogh museum 
 ### Anselm Kiefer-tentoonstelling (1945) 
 
-![Anselm Kiefer (1945) - Foto: Waltraud Forelli](https://www.vangoghmuseum.nl/assets/b9f507d5-5a29-4eb6-bc47-2453cb79c151?w= 2000&format=webp&c=cea4f63ff98c653cc63f18e773a5da60f9121e376fc6f123352c2df89b6c13f6) 
+![Anselm Kiefer (1945) - Photo: Waltraud Forelli](https://www.vangoghmuseum.nl/assets/b9f507d5-5a29-4eb6-bc47-2453cb79c151?w=2000&format=webp&c=cea4f63ff98c653cc63f18e773a5da60f9121e376fc6f123352c2df89b6c13f6)
 
-[Anselm Kiefer (1945) - Foto: Waltraud Forelli](https://www.vangoghmuseum.nl/assets/b9f507d5-5a29-4eb6-bc47-2453cb79c151?w=2000&format=webp&c=cea4f63ff98c653cc63f18e773a5da60f9121e376fc6f123352c2df89b6c13f6) 
+[Anselm Kiefer (1945) - Photo: Waltraud Forelli](https://www.vangoghmuseum.nl/assets/b9f507d5-5a29-4eb6-bc47-2453cb79c151?w=2000&format=webp&c=cea4f63ff98c653cc63f18e773a5da60f9121e376fc6f123352c2df89b6c13f6)
 
 Kiefer en Van Gogh deelden een diepe bewondering voor de natuur. Kiefer schilderde vaak landschappen, die hij zag als getuigen van de menselijke geschiedenis. Ook Van Goghs landschappen zijn levend; ze drukken gevoelens en emoties uit. Tarwe, of de representatie ervan, is aanwezig in het werk van beide kunstenaars en verwijst naar de cyclus van het leven. 
 
-![Anselm Kiefer (1945), Sol Invictus, 1995. Collectie van de kunstenaar © Anselm Kiefer Foto: Charles Duprat](https://www.vangoghmuseum.nl/assets/3d394d96-ed87-44e7-9ffb-11100387d4fd?w= 1600&format=webp&c=22e503951784b630f6968356da70e07705059870251fd9797d726b396145ef40) 
+![Anselm Kiefer (1945), Sol Invictus, 1995. Collection of the artist © Anselm Kiefer. Photo: Charles Duprat](https://www.vangoghmuseum.nl/assets/3d394d96-ed87-44e7-9ffb-11100387d4fd?w=1600&format=webp&c=22e503951784b630f6968356da70e07705059870251fd9797d726b396145ef40)
 
-[Anselm Kiefer (1945), Sol Invictus, 1995. Collectie van de kunstenaar © Anselm Kiefer. Foto: Charles Duprat](https://www.vangoghmuseum.nl/assets/3d394d96-ed87-44e7-9ffb-11100387d4fd?w=1600&format=webp&c=22e503951784b630f6968356da70e07705059870251fd9797d726b396145ef40) 
+[Anselm Kiefer (1945), Sol Invictus, 1995. Collection of the artist © Anselm Kiefer. Photo: Charles Duprat](https://www.vangoghmuseum.nl/assets/3d394d96-ed87-44e7-9ffb-11100387d4fd?w=1600&format=webp&c=22e503951784b630f6968356da70e07705059870251fd9797d726b396145ef40)
 
 Van Gogh is altijd een grote inspiratiebron voor Kiefer geweest. Op zijn achttiende reisde Kiefer in Vincents voetsporen. Hij bezocht Nederland, België en Frankrijk, waar Van Gogh werkte. Tijdens zijn reizen maakte Kiefer talloze tekeningen. 
 
+![Anselm Kiefer (1945), drawing, 17 x 24 cm, graphite on paper © Anselm Kiefer. Photo: Georges Poncet](https://www.vangoghmuseum.nl/assets/0c48e557-ea95-4020-b0bd-1d4e05e32a2a?w=800&x=754&y=1044&cropWidth=10130&cropHeight=7018&format=webp&c=5639e6e7374e1565b0f8c7d5b1f7471d7fbf0a348f16712e10821a50b5546972)
 
-![Anselm Kiefer (1945), tekening, 17 x 24 cm, grafiet op papier © Anselm Kiefer. Foto: George Poncet](https://www.vangoghmuseum.nl/assets/0c48e557-ea95-4020-b0bd-1d4e05e32a2a?w=800&x=754&y=1044&cropW idth=10130&cropHeight=7018&format=webp&c=5639e6e7374e1565b0f8c7d5b1f7471d7fbf0a348f16712e10821a50b5546972) 
-
-[Anselm Kiefer (1945), tekening, 17 x 24 cm, grafiet op papier © Anselm Kiefer. Foto: George Poncet](https://www.vangoghmuseum.nl/assets/0c48e557-ea95-4020-b0bd-1d4e05e32a2a?w=800&x=754&y=1044&cropW idth=10130&cropHeight=7018&format=webp&c=5639e6e7374e1565b0f8c7d5b1f7471d7fbf0a348f16712e10821a50b5546972)
-
+[Anselm Kiefer (1945), drawing, 17 x 24 cm, graphite on paper © Anselm Kiefer. Photo: Georges Poncet](https://www.vangoghmuseum.nl/assets/0c48e557-ea95-4020-b0bd-1d4e05e32a2a?w=800&x=754&y=1044&cropWidth=10130&cropHeight=7018&format=webp&c=5639e6e7374e1565b0f8c7d5b1f7471d7fbf0a348f16712e10821a50b5546972)
 
 ### Bezoek aan de Kiefer-tentoonstelling 
 De schilderijen zijn gigantisch; als je Vincents werk kent, voel je je meteen ondergedompeld in Kiefers werk. Een hele nacht voor zulke schilderijen doorbrengen lijkt echt mogelijk!
