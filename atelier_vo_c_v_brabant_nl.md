@@ -38,7 +38,8 @@ De zinsnede die in het Nederlands op het graf staat, luidt: "**_Laat de kinderke
 [Fotocredit: G.Lanting - Monument voor de gebroeders Van Gogh (1964) - door Ossip Zadkine (1888-1967)](https://upload.wikimedia.org/wikipedia/commons/1/14/P1040677Beeld_Vincent_en_Theo_van_Gogh.JPG)
 
 Iets verderop ontdekken we het [Van Gogh-huis in Zundert](https://www.vangoghhuis.com/en/vincent-van-gogh-huis/). Net als het Museum Nuenen herbergt het Van Gogh Huis geen werk van Vincent. De doelstellingen zijn: 
-* het presenteren van de belangrijkste gebeurtenissen die Vincents leven kenmerkten in een permanente tentoonstelling * het ontvangen van schilders in residentie die hun werk tijdelijk tentoonstellen aan het einde van hun verblijf 
+* het presenteren van de belangrijkste gebeurtenissen die Vincents leven kenmerkten in een permanente tentoonstelling 
+* het ontvangen van schilders in residentie die hun werk tijdelijk tentoonstellen aan het einde van hun verblijf 
 * het organiseren van een tijdelijke tentoonstelling van twee schilderijen uit de persoonlijke collectie van de Duitse schilder [Anselm Kiefer](https://fr.wikipedia.org/wiki/Anselm_Kiefer) naast de tentoonstelling die plaatsvindt in het Van Gogh Museum in Amsterdam. [Marc Mulders](https://nl.wikipedia.org/wiki/Marc_Mulders) (geboren 1958 in Tilburg) is een Nederlandse schilder en glazenier, bekend om zijn kleurrijke en rijke oeuvre, waarin hij klassieke thema's combineert met hedendaagse technieken, met name zijn glas-in-loodramen voor kerken en musea, evenals zijn collages geïnspireerd op de 17e-eeuwse Nederlandse traditie. 
 
 ![Marc Mulders (1958) - Zonnebloem (2022) - Collectie: Kunstfonds Vincent Van GoghHuis - Fotocredit: Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/zundert_7.jpg) 
@@ -98,7 +99,9 @@ Radiomonument, boven de vijver, ter herdenking van de eerste radioverbinding met
 Het beeld is ontstaan naar aanleiding van een wedstrijd van de Rooms-Katholieke Radio Vereniging Eindhoven voor een radiomonument. Vijfenvijftig inzendingen werden geselecteerd. Het beeld "Semper Tangens" (Altijd in Contact) werd in 1930 door de jury tot winnaar uitgeroepen; er werd geen tweede of derde prijs toegekend. De tekeningen werden in november 1933 tentoongesteld. De originele naakte vrouw werd om fatsoensredenen aangepast en gekleed in een lendendoek. Het beeld werd op 28 november 1936 onthuld door prinses Juliana. Op dezelfde dag legde prins Bernhard de eerste steen van de nabijgelegen Dr. A.F. Philips Sterrenwacht. Het beeld werd in 2001 opgenomen in het Rijksmonumentenregister.
 
 ## 30 mei 2025 - Fiets – Nuenen 
-Het huren van een elektrische fiets is een lastig proces, omdat de verkoper veeleisend en onverzettelijk is. Ondanks dat hij de huurprijs vooraf heeft betaald, vraagt hij om: * een identiteitsbewijs * een contante borg van € 200. Het geven van mijn bankpas overtuigt hem niet, en hij eist contant geld. Bovendien begrijp ik de betekenis van een identiteitsbewijs niet. Als hij me "paspoort of identiteitsbewijs" had gezegd, had ik het begrepen. Gwenola staat erop dat ze naar het loket gaat. Ik ben bang dat ze verdwaalt, maar ze gaat toch. Uiteindelijk kost het een goed uur om het probleem op te lossen. Na een ingewikkelde route naar Nuenen valt Gwenola van haar fiets. Haar verwondingen zijn oppervlakkig, maar oncomfortabel: een vinger is gezwollen en haar knie is geschaafd. Met hulp klimt ze weer op de fiets. De ontdekking van [Nuenen](https://fr.wikipedia.org/wiki/Nuenen) doet deze ochtend vol teleurstellingen vergeten. Het historische centrum begint met een driehoekig plein, het "Park", en loopt door tot de Berg. Vincents belangrijkste schilderij, gemaakt in Nuenen in 1885, is "De Aardappeleters".
+Het huren van een elektrische fiets is een lastig proces, omdat de verkoper veeleisend en onverzettelijk is. Ondanks dat hij de huurprijs vooraf heeft betaald, vraagt hij om: 
+* een identiteitsbewijs 
+* een contante borg van € 200. Het geven van mijn bankpas overtuigt hem niet, en hij eist contant geld. Bovendien begrijp ik de betekenis van een identiteitsbewijs niet. Als hij me "paspoort of identiteitsbewijs" had gezegd, had ik het begrepen. Gwenola staat erop dat ze naar het loket gaat. Ik ben bang dat ze verdwaalt, maar ze gaat toch. Uiteindelijk kost het een goed uur om het probleem op te lossen. Na een ingewikkelde route naar Nuenen valt Gwenola van haar fiets. Haar verwondingen zijn oppervlakkig, maar oncomfortabel: een vinger is gezwollen en haar knie is geschaafd. Met hulp klimt ze weer op de fiets. De ontdekking van [Nuenen](https://fr.wikipedia.org/wiki/Nuenen) doet deze ochtend vol teleurstellingen vergeten. Het historische centrum begint met een driehoekig plein, het "Park", en loopt door tot de Berg. Vincents belangrijkste schilderij, gemaakt in Nuenen in 1885, is "De Aardappeleters".
 
 
 
@@ -160,7 +163,6 @@ Vervolgens de pastorie, het ouderlijk huis van Vincent, waar hij gedeeltelijk wo
 
 [Annexe du Presbytère - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/nuenen_presbytere_annexe.jpg)
 
-5 000 / 5 000
 Een van deze twee huizen is het [Van Vogh Village Museum](https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.vangoghvillagenuenen.nl/en&ved=2ahUKEwisntT4pMuOAxX9VqQEHVeTLnAQFnoECFQQAQ&usg=AOvVaw3eiWgFmo0XNkzPIoglSyoh). We gaan naar binnen, wetende dat we het pas morgen zullen bezoeken. Daar ontmoeten we een gids met wie we over Vincent praten. 
 
 ![Van Vogh Village Museumgids - Fotocredit: Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/nuenen_guide_musee.jpg) 
