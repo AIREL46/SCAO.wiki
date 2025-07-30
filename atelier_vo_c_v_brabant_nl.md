@@ -19,11 +19,7 @@ Dankzij de aanschaf van mijn nieuwe smartphone, die ik van Gwenola kreeg voor mi
 
 [Noordelijk Terminus - Fotocredit: Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/terminus_nord.jpg)
 
-![Northern Terminus - Detail van de tegels - Fotocredit: Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/terminus_nord_carrelage.jpg)
-
-[Noordelijk eindpunt - Detail van de tegels - Fotocredit: Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/terminus_nord_carrelage.jpg)
-
-Gwenola en ik komen rond 18.00 uur aan op station Eindhoven. De laatste stap is bus 11 of 17 nemen naar Floris, onze Airbnb-host. Na een wachttijd van 15 minuten stappen we in bus 17. Gwenola vraagt de buschauffeur om onze bestemming te bevestigen. Ik heb de rit eerder met mijn creditcard betaald. De chauffeur raadt ons af om in deze bus te blijven, omdat het volgens hem niet de juiste bus is. Wanhopig pakken we onze bagage, stappen uit en nemen een taxi. Later komen we erachter dat de bus wel degelijk de juiste was en dat de chauffeur ons duidelijk in de war heeft gebracht om een reden die we moeilijk kunnen uitleggen.
+Na een rit met de TGV en vervolgens met de metro lunchen Gwenola en ik in Parijs in Terminus Nord. Rond 18.00 uur komen we aan op station Eindhoven. De laatste stap is bus 11 of 17 nemen naar Floris, onze Airbnb-host. Na een wachttijd van 15 minuten stappen we in bus 17. Gwenola vraagt de buschauffeur om onze bestemming te bevestigen. Ik heb de rit eerder met mijn creditcard betaald. De chauffeur raadt ons af om in deze bus te blijven, omdat het volgens hem niet de juiste bus is. Wanhopig pakken we onze bagage, stappen uit en nemen een taxi. Later komen we erachter dat de bus wel degelijk de juiste was en dat de chauffeur ons duidelijk in de war heeft gebracht om een reden die we moeilijk kunnen uitleggen.
 ## 28 mei 2025 - Zundert – Huis Van Vogh 
 Vincent werd op 30 maart 1853 in Zundert geboren. Een jaar eerder, in 1852, werd een levenloos kind met dezelfde naam geboren, wiens graf hieronder wordt vermeld. Het dorp [Zundert](https://fr.wikipedia.org/wiki/Zundert) is sinds 1982 verbonden met het dorp [Auvers-sur-Oise](https://fr.wikipedia.org/wiki/Auvers-sur-Oise). Na een reis (trein en bus) van ongeveer twee uur vanaf Eindhoven bereiken we de dorpskerk. Op de begraafplaats rondom de kerk ontdek ik het graf van Vincent (doodgeboren in 1852). 
 
@@ -82,6 +78,8 @@ Tijdens mijn bezoek aan de [Van Abbemuseum](https://en.wikipedia.org/wiki/Van_Ab
 
 [Constant Permeke (1856-1952) - De Zaaier (1936) - Abbe Museum Eindhoven - Fotocredit: Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/le_semeur.jpg) 
 
+Het [Café 100 W](https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://100watt.nl/&ved=2ahUKEwjOn52Y7dqOAxUSRaQEHQuSATkQFnoECEsQAQ&usg=AOvVaw3jDZjD8sZ9m2hDUB61Nteo) ligt vlak bij het museum, we eten daar een hapje.
+
 [Café 100 W](https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://100watt.nl/&ved=2ahUKEwjOn52Y7dqOAxUSRaQEHQuSATkQFnoECEsQAQ&usg=AOvVaw3jDZjD8sZ9m2hDUB61Nteo) 
 
 ![100W Café - Fotocredit: Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/100w.jpg) 
@@ -90,7 +88,7 @@ Tijdens mijn bezoek aan de [Van Abbemuseum](https://en.wikipedia.org/wiki/Van_Ab
 
 
 ### Stadswandelpark 
-Radiomonument, boven de vijver, ter herdenking van de eerste radioverbinding met Indië. Het [Radiomonument](https://nl.wikipedia.org/wiki/Radiomonument) is een sculptuur in Eindhoven, ontworpen in 1936 door [Dirk Roosenburg](https://nl.wikipedia.org/wiki/Dirk_Roosenburg) en de beeldhouwer [Albert Termote](https://nl.wikipedia.org/wiki/Albert_Termote). Het beeld herdenkt de eerste radioverbinding, PCJJ, die Philips op 11 maart 1927 tot stand bracht tussen Nederland en Nederlands-Indië. De radio-uitzending wordt gesymboliseerd door een schreeuwende vrouw, die zich met hoge snelheid horizontaal van een wereldbol lijkt los te maken. Ze houdt één hand als een trompet voor haar open mond. Het beeld is 5 meter hoog en kijkt uit op een hartvormige vijver in het Stadswandelpark. 
+Vervolgens bereiken we het Stadswandelpark waar zich het Radiomonument bevindt, boven de vijver die herinnert aan de eerste radioverbinding met Indië. Het [Radiomonument](https://nl.wikipedia.org/wiki/Radiomonument) is een sculptuur in Eindhoven, ontworpen in 1936 door [Dirk Roosenburg](https://nl.wikipedia.org/wiki/Dirk_Roosenburg) en de beeldhouwer [Albert Termote](https://nl.wikipedia.org/wiki/Albert_Termote). Het beeld herdenkt de eerste radioverbinding, PCJJ, die Philips op 11 maart 1927 tot stand bracht tussen Nederland en Nederlands-Indië. De radio-uitzending wordt gesymboliseerd door een schreeuwende vrouw, die zich met hoge snelheid horizontaal van een wereldbol lijkt los te maken. Ze houdt één hand als een trompet voor haar open mond. Het beeld is 5 meter hoog en kijkt uit op een hartvormige vijver in het Stadswandelpark. 
 
 ![Albert Termote (1887-1978) - Sculptuur van het Radiomonument (1936) - Foto: Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/onde_radio.jpg) 
 
