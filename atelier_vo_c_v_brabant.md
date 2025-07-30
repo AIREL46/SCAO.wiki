@@ -23,11 +23,7 @@ Grâce à l’acquisition de mon nouveau smartphone, offert par Gwenola pour mes
 
 [Terminus nord - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/terminus_nord.jpg)
 
-![Terminus nord - Détail du carrelage - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/terminus_nord_carrelage.jpg)
-
-[Terminus nord - Détail du carrelage - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/terminus_nord_carrelage.jpg)
-
-Gwenola et moi arrivons en gare d’Eindhoven vers 18 heures. L’étape ultime consiste à prendre le bus 11 ou le 17 pour rejoindre Floris, notre loueur airbnb. Après 15 minutes d’attente, nous montons dans le bus n°17. Gwenola demande au chauffeur du bus confirmation de notre destination. Au préalable, j’ai payé le trajet avec ma carte bancaire. Le chauffeur nous dissuade de rester dans ce bus car celui-ci selon lui n’est pas le bon. En désespoir de cause, nous rassemblons les bagages, quittons le bus et prenons un taxi. Nous apprendrons par la suite que le bus était bien le bon et que visiblement le chauffeur nous a embrouillé pour une raison que nous avons du mal à  expliquer.
+Après un trajet en TGV puis en métro, Gwenola et moi déjeunons à Paris au Terminus nord. Ensuite nous arrivons en gare d’Eindhoven vers 18 heures. L’étape ultime consiste à prendre le bus 11 ou le 17 pour rejoindre Floris, notre loueur airbnb. Après 15 minutes d’attente, nous montons dans le bus n°17. Gwenola demande au chauffeur du bus confirmation de notre destination. Au préalable, j’ai payé le trajet avec ma carte bancaire. Le chauffeur nous dissuade de rester dans ce bus car celui-ci selon lui n’est pas le bon. En désespoir de cause, nous rassemblons les bagages, quittons le bus et prenons un taxi. Nous apprendrons par la suite que le bus était bien le bon et que visiblement le chauffeur nous a embrouillé pour une raison que nous avons du mal à  expliquer.
 ## 28 mai 2025 - Zundert – Van Vogh huis
 C'est à Zundert que Vincent est né le 30 mars 1853. En 1852, un an plus tôt, est né un enfant du même prénom, mort-né dont la sépulture est mentionné ci-dessous. Le village de [Zundert](https://fr.wikipedia.org/wiki/Zundert) est jumelé au village d'[Auvers-sur-Oise](https://fr.wikipedia.org/wiki/Auvers-sur-Oise) depuis 1982.
 Après un trajet (train et bus) d’environ deux heures au départ d’Eindhoven nous atteignons l’église du village. Dans le cimetière qui entourt l'église, je découvre la tombe de Vincent (mort-né en 1852). 
@@ -102,10 +98,10 @@ Lors de la visite du
 
 [Constant Permeke (1856-1952) - Le semeur (1936) - Abbe museum Eindhoven - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/le_semeur.jpg)
 
-[Café 100 W](https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://100watt.nl/&ved=2ahUKEwjOn52Y7dqOAxUSRaQEHQuSATkQFnoECEsQAQ&usg=AOvVaw3jDZjD8sZ9m2hDUB61Nteo)
+Le [Café 100 W](https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://100watt.nl/&ved=2ahUKEwjOn52Y7dqOAxUSRaQEHQuSATkQFnoECEsQAQ&usg=AOvVaw3jDZjD8sZ9m2hDUB61Nteo) se trouve à proximité du musée, nous y prenons une collation.
 ![Café 100 W - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/100w.jpg)
 ### Stadswandelpark
-Radiomonument, au-dessus de l'étang qui commémore la première connexion radiophonique avec les indes. 
+Dans la foulée nous rejoignons le Stadswandelpark où se trouve le Radiomonument, au-dessus de l'étang qui commémore la première connexion radiophonique avec les indes. 
 
 Le [Monument de la Radio](https://nl.wikipedia.org/wiki/Radiomonument) est une sculpture d'Eindhoven, conçue en 1936 par [Dirk Roosenburg](https://nl.wikipedia.org/wiki/Dirk_Roosenburg) et le sculpteur [Albert Termote](https://nl.wikipedia.org/wiki/Albert_Termote).
 
