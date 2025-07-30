@@ -1,4 +1,4 @@
-# Reis naar Noord-Brabant (Eindhoven) van 27-05 t/m 04-06-2025:
+# Reisdagboek naar Noord-Brabant (Eindhoven) van 27-05 t/m 04-06-2025:
 ![Noord-Brabant - Bron: Google map aangepast door Régis Leruste met Inkscape software](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/nord_brabant.png)
 [Noord-Brabant - Bron: Google map aangepast door Régis Leruste met Inkscape software](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/nord_brabant.png)
 
