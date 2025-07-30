@@ -101,7 +101,11 @@ Het beeld is ontstaan naar aanleiding van een wedstrijd van de Rooms-Katholieke 
 ## 30 mei 2025 - Fiets – Nuenen 
 Het huren van een elektrische fiets is een lastig proces, omdat de verkoper veeleisend en onverzettelijk is. Ondanks dat hij de huurprijs vooraf heeft betaald, vraagt hij om: 
 * een identiteitsbewijs 
-* een contante borg van € 200. Het geven van mijn bankpas overtuigt hem niet, en hij eist contant geld. Bovendien begrijp ik de betekenis van een identiteitsbewijs niet. Als hij me "paspoort of identiteitsbewijs" had gezegd, had ik het begrepen. Gwenola staat erop dat ze naar het loket gaat. Ik ben bang dat ze verdwaalt, maar ze gaat toch. Uiteindelijk kost het een goed uur om het probleem op te lossen. Na een ingewikkelde route naar Nuenen valt Gwenola van haar fiets. Haar verwondingen zijn oppervlakkig, maar oncomfortabel: een vinger is gezwollen en haar knie is geschaafd. Met hulp klimt ze weer op de fiets. De ontdekking van [Nuenen](https://fr.wikipedia.org/wiki/Nuenen) doet deze ochtend vol teleurstellingen vergeten. Het historische centrum begint met een driehoekig plein, het "Park", en loopt door tot de Berg. Vincents belangrijkste schilderij, gemaakt in Nuenen in 1885, is "De Aardappeleters".
+* een contante borg van € 200. 
+
+Het geven van mijn bankpas overtuigt hem niet, en hij eist contant geld. Bovendien begrijp ik de betekenis van een identiteitsbewijs niet. Als hij me "paspoort of identiteitsbewijs" had gezegd, had ik het begrepen. Gwenola staat erop dat ze naar het loket gaat. Ik ben bang dat ze verdwaalt, maar ze gaat toch. Uiteindelijk kost het een goed uur om het probleem op te lossen. Na een ingewikkelde route naar Nuenen valt Gwenola van haar fiets. Haar verwondingen zijn oppervlakkig, maar oncomfortabel: een vinger is gezwollen en haar knie is geschaafd. Met hulp klimt ze weer op de fiets. 
+
+De ontdekking van [Nuenen](https://fr.wikipedia.org/wiki/Nuenen) doet deze ochtend vol teleurstellingen vergeten. Het historische centrum begint met een driehoekig plein, het "Park", en loopt door tot de Berg. Vincents belangrijkste schilderij, gemaakt in Nuenen in 1885, is "De Aardappeleters".
 
 
 
