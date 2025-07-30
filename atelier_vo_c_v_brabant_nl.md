@@ -156,11 +156,9 @@ Vervolgens de pastorie, het ouderlijk huis van Vincent, waar hij gedeeltelijk wo
 
 [Peter Nagelkerke (geboren september 20, 1942) - Buste van Anna Cornélia van Gogh - Vincents moeder - Fotocredit: Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/nuenen_buste_anna_cornelia_van_gogh.jpg) 
 
-![Bijlage van de Pastorie - Fotocredit: Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/nuenen_presbytere_annex.jpg) 
+![Annexe du Presbytère - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/nuenen_presbytere_annexe.jpg)
 
-[Bijlage van de Pastorie - Fotocredit: Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/nuenen_presbytere_annexe.jpg) 
-
-
+[Annexe du Presbytère - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/nuenen_presbytere_annexe.jpg)
 
 5 000 / 5 000
 Een van deze twee huizen is het [Van Vogh Village Museum](https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.vangoghvillagenuenen.nl/en&ved=2ahUKEwisntT4pMuOAxX9VqQEHVeTLnAQFnoECFQQAQ&usg=AOvVaw3eiWgFmo0XNkzPIoglSyoh). We gaan naar binnen, wetende dat we het pas morgen zullen bezoeken. Daar ontmoeten we een gids met wie we over Vincent praten. 
@@ -172,17 +170,17 @@ Een van deze twee huizen is het [Van Vogh Village Museum](https://www.google.com
 # 31 mei 2025 - Fietsen – Nuenen – Van Gogh 
 Dorpsmuseum Gwenola is nog niet volledig hersteld van haar val en laat mij het liefst alleen naar het [Nuenen Van Village Museum](https://www.holland.com/fr/tourisme/laissez-vous-inspirer/en-ce-moment/van-gogh/le-musee-van-gogh-village-a-nuenen) gaan. Bij aankomst in Nuenen verkende ik per fiets de omgeving, met name de gereformeerde kerk waar zijn vader preekte en het rietgedekte huisje. 
 
-![Hervormde Kerk Nuenen - Bron: https://www.visitbrabant.com](https://assets.plaece.nl/thumb/6C22TJmGe1CE_8tQN6NBx9MFfaUNnQaCdIvpMKBLbhQ/resizing_type:fit/width:1900/heig ht:0/gravity:sm/enlarge:0/aHR0cHM6Ly9hc3NldHMucGxhZWNlLm5sL29kcC12aXNpdGJyYWJhbnQvaW1hZ2UvMjAyMC1hcHJpbC1rZXJramVfODEwMTU5ODc0LmpwZWc.webp) 
+![Eglise réformée de Nuenen - Source : https://www.visitbrabant.com](https://assets.plaece.nl/thumb/6C22TJmGe1CE_8tQN6NBx9MFfaUNnQaCdIvpMKBLbhQ/resizing_type:fit/width:1900/height:0/gravity:sm/enlarge:0/aHR0cHM6Ly9hc3NldHMucGxhZWNlLm5sL29kcC12aXNpdGJyYWJhbnQvaW1hZ2UvMjAyMC1hcHJpbC1rZXJramVfODEwMTU5ODc0LmpwZWc.webp)
 
-[Hervormde Kerk Nuenen - Bron: https://www.visitbrabant.com](https://assets.plaece.nl/thumb/6C22TJmGe1CE_8tQN6NBx9MFfaUNnQaCdIvpMKBLbhQ/resizing_type:fit/width:1900/heig ht:0/gravity:sm/enlarge:0/aHR0cHM6Ly9hc3NldHMucGxhZWNlLm5sL29kcC12aXNpdGJyYWJhbnQvaW1hZ2UvMjAyMC1hcHJpbC1rZXJramVfODEwMTU5ODc0LmpwZWc.webp) 
+[Eglise réformée de Nuenen - Source : https://www.visitbrabant.com](https://assets.plaece.nl/thumb/6C22TJmGe1CE_8tQN6NBx9MFfaUNnQaCdIvpMKBLbhQ/resizing_type:fit/width:1900/height:0/gravity:sm/enlarge:0/aHR0cHM6Ly9hc3NldHMucGxhZWNlLm5sL29kcC12aXNpdGJyYWJhbnQvaW1hZ2UvMjAyMC1hcHJpbC1rZXJramVfODEwMTU5ODc0LmpwZWc.webp)
 
-![Rieten huisje - Foto: Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/chaumiere.jpg) 
+![Chaumière - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/chaumiere.jpg)
 
-[Chaumière - Fotocredit: Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/chaumiere.jpg) 
+[Chaumière - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/chaumiere.jpg)
 
-![Van Gogh Dorpsmuseum - Bron: Van Gogh Dorpsmuseum](https://assets.plaece.nl/thumb/RED2eM6LhkIJoHzvi0y2iXGfzKzjc-cRIFu5F3CUN8I/resizing_type:fit/width:1280/height:0/gravity:sm/enlarge:0/aHR 0cHM6Ly9hc3NldHMucGxhZWNlLm5sL2t1bWEtdmFuZ29naC91cGxvYWRzL21lZGlhLzY2Y2Nl MTNlN2JlYjkvdmFuLWdvZ2gtdmlsbGFnZS1udWVuZW4tZnZ3LWltZy03NzA5LmpwZWc.webp) 
+![Van Gogh village museum - Source : Van Gogh village museum](https://assets.plaece.nl/thumb/RED2eM6LhkIJoHzvi0y2iXGfzKzjc-cRIFu5F3CUN8I/resizing_type:fit/width:1280/height:0/gravity:sm/enlarge:0/aHR0cHM6Ly9hc3NldHMucGxhZWNlLm5sL2t1bWEtdmFuZ29naC91cGxvYWRzL21lZGlhLzY2Y2NlMTNlN2JlYjkvdmFuLWdvZ2gtdmlsbGFnZS1udWVuZW4tZnZ3LWltZy03NzA5LmpwZWc.webp)
 
-[Van Gogh Village Museum - Bron: Van Gogh Village museum](https://assets.plaece.nl/thumb/RED2eM6LhkIJoHzvi0y2iXGfzKzjc-cRIFu5F3CUN8I/resizing_type:fit/width:1280/height:0/gravity:sm/enlarge:0/aHR0cHM6Ly9hc3NldHMucGxhZWNlLm5sL2t1bWEtdmFuZ29naC91cGxvYWRzL21lZGlhLzY2Y2NlMTNlN2JlYjkvdmFuLWdvZ2gtdmlsbGFnZS1udWVuZW4tZnZ3LWltZy03NzA5LmpwZWc.webp) 
+[Van Gogh village museum - Source : Van Gogh village museum](https://assets.plaece.nl/thumb/RED2eM6LhkIJoHzvi0y2iXGfzKzjc-cRIFu5F3CUN8I/resizing_type:fit/width:1280/height:0/gravity:sm/enlarge:0/aHR0cHM6Ly9hc3NldHMucGxhZWNlLm5sL2t1bWEtdmFuZ29naC91cGxvYWRzL21lZGlhLzY2Y2NlMTNlN2JlYjkvdmFuLWdvZ2gtdmlsbGFnZS1udWVuZW4tZnZ3LWltZy03NzA5LmpwZWc.webp)
 
 Het museum reconstrueert verschillende elementen uit Vincents leven en werk, met name de natuur, boeren, wevers, gezichten, sferen, de geuren van aardappelen. Vincent observeert, kijkt, registreert en gaat vervolgens een creatief proces in, waarbij hij de verschillende fasen respecteert: schetsen, bestuderen, enz. Hij reproduceert wat hij ziet door er zijn gevoelens, de sferen en de geuren in te verwerken. In plaats van via woorden, communiceert Vincent zijn gevoelens via zijn werk. Door naar zijn schilderijen te kijken, ervaar je wat hij heeft meegemaakt. Zijn taal is uiterst precies. Deze kwaliteit, vergeleken met muziek, is als een absoluut gehoor. Hij wekt de indruk dat niets hem ontgaat en dat al zijn gevoelens in zijn werk zijn geïntegreerd. Aan het einde van mijn eenzame reis naar Nuenen keer ik vroeg terug naar Eindhoven om de fietsen bij Gwenola in te leveren. Ze stapte op haar fiets en amper 800 meter later viel ze opnieuw. Gwenola werd per ambulance naar het St. Anne Ziekenhuis in Geltrop gebracht, een stadje op ongeveer tien kilometer van Eindhoven. Onno, een 56-jarige man, die ter plaatse was, schoot ons als eerste te hulp. Hij belde zijn dochter, die zich samen met haar vriendin bij ons voegde. De ambulance werd gebeld en ze bleven bij Gwenola terwijl Onno en ik de fietsen terugbrachten naar de fietsenwinkel. 
 
