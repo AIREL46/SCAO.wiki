@@ -139,6 +139,7 @@ Margot Begemann (1841-1907) was de dochter van de gereformeerde predikant [Wille
 ![Peter Nagelkerke (geboren 20 september 1942) - Buste van Margot Begemann (2016) - Fotocredit: Daan0416 voor Wikipedia](https://upload.wikimedia.org/wikipedia/commons/f/f9/Margot_Begemann_Statue_in_Nuenen.jpg) 
 
 [Peter Nagelkerke (geboren 20 september 1942) - Buste van Margot Begemann (2016) - Fotocredit: Daan0416 voor Wikipedia](https://upload.wikimedia.org/wikipedia/commons/f/f9/Margot_Begemann_Statue_in_Nuenen.jpg) 
+
 In 1845 opende Begemann een linnen- en [damast](https://fr.wikipedia.org/wiki/Damascus_(fabric)) fabriek in Nuenen. Het doel was om werkgelegenheid te bieden aan hervormde wevers. Het Museum Nuenen stelt een weefgetouw tentoon. 
 
 ![Weefgetouw - Bron: Van Gogh Village Museum Nuenen - Foto: Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/metier_a_tisser.jpg) 
@@ -147,9 +148,9 @@ In 1845 opende Begemann een linnen- en [damast](https://fr.wikipedia.org/wiki/Da
 
 Vervolgens de pastorie, het ouderlijk huis van Vincent, waar hij gedeeltelijk woonde tussen eind 1883, na zijn verblijf in Drenthe, en eind 1885, toen hij naar Antwerpen vertrok. 
 
-![Pastoet van Nuenen waar het gezin van Vincents vader tussen 1882 en 1885 woonde](https://assets.plaece.nl/thumb/p2fsfkqZculW28E68L532nsGB25wdqies5rdRG2WCVk/resizing_type:fit/width:1280/height:0/gravity:sm/enlarge:0/aHR0cHM6Ly 9hc3NldHMucGxhZWNlLm5sL2t1bWEtdmFuZ29naC91cGxvYWRzL21lZGlhLzVhYThlODFlODg2O TQvZGUtcGFzdG9yaWUtdmFuLW51ZW5lbi12b29ya2FudC0yLTEtdmFuLTEtc2l0ZS5qcGc.webp) 
+![Presbytère de Nuenen où la famille du père de Vincent vécue entre 1882 et 1885](https://assets.plaece.nl/thumb/p2fsfkqZculW28E68L532nsGB25wdqies5rdRG2WCVk/resizing_type:fit/width:1280/height:0/gravity:sm/enlarge:0/aHR0cHM6Ly9hc3NldHMucGxhZWNlLm5sL2t1bWEtdmFuZ29naC91cGxvYWRzL21lZGlhLzVhYThlODFlODg2OTQvZGUtcGFzdG9yaWUtdmFuLW51ZW5lbi12b29ya2FudC0yLTEtdmFuLTEtc2l0ZS5qcGc.webp)
 
-[Pastoek Nuenen, waar de familie van Vincents vader tussen 1882 en 1885 woonde](https://assets.plaece.nl/thumb/p2fsfkqZculW28E68L532nsGB25wdqies5rdRG2WCVk/resizing_type:fit/width:1280/height:0/gravity:sm/enlarge:0/aHR0cHM6Ly 9hc3NldHMucGxhZWNlLm5sL2t1bWEtdmFuZ29naC91cGxvYWRzL21lZGlhLzVhYThlODFlODg2O TQvZGUtcGFzdG9yaWUtdmFuLW51ZW5lbi12b29ya2FudC0yLTEtdmFuLTEtc2l0ZS5qcGc.webp) 
+[Presbytère de Nuenen où la famille du père de Vincent vécue entre 1882 et 1885](https://assets.plaece.nl/thumb/p2fsfkqZculW28E68L532nsGB25wdqies5rdRG2WCVk/resizing_type:fit/width:1280/height:0/gravity:sm/enlarge:0/aHR0cHM6Ly9hc3NldHMucGxhZWNlLm5sL2t1bWEtdmFuZ29naC91cGxvYWRzL21lZGlhLzVhYThlODFlODg2OTQvZGUtcGFzdG9yaWUtdmFuLW51ZW5lbi12b29ya2FudC0yLTEtdmFuLTEtc2l0ZS5qcGc.webp)
 
 ![Peter Nagelkerke (geboren 20 september 1942) - Buste van Anna Cornélia van Gogh - Vincents moeder - Fotocredit: Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/nuenen_buste_anna_cornelia_van_gogh.jpg) 
 
