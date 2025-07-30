@@ -155,8 +155,8 @@ Vervolgens de pastorie, het ouderlijk huis van Vincent, waar hij gedeeltelijk wo
 ![Peter Nagelkerke (geboren 20 september 1942) - Buste van Anna Cornélia van Gogh - Vincents moeder - Fotocredit: Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/nuenen_buste_anna_cornelia_van_gogh.jpg) 
 
 [Peter Nagelkerke (geboren september 20, 1942) - Buste van Anna Cornélia van Gogh - Vincents moeder - Fotocredit: Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/nuenen_buste_anna_cornelia_van_gogh.jpg) 
-!
-[Bijlage van de Pastorie - Fotocredit: Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/nuenen_presbytere_annex.jpg) 
+
+![Bijlage van de Pastorie - Fotocredit: Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/nuenen_presbytere_annex.jpg) 
 
 [Bijlage van de Pastorie - Fotocredit: Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/nuenen_presbytere_annexe.jpg) 
 
