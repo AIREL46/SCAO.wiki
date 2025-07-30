@@ -35,8 +35,8 @@ Une balise est un texte commençant par le signe  (inférieur) suivi directement
 Attention : le nom de la balise ne commence ni par un point d’interrogation(?) ni par  un point d’exclamation(!).
 2. Élément :
 Un élément est en général un ensemble du texte borné par deux balises, une balise ouvrante et une autre balise fermante portant le même nom. On distingue entre un élément non-vide et un élément vide :
-• Un élément non-vide : lorsqu’il y a un contenu entre ses deux balises  ;
-• Un élément vide : lorsqu’il n’y a pas d’un contenu entre ses deux balises 
+* Un élément non-vide : lorsqu’il y a un contenu entre ses deux balises  ;
+* Un élément vide : lorsqu’il n’y a pas d’un contenu entre ses deux balises 
 Rq : un élément non-vide est souvent représenté par une balise d’élément vide. 
 NB : le contenu, compris entre les deux balises, peut-être du texte et/ou d'autres éléments, ou rien (élément vide).
 3. Attribut :
