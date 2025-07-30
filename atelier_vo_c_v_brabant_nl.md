@@ -1,6 +1,7 @@
 # Reis naar Noord-Brabant (Eindhoven) van 27-05 t/m 04-06-2025:
 ![Noord-Brabant - Bron: Google map aangepast door Régis Leruste met Inkscape software](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/nord_brabant.png)
 [Noord-Brabant - Bron: Google map aangepast door Régis Leruste met Inkscape software](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/nord_brabant.png)
+
 Verwijzend naar de hierboven afgebeelde kaart van Noord-Brabant, zijn de vier vermeldingen van Vincents vader, Theodorus van Gogh, in deze provincie chronologisch:
 * in 1851 in Zundert, na zijn huwelijk met Anna Carbentus
 * in 1871 in Helvoirt
@@ -49,14 +50,19 @@ Een tekst van [Gabriel-Albert Aurier](https://fr.wikipedia.org/wiki/Gabriel-Albe
 [Adolphe_Monticelli (1824-1886) - Boeket bloemen (1875), Amsterdam, Van Gogh Museum - Bron: Google Arts & Culture](https://upload.wikimedia.org/wikipedia/commons/6/60/Adolphe_Monticelli_-_Flower_still_life_-_Google_Art_Project.jpg) 
 ![Vincent van Gogh (1853-1890) - Korenvelden met cipressen (juni 1899) - New York Metropolitan Museum of Art - Bron: Google Art & Culture](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/Vincent_van_Gogh_-_Wheat_Field_with_Cypresses_-_Google_Art_Project.jpg) 
 [Vincent van Gogh (1853-1890) - Korenvelden met cipressen (juni 1899) - New York Metropolitan Museum of Art - Bron: Google Art & Culture](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/Vincent_van_Gogh_-_Wheat_Field_with_Cypresses_-_Google_Art_Project.jpg) 
+
 De Duitse schilder, beeldhouwer en fotograaf [Rainer Fetting](https://fr.wikipedia.org/wiki/Rainer_Fetting) (1949) is beïnvloed door Vincent van Gogh. Hij staat bekend om zijn standbeeld van Willy Brandt tentoongesteld in Stockholm: 
 ![Rainer Fetting (1949) - Willy Brandts Park - Stockholm - Zweden - Fotocredit: Vattkoppa](https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Willy.Brandt.Stockholm.2007.jpg/800px-Willy.Brandt.Stockholm.2007.jpg) 
 [Rainer Fetting (1949) - Willy Brandts Park - Stockholm - Zweden - Fotocredit: Vattkoppa](https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Willy.Brandt.Stockholm.2007.jpg/800px-Willy.Brandt.Stockholm.2007.jpg) 
+
 In het Van Gogh Huis exposeerde hij twee werken: een schilderij ter ere van Vincent en een beeldhouwwerk in de tuin. 
+
 ![Rainer Fetting (1949) - Zundert, Hommage à Vincent (2021) - Fotocredit: Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/zundert_4.jpg) 
 [Rainer Fetting (1949) - Zundert, Hommage à Vincent (2021) - Fotocredit: Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/zundert_4.jpg) 
+
 ![Rainer Fetting (1949) - Fotocredit: Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/zundert_2.jpg) 
 [Rainer Fetting (1949) - Foto: Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/zundert_2.jpg) 
+
 Vincents ouders vestigden zich na hun huwelijk in Zundert. Vincent werd geboren op 30 maart 1853 en bracht daar de eerste zestien jaar van zijn leven door. Zijn vader was daar protestants predikant en Zundert was zijn eerste aanstelling.
 
 
@@ -118,15 +124,15 @@ In ditzelfde park werd het standbeeld van Vincent van Gogh in Nuenen gemaakt doo
 
 Hier is het schilderij van Vincent dat mogelijk Klaas vanRosmalen heeft geïnspireerd: 
 
-![Vincent Van Gogh (1853-1890) - Zelfportret met grijze vilten hoed (1887) - Van Gogh museum Amsterdam - Fotocredit: BotMultichill voor het Van museum Gogh](https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Zelfportret_met_grijze_vilthoed_-_s001 6V1962_-_Van_Gogh_Museum.jpg/800px-Zelfportret_met_grijze_vilthoed_-_s0016V1962_-_Van_Gogh_Museum.jpg) 
+![Vincent Van Gogh (1853-1890) - Autoportrait au chapeau de feutre gris (1887) - Amsterdam Van Gogh museum - Crédit photo : BotMultichill pour le musée Van Gogh](https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Zelfportret_met_grijze_vilthoed_-_s0016V1962_-_Van_Gogh_Museum.jpg/800px-Zelfportret_met_grijze_vilthoed_-_s0016V1962_-_Van_Gogh_Museum.jpg)
 
-[Vincent Van Gogh (1853-1890) - Zelfportret met grijze vilten hoed (1887) - Van Gogh museum Amsterdam - Fotocredit: BotMultichill voor het Van museum Gogh](https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Zelfportret_met_grijze_vilthoed_-_s001 6V1962_-_Van_Gogh_Museum.jpg/800px-Zelfportret_met_grijze_vilthoed_-_s0016V1962_-_Van_Gogh_Museum.jpg) 
+[Vincent Van Gogh (1853-1890) - Autoportrait au chapeau de feutre gris (1887) - Amsterdam Van Gogh museum - Crédit photo : BotMultichill pour le musée Van Gogh](https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Zelfportret_met_grijze_vilthoed_-_s0016V1962_-_Van_Gogh_Museum.jpg/800px-Zelfportret_met_grijze_vilthoed_-_s0016V1962_-_Van_Gogh_Museum.jpg) 
 
 Vervolgens ontdekken we, terwijl we door de Berg reizen, het huis [Nune Ville](https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.visitbrabant.com/fr/emplacements/2540828340/salon-nune-ville&ved=2ahUKEwjGpeLN3cOOAxXkTaQEHdg5BVMQFnoECBgQAQ&usg=AOvVaw17OA8c3kztxBtKpMHdBBW-), eigendom van de familie Begemann, wier dochter Margot (1841-1907) de geliefde van Vincent was. 
 
-![Nune Ville - Gezinswoning Begemann](https://assets.plaece.nl/thumb/lj8mtatoT6paNEjJo7oEYatNy2eYUZpsUw0-6JURUzw/resizing_type:fit/width:1900/height:0 /gravity:sm/enlarge:0/aHR0cHM6Ly9hc3NldHMucGxhZWNlLm5sL29kcC12aXNpdGJyYWJhbnQvaW1hZ2UvMDEtbGFyZ2VfNzY2NjE1ODY1LmpwZWc.webp) 
+![Nune Ville - Maison de la famille Begemann](https://assets.plaece.nl/thumb/lj8mtatoT6paNEjJo7oEYatNy2eYUZpsUw0-6JURUzw/resizing_type:fit/width:1900/height:0/gravity:sm/enlarge:0/aHR0cHM6Ly9hc3NldHMucGxhZWNlLm5sL29kcC12aXNpdGJyYWJhbnQvaW1hZ2UvMDEtbGFyZ2VfNzY2NjE1ODY1LmpwZWc.webp)
 
-[Nune Ville - Gezinswoning Begemann](https://assets.plaece.nl/thumb/lj8mtatoT6paNEjJo7oEYatNy2eYUZpsUw0-6JURUzw/resizing_type:fit/width:1900/height:0 /gravity:sm/enlarge:0/aHR0cHM6Ly9hc3NldHMucGxhZWNlLm5sL29kcC12aXNpdGJyYWJhbnQvaW1hZ2UvMDEtbGFyZ2VfNzY2NjE1ODY1LmpwZWc.webp) 
+[Nune Ville - Maison de la famille Begemann](https://assets.plaece.nl/thumb/lj8mtatoT6paNEjJo7oEYatNy2eYUZpsUw0-6JURUzw/resizing_type:fit/width:1900/height:0/gravity:sm/enlarge:0/aHR0cHM6Ly9hc3NldHMucGxhZWNlLm5sL29kcC12aXNpdGJyYWJhbnQvaW1hZ2UvMDEtbGFyZ2VfNzY2NjE1ODY1LmpwZWc.webp)
 
 Margot Begemann (1841-1907) was de dochter van de gereformeerde predikant [Willem Lodewijk Begemann](https://nl.wikipedia.org/wiki/Willem_Begemann) (1804-1876) die Vincents vader in deze rol voorging. In de zomer van 1884 hadden Vincent en Margot, die twaalf jaar jonger was dan zij, een affaire. Margots familie keurde hun huwelijksplannen af. Margots zelfmoordpoging (met strychnine) bracht hun relatie in een dramatische wending. 
 
