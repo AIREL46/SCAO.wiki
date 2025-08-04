@@ -8,9 +8,9 @@ Les vidéos sont stockées sur 2 deux disques dur externes (2TO et 5TO).
 Ce répertoire regroupe un ensemble de vidéos enregistrées par le décodeur CGV. Il contient 528 (en date du 04/08/2025) sous-répertoires, l'un d'entre eux est détaillé ci-dessous :
 * '[TS]2019-05-06.20.55.03-Arte-10' qui indique concernant l'enregistrement : [TS] (Transport Stream), la date, l'heure, la chaîne suivie de 2 chiffres. Il contient les fichiers suivant :
   * 000.dvr (digital video recorder)
-  * 000.ts qui contient la vidéo 1/2
+  * 000.ts vidéo 1/2
   * 001.dvr
-  * 001.ts qui contient la vidéo 2/2
+  * 001.ts vidéo 2/2
   * info.dvr
 #### diaporamas
 #### documentaires
