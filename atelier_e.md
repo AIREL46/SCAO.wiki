@@ -5,6 +5,7 @@ La [reconnaissance optique de caractères](https://fr.wikipedia.org/wiki/Reconna
 ### OCR sous Ubuntu 24.04 LTS
 Procédure pour scanner et générer un PDF avec OCR fiable (langue française)
 a) Scanner en haute qualité (400 DPI, niveaux de gris, format TIFF)
+
 <code>scanimage --device "escl:http://192.168.1.117:8080" \
           --resolution 400 \
           --mode Gray \
@@ -14,6 +15,7 @@ a) Scanner en haute qualité (400 DPI, niveaux de gris, format TIFF)
     • --format=tiff : format sans perte, idéal pour OCR
 
 b) Appliquer l’OCR en français avec ocrmypdf
+
 <code>ocrmypdf -l fra scan.tiff scan_ocr.pdf</code>
     • -l fra : utilise le moteur OCR français (tesseract-ocr-fra)
     • scan_ocr.pdf : le fichier final, interrogeable et optimisé
