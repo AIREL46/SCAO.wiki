@@ -1,5 +1,32 @@
 # Atelier d'écriture
 L'objet de l'atelier d'écriture est le regroupement chronologique des différents événements et documents écrits par Régis Leruste ainsi que tous les outils logiciels nécessaires à cet atelier.
+## Atelier Reconnaissance optique de caractères (OCR)
+La [reconnaissance optique de caractères](https://fr.wikipedia.org/wiki/Reconnaissance_optique_de_caract%C3%A8res) désigne les procédés informatiques pour la transcription d'images de textes imprimés ou dactylographiés en fichiers de texte.
+### OCR sous Ubuntu 24.04 LTS
+Procédure pour scanner et générer un PDF avec OCR fiable (langue française)
+a) Scanner en haute qualité (400 DPI, niveaux de gris, format TIFF)
+<code>scanimage --device "escl:http://192.168.1.117:8080" \
+          --resolution 400 \
+          --mode Gray \
+          --format=tiff > scan.tiff</code>
+    • --resolution 400 : meilleure reconnaissance de petits caractères
+    • --mode Gray : bon contraste, poids réduit
+    • --format=tiff : format sans perte, idéal pour OCR
+
+b) Appliquer l’OCR en français avec ocrmypdf
+<code>ocrmypdf -l fra scan.tiff scan_ocr.pdf</code>
+    • -l fra : utilise le moteur OCR français (tesseract-ocr-fra)
+    • scan_ocr.pdf : le fichier final, interrogeable et optimisé
+
+c) Extraire le texte brut avec pdftotext
+
+<code>pdftotext scan_ocr.pdf scan_ocr.txt</code>
+
+d) Nettoyer le fichier avec le script python nettoie_ocr.py
+
+<code>python3 nettoie_ocr.py scan_ocr.txt scan_ocr_n.txt</code>
+
+e) Ouvrir scan_ocr_n.txt dans Libreoffice Writer et utiliser le correcteur d’orthographe.
 ## Atelier numérique
 Il s'agit d'un atelier numérique organisé par la mairie de Saint-Molf. Il se déroule à la mairie d'Asserac, le professeur est [Hervé Bard](https://www.monassistantnumerique.com/assistant-numerique/inclusion-numerique-saint-nazaire). Les cours sont axés sur l'utilisation de la tablette et du smartphone. C'est l'occasion pour moi de poser des questions à Hervé. En particulier, sur les éditeur de texte "intelligent", il m'oriente sur l'[auto-completion](https://fr.wikipedia.org/wiki/Auto-compl%C3%A9tion) qui me fait aboutir sur la suite bureautique KOffice remplacé par [Calligra Suite](https://fr.wikipedia.org/wiki/Calligra_Suite) dont le traitement de texte est [Calligra Words](https://fr.wikipedia.org/wiki/Calligra_Words).
 ## Livre numérique
