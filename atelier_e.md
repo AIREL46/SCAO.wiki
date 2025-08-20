@@ -10,6 +10,7 @@ a) Scanner en haute qualité (400 DPI, niveaux de gris, format TIFF)
           --resolution 400 \
           --mode Gray \
           --format=tiff > scan.tiff</code>
+
     • --resolution 400 : meilleure reconnaissance de petits caractères
     • --mode Gray : bon contraste, poids réduit
     • --format=tiff : format sans perte, idéal pour OCR
@@ -17,6 +18,7 @@ a) Scanner en haute qualité (400 DPI, niveaux de gris, format TIFF)
 b) Appliquer l’OCR en français avec ocrmypdf
 
 <code>ocrmypdf -l fra scan.tiff scan_ocr.pdf</code>
+
     • -l fra : utilise le moteur OCR français (tesseract-ocr-fra)
     • scan_ocr.pdf : le fichier final, interrogeable et optimisé
 
