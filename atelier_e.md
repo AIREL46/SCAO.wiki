@@ -7,10 +7,7 @@ Procédure pour scanner et générer un PDF avec OCR fiable (langue française),
 
 a) Scanner en haute qualité (400 DPI, niveaux de gris, format TIFF)
 
-<code>scanimage --device "escl:http://192.168.1.117:8080" \
-          --resolution 400 \
-          --mode Gray \
-          --format=tiff > scan.tiff</code>
+<code>scanimage --device "escl:http://192.168.1.117:8080" --resolution 400 --mode Gray --format=tiff > scan.tiff</code>
 
     • --resolution 400 : meilleure reconnaissance de petits caractères
     • --mode Gray : bon contraste, poids réduit
