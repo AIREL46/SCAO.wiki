@@ -3,7 +3,8 @@ L'objet de l'atelier d'écriture est le regroupement chronologique des différen
 ## Atelier Reconnaissance optique de caractères (OCR)
 La [reconnaissance optique de caractères](https://fr.wikipedia.org/wiki/Reconnaissance_optique_de_caract%C3%A8res) désigne les procédés informatiques pour la transcription d'images de textes imprimés ou dactylographiés en fichiers de texte.
 ### OCR sous Ubuntu 24.04 LTS
-Procédure pour scanner et générer un PDF avec OCR fiable (langue française)
+Procédure pour scanner et générer un PDF avec OCR fiable (langue française), cette procédure a été mise au point en relation avec Chatgpt.
+
 a) Scanner en haute qualité (400 DPI, niveaux de gris, format TIFF)
 
 <code>scanimage --device "escl:http://192.168.1.117:8080" \
