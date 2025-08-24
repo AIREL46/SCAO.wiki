@@ -11,7 +11,7 @@ Je suis, comme tu le sais peut-être, de retour dans le Borinage, mon père me p
 
 C’est pourquoi qu'avant tout, je suis porté à le croire, c’est avantageux et le meilleur parti à prendre et le plus raisonnable, que je m’en aille et me tienne à distance convenable, que je sois comme n’étant pas.
 
-![La mue d'une [cigale](https://fr.wikipedia.org/wiki/Cicadidae) en images animées.](https://fr.wikipedia.org/wiki/Mue_(biologie)#/media/Fichier:Cicada_molting_animated-2.gif)
+![La mue d'une cigale en images animées.](https://fr.wikipedia.org/wiki/Mue_(biologie)#/media/Fichier:Cicada_molting_animated-2.gif)
 Ce qu'est la [mue](https://fr.wikipedia.org/wiki/Mue_(biologie)) pour les oiseaux, le temps où ils changent de plumage, cela c’est l’adversité ou le malheur, les temps difficiles pour nous autres êtres humains. On peut y rester dans ce temps de 
 [mue](https://fr.wikipedia.org/wiki/Mue_(biologie)), on peut aussi en sortir comme renouvelé, mais toutefois cela ne se fait pas en public, c’est guère amusant, c’est pourquoi donc il s’agit de s’éclipser. Bon, soit.[/94]
 
