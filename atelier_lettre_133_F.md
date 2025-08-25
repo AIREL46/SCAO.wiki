@@ -68,9 +68,9 @@ Ce serait donc un malentendu si tu persistais à croire que par exemple maintena
 
 [Eugène Delacroix (1798-1863) - Les Femmes d'Alger dans leur appartement (1834) - Paris, musée du Louvre - Source : Wipipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/WomenofAlgiers.JPG/1280px-WomenofAlgiers.JPG)
 
-![Cosette, illustration pour Les Misérables par Émile Bayard - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Cosette-sweeping-les-miserables-emile-bayard-1862.jpg/800px-Cosette-sweeping-les-miserables-emile-bayard-1862.jpg)
+![Cosette, illustration pour Les Misérables de Victor Hugo (1802-1885) par Émile Bayard - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Cosette-sweeping-les-miserables-emile-bayard-1862.jpg/800px-Cosette-sweeping-les-miserables-emile-bayard-1862.jpg)
 
-[Cosette, illustration pour Les Misérables par Émile Bayard - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Cosette-sweeping-les-miserables-emile-bayard-1862.jpg/800px-Cosette-sweeping-les-miserables-emile-bayard-1862.jpg)
+[Cosette, illustration pour Les Misérables de Victor Hugo (1802-1885) par Émile Bayard - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Cosette-sweeping-les-miserables-emile-bayard-1862.jpg/800px-Cosette-sweeping-les-miserables-emile-bayard-1862.jpg)
 
 Si maintenant tu peux le pardonner à un homme d’approfondir les tableaux, admets aussi que l’amour des livres est [/98][99]aussi sacré que celui de [Rembrandt](https://fr.wikipedia.org/wiki/Rembrandt), et même je pense que les deux se complètent.
 
