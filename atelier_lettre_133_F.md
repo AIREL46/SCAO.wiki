@@ -7,6 +7,10 @@ Jusqu’à un certain point tu es devenu pour moi un étranger, et moi aussi, je
 
 Et c’est donc pour t’en remercier que je t’écris.
 
+![Le village de Cuesmes peint par Vincent van Gogh (1853-1890) en août 1879 - Amsterdam van Gogh museum - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Vincent_van_Gogh_-_Aout_1879_-_Cuesmes-_Wasmes.jpg/1280px-Vincent_van_Gogh_-_Aout_1879_-_Cuesmes-_Wasmes.jpg)
+
+[Le village de Cuesmes peint par Vincent van Gogh (1853-1890) en août 1879 - Amsterdam van Gogh museum - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Vincent_van_Gogh_-_Aout_1879_-_Cuesmes-_Wasmes.jpg/1280px-Vincent_van_Gogh_-_Aout_1879_-_Cuesmes-_Wasmes.jpg)
+
 Je suis, comme tu le sais peut-être, de retour dans le [Borinage](https://fr.wikipedia.org/wiki/Borinage), mon père me parlait de rester plutôt dans le voisinage d’[Etten](https://fr.wikipedia.org/wiki/Etten-Leur), j'ai dit non, et je crois avoir agi ainsi pour le mieux. Involontairement, je suis devenu plus ou moins dans la famille une espèce de personnage impossible et suspect, quoi qu’il en soit, quelqu'un qui n’a pas la confiance, en quoi donc pourrais-je en aucune manière être utile à qui que ce soit ?
 
 C’est pourquoi qu'avant tout, je suis porté à le croire, c’est avantageux et le meilleur parti à prendre et le plus raisonnable, que je m’en aille et me tienne à distance convenable, que je sois comme n’étant pas.
