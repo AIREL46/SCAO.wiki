@@ -1,5 +1,5 @@
 # Lettre de Vincent à Théo
-[94] Juillet 1880 133 F
+[94]Juillet 1880 - 133 F
 
 C’est un peu à contrecœur que je t’écris, ne l’ayant pas fait depuis si longtemps, et cela pour mainte raison.
 
@@ -96,7 +96,7 @@ Mais involontairement je suis toujours porté à croire que le meilleur moyen po
 
 Quelqu'un, pour citer un exemple, aimera [Rembrandt](https://fr.wikipedia.org/wiki/Rembrandt), mais sérieusement, il saura bien qu’il y a un Dieu, celui-là, il y croira bien.
 
-Quelqu'un approfondira l’histoire de la Révolution française — il ne sera pas incrédule, il verra que dans les grandes choses aussi il y a une puissance souveraine, qui se manifeste.
+Quelqu'un approfondira l’histoire de la [Révolution française](https://fr.wikipedia.org/wiki/R%C3%A9volution_fran%C3%A7aise) — il ne sera pas incrédule, il verra que dans les grandes choses aussi il y a une puissance souveraine, qui se manifeste.
 
 Quelqu'un aurait assisté pour un peu de temps seulement au cours gratuit de la grande université de la misère, et aurait fait attention aux choses qu’il voit de ses yeux, et qu’il entend de ses oreilles, et aurait réfléchi là-dessus, il finira aussi par croire et il en apprendrait peut-être plus long qu’il ne saurait dire.
 
