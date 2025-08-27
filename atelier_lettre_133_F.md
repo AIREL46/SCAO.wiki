@@ -136,6 +136,10 @@ On ne saurait toujours dire ce que c’est qui enferme, ce qui mure, ce qui semb
 
 Tout cela est-ce imaginaire, fantaisie ? Je ne le pense pas ; et puis on se demande : mon Dieu est-ce pour longtemps, est-ce pour toujours, est-ce pour l'éternité ?
 
+![Claudia Mejia - "L'homme au fond de l'abime" - Photo prise par Régis Leruste](https://dodoc.ecriredanslaville.net/_thumbs/_publications/marcasse-b/img-2145.JPG.1600.jpeg?v=1661099564534)
+
+[Claudia Mejia - "L'homme au fond de l'abime" - Photo prise par Régis Leruste](https://dodoc.ecriredanslaville.net/_thumbs/_publications/marcasse-b/img-2145.JPG.1600.jpeg?v=1661099564534)
+
 Sais-tu ce qui fait disparaître la prison, c’est toute affection profonde, sérieuse. Être amis,'être frères, aimer, cela ouvre la prison par puissance souveraine, par charme très puissant. Mais celui qui n’a pas cela demeure dans la mort.
 
 Mais là où la sympathie renaît, renaît la vie.
