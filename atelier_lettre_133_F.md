@@ -135,6 +135,10 @@ Puis il y a l’autre fainéant, le fainéant bien malgré lui, qui est rongé i
 
 Cela est un tout autre fainéant, tu peux si tu juges bien, me prendre pour un tel !
 
+![Carel Fabritius (1622-1654) -Le Chardonneret (1654) - Mauritshuis, La Haye - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Fabritius-vink.jpg/800px-Fabritius-vink.jpg)
+
+[Carel Fabritius (1622-1654) -Le Chardonneret (1654) - Mauritshuis, La Haye - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Fabritius-vink.jpg/800px-Fabritius-vink.jpg)
+
 Un oiseau en cage au printemps sait fortement bien qu’il y a quelque chose à quoi il serait bon, il sent fortement bien qu'il y a quelque chose à faire, mais il ne peut le faire, qu'est-ce que c’est ? il ne se le rappelle pas bien, puis il a des idées vagues, et se dit : « Les autres font leurs nids et font leurs petits et élèvent la couvée », puis il se cogne le crâne contre les barreaux de la cage. Et puis la cage reste là et l’oiseau est fou de douleur.
 
 «Voilà un fainéant », dit un autre oiseau qui passe, celui-là c’est une espèce de rentier. Pourtant le prisonnier vit et ne meurt pas, rien ne paraît en dehors de ce qui se passe en dedans, il se porte bien, il est plus ou moins gai au rayon de soleil. Mais vient la saison des migrations. Accès de mélancolie, — mais disent les enfants qui le soignent dans sa cage, il a pourtant tout ce qu’il lui faut — mais lui de regarder au-dehors le ciel gonflé, chargé d’orage, et de sentir la révolte contre la fatalité en dedans de soi. « Je suis en cage, je suis en cage, et il ne me manque rien, imbéciles ! J’ai tout ce qu'il me faut moi ! Ah de grâce, la liberté, être un oiseau comme les autres oiseaux ! »
