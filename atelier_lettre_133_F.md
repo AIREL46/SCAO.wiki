@@ -49,6 +49,10 @@ Pourtant, c’est dommage quand on prend cela de mauvaise part. Par exemple, tu 
 
 Une étude très nécessaire cela est la médecine, à peine est-ce un homme, qui ne cherche pas à en savoir tant soit peu, qui ne cherche pas à comprendre au moins de quoi il s’agit, et voilà je n’en sais encore rien du tout. Mais tout cela absorbe, tout cela préoccupe, mais tout cela vous donne à rêver, à songer, à penser. Voilà maintenant que déjà depuis cinq ans peut-être, je ne le sais pas au juste, je suis plus ou moins sans place, errant çà et là ; vous dites maintenant, depuis telle ou telle époque tu as baissé, tu t’es éteint, tu n'as rien fait. Cela est-il tout à fait vrai ?
 
+![Vincent van Gogh (1853-1890) - Miners in the Snow at Dawn - Lettre 134 - Source : van Gogh Gallery](https://www.vggallery.com/letters/sketches/jh_juv10.jpg)
+
+[Vincent van Gogh (1853-1890) - Miners in the Snow at Dawn - Lettre 134 - Source : van Gogh Gallery](https://www.vggallery.com/letters/sketches/jh_juv10.jpg)
+
 Il est vrai que j’ai gagné tantôt ma croûte de pain, tantôt tel ami me l’a donnée par grâce, j’ai vécu comme j’ai pu, tant bien que mal, comme cela allait ; il est vrai que j’ai perdu la confiance de plusieurs, il est vrai que mes affaires pécuniaires sont dans un triste état, il est vrai que l’avenir est pas mal sombre, il est vrai que j’aurais pu mieux faire, il est vrai que [/96][97]tout juste pour gagner mon pain j’ai perdu du temps, il est vrai que mes études sont elles-mêmes dans un état assez triste et désespérant, et qu’il me manque plus, infiniment plus que je n’ai. Mais cela s’appelle-t-il baisser, et cela s’appelle-t-il ne rien faire ?
 
 Tu diras peut-être : mais pourquoi n’as-tu pas continué, comme on aurait voulu que tu eusses continué, par le chemin de l’université ? Je ne répondrai rien là-dessus que ceci : cela coûte trop cher ; et puis cet avenir-là n’était pas mieux que celui d’à présent sur le chemin où je suis.
