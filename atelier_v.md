@@ -4,7 +4,7 @@ Chaque voyage est géré par un enregistrement dans un fichier de type tableur d
 C'est à l'occasion du voyage à Buc et Auvers-sur-Oise, en particulier, le 27 décembre 2023, lors de la visite de l'exposition "Van Gogh les derniers voyages" au château d'Auvers-sur-Oise que je tente d'établir un lien entre Gabriel Guay et Vincent Van Gogh. Pour accéder au wiki de ce voyage, voici le lien [Voyage à Buc et Auvers-sur-Oise](https://github.com/AIREL46/SCAO/wiki/atelier_vf_carnet_voyages_2023_buc_auvers).
 
 **Les voyages qui font l'objet d'un Wiki sont répertoriés ci-dessous :**
-## 1 - Mons 2015
+## 1 - [Mons 2015](https://github.com/AIREL46/SCAO/wiki/atelier_v0_carnet_voyages_2015_mons)
 ## 2 - Voyage à Amsterdam avec la Volvo
 ## 3 - Anniversaire 40 ans Arnaud
 ## 4 - Amsterdam
