@@ -5,24 +5,25 @@ C'est à l'occasion du voyage à Buc et Auvers-sur-Oise, en particulier, le 27 d
 
 **Les voyages qui font l'objet d'un Wiki sont répertoriés ci-dessous :**
 ## 1 - [Mons 2015](https://github.com/AIREL46/SCAO/wiki/atelier_v0_carnet_voyages_2015_mons)
-## 2 - Voyage à Amsterdam avec la Volvo
-## 3 - Anniversaire 40 ans Arnaud
-## 4 - Amsterdam
+## 2 - Voyage à Amsterdam avec la Volvo (fin juin début juillet 2017)
+## 3 - Anniversaire 40 ans Arnaud juin 2018 
+## 4 - Amsterdam juin 2018
 ## 5 - Rieux
 ## 6 - Hoedic
-## 7 - La Frette-sur-Seine
+## 7 - La Frette-sur-Seine octobre 2018
 ## 8 - Paris
-## 9 - Amsterdam
-## 10 - Hoedic
+## 9 - Amsterdam juin 2019
+## 10 - Hoedic juin 2019
 ## 11 - Bondues
 ## 12 - Mouvaux
-## 13 - Dallas
-## 14 - Dallas
+## 13 - Dallas septembre 2021
+## 14 - Dallas septembre 2021
 ## 15 - Paris 
 ## 16 - La Chapelle-Hermier
-## 17 - [Arles](https://github.com/AIREL46/SCAO/wiki/atelier_v0b_carnet_voyages_2020%E2%80%9021_arles)
+## 17 - [Arles](https://github.com/AIREL46/SCAO/wiki/atelier_v0b_carnet_voyages_2020%E2%80%9021_arles) 2020 et 2021
+Lien du musée Réattu d'Arles : [Lettre autographe de Vincent van Gogh à Paul Gauguin - Arles, janvier 1889](http://www.museereattu.arles.fr/van-gogh-lettre-a-gauguin.html)
 ## 18 - Les ulis
-## 19 - [Arles](https://github.com/AIREL46/SCAO/wiki/atelier_v0b_carnet_voyages_2020%E2%80%9021_arles)
+## 19 - [Arles](https://github.com/AIREL46/SCAO/wiki/atelier_v0b_carnet_voyages_2020%E2%80%9021_arles) 2020 et 2021
 ## 20 - Les Ulis
 ## 21 - Paris
 ## 22 - Les Ulis
@@ -34,7 +35,7 @@ Avec Gwenola, nous séjournons chez son fils Damien, partons une première excur
 ## 27 - Paturages et Paris
 ## 28 - St Albans
 ## 29 - [Caro Borinage Luxembourg du 03/02 au 16/02/2023](https://github.com/AIREL46/SCAO/wiki/atelier_v2_carnet_voyages_2023_caro_borinage_luxembourg)
-Trois séjours distincts : chez caroline à Bondues, chez Luisa dans le Borinage, chez michel au Luxembourg.
+Trois séjours distincts : chez caroline à Bondues, chez Luisa dans le Borinage, chez Michel au Luxembourg.
 ## 29bis - [Luxembourg - du 14 au 16/02/23](https://github.com/AIREL46/SCAO/wiki/atelier_v2_carnet_voyages_2023_luxembourg)
 Troisième séjour du voyage [Caro Borinage Luxembourg](https://github.com/AIREL46/SCAO/wiki/atelier_v2_carnet_voyages_2023_caro_borinage_luxembourg).
 ## 30 - [Expositions : Bruno Leruste - Jean Michel Basquiat - Andy Warhol - du 18 au 21/04/23](https://github.com/AIREL46/SCAO/wiki/atelier_v3_carnet_voyages_2023_expositions_bruno_basquiat_wharhol)
@@ -90,3 +91,11 @@ Troisième séjour du voyage [Caro Borinage Luxembourg](https://github.com/AIREL
 * [Préparation du voyage](https://github.com/AIREL46/SCAO/wiki/atelier_vn1_c_v_anvers_auvers)
 * [Anvers](https://github.com/AIREL46/SCAO/wiki/atelier_vn2_c_v_anvers)
 * [Auvers-sur-Oise](https://github.com/AIREL46/SCAO/wiki/atelier_vn3_c_v_auvers)
+
+## 53 - Brabant
+* [Brabant](https://github.com/AIREL46/SCAO/wiki/atelier_vo_c_v_brabant)
+* [Brabant.nl](https://github.com/AIREL46/SCAO/wiki/atelier_vo_c_v_brabant_nl)
+
+## 54 - [Saint-Jacut-de-la-mer](https://github.com/AIREL46/SCAO/wiki/atelier_vp_c_v_st%E2%80%90jacut)
+
+## 55 - [Rieux](https://github.com/AIREL46/SCAO/wiki/atelier_vq_c_v_rieux)
