@@ -13,7 +13,9 @@ En référence à la carte du Brabant septentrional représentée ci-dessus, les
 ## Préparation du voyage
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Vincent-van-Gogh-Collse-watermolen-F48a.jpg/1280px-Vincent-van-Gogh-Collse-watermolen-F48a.jpg)
 
-![](https://en.wikipedia.org/wiki/Peasant_Woman_Digging_Up_Potatoes#/media/File:Vincent_van_Gogh_-_Aardappelrooister.jpg)
+![Peasant_Woman_Digging](https://en.wikipedia.org/wiki/Peasant_Woman_Digging_Up_Potatoes#/media/File:Vincent_van_Gogh_-_Aardappelrooister.jpg)
+
+[Peasant_Woman_Digging](https://en.wikipedia.org/wiki/Peasant_Woman_Digging_Up_Potatoes#/media/File:Vincent_van_Gogh_-_Aardappelrooister.jpg)
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Van_Gogh_-_Stillleben_mit_Bartmannkrug%2C_Kaffeem%C3%BChle_und_Pfeifenetui.jpeg/1280px-Van_Gogh_-_Stillleben_mit_Bartmannkrug%2C_Kaffeem%C3%BChle_und_Pfeifenetui.jpeg)
 
