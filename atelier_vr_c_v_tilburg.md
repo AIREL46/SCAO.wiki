@@ -11,3 +11,14 @@ En référence à la carte du Brabant septentrional représentée ci-dessus, les
 
 [Tilburg](https://fr.wikipedia.org/wiki/Tilbourg) est central par rapport aux lieux d'affectation du père de Vincent ainsi que de [Bois-le-duc](https://fr.wikipedia.org/wiki/Bois-le-Duc) où se trouve le [musée Nord Brabant](https://www.hetnoordbrabantsmuseum.nl/en/)
 ## Préparation du voyage
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Vincent-van-Gogh-Collse-watermolen-F48a.jpg/1280px-Vincent-van-Gogh-Collse-watermolen-F48a.jpg)
+
+![](https://en.wikipedia.org/wiki/Peasant_Woman_Digging_Up_Potatoes#/media/File:Vincent_van_Gogh_-_Aardappelrooister.jpg)
+
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Van_Gogh_-_Stillleben_mit_Bartmannkrug%2C_Kaffeem%C3%BChle_und_Pfeifenetui.jpeg/1280px-Van_Gogh_-_Stillleben_mit_Bartmannkrug%2C_Kaffeem%C3%BChle_und_Pfeifenetui.jpeg)
+
+![Source : Noordbrabantsmuseum - Vincent Van Gogh (1853-1890) - Tête de femme (Gordina de Groot), (1885) - Collection privée](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe_a/gordina_de_grotte.png)
+
+[Source : Noordbrabantsmuseum - Vincent Van Gogh (1853-1890) - Tête de femme (Gordina de Groot), (1885) - Collection privée](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe_a/gordina_de_grotte.png)
+
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Van_Gogh_-_The_Parsonage_Garden_at_Nuenen.jpg/1920px-Van_Gogh_-_The_Parsonage_Garden_at_Nuenen.jpg)
