@@ -25,7 +25,7 @@ Voici cinq tableaux de Vincent qui se trouve au [musée Noordbrabants museum](ht
 
 [Source : Noordbrabants museum - Vincent Van Gogh (1853-1890) - Tête de femme (Gordina de Groot), (1885) - Noordbrabants museum](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe_a/gordina_de_grotte.png)
 
-Ce tableau a été acquis récemment par le Noordbrabants museum, il convient de se reporter au récit du [voyage dans la Drenthe](https://github.com/AIREL46/SCAO/wiki/atelier_vk_carnet_voyages_2024_drenthe_leiden#mangeurs-de-pommes-de-terres).
+Ce tableau a été acquis récemment par le Noordbrabants museum, il convient de se reporter au récit du [voyage dans la Drenthe](https://github.com/AIREL46/SCAO/wiki/atelier_vk_carnet_voyages_2024_drenthe_leiden#mangeurs-de-pommes-de-terres) pour connaitre le long parcours qui a abouti à cette acquisition.
 
 ![Vincent Van Gogh (1853-1890) - The Parsonage Garden at Nuenen (1884) - Noordbrabants museum - Source Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Van_Gogh_-_The_Parsonage_Garden_at_Nuenen.jpg/1920px-Van_Gogh_-_The_Parsonage_Garden_at_Nuenen.jpg)
 
