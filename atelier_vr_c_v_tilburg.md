@@ -45,4 +45,15 @@ Le [_City Hall of Tilburg_](https://en.wikipedia.org/wiki/City_Hall_of_Tilburg) 
 
 [Vincent van Gogh](https://fr.wikipedia.org/wiki/Vincent_van_Gogh) passe un an et demi au collège Guillaume II à Tilbourg, jusqu'à ses 15 ans. En mars 1868, il quitte précipitamment l'établissement pour retourner chez ses parents à [Zundert](https://fr.wikipedia.org/wiki/Zundert).
 
-On y trouve le [Musée d'art contemporain De Pont](https://fr.wikipedia.org/wiki/Mus%C3%A9e_d%27art_contemporain_De_Pont)
+On y trouve : 
+* le [Musée d'art contemporain De Pont](https://fr.wikipedia.org/wiki/Mus%C3%A9e_d%27art_contemporain_De_Pont)
+* le [musée du textile](https://fr.wikipedia.org/wiki/Mus%C3%A9e_du_textile_(Tilbourg)).
+### Bois-le-duc
+[Bois-le-duc](https://fr.wikipedia.org/wiki/Bois-le-Duc) (en néerlandais 's-Hertogenbosch et Den Bosch dans le langage courant) est une [commune](https://fr.wikipedia.org/wiki/Commune_(Pays-Bas)) et [ville](https://fr.wikipedia.org/wiki/Liste_des_villes_des_Pays-Bas) [néerlandaise](https://fr.wikipedia.org/wiki/Pays-Bas), [chef-lieu](https://fr.wikipedia.org/wiki/Chef-lieu) de la [province](https://fr.wikipedia.org/wiki/Provinces_des_Pays-Bas) du [Brabant-Septentrional](https://fr.wikipedia.org/wiki/Brabant-Septentrional).
+
+Les principaux lieux culturels de Bois-le-Duc incluent ;
+* [Cathédrale de Bois-le-Duc](https://fr.wikipedia.org/wiki/Cath%C3%A9drale_de_Bois-le-Duc) ;
+* Musée municipal de Bois-le-Duc (Stedelijk Museum 's-Hertogenbosch) avec des toiles de Picasso, Cocteau et Mendini ;
+* Musée nord-brabançon (Noordbrabants Museum) ;
+* Centre d'art Jérome Bosch (Jheronimus Bosch Art Center), consacré au [peintre](https://fr.wikipedia.org/wiki/Artiste_peintre) [Jérôme Bosch](https://fr.wikipedia.org/wiki/J%C3%A9r%C3%B4me_Bosch) ;
+* [Chartreuse Sainte-Sophie-de-Constantinople](https://fr.wikipedia.org/wiki/Chartreuse_Sainte-Sophie-de-Constantinople_de_Bois-le-Duc) (1466-1640).
