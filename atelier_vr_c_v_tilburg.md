@@ -11,7 +11,8 @@ En référence à la carte du Brabant septentrional représentée ci-dessus, les
 
 [Tilburg](https://fr.wikipedia.org/wiki/Tilbourg) est central par rapport aux lieux d'affectation du père de Vincent ainsi que de [Bois-le-duc](https://fr.wikipedia.org/wiki/Bois-le-Duc) où se trouve le [Noordbrabants museum](https://www.hetnoordbrabantsmuseum.nl/en/)
 ## Préparation du voyage
-Voici cinq tableaux de Vincent qui se trouve au [musée Noordbrabants museum](https://www.hetnoordbrabantsmuseum.nl/en/)
+### Noordbrabants museum
+Voici cinq tableaux de Vincent qui se trouve au [Noordbrabants museum](https://www.hetnoordbrabantsmuseum.nl/en/)
 
 ![Vincent Van Gogh (1853-1890) - Moulin à eau de Kollen près de Nuenen (1884) - Pays-bas, Bois le duc, Noordbrabants museum](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Vincent-van-Gogh-Collse-watermolen-F48a.jpg/1280px-Vincent-van-Gogh-Collse-watermolen-F48a.jpg)
 
@@ -34,3 +35,14 @@ Ce tableau surnommé _Joconde du Brabant_ a été acquis récemment par le Noord
 ![Vincent Van Gogh (1853-1890) - The Parsonage Garden at Nuenen (1884) - Noordbrabants museum - Source Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Van_Gogh_-_The_Parsonage_Garden_at_Nuenen.jpg/1920px-Van_Gogh_-_The_Parsonage_Garden_at_Nuenen.jpg)
 
 [Vincent Van Gogh (1853-1890) - The Parsonage Garden at Nuenen (1884) - Noordbrabants museum - Source Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Van_Gogh_-_The_Parsonage_Garden_at_Nuenen.jpg/1920px-Van_Gogh_-_The_Parsonage_Garden_at_Nuenen.jpg)
+
+### Tilburg
+Le [_City Hall of Tilburg_](https://en.wikipedia.org/wiki/City_Hall_of_Tilburg) est anciennement le palais construit par Guillaume II qui fut ensuite le collège où Vincent a étudié et aujourd'hui l'hôtel de ville.
+
+![City Hall of Tilburg - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Paleis-raadhuis.jpg/1280px-Paleis-raadhuis.jpg)
+
+[City Hall of Tilburg - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Paleis-raadhuis.jpg/1280px-Paleis-raadhuis.jpg)
+
+[Vincent van Gogh](https://fr.wikipedia.org/wiki/Vincent_van_Gogh) passe un an et demi au collège Guillaume II à Tilbourg, jusqu'à ses 15 ans. En mars 1868, il quitte précipitamment l'établissement pour retourner chez ses parents à [Zundert](https://fr.wikipedia.org/wiki/Zundert).
+
+On y trouve le [Musée d'art contemporain De Pont](https://fr.wikipedia.org/wiki/Mus%C3%A9e_d%27art_contemporain_De_Pont)
