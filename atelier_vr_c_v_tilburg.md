@@ -49,6 +49,11 @@ On y trouve :
 * le [Musée d'art contemporain De Pont](https://fr.wikipedia.org/wiki/Mus%C3%A9e_d%27art_contemporain_De_Pont)
 * le [musée du textile](https://fr.wikipedia.org/wiki/Mus%C3%A9e_du_textile_(Tilbourg)).
 ### Bois-le-duc
+
+![Cathédrale de Bois-le-duc - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/e/eb/Sint-Jans-Hertogenbosch.jpg)
+
+[Cathédrale de Bois-le-duc - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/e/eb/Sint-Jans-Hertogenbosch.jpg)
+
 [Bois-le-duc](https://fr.wikipedia.org/wiki/Bois-le-Duc) (en néerlandais 's-Hertogenbosch et Den Bosch dans le langage courant) est une [commune](https://fr.wikipedia.org/wiki/Commune_(Pays-Bas)) et [ville](https://fr.wikipedia.org/wiki/Liste_des_villes_des_Pays-Bas) [néerlandaise](https://fr.wikipedia.org/wiki/Pays-Bas), [chef-lieu](https://fr.wikipedia.org/wiki/Chef-lieu) de la [province](https://fr.wikipedia.org/wiki/Provinces_des_Pays-Bas) du [Brabant-Septentrional](https://fr.wikipedia.org/wiki/Brabant-Septentrional).
 
 Les principaux lieux culturels de Bois-le-Duc incluent ;
@@ -57,3 +62,17 @@ Les principaux lieux culturels de Bois-le-Duc incluent ;
 * Musée nord-brabançon (Noordbrabants Museum) ;
 * Centre d'art Jérome Bosch (Jheronimus Bosch Art Center), consacré au [peintre](https://fr.wikipedia.org/wiki/Artiste_peintre) [Jérôme Bosch](https://fr.wikipedia.org/wiki/J%C3%A9r%C3%B4me_Bosch) ;
 * [Chartreuse Sainte-Sophie-de-Constantinople](https://fr.wikipedia.org/wiki/Chartreuse_Sainte-Sophie-de-Constantinople_de_Bois-le-Duc) (1466-1640).
+### Zundert (1851)
+à l'issue de son mariage avec Anna Carbentus
+
+### Helvoert (1871)
+Helvoirt est un village situé dans la [commune](https://fr.wikipedia.org/wiki/Commune_(Pays-Bas)) [néerlandaise](https://fr.wikipedia.org/wiki/Pays-Bas) de [Vught](https://fr.wikipedia.org/wiki/Vught), dans la [province](https://fr.wikipedia.org/wiki/Provinces_des_Pays-Bas) du [Brabant-Septentrional](https://fr.wikipedia.org/wiki/Brabant-Septentrional).
+
+From 1871 to 1875 Theodorus van Gogh, father of the artist [Vincent van Gogh](https://en.wikipedia.org/wiki/Vincent_van_Gogh), served as Reverend of the Dutch Reformed Church.
+
+Dans le charmant village de Helvoirt, beaucoup de choses ont été préservées du temps où Vincent van Gogh est venu et sa famille y vivait. L'ancienne église réformée où prêchait le père Théodore, sa Bible d'État, la maison du ministre, la tombe de l'oncle Jan et de la tante Doortje et la maison de ses trois tantes forment un véritable musée à ciel ouvert. Helvoirt est situé sur la piste cyclable Van Gogh et le parc national Van Gogh.
+
+Durant l'été 1874, Vincent a séjourné dans sa famille à Helvoirt. Il a fait quelques croquis à cette occasion, dont le croquis "Vue de Helvoirt". Si vous passez par le domaine du château de Zwijnsbergen et que vous regardez vers le village et le clocher de l'église, vous avez l'impression de vous promener dans son esquisse. Les saules têtards complètent l'image.
+### Etten-Leur (1875)
+### Nuenen (1882)
+où il meurt au printemps 1885, son épouse Anna rejoindra Leiden à la fin de cette même année et Vincent la précédera pour partir au mois de novembre à Anvers.
