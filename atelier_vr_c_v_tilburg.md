@@ -11,6 +11,8 @@ En référence à la carte du Brabant septentrional représentée ci-dessus, les
 
 [Tilburg](https://fr.wikipedia.org/wiki/Tilbourg) est central par rapport aux lieux d'affectation du père de Vincent ainsi que de [Bois-le-duc](https://fr.wikipedia.org/wiki/Bois-le-Duc) où se trouve le [Noordbrabants museum](https://www.hetnoordbrabantsmuseum.nl/en/)
 ## Préparation du voyage
+* Le site [visitbrabant.com](https://www.visitbrabant.com/fr/experience-brabant-septentrional/van-gogh-brabant)
+* [Lien Wikipédia vers le Van_Gogh_National_Park](https://en.wikipedia.org/wiki/Van_Gogh_National_Park)
 ### Noordbrabants museum
 Voici cinq tableaux de Vincent qui se trouve au [Noordbrabants museum](https://www.hetnoordbrabantsmuseum.nl/en/)
 
