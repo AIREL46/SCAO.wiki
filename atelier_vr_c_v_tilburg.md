@@ -17,7 +17,9 @@ Voici cinq tableaux de Vincent qui se trouve au [musée Noordbrabants museum](ht
 
 [Vincent Van Gogh (1853-1890) - Moulin à eau de Kollen près de Nuenen (1884) - Pays-bas, Bois le duc, Noordbrabants museum](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Vincent-van-Gogh-Collse-watermolen-F48a.jpg/1280px-Vincent-van-Gogh-Collse-watermolen-F48a.jpg)
 
-![](https://www.hetnoordbrabantsmuseum.nl/media/dntdmkr0/van_gogh___kop_van_een_vrouw_72dpi___zonder_lijst.jpg?anchor=center&mode=crop&width=960&height=752&format=webp&rnd=132844705352830000&quality=78)
+![Vincent Van Gogh (1853-1890) - Head of woman (1885) - Noordbrabants museum - Source : Noordbrabants museum](https://www.hetnoordbrabantsmuseum.nl/media/dntdmkr0/van_gogh___kop_van_een_vrouw_72dpi___zonder_lijst.jpg?anchor=center&mode=crop&width=960&height=752&format=webp&rnd=132844705352830000&quality=78)
+
+[Vincent Van Gogh (1853-1890) - Head of woman (1885) - Noordbrabants museum - Source : Noordbrabants museum](https://www.hetnoordbrabantsmuseum.nl/media/dntdmkr0/van_gogh___kop_van_een_vrouw_72dpi___zonder_lijst.jpg?anchor=center&mode=crop&width=960&height=752&format=webp&rnd=132844705352830000&quality=78)
 
 ![Vincent Van Gogh (1853-1890) - Still life with bottles and a cowrie shell (1884) - Noordbrabants museum - Source Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Van_Gogh_-_Stillleben_mit_Bartmannkrug%2C_Kaffeem%C3%BChle_und_Pfeifenetui.jpeg/1280px-Van_Gogh_-_Stillleben_mit_Bartmannkrug%2C_Kaffeem%C3%BChle_und_Pfeifenetui.jpeg)
 
