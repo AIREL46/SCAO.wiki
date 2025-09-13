@@ -13,6 +13,7 @@ En référence à la carte du Brabant septentrional représentée ci-dessus, les
 ## Préparation du voyage
 * Le site [visitbrabant.com](https://www.visitbrabant.com/fr/experience-brabant-septentrional/van-gogh-brabant)
 * [Lien Wikipédia vers le Van_Gogh_National_Park](https://en.wikipedia.org/wiki/Van_Gogh_National_Park)
+* [Lien Wikipédia vers le site officiel du Van_Gogh_National_Park](https://www.vangoghnationalpark.com/nl/homepage)
 ### Noordbrabants museum
 Voici cinq tableaux de Vincent qui se trouve au [Noordbrabants museum](https://www.hetnoordbrabantsmuseum.nl/en/)
 
