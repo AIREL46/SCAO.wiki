@@ -13,8 +13,16 @@ En référence à la carte du Brabant septentrional représentée ci-dessus, les
 ## Préparation du voyage
 * Le site [visitbrabant.com](https://www.visitbrabant.com/fr/experience-brabant-septentrional/van-gogh-brabant)
 * [Lien Wikipédia vers le Van_Gogh_National_Park](https://en.wikipedia.org/wiki/Van_Gogh_National_Park)
-* [Lien Wikipédia vers le site officiel du Van_Gogh_National_Park](https://www.vangoghnationalpark.com/nl/homepage)
+* [Lien vers le site officiel du Van_Gogh_National_Park](https://www.vangoghnationalpark.com/nl/homepage)
 ![De Loonse en Drunense Duinen National Park](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/2012-08-25_Loonse_en_Drunense_Duinen.jpg/1920px-2012-08-25_Loonse_en_Drunense_Duinen.jpg)
+Le [Van_Gogh_National_Park](https://en.wikipedia.org/wiki/Van_Gogh_National_Park) occupe une partie importante du Brabant septentrional.
+
+![Van_Gogh_National_Park_map](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/tilburg/van_gogh_national_park.png)
+
+![De_Loonse_en_Drunense_Duinen_National_Park](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/tilburg/De_Loonse_en_Drunense_Duinen_National_%20Park.png)
+
+![Het_Groene_Woud](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/tilburg/Het_Groene_Woud.png)
+
 ### Noordbrabants museum
 Voici cinq tableaux de Vincent qui se trouve au [Noordbrabants museum](https://www.hetnoordbrabantsmuseum.nl/en/)
 
@@ -46,6 +54,8 @@ Le [_City Hall of Tilburg_](https://en.wikipedia.org/wiki/City_Hall_of_Tilburg) 
 ![City Hall of Tilburg - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Paleis-raadhuis.jpg/1280px-Paleis-raadhuis.jpg)
 
 [City Hall of Tilburg - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Paleis-raadhuis.jpg/1280px-Paleis-raadhuis.jpg)
+
+![Plaque de la scolarité de Vincent sur le tilburg_city_hall](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/tilburg/tilburg_city_hall.png)
 
 [Vincent van Gogh](https://fr.wikipedia.org/wiki/Vincent_van_Gogh) passe un an et demi au collège Guillaume II à Tilbourg, jusqu'à ses 15 ans. En mars 1868, il quitte précipitamment l'établissement pour retourner chez ses parents à [Zundert](https://fr.wikipedia.org/wiki/Zundert).
 
