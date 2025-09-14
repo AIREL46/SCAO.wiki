@@ -25,13 +25,21 @@ Le [Van_Gogh_National_Park](https://en.wikipedia.org/wiki/Van_Gogh_National_Park
 
 [Van_Gogh_National_Park_map](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/tilburg/van_gogh_national_park.png)
 
-![De_Loonse_en_Drunense_Duinen_National_Park](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/tilburg/De_Loonse_en_Drunense_Duinen_National_%20Park.png)
+Si l'on tire une ligne entre Tilburg et Den Bosh, Le parc [De Loonse en Drunense Duinen](https://en.wikipedia.org/wiki/De_Loonse_en_Drunense_Duinen_National_Park) est à gauche de cette ligne,
 
-[De_Loonse_en_Drunense_Duinen_National_Park](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/tilburg/De_Loonse_en_Drunense_Duinen_National_%20Park.png)
+![De_Loonse_en_Drunense_Duinen_National_Park_map](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/tilburg/De_Loonse_en_Drunense_Duinen_National_%20Park.png)
 
-![Het_Groene_Woud](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/tilburg/Het_Groene_Woud.png)
+[De_Loonse_en_Drunense_Duinen_National_Park_map](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/tilburg/De_Loonse_en_Drunense_Duinen_National_%20Park.png)
 
-[Het_Groene_Woud](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/tilburg/Het_Groene_Woud.png)
+tandis que le parc [Het Groene Woud](https://en.wikipedia.org/wiki/Het_Groene_Woud) est à droite de cette même ligne.
+
+![Het_Groene_Woud_national_park_map](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/tilburg/Het_Groene_Woud.png)
+
+
+
+[Het_Groene_Woud_national_park_map](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/tilburg/Het_Groene_Woud.png).
+
+Des promenade à vélo sont proposées dans ces deux parcs
 
 ### Noordbrabants museum
 Voici cinq tableaux de Vincent qui se trouve au [Noordbrabants museum](https://www.hetnoordbrabantsmuseum.nl/en/)
