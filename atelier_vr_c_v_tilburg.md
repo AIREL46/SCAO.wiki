@@ -14,6 +14,7 @@ En référence à la carte du Brabant septentrional représentée ci-dessus, les
 * Le site [visitbrabant.com](https://www.visitbrabant.com/fr/experience-brabant-septentrional/van-gogh-brabant)
 * [Lien Wikipédia vers le Van_Gogh_National_Park](https://en.wikipedia.org/wiki/Van_Gogh_National_Park)
 * [Lien Wikipédia vers le site officiel du Van_Gogh_National_Park](https://www.vangoghnationalpark.com/nl/homepage)
+![De Loonse en Drunense Duinen National Park](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/2012-08-25_Loonse_en_Drunense_Duinen.jpg/1920px-2012-08-25_Loonse_en_Drunense_Duinen.jpg)
 ### Noordbrabants museum
 Voici cinq tableaux de Vincent qui se trouve au [Noordbrabants museum](https://www.hetnoordbrabantsmuseum.nl/en/)
 
