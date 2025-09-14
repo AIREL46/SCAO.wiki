@@ -14,6 +14,7 @@ En référence à la carte du Brabant septentrional représentée ci-dessus, les
 * Le site [visitbrabant.com](https://www.visitbrabant.com/fr/experience-brabant-septentrional/van-gogh-brabant)
 * [Lien Wikipédia vers le Van_Gogh_National_Park](https://en.wikipedia.org/wiki/Van_Gogh_National_Park)
 * [Lien vers le site officiel du Van_Gogh_National_Park](https://www.vangoghnationalpark.com/nl/homepage)
+* ![Vidéo : Loonse_en_Drunense_Duinen_drone_video.ogv ](https://en.wikipedia.org/wiki/File:Loonse_en_Drunense_Duinen_drone_video.ogv)
 
 ![De Loonse en Drunense Duinen National Park](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/2012-08-25_Loonse_en_Drunense_Duinen.jpg/1920px-2012-08-25_Loonse_en_Drunense_Duinen.jpg)
 
@@ -39,7 +40,7 @@ tandis que le parc [Het Groene Woud](https://en.wikipedia.org/wiki/Het_Groene_Wo
 
 [Het_Groene_Woud_national_park_map](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/tilburg/Het_Groene_Woud.png).
 
-Des promenade à vélo sont proposées dans ces deux parcs
+Des promenades à vélo sont proposées dans ces deux parcs.
 
 ### Noordbrabants museum
 Voici cinq tableaux de Vincent qui se trouve au [Noordbrabants museum](https://www.hetnoordbrabantsmuseum.nl/en/)
