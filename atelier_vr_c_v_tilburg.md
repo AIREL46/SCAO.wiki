@@ -106,6 +106,30 @@ From 1871 to 1875 Theodorus van Gogh, father of the artist [Vincent van Gogh](ht
 Dans le charmant village de Helvoirt, beaucoup de choses ont été préservées du temps où Vincent van Gogh est venu et sa famille y vivait. L'ancienne église réformée où prêchait le père Théodore, sa Bible d'État, la maison du ministre, la tombe de l'oncle Jan et de la tante Doortje et la maison de ses trois tantes forment un véritable musée à ciel ouvert. Helvoirt est situé sur la piste cyclable Van Gogh et le parc national Van Gogh.
 
 Durant l'été 1874, Vincent a séjourné dans sa famille à Helvoirt. Il a fait quelques croquis à cette occasion, dont le croquis "Vue de Helvoirt". Si vous passez par le domaine du château de Zwijnsbergen et que vous regardez vers le village et le clocher de l'église, vous avez l'impression de vous promener dans son esquisse. Les saules têtards complètent l'image.
+
+[De_Loonse_en_Drunense_Duinen_National_Park_map](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/tilburg/De_Loonse_en_Drunense_Duinen_National_%20Park.png)
+
+ Randonnée suggérée :
+🔁 Circuit circulaire au départ de Bosch en Duin (entrée près d’Helvoirt)
+
+    Nom : Wandelroute Bosch en Duin
+
+    Distance : environ 8 km (2h à 2h30)
+
+    Difficulté : Facile à modérée
+
+    Balisage : flèches ou marquage de couleur (à vérifier à l’entrée)
+
+    Paysages : dunes de sable, pins, landes, vues dégagées magnifiques.
+
+📍 Point de départ : Bosch en Duin (grand parking + cafétéria à l’entrée)
+Plan & carte officielle
+
+    Le point de départ de la route de 4,4 km “Wandelroute Bosch en Duin, vlak bij Udenhout” est Café‑restaurant Bosch en Duin, Schoorstraat 50, 5071 RC Udenhout (NB).
+    [natuurmonumenten.nl+1](https://www.natuurmonumenten.nl/natuurgebieden/nationaal-park-loonse-en-drunense-duinen/route/wandelroute-bosch-en-duin-vlak-bij?utm_source=chatgpt.com)
+
+    Tu peux télécharger un PDF ou un fichier GPX pour cette randonnée depuis le site de Natuurmonumenten.
+
 ### Etten-Leur (1875)
 ### Nuenen (1882)
 où il meurt au printemps 1885, son épouse Anna rejoindra Leiden à la fin de cette même année et Vincent la précédera pour partir au mois de novembre à Anvers.
