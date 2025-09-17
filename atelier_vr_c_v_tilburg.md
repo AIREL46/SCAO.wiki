@@ -8,7 +8,9 @@ En référence à la carte du Brabant septentrional représentée ci-dessus, les
 * en 1871 à Helvoirt
 * en 1875 à Etten-Leur
 * en 1882 à Nuenem où il meurt au printemps 1885, son épouse Anna rejoindra Leiden à la fin de cette même année et Vincent la précédera pour partir au mois de novembre à Anvers.
-
+## Navigation GPS
+Pour faciliter la navigation GPS, j'ai installé sur mon smartphone le planificateur d'itinéraire [Komoot](https://fr.wikipedia.org/wiki/Komoot). Le GPX (GPS eXchange format) est un [format de fichier](https://fr.wikipedia.org/wiki/Format_de_fichier) permettant l'échange de [coordonnées géographiques](https://fr.wikipedia.org/wiki/Coordonn%C3%A9es_g%C3%A9ographiques) provenant du [GPS](https://fr.wikipedia.org/wiki/Global_Positioning_System). Il permet de décrire une collection de points utilisables sous forme de [points de cheminement](https://fr.wikipedia.org/wiki/Point_de_cheminement) (waypoints), traces (tracks) ou itinéraires (routes)[[](https://fr.wikipedia.org/wiki/GPX_(format_de_fichier)#cite_note-:0-1). Le fichier .gpx peut-être importé dans Komoot. J'ai expérimenté cette application en vue de préparer ma randonnée dans le Sahara brabançon :  _Wandelroute Bosch en Duin_.
+## Liens et cartes des parcs nationaux
 [Tilburg](https://fr.wikipedia.org/wiki/Tilbourg) est central par rapport aux lieux d'affectation du père de Vincent ainsi que de [Bois-le-duc](https://fr.wikipedia.org/wiki/Bois-le-Duc) où se trouve le [Noordbrabants museum](https://www.hetnoordbrabantsmuseum.nl/en/)
 ## Préparation du voyage
 * Le site [visitbrabant.com](https://www.visitbrabant.com/fr/experience-brabant-septentrional/van-gogh-brabant)
@@ -42,7 +44,7 @@ tandis que le parc [Het Groene Woud](https://en.wikipedia.org/wiki/Het_Groene_Wo
 
 Des promenades à vélo sont proposées dans ces deux parcs.
 
-### Noordbrabants museum
+## Noordbrabants museum
 Voici cinq tableaux de Vincent qui se trouve au [Noordbrabants museum](https://www.hetnoordbrabantsmuseum.nl/en/)
 
 ![Vincent Van Gogh (1853-1890) - Moulin à eau de Kollen près de Nuenen (1884) - Pays-bas, Bois le duc, Noordbrabants museum](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Vincent-van-Gogh-Collse-watermolen-F48a.jpg/1280px-Vincent-van-Gogh-Collse-watermolen-F48a.jpg)
@@ -67,7 +69,7 @@ Ce tableau surnommé _Joconde du Brabant_ a été acquis récemment par le Noord
 
 [Vincent Van Gogh (1853-1890) - The Parsonage Garden at Nuenen (1884) - Noordbrabants museum - Source Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Van_Gogh_-_The_Parsonage_Garden_at_Nuenen.jpg/1920px-Van_Gogh_-_The_Parsonage_Garden_at_Nuenen.jpg)
 
-### Tilburg
+## Tilburg
 Le [_City Hall of Tilburg_](https://en.wikipedia.org/wiki/City_Hall_of_Tilburg) est anciennement le palais construit par Guillaume II qui fut ensuite le collège où Vincent a étudié et aujourd'hui l'hôtel de ville.
 
 ![City Hall of Tilburg - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Paleis-raadhuis.jpg/1280px-Paleis-raadhuis.jpg)
@@ -98,7 +100,7 @@ Les principaux lieux culturels de Bois-le-Duc incluent ;
 ### Zundert (1851)
 à l'issue de son mariage avec Anna Carbentus
 
-### Helvoert (1871)
+## Helvoert (1871)
 Helvoirt est un village situé dans la [commune](https://fr.wikipedia.org/wiki/Commune_(Pays-Bas)) [néerlandaise](https://fr.wikipedia.org/wiki/Pays-Bas) de [Vught](https://fr.wikipedia.org/wiki/Vught), dans la [province](https://fr.wikipedia.org/wiki/Provinces_des_Pays-Bas) du [Brabant-Septentrional](https://fr.wikipedia.org/wiki/Brabant-Septentrional).
 
 From 1871 to 1875 Theodorus van Gogh, father of the artist [Vincent van Gogh](https://en.wikipedia.org/wiki/Vincent_van_Gogh), served as Reverend of the Dutch Reformed Church.
@@ -108,7 +110,7 @@ Dans le charmant village de Helvoirt, beaucoup de choses ont été préservées 
 Durant l'été 1874, Vincent a séjourné dans sa famille à Helvoirt. Il a fait quelques croquis à cette occasion, dont le croquis "Vue de Helvoirt". Si vous passez par le domaine du château de Zwijnsbergen et que vous regardez vers le village et le clocher de l'église, vous avez l'impression de vous promener dans son esquisse. Les saules têtards complètent l'image.
 
 [De_Loonse_en_Drunense_Duinen_National_Park_map](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/tilburg/De_Loonse_en_Drunense_Duinen_National_%20Park.png)
-
+### Randonnée Wandelroute Bosch en Duin
  Randonnée suggérée :
 🔁 Circuit circulaire au départ de Bosch en Duin (entrée près d’Helvoirt)
 
@@ -130,6 +132,6 @@ Plan & carte officielle
 
     Tu peux télécharger un PDF ou un fichier GPX pour cette randonnée depuis le site de Natuurmonumenten.
 
-### Etten-Leur (1875)
-### Nuenen (1882)
+## Etten-Leur (1875)
+## Nuenen (1882)
 où il meurt au printemps 1885, son épouse Anna rejoindra Leiden à la fin de cette même année et Vincent la précédera pour partir au mois de novembre à Anvers.
