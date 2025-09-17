@@ -132,6 +132,8 @@ Plan & carte officielle
 
     Tu peux télécharger un PDF ou un fichier GPX pour cette randonnée depuis le site de Natuurmonumenten.
 
+J'ai préparé sur mon smartphone S24 à l'aide de l'appli Komoot cette randonnée pédestre.
+
 ## Etten-Leur (1875)
 ## Nuenen (1882)
 où il meurt au printemps 1885, son épouse Anna rejoindra Leiden à la fin de cette même année et Vincent la précédera pour partir au mois de novembre à Anvers.
