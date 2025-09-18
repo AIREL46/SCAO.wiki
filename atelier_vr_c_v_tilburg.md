@@ -6,6 +6,10 @@ Adresse airbnb : **Armhoefstraat 46, 5018 EK Tilburg, Netherlands**
 
 Hôte : **Mirjam**
 
+Téléphone : tel:+31 6 33784339
+
+Arrivée : entre 16:00 et 20:00
+
 ![Brabant septentrional - Source : Google map modifié par Régis Leruste avec le logiciel Inkscape](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/nord_brabant.png)
 
 [Brabant septentrional - Source : Google map modifié par Régis Leruste avec le logiciel Inkscape](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/nord_brabant.png)
