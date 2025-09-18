@@ -2,7 +2,7 @@
 
 Adresse airbnb : **Armhoefstraat 46, 5018 EK Tilburg, Netherlands**
 
-[**Lien airbnb : **](https://www.airbnb.fr/rooms/39526177?)
+[Lien airbnb : ](https://www.airbnb.fr/rooms/39526177?)
 
 Hôte : **Mirjam**
 
