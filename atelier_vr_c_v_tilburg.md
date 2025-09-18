@@ -1,4 +1,8 @@
 # Voyage à Tilburg du 25/09 au 02/10/2025
+Adresse airbnb : **Armhoefstraat 46, 5018 EK Tilburg, Netherlands**
+[**Lien airbnb : **](https://www.airbnb.fr/rooms/39526177?
+c=.pi80.pkYm9va2luZy9ndWVzdC9SZXNlcnZhdGlvbkNvbmZpcm1hdGlvblRlbXBsYXRl&euid=573e9cba-9418-842e-2aa7-edb60e44e52c)
+Hôte : **Mirjam**
 ![Brabant septentrional - Source : Google map modifié par Régis Leruste avec le logiciel Inkscape](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/nord_brabant.png)
 
 [Brabant septentrional - Source : Google map modifié par Régis Leruste avec le logiciel Inkscape](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/nord_brabant.png)
