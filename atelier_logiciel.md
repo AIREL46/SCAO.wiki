@@ -1,5 +1,10 @@
 # Atelier logiciel
 Cet atelier logiciel complète celui édité sur Fablabo accessible par le lien [Atelier logiciel Fablabo](https://fablabo.net/index.php/Atelier_logiciel).
+## Edition des étiquettes
+suite à un problème avec glabels-3, avec l'aide de chatgpt, l'application est accessible avec la commande :
+
+<code>flatpak run org.gnome.glabels-3</code>
+
 ## Version dégradé de mon projet sur Github
 Suite à l'installation de Ubuntu 24.04 LTS, suivi du clonage de mon projet archivé sur la plateforme Github et d'une erreur de ma part lors
 de ce clonage, je me retrouve avec une version dégradé de mon projet. Par contre, en remontant 2 commits en arrière, j'en retrouve la version
