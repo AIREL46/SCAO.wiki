@@ -10,6 +10,8 @@ Téléphone : tel:+31 6 33784339
 
 Arrivée : entre 16:00 et 20:00
 
+[Location vélo](Swapfiets Tilburg, Burgemeester Stekelenburgplein 199, 5041 SC Tilburg, Pays-Bas) : Swapfiets Tilburg, Burgemeester Stekelenburgplein 199, 5041 SC Tilburg, Pays-Bas
+
 ![Brabant septentrional - Source : Google map modifié par Régis Leruste avec le logiciel Inkscape](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/nord_brabant.png)
 
 [Brabant septentrional - Source : Google map modifié par Régis Leruste avec le logiciel Inkscape](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/nord_brabant.png)
