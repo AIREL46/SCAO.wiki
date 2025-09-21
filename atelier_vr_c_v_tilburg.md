@@ -10,7 +10,15 @@ Téléphone : tel:+31 6 33784339
 
 Arrivée : entre 16:00 et 20:00
 
-[Location vélo](Swapfiets Tilburg, Burgemeester Stekelenburgplein 199, 5041 SC Tilburg, Pays-Bas) : Swapfiets Tilburg, Burgemeester Stekelenburgplein 199, 5041 SC Tilburg, Pays-Bas
+**Location vélo :** 
+
+[Site Internet guillvandevenfietsen : ](https://www.guillvandevenfietsen.nl/elektrische-fiets-huren-tilburg/)
+
+Adresse de Guill v.d. Ven Fietsspecialist B.V : Nieuwlandstraat 47, 5038 SM Tilburg, Pays-Bas
+
+Téléphone : 013 5801716
+
+e-mail : dumont@guillvandevenfietsen.nl
 
 ![Brabant septentrional - Source : Google map modifié par Régis Leruste avec le logiciel Inkscape](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/nord_brabant.png)
 
