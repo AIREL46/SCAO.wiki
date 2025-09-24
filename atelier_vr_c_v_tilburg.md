@@ -121,7 +121,7 @@ Les principaux lieux culturels de Bois-le-Duc incluent ;
 ### Zundert (1851)
 à l'issue de son mariage avec Anna Carbentus
 
-## Helvoert (1871)
+## Helvoirt (1871)
 Helvoirt est un village situé dans la [commune](https://fr.wikipedia.org/wiki/Commune_(Pays-Bas)) [néerlandaise](https://fr.wikipedia.org/wiki/Pays-Bas) de [Vught](https://fr.wikipedia.org/wiki/Vught), dans la [province](https://fr.wikipedia.org/wiki/Provinces_des_Pays-Bas) du [Brabant-Septentrional](https://fr.wikipedia.org/wiki/Brabant-Septentrional).
 
 From 1871 to 1875 Theodorus van Gogh, father of the artist [Vincent van Gogh](https://en.wikipedia.org/wiki/Vincent_van_Gogh), served as Reverend of the Dutch Reformed Church.
@@ -130,7 +130,14 @@ Dans le charmant village de Helvoirt, beaucoup de choses ont été préservées 
 
 Durant l'été 1874, Vincent a séjourné dans sa famille à Helvoirt. Il a fait quelques croquis à cette occasion, dont le croquis "Vue de Helvoirt". Si vous passez par le domaine du château de Zwijnsbergen et que vous regardez vers le village et le clocher de l'église, vous avez l'impression de vous promener dans son esquisse. Les saules têtards complètent l'image.
 
+![De_Loonse_en_Drunense_Duinen_National_Park_map](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/tilburg/De_Loonse_en_Drunense_Duinen_National_%20Park.png)
+
 [De_Loonse_en_Drunense_Duinen_National_Park_map](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/tilburg/De_Loonse_en_Drunense_Duinen_National_%20Park.png)
+### Sur les traces de Vincent :
+* le presbytere : Torenstraat 47
+* l'église protestante : Van Grevenbroeckstraat 2
+* le tombeau de l'oncle Johannes van Gogh et de ses deux tantes : van Goghstraat
+* la villa Jaglust : Torenstraat 45
 ### Randonnée Wandelroute Bosch en Duin
  Randonnée suggérée :
 🔁 Circuit circulaire au départ de Bosch en Duin (entrée près d’Helvoirt)
@@ -156,5 +163,16 @@ Plan & carte officielle
 J'ai préparé sur mon smartphone S24 à l'aide de l'appli Komoot cette randonnée pédestre.
 
 ## Etten-Leur (1875)
+### Sur les traces de Vincent :
+* van Gogh church (l'ancienne église protestante)
+* la maison du bedeau (verger' house), point d'information touristique
+* l'ancien hôtel de ville où Vincent s'est inscrit comme artiste pour la première fois, une copie du registre est visible dans l'église, 
+* l'église catholique Lambertus qu'il a dessiné à plusieurs reprises
+* l'emplacement du presbytère où il créa son premier atelier, marqué aujourd'hui par une statue du sculpteur Hein Vree
+
+![Hein Vree (1926-1995) - Statue de Vincent van Gogh - Etten-Leur](https://upload.wikimedia.org/wikipedia/commons/a/a6/Etten-leur_007.jpg)
+
+[Hein Vree (1926-1995) - Statue de Vincent van Gogh - Etten-Leur](https://upload.wikimedia.org/wikipedia/commons/a/a6/Etten-leur_007.jpg)
+
 ## Nuenen (1882)
 où il meurt au printemps 1885, son épouse Anna rejoindra Leiden à la fin de cette même année et Vincent la précédera pour partir au mois de novembre à Anvers.
