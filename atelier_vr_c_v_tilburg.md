@@ -163,6 +163,9 @@ Plan & carte officielle
 J'ai préparé sur mon smartphone S24 à l'aide de l'appli Komoot cette randonnée pédestre.
 
 ## Etten-Leur (1875)
+### Deux périodes 👍 
+* la première (22 juillet au 15 août 1878), avant celles des 3B (Bruxelles, Borinage, Bruxelles), durant laquelle il écrit deux lettres à  Théo, la 123 lui parle de l’évolution de son art ainsi que des démarches faites avec son père et le pasteur Jones d’Isleworth concernant sa formation d’évangéliste.
+* la seconde (avril à décembre 1881), après celles des 3B, durant laquelle il écrit sept lettres à Théo dans lesquelles il lui parle de l’évolution de son art et de son amour pour K.
 ### Sur les traces de Vincent :
 * van Gogh church (l'ancienne église protestante)
 * la maison du bedeau (verger' house), point d'information touristique
