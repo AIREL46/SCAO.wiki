@@ -140,7 +140,11 @@ Durant l'été 1874, Vincent a séjourné dans sa famille à Helvoirt. Il a fait
 * la villa Jaglust : Torenstraat 45
 ### Randonnée Wandelroute Bosch en Duin
  Randonnée suggérée :
-🔁 Circuit circulaire au départ de Landgoed Bosch & Duin (entrée près d’Helvoirt)
+🔁 Circuit circulaire au départ de
+
+Landgoed Bosch & Duin
+
+(entrée près d’Helvoirt)
 
     Nom : Wandelroute Bosch en Duin
 
@@ -152,7 +156,11 @@ Durant l'été 1874, Vincent a séjourné dans sa famille à Helvoirt. Il a fait
 
     Paysages : dunes de sable, pins, landes, vues dégagées magnifiques.
 
-📍 Point de départ : Landgoed Bosch & Duin (grand parking + cafétéria à l’entrée)
+📍 Point de départ 👍 
+
+Landgoed Bosch & Duin
+
+(grand parking + cafétéria à l’entrée)
 Plan & carte officielle
 
     Le point de départ de la route de 4,4 km “Wandelroute Bosch en Duin, vlak bij Udenhout” est Café‑restaurant Bosch en Duin, Schoorstraat 50, 5071 RC Udenhout (NB).
