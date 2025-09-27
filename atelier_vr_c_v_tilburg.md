@@ -66,7 +66,7 @@ tandis que le parc [Het Groene Woud](https://en.wikipedia.org/wiki/Het_Groene_Wo
 Des promenades à vélo sont proposées dans ces deux parcs.
 
 ## Noordbrabants museum
-Voici cinq tableaux de Vincent qui se trouve au [Noordbrabants museum](https://www.hetnoordbrabantsmuseum.nl/en/)
+L’exposition "van Gogh’s Brabant period" occupe qu’une petite partie du [Noordbrabants museum](https://www.hetnoordbrabantsmuseum.nl/en/), voici cinq tableaux de Vincent qui s’y trouvent 👍 
 
 ![Vincent Van Gogh (1853-1890) - Moulin à eau de Kollen près de Nuenen (1884) - Pays-bas, Bois le duc, Noordbrabants museum](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Vincent-van-Gogh-Collse-watermolen-F48a.jpg/1280px-Vincent-van-Gogh-Collse-watermolen-F48a.jpg)
 
