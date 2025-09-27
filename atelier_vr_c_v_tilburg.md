@@ -90,7 +90,7 @@ Ce tableau surnommé _Joconde du Brabant_ a été acquis récemment par le Noord
 
 [Vincent Van Gogh (1853-1890) - The Parsonage Garden at Nuenen (1884) - Noordbrabants museum - Source Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Van_Gogh_-_The_Parsonage_Garden_at_Nuenen.jpg/1920px-Van_Gogh_-_The_Parsonage_Garden_at_Nuenen.jpg)
 
-Ma première visite de cette exposition provoque chez moi un grand enthousiasme. En particulier, la découverte de celle que l’on appelle la Joconde du Brabant. Son regard est d’une exceptionnelle subtilité. "The look in her eyes is not easy to forget. The penetrating gaze speaks of the drudegery of peasant life." "She looks directly at you. Her brown eyes look worried  but also resigned."
+Ma première visite de cette exposition provoque chez moi un grand enthousiasme. En particulier, la découverte de celle que l’on appelle la Joconde du Brabant. Son regard est d’une exceptionnelle subtilité. "The look in her eyes is not easy to forget. The penetrating gaze speaks of the drudgery of peasant life." "She looks directly at you. Her brown eyes look worried  but also resigned."
 "Son regard est difficile à oublier. Son regard pénétrant évoque la pénibilité de la vie paysanne." "Elle vous regarde droit dans les yeux. Ses yeux marrons ont l'air inquiets, mais aussi résignés."
 (Deux commentaires relevés sur les panneaux explicatifs).
 ## Tilburg
