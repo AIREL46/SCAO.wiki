@@ -184,7 +184,8 @@ J'ai préparé sur mon smartphone S24 à l'aide de l'appli Komoot cette randonn�
 * la seconde (avril à décembre 1881), après celles des 3B, durant laquelle il écrit sept lettres à Théo dans lesquelles il lui parle de l’évolution de son art et de son amour pour K.
 ### Sur les traces de Vincent :
 * van Gogh church (l'ancienne église protestante)
-* la maison du bedeau (verger' house), point d'information touristique
+* la maison du bedeau (verger' house), point d'information touristique. Markt 4
+4875 CE Etten-Leur
 * l'ancien hôtel de ville où Vincent s'est inscrit comme artiste pour la première fois, une copie du registre est visible dans l'église, 
 * l'église catholique Lambertus qu'il a dessiné à plusieurs reprises
 * l'emplacement du presbytère où il créa son premier atelier, marqué aujourd'hui par une statue du sculpteur Hein Vree
