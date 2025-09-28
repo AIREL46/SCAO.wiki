@@ -107,11 +107,11 @@ Le [_City Hall of Tilburg_](https://en.wikipedia.org/wiki/City_Hall_of_Tilburg) 
 On y trouve : 
 * le [Musée d'art contemporain De Pont](https://fr.wikipedia.org/wiki/Mus%C3%A9e_d%27art_contemporain_De_Pont)
 
-Le musée est conçu dans une ancienne usine textile, une surface impressionnante est mise à la disposition des œuvres. Je commence par l’exposition temporaire consacrée à Hamza Halloubi (1982) Marocain,Belge. Je regarde son film Vizor (2024). Je continue par l’exposition permanente, je n’y comprend pas grand chose. Je termine la cafétéria où la particularité est que les serveurs et serveuses marchent en arrière. Ils me font penser à Michael Jackson. En particulier, les femmes se sentent peu rassurées. Il fallait y penser, c’est sans doute le style avant-gardiste du musée qui l’impose !
+Le musée est conçu dans une ancienne usine textile, une surface impressionnante est mise à la disposition des œuvres. Je commence par l’exposition temporaire consacrée à Hamza Halloubi (1982), artiste Marocain,Belge. Je regarde son film Vizor (2024). Je continue par l’exposition permanente, je n’y comprend pas grand chose. Je termine à la cafétéria où la particularité est que les serveurs et serveuses marchent en arrière. Ils me font penser à Michael Jackson. Dans cette pratique, en particulier, les femmes se sentent peu rassurées. Il fallait y penser, c’est sans doute le style avant-gardiste du musée qui l’impose !
 
 * le [musée du textile](https://fr.wikipedia.org/wiki/Mus%C3%A9e_du_textile_(Tilbourg)).
 
-Ce musée est passionnant, installe egalement dans une ancienne usine textile, il montre la fabrication du fil à partir de la laine brute réceptionnée sous forme de balle. Il montre également la fabrication des tissus sur différents métiers à tisser des plus anciens au plus récents. Vous-même, sur ordinateur, pouvez concevoir le motif de votre tissu.
+Ce musée est passionnant, installé dans une ancienne usine textile, il montre la fabrication du fil à partir de la laine brute réceptionnée sous forme de balle. Il montre également la fabrication des tissus sur différents métiers à tisser des plus anciens au plus récents. Vous-même, sur ordinateur, pouvez concevoir le motif de votre tissu.
 ### Bois-le-duc
 
 ![Cathédrale de Bois-le-duc - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/e/eb/Sint-Jans-Hertogenbosch.jpg)
