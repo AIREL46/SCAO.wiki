@@ -14,7 +14,9 @@ Arrivée : entre 16:00 et 20:00
 
 [Site Internet guillvandevenfietsen : ](https://www.guillvandevenfietsen.nl/elektrische-fiets-huren-tilburg/)
 
-Adresse de Guill v.d. Ven Fietsspecialist B.V : Nieuwlandstraat 47, 5038 SM Tilburg, Pays-Bas
+Adresse de Guill v.d. Ven Fietsspecialist B.V : 
+
+Nieuwlandstraat 47, 5038 SM Tilburg, Pays-Bas
 
 Téléphone : 013 5801716
 
