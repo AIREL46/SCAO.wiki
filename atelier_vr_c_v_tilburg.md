@@ -1,4 +1,4 @@
-``# Voyage à Tilburg du 25/09 au 02/10/2025
+# Voyage à Tilburg du 25/09 au 02/10/2025
 
 Adresse airbnb : **Armhoefstraat 46, 5018 EK Tilburg, Netherlands**
 
@@ -180,6 +180,7 @@ Plan & carte officielle
 
 J'ai préparé sur mon smartphone S24 à l'aide de l'appli Komoot cette randonnée pédestre.
 
+**Sahara du Brabant : **Pour faire cette balade (2h environ), une partie en longeant les dunes, la seconde partie au travers la forêt, il faut d’une partie, l’avoir bien préparée, d’autre part disposé d’un GPS performant, ce qui est le cas de mon Samsung S24 et en plus de veiller à la charge de sa batterie car le wGPS est très gourmand. Sans GPS, ce serait la galère garantie. Le paysage des dunes est magnifique et à couper le souffle. Le restaurant Bosch & Duin est le point  de ralliement des randonneurs. Le territoire "?" Est quadrillé de chemins, de pistes cyclable et de pistes cavalières. Les dunes constituent la principale attraction et la forêt créée un contraste de paysage.
 ## Etten-Leur (1875)
 ### Vincent séjourne à  Etten à deux périodes distinctes 👍 
 * la première (22 juillet au 15 août 1878), avant celles des 3B (Bruxelles, Borinage, Bruxelles), durant laquelle il écrit deux lettres à  Théo, la 123 lui parle de l’évolution de son art ainsi que des démarches faites avec son père et le pasteur Jones d’Isleworth concernant sa formation d’évangéliste.
