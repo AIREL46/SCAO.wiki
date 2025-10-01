@@ -139,6 +139,8 @@ From 1871 to 1875 Theodorus van Gogh, father of the artist [Vincent van Gogh](ht
 Dans le charmant village de Helvoirt, beaucoup de choses ont été préservées du temps où Vincent van Gogh est venu et sa famille y vivait. L'ancienne église réformée où prêchait le père Théodore, sa Bible d'État, la maison du ministre, la tombe de l'oncle Jan et de la tante Doortje et la maison de ses trois tantes forment un véritable musée à ciel ouvert. Helvoirt est situé sur la piste cyclable Van Gogh et le parc national Van Gogh.
 
 Durant l'été 1874, Vincent a séjourné dans sa famille à Helvoirt. Il a fait quelques croquis à cette occasion, dont le croquis "Vue de Helvoirt". Si vous passez par le domaine du château de Zwijnsbergen et que vous regardez vers le village et le clocher de l'église, vous avez l'impression de vous promener dans son esquisse. Les saules têtards complètent l'image.
+### La visite 
+Situé à treize kilomètres de Tilburg , le village est petit et effectivement très joli, beaucoup de de belles maisons sont enfouies dans la verdure. Le musée à ciel ouvert est enthousiasmant, le beau soleil facilite la prise de belles photos 👍 
 
 ![De_Loonse_en_Drunense_Duinen_National_Park_map](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/tilburg/De_Loonse_en_Drunense_Duinen_National_%20Park.png)
 
