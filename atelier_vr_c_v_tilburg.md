@@ -78,6 +78,11 @@ L’exposition "van Gogh’s Brabant period" occupe qu’une petite partie du [N
 
 [Vincent Van Gogh (1853-1890) - Head of woman (1885) - Noordbrabants museum - Source : Noordbrabants museum](https://www.hetnoordbrabantsmuseum.nl/media/dntdmkr0/van_gogh___kop_van_een_vrouw_72dpi___zonder_lijst.jpg?anchor=center&mode=crop&width=960&height=752&format=webp&rnd=132844705352830000&quality=78)
 
+![Vincent Van Gogh (1853-1890) - Head of woman (1885) - Noordbrabants museum - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/0/0e/Peasant_Woman%2C_Seated_with_White_Cap_by_Vincent_van_Gogh_-_Noordbrabants_Museum.jpg)
+
+[Vincent Van Gogh (1853-1890) - Head of woman (1885) - Noordbrabants museum - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/0/0e/Peasant_Woman%2C_Seated_with_White_Cap_by_Vincent_van_Gogh_-_Noordbrabants_Museum.jpg)
+
+
 ![Vincent Van Gogh (1853-1890) - Still life with bottles and a cowrie shell (1884) - Noordbrabants museum - Source Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Van_Gogh_-_Stillleben_mit_Bartmannkrug%2C_Kaffeem%C3%BChle_und_Pfeifenetui.jpeg/1280px-Van_Gogh_-_Stillleben_mit_Bartmannkrug%2C_Kaffeem%C3%BChle_und_Pfeifenetui.jpeg)
 
 [Vincent Van Gogh (1853-1890) - Still life with bottles and a cowrie shell (1884) - Noordbrabants museum - Source Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Van_Gogh_-_Stillleben_mit_Bartmannkrug%2C_Kaffeem%C3%BChle_und_Pfeifenetui.jpeg/1280px-Van_Gogh_-_Stillleben_mit_Bartmannkrug%2C_Kaffeem%C3%BChle_und_Pfeifenetui.jpeg)
