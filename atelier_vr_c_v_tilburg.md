@@ -205,4 +205,4 @@ J'ai préparé sur mon smartphone S24 à l'aide de l'appli Komoot cette randonn�
 [Hein Vree (1926-1995) - Statue de Vincent van Gogh - Etten-Leur](https://upload.wikimedia.org/wikipedia/commons/a/a6/Etten-leur_007.jpg)
 
 ## Nuenen (1882)
-où il meurt au printemps 1885, son épouse Anna rejoindra Leiden à la fin de cette même année et Vincent la précédera pour partir au mois de novembre à Anvers.
+Où meurt au printemps 1885, le père de Vincent, son épouse Anna rejoindra Leiden à la fin de cette même année et Vincent la précédera pour partir au mois de novembre à Anvers.
