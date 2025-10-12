@@ -100,7 +100,7 @@ Ce tableau surnommé _Joconde du Brabant_ a été acquis récemment par le Noord
 Ma première visite de cette exposition provoque chez moi un grand enthousiasme. En particulier, la découverte de celle que l’on appelle la Joconde du Brabant. Son regard est d’une exceptionnelle subtilité. "The look in her eyes is not easy to forget. The penetrating gaze speaks of the drudgery of peasant life." "She looks directly at you. Her brown eyes look worried  but also resigned."
 "Son regard est difficile à oublier. Son regard pénétrant évoque la pénibilité de la vie paysanne." "Elle vous regarde droit dans les yeux. Ses yeux marrons ont l'air inquiets, mais aussi résignés."
 (Deux commentaires relevés sur les panneaux explicatifs).
-## Tilburg
+## Tilburg [1] et [3]
 Le [_City Hall of Tilburg_](https://en.wikipedia.org/wiki/City_Hall_of_Tilburg) est anciennement le palais construit par Guillaume II qui fut ensuite le collège où Vincent a étudié et aujourd'hui l'hôtel de ville.
 
 ![City Hall of Tilburg - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Paleis-raadhuis.jpg/1280px-Paleis-raadhuis.jpg)
@@ -119,7 +119,7 @@ Le musée est conçu dans une ancienne usine textile, une surface impressionnant
 * le [musée du textile](https://fr.wikipedia.org/wiki/Mus%C3%A9e_du_textile_(Tilbourg)).
 
 Ce musée est passionnant, installé dans une ancienne usine textile, il montre la fabrication du fil à partir de la laine brute réceptionnée sous forme de balle. Il montre également la fabrication des tissus sur différents métiers à tisser des plus anciens au plus récents. Vous-même, sur ordinateur, pouvez concevoir le motif de votre tissu.
-### Bois-le-duc
+### Bois-le-duc [2]
 
 ![Cathédrale de Bois-le-duc - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/e/eb/Sint-Jans-Hertogenbosch.jpg)
 
@@ -145,18 +145,22 @@ Dans le charmant village de Helvoirt, beaucoup de choses ont été préservées 
 
 Durant l'été 1874, Vincent a séjourné dans sa famille à Helvoirt. Il a fait quelques croquis à cette occasion, dont le croquis "Vue de Helvoirt". Si vous passez par le domaine du château de Zwijnsbergen et que vous regardez vers le village et le clocher de l'église, vous avez l'impression de vous promener dans son esquisse. Les saules têtards complètent l'image.
 ### La visite d’Helvoirt 
-Situé à treize kilomètres de Tilburg , le village d’Helvoirt est petit et effectivement très joli, beaucoup de de belles maisons sont enfouies dans la verdure. Le musée à ciel ouvert est enthousiasmant, le beau soleil facilite la prise de belles photos 👍 
+Situé à treize kilomètres de Tilburg , le village d’Helvoirt est petit et effectivement très joli, beaucoup de de belles maisons sont enfouies dans la verdure. Le musée à ciel ouvert est enthousiasmant, le beau soleil facilite la prise de belles photos.
 
-![De_Loonse_en_Drunense_Duinen_National_Park_map](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/tilburg/De_Loonse_en_Drunense_Duinen_National_%20Park.png)
 
-[De_Loonse_en_Drunense_Duinen_National_Park_map](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/tilburg/De_Loonse_en_Drunense_Duinen_National_%20Park.png)
 ### Sur les traces de Vincent :
 * le presbytere : Torenstraat 47
 * l'église protestante : Van Grevenbroeckstraat 2
 * le tombeau de l'oncle Johannes van Gogh et de ses deux tantes : van Goghstraat
 * la villa Jaglust : Torenstraat 45
+## Sahara brabançon  [5]
+
+![De_Loonse_en_Drunense_Duinen_National_Park_map](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/tilburg/De_Loonse_en_Drunense_Duinen_National_%20Park.png)
+
+[De_Loonse_en_Drunense_Duinen_National_Park_map](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/tilburg/De_Loonse_en_Drunense_Duinen_National_%20Park.png)
+
 ### Randonnée Wandelroute Bosch en Duin
- Randonnée suggérée :
+
 🔁 Circuit circulaire au départ de
 
 Landgoed Bosch & Duin
@@ -188,7 +192,7 @@ Plan & carte officielle
 J'ai préparé sur mon smartphone S24 à l'aide de l'appli Komoot cette randonnée pédestre.
 
 **Sahara du Brabant : **Pour faire cette balade (2h environ), une partie en longeant les dunes, la seconde partie au travers la forêt, il faut d’une partie, l’avoir bien préparée, d’autre part disposé d’un GPS performant, ce qui est le cas de mon Samsung S24 et en plus de veiller à la charge de sa batterie car le wGPS est très gourmand. Sans GPS, ce serait la galère garantie. Le paysage des dunes est magnifique et à couper le souffle. Le restaurant Bosch & Duin est le point  de ralliement des randonneurs. Le territoire "?" Est quadrillé de chemins, de pistes cyclable et de pistes cavalières. Les dunes constituent la principale attraction et la forêt créée un contraste de paysage.
-## Etten-Leur (1875)
+## Etten-Leur (1875) [4]
 ### Vincent séjourne à  Etten à deux périodes distinctes 👍 
 * la première (22 juillet au 15 août 1878), avant celles des 3B (Bruxelles, Borinage, Bruxelles), durant laquelle il écrit deux lettres à  Théo, la 123 lui parle de l’évolution de son art ainsi que des démarches faites avec son père et le pasteur Jones d’Isleworth concernant sa formation d’évangéliste.
 * la seconde (avril à décembre 1881), après celles des 3B, durant laquelle il écrit sept lettres à Théo dans lesquelles il lui parle de l’évolution de son art et de son amour pour K.
