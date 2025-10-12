@@ -101,6 +101,9 @@ Ma première visite de cette exposition provoque chez moi un grand enthousiasme.
 "Son regard est difficile à oublier. Son regard pénétrant évoque la pénibilité de la vie paysanne." "Elle vous regarde droit dans les yeux. Ses yeux marrons ont l'air inquiets, mais aussi résignés."
 (Deux commentaires relevés sur les panneaux explicatifs).
 ## Tilburg [1] et [3]
+* le [musée du textile](https://fr.wikipedia.org/wiki/Mus%C3%A9e_du_textile_(Tilbourg)).
+
+Ce musée est passionnant, installé dans une ancienne usine textile, il montre la fabrication du fil à partir de la laine brute réceptionnée sous forme de balle. Il montre également la fabrication des tissus sur différents métiers à tisser des plus anciens au plus récents. Vous-même, sur ordinateur, pouvez concevoir le motif de votre tissu.
 Le [_City Hall of Tilburg_](https://en.wikipedia.org/wiki/City_Hall_of_Tilburg) est anciennement le palais construit par Guillaume II qui fut ensuite le collège où Vincent a étudié et aujourd'hui l'hôtel de ville.
 
 ![City Hall of Tilburg - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Paleis-raadhuis.jpg/1280px-Paleis-raadhuis.jpg)
@@ -111,14 +114,6 @@ Le [_City Hall of Tilburg_](https://en.wikipedia.org/wiki/City_Hall_of_Tilburg) 
 
 [Vincent van Gogh](https://fr.wikipedia.org/wiki/Vincent_van_Gogh) passe un an et demi au collège Guillaume II à Tilbourg, jusqu'à ses 15 ans. En mars 1868, il quitte précipitamment l'établissement pour retourner chez ses parents à [Zundert](https://fr.wikipedia.org/wiki/Zundert).
 
-On y trouve : 
-* le [Musée d'art contemporain De Pont](https://fr.wikipedia.org/wiki/Mus%C3%A9e_d%27art_contemporain_De_Pont)
-
-Le musée est conçu dans une ancienne usine textile, une surface impressionnante est mise à la disposition des œuvres. Je commence par l’exposition temporaire consacrée à Hamza Halloubi (1982), artiste Marocain,Belge. Je regarde son film Vizor (2024). Je continue par l’exposition permanente, je n’y comprend pas grand chose. Je termine à la cafétéria où la particularité est que les serveurs et serveuses marchent en arrière. Ils me font penser à Michael Jackson. Dans cette pratique, en particulier, les femmes se sentent peu rassurées. Il fallait y penser, c’est sans doute le style avant-gardiste du musée qui l’impose !
-
-* le [musée du textile](https://fr.wikipedia.org/wiki/Mus%C3%A9e_du_textile_(Tilbourg)).
-
-Ce musée est passionnant, installé dans une ancienne usine textile, il montre la fabrication du fil à partir de la laine brute réceptionnée sous forme de balle. Il montre également la fabrication des tissus sur différents métiers à tisser des plus anciens au plus récents. Vous-même, sur ordinateur, pouvez concevoir le motif de votre tissu.
 ### Bois-le-duc [2]
 
 ![Cathédrale de Bois-le-duc - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/e/eb/Sint-Jans-Hertogenbosch.jpg)
@@ -133,10 +128,16 @@ Les principaux lieux culturels de Bois-le-Duc incluent ;
 * Musée nord-brabançon (Noordbrabants Museum) ;
 * Centre d'art Jérome Bosch (Jheronimus Bosch Art Center), consacré au [peintre](https://fr.wikipedia.org/wiki/Artiste_peintre) [Jérôme Bosch](https://fr.wikipedia.org/wiki/J%C3%A9r%C3%B4me_Bosch) ;
 * [Chartreuse Sainte-Sophie-de-Constantinople](https://fr.wikipedia.org/wiki/Chartreuse_Sainte-Sophie-de-Constantinople_de_Bois-le-Duc) (1466-1640).
+## Tilburg - De Pont museum [3]
+
+* le [Musée d'art contemporain De Pont](https://fr.wikipedia.org/wiki/Mus%C3%A9e_d%27art_contemporain_De_Pont)
+
+Le musée est conçu dans une ancienne usine textile, une surface impressionnante est mise à la disposition des œuvres. Je commence par l’exposition temporaire consacrée à Hamza Halloubi (1982), artiste Marocain,Belge. Je regarde son film Vizor (2024). Je continue par l’exposition permanente, je n’y comprend pas grand chose. Je termine à la cafétéria où la particularité est que les serveurs et serveuses marchent en arrière. Ils me font penser à Michael Jackson. Dans cette pratique, en particulier, les femmes se sentent peu rassurées. Il fallait y penser, c’est sans doute le style avant-gardiste du musée qui l’impose !
+
 ### Zundert (1851)
 à l'issue de son mariage avec Anna Carbentus
 
-## Helvoirt (1871)
+## Helvoirt (1871) [6]
 Helvoirt est un village situé dans la [commune](https://fr.wikipedia.org/wiki/Commune_(Pays-Bas)) [néerlandaise](https://fr.wikipedia.org/wiki/Pays-Bas) de [Vught](https://fr.wikipedia.org/wiki/Vught), dans la [province](https://fr.wikipedia.org/wiki/Provinces_des_Pays-Bas) du [Brabant-Septentrional](https://fr.wikipedia.org/wiki/Brabant-Septentrional).
 
 From 1871 to 1875 Theodorus van Gogh, father of the artist [Vincent van Gogh](https://en.wikipedia.org/wiki/Vincent_van_Gogh), served as Reverend of the Dutch Reformed Church.
