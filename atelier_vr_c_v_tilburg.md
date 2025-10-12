@@ -100,7 +100,7 @@ Ce tableau surnommé _Joconde du Brabant_ a été acquis récemment par le Noord
 Ma première visite de cette exposition provoque chez moi un grand enthousiasme. En particulier, la découverte de celle que l’on appelle la Joconde du Brabant. Son regard est d’une exceptionnelle subtilité. "The look in her eyes is not easy to forget. The penetrating gaze speaks of the drudgery of peasant life." "She looks directly at you. Her brown eyes look worried  but also resigned."
 "Son regard est difficile à oublier. Son regard pénétrant évoque la pénibilité de la vie paysanne." "Elle vous regarde droit dans les yeux. Ses yeux marrons ont l'air inquiets, mais aussi résignés."
 (Deux commentaires relevés sur les panneaux explicatifs).
-## Tilburg [1] et [3]
+## Tilburg [1]
 * le [musée du textile](https://fr.wikipedia.org/wiki/Mus%C3%A9e_du_textile_(Tilbourg)).
 
 Ce musée est passionnant, installé dans une ancienne usine textile, il montre la fabrication du fil à partir de la laine brute réceptionnée sous forme de balle. Il montre également la fabrication des tissus sur différents métiers à tisser des plus anciens au plus récents. Vous-même, sur ordinateur, pouvez concevoir le motif de votre tissu.
@@ -114,7 +114,7 @@ Le [_City Hall of Tilburg_](https://en.wikipedia.org/wiki/City_Hall_of_Tilburg) 
 
 [Vincent van Gogh](https://fr.wikipedia.org/wiki/Vincent_van_Gogh) passe un an et demi au collège Guillaume II à Tilbourg, jusqu'à ses 15 ans. En mars 1868, il quitte précipitamment l'établissement pour retourner chez ses parents à [Zundert](https://fr.wikipedia.org/wiki/Zundert).
 
-### Bois-le-duc [2]
+## Bois-le-duc [2]
 
 ![Cathédrale de Bois-le-duc - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/e/eb/Sint-Jans-Hertogenbosch.jpg)
 
@@ -134,26 +134,21 @@ Les principaux lieux culturels de Bois-le-Duc incluent ;
 
 Le musée est conçu dans une ancienne usine textile, une surface impressionnante est mise à la disposition des œuvres. Je commence par l’exposition temporaire consacrée à Hamza Halloubi (1982), artiste Marocain,Belge. Je regarde son film Vizor (2024). Je continue par l’exposition permanente, je n’y comprend pas grand chose. Je termine à la cafétéria où la particularité est que les serveurs et serveuses marchent en arrière. Ils me font penser à Michael Jackson. Dans cette pratique, en particulier, les femmes se sentent peu rassurées. Il fallait y penser, c’est sans doute le style avant-gardiste du musée qui l’impose !
 
-### Zundert (1851)
-à l'issue de son mariage avec Anna Carbentus
-
-## Helvoirt (1871) [6]
-Helvoirt est un village situé dans la [commune](https://fr.wikipedia.org/wiki/Commune_(Pays-Bas)) [néerlandaise](https://fr.wikipedia.org/wiki/Pays-Bas) de [Vught](https://fr.wikipedia.org/wiki/Vught), dans la [province](https://fr.wikipedia.org/wiki/Provinces_des_Pays-Bas) du [Brabant-Septentrional](https://fr.wikipedia.org/wiki/Brabant-Septentrional).
-
-From 1871 to 1875 Theodorus van Gogh, father of the artist [Vincent van Gogh](https://en.wikipedia.org/wiki/Vincent_van_Gogh), served as Reverend of the Dutch Reformed Church.
-
-Dans le charmant village de Helvoirt, beaucoup de choses ont été préservées du temps où Vincent van Gogh est venu et sa famille y vivait. L'ancienne église réformée où prêchait le père Théodore, sa Bible d'État, la maison du ministre, la tombe de l'oncle Jan et de la tante Doortje et la maison de ses trois tantes forment un véritable musée à ciel ouvert. Helvoirt est situé sur la piste cyclable Van Gogh et le parc national Van Gogh.
-
-Durant l'été 1874, Vincent a séjourné dans sa famille à Helvoirt. Il a fait quelques croquis à cette occasion, dont le croquis "Vue de Helvoirt". Si vous passez par le domaine du château de Zwijnsbergen et que vous regardez vers le village et le clocher de l'église, vous avez l'impression de vous promener dans son esquisse. Les saules têtards complètent l'image.
-### La visite d’Helvoirt 
-Situé à treize kilomètres de Tilburg , le village d’Helvoirt est petit et effectivement très joli, beaucoup de de belles maisons sont enfouies dans la verdure. Le musée à ciel ouvert est enthousiasmant, le beau soleil facilite la prise de belles photos.
-
-
+## Etten-Leur (1875) [4]
+### Vincent séjourne à  Etten à deux périodes distinctes 👍 
+* la première (22 juillet au 15 août 1878), avant celles des 3B (Bruxelles, Borinage, Bruxelles), durant laquelle il écrit deux lettres à  Théo, la 123 lui parle de l’évolution de son art ainsi que des démarches faites avec son père et le pasteur Jones d’Isleworth concernant sa formation d’évangéliste.
+* la seconde (avril à décembre 1881), après celles des 3B, durant laquelle il écrit sept lettres à Théo dans lesquelles il lui parle de l’évolution de son art et de son amour pour K.
 ### Sur les traces de Vincent :
-* le presbytere : Torenstraat 47
-* l'église protestante : Van Grevenbroeckstraat 2
-* le tombeau de l'oncle Johannes van Gogh et de ses deux tantes : van Goghstraat
-* la villa Jaglust : Torenstraat 45
+* van Gogh church (l'ancienne église protestante)
+* la maison du bedeau (verger' house), point d'information touristique. Markt 4
+4875 CE Etten-Leur
+* l'ancien hôtel de ville où Vincent s'est inscrit comme artiste pour la première fois, une copie du registre est visible dans l'église, 
+* l'église catholique Lambertus qu'il a dessiné à plusieurs reprises
+* l'emplacement du presbytère où il créa son premier atelier, marqué aujourd'hui par une statue du sculpteur Hein Vree
+
+![Hein Vree (1926-1995) - Statue de Vincent van Gogh - Etten-Leur](https://upload.wikimedia.org/wikipedia/commons/a/a6/Etten-leur_007.jpg)
+
+[Hein Vree (1926-1995) - Statue de Vincent van Gogh - Etten-Leur](https://upload.wikimedia.org/wikipedia/commons/a/a6/Etten-leur_007.jpg)
 ## Sahara brabançon  [5]
 
 ![De_Loonse_en_Drunense_Duinen_National_Park_map](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/tilburg/De_Loonse_en_Drunense_Duinen_National_%20Park.png)
@@ -193,21 +188,24 @@ Plan & carte officielle
 J'ai préparé sur mon smartphone S24 à l'aide de l'appli Komoot cette randonnée pédestre.
 
 **Sahara du Brabant : **Pour faire cette balade (2h environ), une partie en longeant les dunes, la seconde partie au travers la forêt, il faut d’une partie, l’avoir bien préparée, d’autre part disposé d’un GPS performant, ce qui est le cas de mon Samsung S24 et en plus de veiller à la charge de sa batterie car le wGPS est très gourmand. Sans GPS, ce serait la galère garantie. Le paysage des dunes est magnifique et à couper le souffle. Le restaurant Bosch & Duin est le point  de ralliement des randonneurs. Le territoire "?" Est quadrillé de chemins, de pistes cyclable et de pistes cavalières. Les dunes constituent la principale attraction et la forêt créée un contraste de paysage.
-## Etten-Leur (1875) [4]
-### Vincent séjourne à  Etten à deux périodes distinctes 👍 
-* la première (22 juillet au 15 août 1878), avant celles des 3B (Bruxelles, Borinage, Bruxelles), durant laquelle il écrit deux lettres à  Théo, la 123 lui parle de l’évolution de son art ainsi que des démarches faites avec son père et le pasteur Jones d’Isleworth concernant sa formation d’évangéliste.
-* la seconde (avril à décembre 1881), après celles des 3B, durant laquelle il écrit sept lettres à Théo dans lesquelles il lui parle de l’évolution de son art et de son amour pour K.
+### Zundert (1851)
+à l'issue de son mariage avec Anna Carbentus
+## Helvoirt (1871) [6]
+Helvoirt est un village situé dans la [commune](https://fr.wikipedia.org/wiki/Commune_(Pays-Bas)) [néerlandaise](https://fr.wikipedia.org/wiki/Pays-Bas) de [Vught](https://fr.wikipedia.org/wiki/Vught), dans la [province](https://fr.wikipedia.org/wiki/Provinces_des_Pays-Bas) du [Brabant-Septentrional](https://fr.wikipedia.org/wiki/Brabant-Septentrional).
+
+From 1871 to 1875 Theodorus van Gogh, father of the artist [Vincent van Gogh](https://en.wikipedia.org/wiki/Vincent_van_Gogh), served as Reverend of the Dutch Reformed Church.
+
+Dans le charmant village de Helvoirt, beaucoup de choses ont été préservées du temps où Vincent van Gogh est venu et sa famille y vivait. L'ancienne église réformée où prêchait le père Théodore, sa Bible d'État, la maison du ministre, la tombe de l'oncle Jan et de la tante Doortje et la maison de ses trois tantes forment un véritable musée à ciel ouvert. Helvoirt est situé sur la piste cyclable Van Gogh et le parc national Van Gogh.
+
+Durant l'été 1874, Vincent a séjourné dans sa famille à Helvoirt. Il a fait quelques croquis à cette occasion, dont le croquis "Vue de Helvoirt". Si vous passez par le domaine du château de Zwijnsbergen et que vous regardez vers le village et le clocher de l'église, vous avez l'impression de vous promener dans son esquisse. Les saules têtards complètent l'image.
+### La visite d’Helvoirt 
+Situé à treize kilomètres de Tilburg , le village d’Helvoirt est petit et effectivement très joli, beaucoup de de belles maisons sont enfouies dans la verdure. Le musée à ciel ouvert est enthousiasmant, le beau soleil facilite la prise de belles photos.
+
 ### Sur les traces de Vincent :
-* van Gogh church (l'ancienne église protestante)
-* la maison du bedeau (verger' house), point d'information touristique. Markt 4
-4875 CE Etten-Leur
-* l'ancien hôtel de ville où Vincent s'est inscrit comme artiste pour la première fois, une copie du registre est visible dans l'église, 
-* l'église catholique Lambertus qu'il a dessiné à plusieurs reprises
-* l'emplacement du presbytère où il créa son premier atelier, marqué aujourd'hui par une statue du sculpteur Hein Vree
-
-![Hein Vree (1926-1995) - Statue de Vincent van Gogh - Etten-Leur](https://upload.wikimedia.org/wikipedia/commons/a/a6/Etten-leur_007.jpg)
-
-[Hein Vree (1926-1995) - Statue de Vincent van Gogh - Etten-Leur](https://upload.wikimedia.org/wikipedia/commons/a/a6/Etten-leur_007.jpg)
+* le presbytere : Torenstraat 47
+* l'église protestante : Van Grevenbroeckstraat 2
+* le tombeau de l'oncle Johannes van Gogh et de ses deux tantes : van Goghstraat
+* la villa Jaglust : Torenstraat 45
 
 ## Nuenen (1882)
 Où meurt au printemps 1885, le père de Vincent, son épouse Anna rejoindra Leiden à la fin de cette même année et Vincent la précédera pour partir au mois de novembre à Anvers.
