@@ -1,36 +1,14 @@
 # Voyage à Tilburg du 25/09 au 02/10/2025
-
-Adresse airbnb : **Armhoefstraat 46, 5018 EK Tilburg, Netherlands**
-
-[Lien airbnb : ](https://www.airbnb.fr/rooms/39526177?)
-
-Hôte : **Mirjam**
-
-Téléphone : tel:+31 6 33784339
-
-Arrivée : entre 16:00 et 20:00
-
-**Location vélo :** 
-
-[Site Internet guillvandevenfietsen : ](https://www.guillvandevenfietsen.nl/elektrische-fiets-huren-tilburg/)
-
-Adresse de Guill v.d. Ven Fietsspecialist B.V : 
-
-Nieuwlandstraat 47, 5038 SM Tilburg, Pays-Bas
-
-Téléphone : 013 5801716
-
-e-mail : dumont@guillvandevenfietsen.nl
-
+## Introduction
 ![Brabant septentrional - Source : Google map modifié par Régis Leruste avec le logiciel Inkscape](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/nord_brabant.png)
 
 [Brabant septentrional - Source : Google map modifié par Régis Leruste avec le logiciel Inkscape](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/eindhoven/nord_brabant.png)
 
 En référence à la carte du Brabant septentrional représentée ci-dessus, les quatre lieux d'affectation du père de Vincent, Théodorus Van Gogh dans cette province sont chronologiquement :
-* en 1851 à Zundert, à l'issue de son mariage avec Anna Carbentus
-* en 1871 à Helvoirt
-* en 1875 à Etten-Leur
-* en 1882 à Nuenem où il meurt au printemps 1885, son épouse Anna rejoindra Leiden à la fin de cette même année et Vincent la précédera pour partir au mois de novembre à Anvers.
+* en 1851 à Zundert, à l'issue de son mariage avec Anna Carbentus, Zundert a été visité lors d'un précédent voyage dans le Brabant accessible à l'aide du lien suivant : [Zundert – Van Vogh huis](https://github.com/AIREL46/SCAO/wiki/atelier_vo_c_v_brabant#28-mai-2025---zundert--van-vogh-huis).
+* en 1871 à Helvoirt, visité durant ce voyage.
+* en 1875 à Etten-Leur, visité durant ce voyage. 
+* en 1882 à Nuenem où il meurt au printemps 1885, son épouse Anna rejoindra Leiden à la fin de cette même année et Vincent la précédera pour partir au mois de novembre à Anvers. Nuenen a été visité lors d'un précédent voyage dans le Brabant accessible à l'aide du lien suivant : [Vélo – Nuenen](https://github.com/AIREL46/SCAO/wiki/atelier_vo_c_v_brabant#30-mai-2025---v%C3%A9lo--nuenen)
 ## Navigation GPS
 Pour faciliter la navigation GPS, j'ai installé sur mon smartphone le planificateur d'itinéraire [Komoot](https://fr.wikipedia.org/wiki/Komoot). Le GPX (GPS eXchange format) est un [format de fichier](https://fr.wikipedia.org/wiki/Format_de_fichier) permettant l'échange de [coordonnées géographiques](https://fr.wikipedia.org/wiki/Coordonn%C3%A9es_g%C3%A9ographiques) provenant du [GPS](https://fr.wikipedia.org/wiki/Global_Positioning_System). Il permet de décrire une collection de points utilisables sous forme de [points de cheminement](https://fr.wikipedia.org/wiki/Point_de_cheminement) (waypoints), traces (tracks) ou itinéraires (routes)[[](https://fr.wikipedia.org/wiki/GPX_(format_de_fichier)#cite_note-:0-1). Le fichier .gpx peut-être importé dans Komoot. J'ai expérimenté cette application en vue de préparer ma randonnée dans le Sahara brabançon :  [_Wandelroute Bosch en Duin_](https://github.com/AIREL46/SCAO/wiki/atelier_vr_c_v_tilburg#randonn%C3%A9e-wandelroute-bosch-en-duin).
 ## Liens et cartes des parcs nationaux
@@ -61,13 +39,38 @@ tandis que le parc [Het Groene Woud](https://en.wikipedia.org/wiki/Het_Groene_Wo
 
 ![Het_Groene_Woud_national_park_map](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/tilburg/Het_Groene_Woud.png)
 
-
-
 [Het_Groene_Woud_national_park_map](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/tilburg/Het_Groene_Woud.png).
 
 Des promenades à vélo sont proposées dans ces deux parcs.
+## Tilburg [1]
+* le [musée du textile](https://fr.wikipedia.org/wiki/Mus%C3%A9e_du_textile_(Tilbourg)).
 
-## Noordbrabants museum
+Ce musée est passionnant, installé dans une ancienne usine textile, il montre la fabrication du fil à partir de la laine brute réceptionnée sous forme de balle. Il montre également la fabrication des tissus sur différents métiers à tisser des plus anciens au plus récents. Vous-même, sur ordinateur, pouvez concevoir le motif de votre tissu.
+Le [_City Hall of Tilburg_](https://en.wikipedia.org/wiki/City_Hall_of_Tilburg) est anciennement le palais construit par Guillaume II qui fut ensuite le collège où Vincent a étudié et aujourd'hui l'hôtel de ville.
+
+![City Hall of Tilburg - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Paleis-raadhuis.jpg/1280px-Paleis-raadhuis.jpg)
+
+[City Hall of Tilburg - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Paleis-raadhuis.jpg/1280px-Paleis-raadhuis.jpg)
+
+![Plaque de la scolarité de Vincent sur le tilburg_city_hall](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/tilburg/tilburg_city_hall.png)
+
+[Vincent van Gogh](https://fr.wikipedia.org/wiki/Vincent_van_Gogh) passe un an et demi au collège Guillaume II à Tilbourg, jusqu'à ses 15 ans. En mars 1868, il quitte précipitamment l'établissement pour retourner chez ses parents à [Zundert](https://fr.wikipedia.org/wiki/Zundert).
+
+## Bois-le-duc [2]
+
+![Cathédrale de Bois-le-duc - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/e/eb/Sint-Jans-Hertogenbosch.jpg)
+
+[Cathédrale de Bois-le-duc - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/e/eb/Sint-Jans-Hertogenbosch.jpg)
+
+[Bois-le-duc](https://fr.wikipedia.org/wiki/Bois-le-Duc) (en néerlandais 's-Hertogenbosch et Den Bosch dans le langage courant) est une [commune](https://fr.wikipedia.org/wiki/Commune_(Pays-Bas)) et [ville](https://fr.wikipedia.org/wiki/Liste_des_villes_des_Pays-Bas) [néerlandaise](https://fr.wikipedia.org/wiki/Pays-Bas), [chef-lieu](https://fr.wikipedia.org/wiki/Chef-lieu) de la [province](https://fr.wikipedia.org/wiki/Provinces_des_Pays-Bas) du [Brabant-Septentrional](https://fr.wikipedia.org/wiki/Brabant-Septentrional).
+
+Les principaux lieux culturels de Bois-le-Duc incluent ;
+* [Cathédrale de Bois-le-Duc](https://fr.wikipedia.org/wiki/Cath%C3%A9drale_de_Bois-le-Duc) ;
+* Musée municipal de Bois-le-Duc (Stedelijk Museum 's-Hertogenbosch) avec des toiles de Picasso, Cocteau et Mendini ;
+* Musée nord-brabançon (Noordbrabants Museum) ;
+* Centre d'art Jérome Bosch (Jheronimus Bosch Art Center), consacré au [peintre](https://fr.wikipedia.org/wiki/Artiste_peintre) [Jérôme Bosch](https://fr.wikipedia.org/wiki/J%C3%A9r%C3%B4me_Bosch) ;
+* [Chartreuse Sainte-Sophie-de-Constantinople](https://fr.wikipedia.org/wiki/Chartreuse_Sainte-Sophie-de-Constantinople_de_Bois-le-Duc) (1466-1640).
+### Noordbrabants museum
 L’exposition "van Gogh’s Brabant period" occupe qu’une petite partie du [Noordbrabants museum](https://www.hetnoordbrabantsmuseum.nl/en/), voici cinq tableaux de Vincent qui s’y trouvent 👍 
 
 ![Vincent Van Gogh (1853-1890) - Moulin à eau de Kollen près de Nuenen (1884) - Pays-bas, Bois le duc, Noordbrabants museum](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Vincent-van-Gogh-Collse-watermolen-F48a.jpg/1280px-Vincent-van-Gogh-Collse-watermolen-F48a.jpg)
@@ -100,34 +103,6 @@ Ce tableau surnommé _Joconde du Brabant_ a été acquis récemment par le Noord
 Ma première visite de cette exposition provoque chez moi un grand enthousiasme. En particulier, la découverte de celle que l’on appelle la Joconde du Brabant. Son regard est d’une exceptionnelle subtilité. "The look in her eyes is not easy to forget. The penetrating gaze speaks of the drudgery of peasant life." "She looks directly at you. Her brown eyes look worried  but also resigned."
 "Son regard est difficile à oublier. Son regard pénétrant évoque la pénibilité de la vie paysanne." "Elle vous regarde droit dans les yeux. Ses yeux marrons ont l'air inquiets, mais aussi résignés."
 (Deux commentaires relevés sur les panneaux explicatifs).
-## Tilburg [1]
-* le [musée du textile](https://fr.wikipedia.org/wiki/Mus%C3%A9e_du_textile_(Tilbourg)).
-
-Ce musée est passionnant, installé dans une ancienne usine textile, il montre la fabrication du fil à partir de la laine brute réceptionnée sous forme de balle. Il montre également la fabrication des tissus sur différents métiers à tisser des plus anciens au plus récents. Vous-même, sur ordinateur, pouvez concevoir le motif de votre tissu.
-Le [_City Hall of Tilburg_](https://en.wikipedia.org/wiki/City_Hall_of_Tilburg) est anciennement le palais construit par Guillaume II qui fut ensuite le collège où Vincent a étudié et aujourd'hui l'hôtel de ville.
-
-![City Hall of Tilburg - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Paleis-raadhuis.jpg/1280px-Paleis-raadhuis.jpg)
-
-[City Hall of Tilburg - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Paleis-raadhuis.jpg/1280px-Paleis-raadhuis.jpg)
-
-![Plaque de la scolarité de Vincent sur le tilburg_city_hall](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/tilburg/tilburg_city_hall.png)
-
-[Vincent van Gogh](https://fr.wikipedia.org/wiki/Vincent_van_Gogh) passe un an et demi au collège Guillaume II à Tilbourg, jusqu'à ses 15 ans. En mars 1868, il quitte précipitamment l'établissement pour retourner chez ses parents à [Zundert](https://fr.wikipedia.org/wiki/Zundert).
-
-## Bois-le-duc [2]
-
-![Cathédrale de Bois-le-duc - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/e/eb/Sint-Jans-Hertogenbosch.jpg)
-
-[Cathédrale de Bois-le-duc - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/e/eb/Sint-Jans-Hertogenbosch.jpg)
-
-[Bois-le-duc](https://fr.wikipedia.org/wiki/Bois-le-Duc) (en néerlandais 's-Hertogenbosch et Den Bosch dans le langage courant) est une [commune](https://fr.wikipedia.org/wiki/Commune_(Pays-Bas)) et [ville](https://fr.wikipedia.org/wiki/Liste_des_villes_des_Pays-Bas) [néerlandaise](https://fr.wikipedia.org/wiki/Pays-Bas), [chef-lieu](https://fr.wikipedia.org/wiki/Chef-lieu) de la [province](https://fr.wikipedia.org/wiki/Provinces_des_Pays-Bas) du [Brabant-Septentrional](https://fr.wikipedia.org/wiki/Brabant-Septentrional).
-
-Les principaux lieux culturels de Bois-le-Duc incluent ;
-* [Cathédrale de Bois-le-Duc](https://fr.wikipedia.org/wiki/Cath%C3%A9drale_de_Bois-le-Duc) ;
-* Musée municipal de Bois-le-Duc (Stedelijk Museum 's-Hertogenbosch) avec des toiles de Picasso, Cocteau et Mendini ;
-* Musée nord-brabançon (Noordbrabants Museum) ;
-* Centre d'art Jérome Bosch (Jheronimus Bosch Art Center), consacré au [peintre](https://fr.wikipedia.org/wiki/Artiste_peintre) [Jérôme Bosch](https://fr.wikipedia.org/wiki/J%C3%A9r%C3%B4me_Bosch) ;
-* [Chartreuse Sainte-Sophie-de-Constantinople](https://fr.wikipedia.org/wiki/Chartreuse_Sainte-Sophie-de-Constantinople_de_Bois-le-Duc) (1466-1640).
 ## Tilburg - De Pont museum [3]
 
 * le [Musée d'art contemporain De Pont](https://fr.wikipedia.org/wiki/Mus%C3%A9e_d%27art_contemporain_De_Pont)
@@ -188,8 +163,6 @@ Plan & carte officielle
 J'ai préparé sur mon smartphone S24 à l'aide de l'appli Komoot cette randonnée pédestre.
 
 **Sahara du Brabant : **Pour faire cette balade (2h environ), une partie en longeant les dunes, la seconde partie au travers la forêt, il faut d’une partie, l’avoir bien préparée, d’autre part disposé d’un GPS performant, ce qui est le cas de mon Samsung S24 et en plus de veiller à la charge de sa batterie car le wGPS est très gourmand. Sans GPS, ce serait la galère garantie. Le paysage des dunes est magnifique et à couper le souffle. Le restaurant Bosch & Duin est le point  de ralliement des randonneurs. Le territoire "?" Est quadrillé de chemins, de pistes cyclable et de pistes cavalières. Les dunes constituent la principale attraction et la forêt créée un contraste de paysage.
-### Zundert (1851)
-à l'issue de son mariage avec Anna Carbentus
 ## Helvoirt (1871) [6]
 Helvoirt est un village situé dans la [commune](https://fr.wikipedia.org/wiki/Commune_(Pays-Bas)) [néerlandaise](https://fr.wikipedia.org/wiki/Pays-Bas) de [Vught](https://fr.wikipedia.org/wiki/Vught), dans la [province](https://fr.wikipedia.org/wiki/Provinces_des_Pays-Bas) du [Brabant-Septentrional](https://fr.wikipedia.org/wiki/Brabant-Septentrional).
 
@@ -207,5 +180,3 @@ Situé à treize kilomètres de Tilburg , le village d’Helvoirt est petit et e
 * le tombeau de l'oncle Johannes van Gogh et de ses deux tantes : van Goghstraat
 * la villa Jaglust : Torenstraat 45
 
-## Nuenen (1882)
-Où meurt au printemps 1885, le père de Vincent, son épouse Anna rejoindra Leiden à la fin de cette même année et Vincent la précédera pour partir au mois de novembre à Anvers.
