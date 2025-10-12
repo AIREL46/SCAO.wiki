@@ -83,7 +83,7 @@ La photo du [cartel](https://fr.wikipedia.org/wiki/Cartel_(mus%C3%A9ologie)) de 
 
 [Cartel du tableau de Vincent Van Gogh (1853-1890) - Moulin à eau de Kollen près de Nuenen (1884)](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/tilburg/2_6_moulin_eau_etiquette.jpg)
 
-Bizarement le nom du tableau est rédigé en français tandis qu'il a été peint par Vincent lors de son séjour à Nuenen, donc en pays néerlandais. On serait tenté de croire qu'il ait appartenu précédemment à un Français, mais alors pourquoi une faute d'orthographe : _Moulin à **l'**eau_ au lieu de _Moulin à eau_ ?
+Bizarement le nom du tableau est rédigé en français tandis qu'il a été peint par Vincent lors de son séjour à Nuenen, donc en pays néerlandais. On serait tenté de croire qu'il ait appartenu précédemment à un Français, mais alors pourquoi une faute d'orthographe : _Moulin à l'eau_ au lieu de _Moulin à eau_ ?
 
 ![Vincent Van Gogh (1853-1890) - Head of woman (mars 1885) - Noordbrabants museum - Source : Noordbrabants museum](https://www.hetnoordbrabantsmuseum.nl/media/dntdmkr0/van_gogh___kop_van_een_vrouw_72dpi___zonder_lijst.jpg?anchor=center&mode=crop&width=960&height=752&format=webp&rnd=132844705352830000&quality=78)
 
