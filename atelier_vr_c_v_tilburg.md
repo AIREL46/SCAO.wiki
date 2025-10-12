@@ -11,8 +11,7 @@ En référence à la carte du Brabant septentrional représentée ci-dessus, les
 * en 1882 à Nuenem où il meurt au printemps 1885, son épouse Anna rejoindra Leiden à la fin de cette même année et Vincent la précédera pour partir au mois de novembre à Anvers. Nuenen a été visité lors d'un précédent voyage dans le Brabant accessible à l'aide du lien suivant : [Vélo – Nuenen](https://github.com/AIREL46/SCAO/wiki/atelier_vo_c_v_brabant#30-mai-2025---v%C3%A9lo--nuenen)
 ## Navigation GPS
 Pour faciliter la navigation GPS, j'ai installé sur mon smartphone le planificateur d'itinéraire [Komoot](https://fr.wikipedia.org/wiki/Komoot). Le GPX (GPS eXchange format) est un [format de fichier](https://fr.wikipedia.org/wiki/Format_de_fichier) permettant l'échange de [coordonnées géographiques](https://fr.wikipedia.org/wiki/Coordonn%C3%A9es_g%C3%A9ographiques) provenant du [GPS](https://fr.wikipedia.org/wiki/Global_Positioning_System). Il permet de décrire une collection de points utilisables sous forme de [points de cheminement](https://fr.wikipedia.org/wiki/Point_de_cheminement) (waypoints), traces (tracks) ou itinéraires (routes)[[](https://fr.wikipedia.org/wiki/GPX_(format_de_fichier)#cite_note-:0-1). Le fichier .gpx peut-être importé dans Komoot. J'ai expérimenté cette application en vue de préparer ma randonnée dans le Sahara brabançon :  [_Wandelroute Bosch en Duin_](https://github.com/AIREL46/SCAO/wiki/atelier_vr_c_v_tilburg#randonn%C3%A9e-wandelroute-bosch-en-duin).
-## Liens et cartes des parcs nationaux
-[Tilburg](https://fr.wikipedia.org/wiki/Tilbourg) est central par rapport aux lieux d'affectation du père de Vincent ainsi que de [Bois-le-duc](https://fr.wikipedia.org/wiki/Bois-le-Duc) où se trouve le [Noordbrabants museum](https://www.hetnoordbrabantsmuseum.nl/en/)
+
 ## Préparation du voyage
 * Le site [visitbrabant.com](https://www.visitbrabant.com/fr/experience-brabant-septentrional/van-gogh-brabant)
 * [Lien Wikipédia vers le Van_Gogh_National_Park](https://en.wikipedia.org/wiki/Van_Gogh_National_Park)
@@ -43,16 +42,17 @@ tandis que le parc [Het Groene Woud](https://en.wikipedia.org/wiki/Het_Groene_Wo
 
 Des promenades à vélo sont proposées dans ces deux parcs.
 ## Tilburg [1]
-* le [musée du textile](https://fr.wikipedia.org/wiki/Mus%C3%A9e_du_textile_(Tilbourg)).
-
-Ce musée est passionnant, installé dans une ancienne usine textile, il montre la fabrication du fil à partir de la laine brute réceptionnée sous forme de balle. Il montre également la fabrication des tissus sur différents métiers à tisser des plus anciens au plus récents. Vous-même, sur ordinateur, pouvez concevoir le motif de votre tissu.
+[Tilburg](https://fr.wikipedia.org/wiki/Tilbourg) est central par rapport aux lieux d'affectation du père de Vincent ainsi que de [Bois-le-duc](https://fr.wikipedia.org/wiki/Bois-le-Duc) où se trouve le [Noordbrabants museum](https://www.hetnoordbrabantsmuseum.nl/en/). Deux visites : 
+* le [musée du textile](https://fr.wikipedia.org/wiki/Mus%C3%A9e_du_textile_(Tilbourg)). Ce musée est passionnant, installé dans une ancienne usine textile, il montre la fabrication du fil à partir de la laine brute réceptionnée sous forme de balle. Il montre également la fabrication des tissus sur différents métiers à tisser des plus anciens au plus récents. Vous-même, sur ordinateur, pouvez concevoir le motif de votre tissu.
 Le [_City Hall of Tilburg_](https://en.wikipedia.org/wiki/City_Hall_of_Tilburg) est anciennement le palais construit par Guillaume II qui fut ensuite le collège où Vincent a étudié et aujourd'hui l'hôtel de ville.
-
+* le City Hall of Tilburg
 ![City Hall of Tilburg - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Paleis-raadhuis.jpg/1280px-Paleis-raadhuis.jpg)
 
 [City Hall of Tilburg - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Paleis-raadhuis.jpg/1280px-Paleis-raadhuis.jpg)
 
 ![Plaque de la scolarité de Vincent sur le tilburg_city_hall](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/tilburg/tilburg_city_hall.png)
+
+[Plaque de la scolarité de Vincent sur le tilburg_city_hall](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/tilburg/tilburg_city_hall.png)
 
 [Vincent van Gogh](https://fr.wikipedia.org/wiki/Vincent_van_Gogh) passe un an et demi au collège Guillaume II à Tilbourg, jusqu'à ses 15 ans. En mars 1868, il quitte précipitamment l'établissement pour retourner chez ses parents à [Zundert](https://fr.wikipedia.org/wiki/Zundert).
 
