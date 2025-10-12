@@ -71,11 +71,17 @@ Les principaux lieux culturels de Bois-le-Duc incluent ;
 * Centre d'art Jérome Bosch (Jheronimus Bosch Art Center), consacré au [peintre](https://fr.wikipedia.org/wiki/Artiste_peintre) [Jérôme Bosch](https://fr.wikipedia.org/wiki/J%C3%A9r%C3%B4me_Bosch) ;
 * [Chartreuse Sainte-Sophie-de-Constantinople](https://fr.wikipedia.org/wiki/Chartreuse_Sainte-Sophie-de-Constantinople_de_Bois-le-Duc) (1466-1640).
 ### Noordbrabants museum
-L’exposition "van Gogh’s Brabant period" occupe qu’une petite partie du [Noordbrabants museum](https://www.hetnoordbrabantsmuseum.nl/en/), voici cinq tableaux de Vincent qui s’y trouvent 👍 
+L’exposition "van Gogh’s Brabant period" occupe qu’une petite partie du [Noordbrabants museum](https://www.hetnoordbrabantsmuseum.nl/en/), voici les principaux tableaux de Vincent qui s’y trouvent 👍 
 
 ![Vincent Van Gogh (1853-1890) - Moulin à eau de Kollen près de Nuenen (1884) - Pays-bas, Bois le duc, Noordbrabants museum](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Vincent-van-Gogh-Collse-watermolen-F48a.jpg/1280px-Vincent-van-Gogh-Collse-watermolen-F48a.jpg)
 
 [Vincent Van Gogh (1853-1890) - Moulin à eau de Kollen près de Nuenen (1884) - Pays-bas, Bois le duc, Noordbrabants museum](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Vincent-van-Gogh-Collse-watermolen-F48a.jpg/1280px-Vincent-van-Gogh-Collse-watermolen-F48a.jpg)
+
+La photo du [cartel](https://fr.wikipedia.org/wiki/Cartel_(mus%C3%A9ologie)) de ce tableau est donné ci-dessous :
+
+![Cartel du tableau de Vincent Van Gogh (1853-1890) - Moulin à eau de Kollen près de Nuenen (1884)](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/tilburg/2_6_moulin_eau_etiquette.jpg)
+
+[Cartel du tableau de Vincent Van Gogh (1853-1890) - Moulin à eau de Kollen près de Nuenen (1884)](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/tilburg/2_6_moulin_eau_etiquette.jpg)
 
 ![Vincent Van Gogh (1853-1890) - Head of woman (mars 1885) - Noordbrabants museum - Source : Noordbrabants museum](https://www.hetnoordbrabantsmuseum.nl/media/dntdmkr0/van_gogh___kop_van_een_vrouw_72dpi___zonder_lijst.jpg?anchor=center&mode=crop&width=960&height=752&format=webp&rnd=132844705352830000&quality=78)
 
