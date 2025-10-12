@@ -71,7 +71,17 @@ Les principaux lieux culturels de Bois-le-Duc incluent ;
 * Centre d'art Jérome Bosch (Jheronimus Bosch Art Center), consacré au [peintre](https://fr.wikipedia.org/wiki/Artiste_peintre) [Jérôme Bosch](https://fr.wikipedia.org/wiki/J%C3%A9r%C3%B4me_Bosch) ;
 * [Chartreuse Sainte-Sophie-de-Constantinople](https://fr.wikipedia.org/wiki/Chartreuse_Sainte-Sophie-de-Constantinople_de_Bois-le-Duc) (1466-1640).
 ### Noordbrabants museum
-L’exposition "van Gogh’s Brabant period" occupe qu’une petite partie du [Noordbrabants museum](https://www.hetnoordbrabantsmuseum.nl/en/), voici les principaux tableaux de Vincent qui s’y trouvent 👍 
+Avant de rejoindre l'exposition permanenre dédiée à Vincent, je m'attarde sur un artiste néerlandais [Eelco Brand (né à rotterdam en 1969)](https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://eelcobrand.nl/&ved=2ahUKEwjiv8vV-p6QAxXANPsDHUPJB_cQFnoECBQQAQ&usg=AOvVaw2P4EwdxgrTvaN06bn6vxLl), s'agit d'une oeuvre représenté en animation 3D et générée à partir d'une application logicielle.
+
+![Eelco Brand (né à rotterdam en 1969) - U.movi (2011) - 3D animation - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/tilburg/2_2_eelco_brand.jpg)
+
+[Eelco Brand (né à rotterdam en 1969) - U.movi (2011) - 3D animation - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/tilburg/2_2_eelco_brand.jpg)
+
+Voici le commentaire de l'artiste que j'ai photographié puis saisi dans google traduction, ci dessous le rendu bilingue :
+* Don't be fooled - thisn't a video or an animated photograph, but an image generated with software and brought to life through digital animation. the's no story; the movement has no beginning and no end. its lifeless origin an cyclical aimlessness prompt questions about the nature of life itself.
+* Ne vous y trompez pas : ce n'est pas une vidéo ou une photographie animée, mais une image générée par un logiciel et animée par une animation numérique. Il n'y a pas d'histoire ; le mouvement n'a ni début ni fin. Son origine sans vie et son absence de but cyclique suscitent des questions sur la nature même de la vie.
+
+L’exposition "van Gogh’s Brabant period" occupe qu’une petite partie du [Noordbrabants museum](https://www.hetnoordbrabantsmuseum.nl/en/), voici les principaux tableaux de Vincent qui s’y trouvent : 
 
 ![Vincent Van Gogh (1853-1890) - Moulin à eau de Kollen près de Nuenen (1884) - Pays-bas, Bois le duc, Noordbrabants museum](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Vincent-van-Gogh-Collse-watermolen-F48a.jpg/1280px-Vincent-van-Gogh-Collse-watermolen-F48a.jpg)
 
@@ -79,11 +89,11 @@ L’exposition "van Gogh’s Brabant period" occupe qu’une petite partie du [N
 
 La photo du [cartel](https://fr.wikipedia.org/wiki/Cartel_(mus%C3%A9ologie)) de ce tableau est donné ci-dessous :
 
-![Cartel du tableau de Vincent Van Gogh (1853-1890) - Moulin à eau de Kollen près de Nuenen (1884)](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/tilburg/2_6_moulin_eau_etiquette.jpg)
+![Cartel du tableau de Vincent Van Gogh (1853-1890) - Moulin à eau de Kollen près de Nuenen (1884) - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/tilburg/2_6_moulin_eau_etiquette.jpg)
 
-[Cartel du tableau de Vincent Van Gogh (1853-1890) - Moulin à eau de Kollen près de Nuenen (1884)](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/tilburg/2_6_moulin_eau_etiquette.jpg)
+[Cartel du tableau de Vincent Van Gogh (1853-1890) - Moulin à eau de Kollen près de Nuenen (1884) - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/tilburg/2_6_moulin_eau_etiquette.jpg)
 
-Bizarement le nom du tableau est rédigé en français tandis qu'il a été peint par Vincent lors de son séjour à Nuenen, donc en pays néerlandais. On serait tenté de croire qu'il ait appartenu précédemment à un Français, mais alors pourquoi une faute d'orthographe : _Moulin à l'eau_ au lieu de _Moulin à eau_ ?
+Sur ce cartel, bizarement le nom du tableau est rédigé en français tandis qu'il a été peint par Vincent lors de son séjour à Nuenen, donc en pays néerlandais. On serait tenté de croire qu'il ait appartenu précédemment à un Français, mais alors pourquoi une faute d'orthographe : _Moulin à l'eau_ au lieu de _Moulin à eau_ ?
 
 ![Vincent Van Gogh (1853-1890) - Head of woman (mars 1885) - Noordbrabants museum - Source : Noordbrabants museum](https://www.hetnoordbrabantsmuseum.nl/media/dntdmkr0/van_gogh___kop_van_een_vrouw_72dpi___zonder_lijst.jpg?anchor=center&mode=crop&width=960&height=752&format=webp&rnd=132844705352830000&quality=78)
 
