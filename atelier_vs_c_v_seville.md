@@ -1,5 +1,5 @@
 # Les splendeurs de l'Andalousie au fil du Guadalquivir : Séville, Grenade, Cordoue et Cadix
-![Belle de Cadix - Source : Croisi-Europe]()
+![Belle de Cadix - Source : Croisi-Europe](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/andalousie/belle_de_cadix.png)
 ## 16/10/2025 - Jour 1 : SEVILLE
 Embarquement à 18h. Présentation de l'équipage et cocktail de bienvenue. Soirée libre.
 ## 17/10/2025 - Jour 2 : SEVILLE - Cordoue - SEVILLE
