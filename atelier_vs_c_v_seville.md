@@ -1,0 +1,71 @@
+# Les splendeurs de l'Andalousie au fil du Guadalquivir : Séville,
+Grenade, Cordoue et Cadix
+## Jour 1 : SEVILLE
+Embarquement à 18h. Présentation de l'équipage et cocktail de bienvenue. Soirée libre.
+## Jour 2 : SEVILLE - Cordoue - SEVILLE
+Journée d'excursion incluse : visite de Cordoue et de sa mosquée-cathédrale.
+Départ en autocar de Séville pour l’excursion à Cordoue (temps de route 2h aller et 2h retour). Visite guidée
+de la ville. Déjeuner dans un restaurant. Cordoue, jadis capitale des Émirs et des Califes, située sur la rive
+nord du Guadalquivir, est un exemple vivant des diverses cultures qui s’y sont exprimées. Une harmonie
+réussie entre les peuples musulmans, juifs et catholiques qui marquèrent la cité d’une richesse architecturale
+incomparable. La superbe Mezquita (mosquée-cathédrale) est sans conteste l’emblème de cette splendeur
+passée. Après-midi libre. Retour à bord à Séville.
+Soirée libre à Séville.
+## Jour 3 : SEVILLE - CADIX
+Séville est une cité phare de l’histoire espagnole qui distille joie et animation dans chacune des rues et places
+de sa vieille ville. Cœur de l’Andalousie, Séville hérite de son riche passé de nombreux joyaux architecturaux.
+Le matin, visite guidée incluse : Séville à pied. Découvrez cette splendide ville et son riche passé arabe. La
+capitale andalouse abrite un trésor inestimable de monuments inscrits au patrimoine mondial de l’UNESCO.
+Puis, découvrez l’Alcazar, véritable oasis en plein coeur de Séville, il se compose de palais et d’un jardin
+extraordinaire dans lequel des générations de monarques ont laissé leurs empreintes. En début d'après-
+midi, départ en navigation vers Cadix. Vous longerez le parc de Doñana classé par l’UNESCO "réserve
+naturelle de la Biosphère". Il s’étend sur la rive droite du Guadalquivir jusqu’à son estuaire. Situé entre
+l’Europe et l’Afrique, il constitue la plus importante zone humide d’Europe et attire plusieurs millions d’oiseaux
+migrateurs.
+Arrivée en soirée à Cadix. Découverte avec l’équipe d’animation de Cadix "by night".
+## Jour 4 : CADIX - EL PUERTO DE SANTA MARIA(2)
+Le matin, excursion incluse à Jerez et spectacle équestre. Départ en autocar vers Jerez. Jerez est une
+commune opulente et animée qui s’est enrichie grâce au commerce du vin. De plus, ses traditions équestres
+et le flamenco ont depuis bien longtemps dépassé les frontières. Un tour de ville vous permettra de découvrir
+les principaux monuments. Puis vous visiterez un haras où vous aurez l’occasion d’assister à un spectacle
+dévoilant tout l'art équestre qui fait la renommée du pays.
+L’après-midi, visite incluse : Cadix. Départ à pied vers le centre historique de Cadix. Dressée à l’extrémité
+d’une langue de terre, Cadix s’étend au cœur d’un littoral de lagunes, de plages et de marais salants. Jadis
+convoitée par les Phéniciens, les Grecs et d’autres peuplades la ville blanche a conservé au fil des siècles
+le charme désuet d’un centre historique plein de vie. Les rues tortueuses du quartier médiéval et celles plus
+ordonnées de la partie baroque lui confèrent un attrait indéniable.
+Spectacle flamenco à bord. Le flamenco (cante flamenco) est un art créé par le peuple gitan et andalou, sur
+la base d’un folklore populaire issu des diverses cultures qui s’épanouirent au long des siècles en Espagne.
+Plongez au cœur de la plus grande des traditions espagnoles. Dans la nuit, navigation vers El Puerto de
+Santa Maria(2).
+## Jour 5 : EL PUERTO DE SANTA MARIA(2) - ISLA MINIMA
+Le matin, visite incluse d’une bodega et dégustation de vins. Départ à pied en compagnie de l’équipe
+d’animation vers la bodega. Dégustation de 3 vins accompagnés de tapas. Parmi les nombreuses traditions,
+le vin a de tout temps occupé une place prépondérante dans la culture andalouse. Les conditions climatiques
+exceptionnelles permettent de produire les vins de l’Appellation d’Origine Jerez-Xérès-Sherry.
+Après-midi en navigation vers Isla Minima. En soirée, visite incluse d’une hacienda typique andalouse à
+Isla Minima située en bordure du Guadalquivir. L’Hacienda était à l’origine un ranch de brava. Début 1940,
+la famille Escobar acquit la quasi-totalité du lieu et y fonda la Finca de Isla Minima. Ce fut le lieu idéal, grâce
+à la qualité des pâturages, pour l’élevage du taureau et du cheval chartreux. Les maîtres des lieux en firent
+une ferme modèle. Retour au bateau après le spectacle. Départ du bateau vers Séville.
+## Jour 6 : SEVILLE - Grenade - SEVILLE
+Journée incluse à la découverte de Grenade. Départ en autocar vers Grenade (temps de route 3h alleret
+3h retour). Vous visiterez l’Alhambra, le Generalife et le centre historique. Bâtie sur trois collines, avecen toile
+de fond, les cimes altières et enneigées de la Sierra Nevada, Grenade livre dès son arrivée, sonplus beau
+trésor, l’Alhambra. Dernière ville reconquise par les rois catholiques au XVe siècle, vous sereztransporté
+dans une atmosphère orientale. Gastronomie, artisanat et architecture sont marqués par songlorieux passé.
+Retour en autocar vers Séville.
+## Jour 7 : SEVILLE
+Le matin, excursion incluse : le parc des caravelles de Christophe Colomb. Départ pour la visite guidée
+du monastère franciscain de style gothique-mudéjar qui a été construit entre le XIVe et le XVe siècle.
+Christophe Colomb, alors qu’il planifiait son départ pour le nouveau monde, y séjourna. Une fresque de
+Daniel Vázquez Díaz datant de 1930 illustre l'épopée du navigateur et rappelle son rôle historique. Au fil
+des siècles, de nouvelles constructions agrandirent le monastère. Puis route vers le parc des Caravelles
+à Huelva, c’est d’ici que le grand explorateur partit le 3 août 1492. Le site accueille les répliques grandeur
+nature de la Pinta, la Niña et la Santa Maria, les trois navires de l'expédition de Christophe Colomb.
+Retour à Séville. Après-midi libre à Séville. Profitez-en pour découvrir à votre rythme cette splendide ville.
+N’hésitez pas à rejoindre le parc Maria Louisa pour retrouver un peu de fraîcheur ou encore le coeur
+historique pour vous imprégner de l’atmosphère conviviale et accueillante de la ville.
+Soirée de gala.
+## Jour 8 : SEVILLE
+Petit déjeuner buffet à bord. Débarquement à 9h. Fin de nos service
