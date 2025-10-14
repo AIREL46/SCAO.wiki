@@ -97,11 +97,21 @@ Après-midi en navigation vers [Isla Minima](https://commons.wikimedia.org/wiki/
 
 ![Coucher de soleil sur le [palais de Charles-Quint](https://fr.wikipedia.org/wiki/Palais_de_Charles_Quint_(Alhambra)), [Alhambra](https://fr.wikipedia.org/wiki/Alhambra_(Grenade)), [Grenade](https://fr.wikipedia.org/wiki/Grenade_(Espagne)), [Andalousie](https://fr.wikipedia.org/wiki/Andalousie) ([Espagne](https://fr.wikipedia.org/wiki/Espagne))](https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Dawn_Charles_V_Palace_Alhambra_Granada_Andalusia_Spain.jpg/1280px-Dawn_Charles_V_Palace_Alhambra_Granada_Andalusia_Spain.jpg)
 
-![]()
-![]()
-Journée incluse à la découverte de [Grenade](https://fr.wikipedia.org/wiki/Grenade_(Espagne)). Départ en autocar vers Grenade (temps de route 3h alleret 3h retour). Vous visiterez l’[Alhambra](https://fr.wikipedia.org/wiki/Alhambra_(Grenade)), le Generalife et le centre historique. Bâtie sur trois collines, avec en toile de fond, les cimes altières et enneigées de la Sierra Nevada, Grenade livre dès son arrivée, sonplus beau trésor, l’Alhambra. Dernière ville reconquise par les rois catholiques au XVe siècle, vous serez transporté dans une atmosphère orientale. Gastronomie, artisanat et architecture sont marqués par songlorieux passé.
+[Coucher de soleil sur le [palais de Charles-Quint](https://fr.wikipedia.org/wiki/Palais_de_Charles_Quint_(Alhambra)), [Alhambra](https://fr.wikipedia.org/wiki/Alhambra_(Grenade)), [Grenade](https://fr.wikipedia.org/wiki/Grenade_(Espagne)), [Andalousie](https://fr.wikipedia.org/wiki/Andalousie) ([Espagne](https://fr.wikipedia.org/wiki/Espagne))](https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Dawn_Charles_V_Palace_Alhambra_Granada_Andalusia_Spain.jpg/1280px-Dawn_Charles_V_Palace_Alhambra_Granada_Andalusia_Spain.jpg)
+
+![Vue du Generalife - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Vue_du_generalife.JPG/1280px-Vue_du_generalife.JPG)
+
+[Vue du Generalife - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Vue_du_generalife.JPG/1280px-Vue_du_generalife.JPG)
+
+
+Journée incluse à la découverte de [Grenade](https://fr.wikipedia.org/wiki/Grenade_(Espagne)). Départ en autocar vers Grenade (temps de route 3h alleret 3h retour). Vous visiterez l’[Alhambra](https://fr.wikipedia.org/wiki/Alhambra_(Grenade)), le [Generalife](https://fr.wikipedia.org/wiki/G%C3%A9n%C3%A9ralife) et le centre historique. Bâtie sur trois collines, avec en toile de fond, les cimes altières et enneigées de la Sierra Nevada, Grenade livre dès son arrivée, sonplus beau trésor, l’Alhambra. Dernière ville reconquise par les rois catholiques au XVe siècle, vous serez transporté dans une atmosphère orientale. Gastronomie, artisanat et architecture sont marqués par songlorieux passé.
 Retour en autocar vers Séville.
 ## 22/10/2025 - Jour 7 : SEVILLE
+
+![Couvent des pères franciscains](https://www.turismosevilla.org/sites/default/files/styles/grande_800x600_/public/2021-03/LEBRIJA-Convento%20Padres%20Franciscanos.jpg?h=a764e6b4&itok=doWbTpPP)
+
+[Couvent des pères franciscains](https://www.turismosevilla.org/sites/default/files/styles/grande_800x600_/public/2021-03/LEBRIJA-Convento%20Padres%20Franciscanos.jpg?h=a764e6b4&itok=doWbTpPP)
+
 Le matin, excursion incluse : le parc des caravelles de Christophe Colomb. Départ pour la visite guidée
 du monastère franciscain de style gothique-mudéjar qui a été construit entre le XIVe et le XVe siècle.
 Christophe Colomb, alors qu’il planifiait son départ pour le nouveau monde, y séjourna. Une fresque de
