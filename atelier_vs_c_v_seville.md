@@ -35,42 +35,71 @@ Puis, découvrez l’[Alcazar](https://fr.wikipedia.org/wiki/Alcazar_de_S%C3%A9v
 
 [Patio de la Montería, desde donde se puede contemplar la fachada del palacio de Pedro I y la Casa de la contratación](https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Patio_de_la_Monter%C3%ADa%2C_01.jpg/1280px-Patio_de_la_Monter%C3%ADa%2C_01.jpg)
 
-En début d'après-midi, départ en navigation vers Cadix. Vous longerez le parc de Doñana classé par l’UNESCO "réserve
+En début d'après-midi, départ en navigation vers Cadix. Vous longerez le [parc de Doñana](https://fr.wikipedia.org/wiki/Parc_national_de_Do%C3%B1ana) classé par l’UNESCO "réserve
 naturelle de la Biosphère". Il s’étend sur la rive droite du Guadalquivir jusqu’à son estuaire. Situé entre
 l’Europe et l’Afrique, il constitue la plus importante zone humide d’Europe et attire plusieurs millions d’oiseaux
 migrateurs.
+
+![Parque Nacional de Doñana. Observatorio de aves - source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/El_Acebuche.jpg/1920px-El_Acebuche.jpg)
+
+[Parque Nacional de Doñana. Observatorio de aves - source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/El_Acebuche.jpg/1920px-El_Acebuche.jpg)
+
+![Le Lynx d’Espagne, espèce menacée (statut critique) est un symbole du parc - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/c/c3/Iberian_Lynx_eating_bird.jpg)
+
+[Le Lynx d’Espagne, espèce menacée (statut critique) est un symbole du parc - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/c/c3/Iberian_Lynx_eating_bird.jpg)
+
 Arrivée en soirée à Cadix. Découverte avec l’équipe d’animation de Cadix "by night".
+
+![Vue aérienne depuis l'est - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Vista_aerea_bahia_Cadiz.JPG/1280px-Vista_aerea_bahia_Cadiz.JPG)
+
+[Vue aérienne depuis l'est - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Vista_aerea_bahia_Cadiz.JPG/1280px-Vista_aerea_bahia_Cadiz.JPG)
+
 ## 19/10/2025 - Jour 4 : CADIX - EL PUERTO DE SANTA MARIA(2)
-Le matin, excursion incluse à Jerez et spectacle équestre. Départ en autocar vers Jerez. Jerez est une
-commune opulente et animée qui s’est enrichie grâce au commerce du vin. De plus, ses traditions équestres
-et le flamenco ont depuis bien longtemps dépassé les frontières. Un tour de ville vous permettra de découvrir
-les principaux monuments. Puis vous visiterez un haras où vous aurez l’occasion d’assister à un spectacle
-dévoilant tout l'art équestre qui fait la renommée du pays.
-L’après-midi, visite incluse : Cadix. Départ à pied vers le centre historique de Cadix. Dressée à l’extrémité
-d’une langue de terre, Cadix s’étend au cœur d’un littoral de lagunes, de plages et de marais salants. Jadis
-convoitée par les Phéniciens, les Grecs et d’autres peuplades la ville blanche a conservé au fil des siècles
+Le matin, excursion incluse à Jerez et spectacle équestre. Départ en autocar vers Jerez. 
+
+![Catedral de Jerez de la Frontera](https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Catedral_de_Jerez.jpg/1280px-Catedral_de_Jerez.jpg)
+
+[Catedral de Jerez de la Frontera](https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Catedral_de_Jerez.jpg/1280px-Catedral_de_Jerez.jpg)
+
+[Jerez](https://fr.wikipedia.org/wiki/Jerez_de_la_Frontera) est une commune opulente et animée qui s’est enrichie grâce au commerce du vin. De plus, ses traditions équestres*et le flamenco ont depuis bien longtemps dépassé les frontières. Un tour de ville vous permettra de découvrir les principaux monuments. 
+
+![Le Coq Bleu - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Gallo_Azul_Jerez.JPG/800px-Gallo_Azul_Jerez.JPG)
+
+[Le Coq Bleu - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Gallo_Azul_Jerez.JPG/800px-Gallo_Azul_Jerez.JPG)
+
+Puis vous visiterez un haras où vous aurez l’occasion d’assister à un spectacle dévoilant tout l'art équestre qui fait la renommée du pays.
+
+L’après-midi, visite incluse : Cadix. Départ à pied vers le centre historique de Cadix. 
+
+![La cathédrale, vue depuis l'ouest - Source : wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/C%C3%A1diz_-_Cathedral_-_Exterior_-_2.jpg/1280px-C%C3%A1diz_-_Cathedral_-_Exterior_-_2.jpg)
+
+[La cathédrale, vue depuis l'ouest - Source : wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/C%C3%A1diz_-_Cathedral_-_Exterior_-_2.jpg/1280px-C%C3%A1diz_-_Cathedral_-_Exterior_-_2.jpg)
+
+Dressée à l’extrémité d’une langue de terre, Cadix s’étend au cœur d’un littoral de lagunes, de plages et de marais salants. Jadis convoitée par les Phéniciens, les Grecs et d’autres peuplades la ville blanche a conservé au fil des siècles
 le charme désuet d’un centre historique plein de vie. Les rues tortueuses du quartier médiéval et celles plus
 ordonnées de la partie baroque lui confèrent un attrait indéniable.
 Spectacle flamenco à bord. Le flamenco (cante flamenco) est un art créé par le peuple gitan et andalou, sur
 la base d’un folklore populaire issu des diverses cultures qui s’épanouirent au long des siècles en Espagne.
 Plongez au cœur de la plus grande des traditions espagnoles. Dans la nuit, navigation vers El Puerto de
 Santa Maria(2).
-## 20/10/2025 - Jour 5 : EL PUERTO DE SANTA MARIA(2) - ISLA MINIMA
+## 20/10/2025 - Jour 5 : [EL PUERTO DE SANTA MARIA](https://fr.wikipedia.org/wiki/El_Puerto_de_Santa_Mar%C3%ADa) (2) - ISLA MINIMA
+
+![Castillo de San Marcos en El Puerto de Santa María - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Castillo_de_San_Marcos_en_El_Puerto_de_Santa_Mar%C3%ADa_1.JPG/1280px-Castillo_de_San_Marcos_en_El_Puerto_de_Santa_Mar%C3%ADa_1.JPG)
+
+[Castillo de San Marcos en El Puerto de Santa María - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Castillo_de_San_Marcos_en_El_Puerto_de_Santa_Mar%C3%ADa_1.JPG/1280px-Castillo_de_San_Marcos_en_El_Puerto_de_Santa_Mar%C3%ADa_1.JPG)
+
 Le matin, visite incluse d’une bodega et dégustation de vins. Départ à pied en compagnie de l’équipe
 d’animation vers la bodega. Dégustation de 3 vins accompagnés de tapas. Parmi les nombreuses traditions,
 le vin a de tout temps occupé une place prépondérante dans la culture andalouse. Les conditions climatiques
 exceptionnelles permettent de produire les vins de l’Appellation d’Origine Jerez-Xérès-Sherry.
-Après-midi en navigation vers Isla Minima. En soirée, visite incluse d’une hacienda typique andalouse à
-Isla Minima située en bordure du Guadalquivir. L’Hacienda était à l’origine un ranch de brava. Début 1940,
-la famille Escobar acquit la quasi-totalité du lieu et y fonda la Finca de Isla Minima. Ce fut le lieu idéal, grâce
-à la qualité des pâturages, pour l’élevage du taureau et du cheval chartreux. Les maîtres des lieux en firent
-une ferme modèle. Retour au bateau après le spectacle. Départ du bateau vers Séville.
+Après-midi en navigation vers [Isla Minima](https://commons.wikimedia.org/wiki/Isla_M%C3%ADnima_del_Guadalquivir). En soirée, visite incluse d’une [hacienda](https://fr.wikipedia.org/wiki/Hacienda) typique andalouse à Isla Minima située en bordure du Guadalquivir. L’Hacienda était à l’origine un ranch de brava. Début 1940, la famille Escobar acquit la quasi-totalité du lieu et y fonda la Finca de Isla Minima. Ce fut le lieu idéal, grâce à la qualité des pâturages, pour l’élevage du taureau et du cheval chartreux. Les maîtres des lieux en firent une ferme modèle. Retour au bateau après le spectacle. Départ du bateau vers Séville.
 ## 21/10/2025 - Jour 6 : SEVILLE - Grenade - SEVILLE
-Journée incluse à la découverte de Grenade. Départ en autocar vers Grenade (temps de route 3h alleret
-3h retour). Vous visiterez l’Alhambra, le Generalife et le centre historique. Bâtie sur trois collines, avecen toile
-de fond, les cimes altières et enneigées de la Sierra Nevada, Grenade livre dès son arrivée, sonplus beau
-trésor, l’Alhambra. Dernière ville reconquise par les rois catholiques au XVe siècle, vous sereztransporté
-dans une atmosphère orientale. Gastronomie, artisanat et architecture sont marqués par songlorieux passé.
+
+![Coucher de soleil sur le [palais de Charles-Quint](https://fr.wikipedia.org/wiki/Palais_de_Charles_Quint_(Alhambra)), [Alhambra](https://fr.wikipedia.org/wiki/Alhambra_(Grenade)), [Grenade](https://fr.wikipedia.org/wiki/Grenade_(Espagne)), [Andalousie](https://fr.wikipedia.org/wiki/Andalousie) ([Espagne](https://fr.wikipedia.org/wiki/Espagne))](https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Dawn_Charles_V_Palace_Alhambra_Granada_Andalusia_Spain.jpg/1280px-Dawn_Charles_V_Palace_Alhambra_Granada_Andalusia_Spain.jpg)
+
+![]()
+![]()
+Journée incluse à la découverte de [Grenade](https://fr.wikipedia.org/wiki/Grenade_(Espagne)). Départ en autocar vers Grenade (temps de route 3h alleret 3h retour). Vous visiterez l’[Alhambra](https://fr.wikipedia.org/wiki/Alhambra_(Grenade)), le Generalife et le centre historique. Bâtie sur trois collines, avec en toile de fond, les cimes altières et enneigées de la Sierra Nevada, Grenade livre dès son arrivée, sonplus beau trésor, l’Alhambra. Dernière ville reconquise par les rois catholiques au XVe siècle, vous serez transporté dans une atmosphère orientale. Gastronomie, artisanat et architecture sont marqués par songlorieux passé.
 Retour en autocar vers Séville.
 ## 22/10/2025 - Jour 7 : SEVILLE
 Le matin, excursion incluse : le parc des caravelles de Christophe Colomb. Départ pour la visite guidée
