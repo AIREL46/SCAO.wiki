@@ -3,7 +3,12 @@
 ## 16/10/2025 - Jour 1 : SEVILLE
 Embarquement à 18h. Présentation de l'équipage et cocktail de bienvenue. Soirée libre.
 ## 17/10/2025 - Jour 2 : SEVILLE - Cordoue - SEVILLE
-Journée d'excursion incluse : visite de Cordoue et de sa mosquée-cathédrale.
+Journée d'excursion incluse : visite de [Cordoue](https://fr.wikipedia.org/wiki/Cordoue) et de sa [mosquée-cathédrale](https://fr.wikipedia.org/wiki/Mosqu%C3%A9e-cath%C3%A9drale_de_Cordoue).
+
+![The Mezquita of Córdoba seen from the air (Córdoba, Spain)](https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Mezquita_de_C%C3%B3rdoba_desde_el_aire_%28C%C3%B3rdoba%2C_Espa%C3%B1a%29.jpg/1280px-Mezquita_de_C%C3%B3rdoba_desde_el_aire_%28C%C3%B3rdoba%2C_Espa%C3%B1a%29.jpg)
+
+[The Mezquita of Córdoba seen from the air (Córdoba, Spain)](https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Mezquita_de_C%C3%B3rdoba_desde_el_aire_%28C%C3%B3rdoba%2C_Espa%C3%B1a%29.jpg/1280px-Mezquita_de_C%C3%B3rdoba_desde_el_aire_%28C%C3%B3rdoba%2C_Espa%C3%B1a%29.jpg)
+
 Départ en autocar de Séville pour l’excursion à Cordoue (temps de route 2h aller et 2h retour). Visite guidée
 de la ville. Déjeuner dans un restaurant. Cordoue, jadis capitale des Émirs et des Califes, située sur la rive
 nord du Guadalquivir, est un exemple vivant des diverses cultures qui s’y sont exprimées. Une harmonie
