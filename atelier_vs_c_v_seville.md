@@ -25,9 +25,17 @@ Séville est une cité phare de l’histoire espagnole qui distille joie et anim
 de sa vieille ville. Cœur de l’Andalousie, Séville hérite de son riche passé de nombreux joyaux architecturaux.
 Le matin, visite guidée incluse : Séville à pied. Découvrez cette splendide ville et son riche passé arabe. La
 capitale andalouse abrite un trésor inestimable de monuments inscrits au patrimoine mondial de l’UNESCO.
-Puis, découvrez l’Alcazar, véritable oasis en plein coeur de Séville, il se compose de palais et d’un jardin
-extraordinaire dans lequel des générations de monarques ont laissé leurs empreintes. En début d'après-
-midi, départ en navigation vers Cadix. Vous longerez le parc de Doñana classé par l’UNESCO "réserve
+Puis, découvrez l’[Alcazar](https://fr.wikipedia.org/wiki/Alcazar_de_S%C3%A9ville), véritable oasis en plein coeur de Séville, il se compose de palais et d’un jardin extraordinaire dans lequel des générations de monarques ont laissé leurs empreintes. 
+
+![Alcazar - la porte du Lion - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Alcazar_Sevilla-Espana1138.JPG/1280px-Alcazar_Sevilla-Espana1138.JPG)
+
+[Alcazar - la porte du Lion - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Alcazar_Sevilla-Espana1138.JPG/1280px-Alcazar_Sevilla-Espana1138.JPG)
+
+![Patio de la Montería, desde donde se puede contemplar la fachada del palacio de Pedro I y la Casa de la contratación](https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Patio_de_la_Monter%C3%ADa%2C_01.jpg/1280px-Patio_de_la_Monter%C3%ADa%2C_01.jpg)
+
+[Patio de la Montería, desde donde se puede contemplar la fachada del palacio de Pedro I y la Casa de la contratación](https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Patio_de_la_Monter%C3%ADa%2C_01.jpg/1280px-Patio_de_la_Monter%C3%ADa%2C_01.jpg)
+
+En début d'après-midi, départ en navigation vers Cadix. Vous longerez le parc de Doñana classé par l’UNESCO "réserve
 naturelle de la Biosphère". Il s’étend sur la rive droite du Guadalquivir jusqu’à son estuaire. Situé entre
 l’Europe et l’Afrique, il constitue la plus importante zone humide d’Europe et attire plusieurs millions d’oiseaux
 migrateurs.
