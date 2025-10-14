@@ -112,7 +112,7 @@ Retour en autocar vers Séville.
 
 [Couvent des pères franciscains](https://www.turismosevilla.org/sites/default/files/styles/grande_800x600_/public/2021-03/LEBRIJA-Convento%20Padres%20Franciscanos.jpg?h=a764e6b4&itok=doWbTpPP)
 
-Le matin, excursion incluse : le parc des caravelles de Christophe Colomb. Départ pour la visite guidée
+Le matin, excursion incluse : [le parc des caravelles de Christophe Colomb](https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.croisieurope.com/excursion/monastere-rabida-parc-caravelles&ved=2ahUKEwiq9sKikKSQAxUZa6QEHZrpBC8QFnoECBsQAQ&usg=AOvVaw2LcKEuyVMfDehHVKISxJ82). Départ pour la visite guidée
 du monastère franciscain de style gothique-mudéjar qui a été construit entre le XIVe et le XVe siècle.
 Christophe Colomb, alors qu’il planifiait son départ pour le nouveau monde, y séjourna. Une fresque de
 Daniel Vázquez Díaz datant de 1930 illustre l'épopée du navigateur et rappelle son rôle historique. Au fil
@@ -120,8 +120,7 @@ des siècles, de nouvelles constructions agrandirent le monastère. Puis route v
 à Huelva, c’est d’ici que le grand explorateur partit le 3 août 1492. Le site accueille les répliques grandeur
 nature de la Pinta, la Niña et la Santa Maria, les trois navires de l'expédition de Christophe Colomb.
 Retour à Séville. Après-midi libre à Séville. Profitez-en pour découvrir à votre rythme cette splendide ville.
-N’hésitez pas à rejoindre le parc Maria Louisa pour retrouver un peu de fraîcheur ou encore le coeur
-historique pour vous imprégner de l’atmosphère conviviale et accueillante de la ville.
+N’hésitez pas à rejoindre le [parc Maria Louisa](https://fr.wikipedia.org/wiki/Parc_de_Mar%C3%ADa_Luisa) pour retrouver un peu de fraîcheur ou encore le coeur historique pour vous imprégner de l’atmosphère conviviale et accueillante de la ville.
 Soirée de gala.
 ## 23/10/2025 - Jour 8 : SEVILLE
 Petit déjeuner buffet à bord. Débarquement à 9h. Fin de nos services
