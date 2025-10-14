@@ -9,6 +9,10 @@ Journée d'excursion incluse : visite de [Cordoue](https://fr.wikipedia.org/wiki
 
 [The Mezquita of Córdoba seen from the air (Córdoba, Spain)](https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Mezquita_de_C%C3%B3rdoba_desde_el_aire_%28C%C3%B3rdoba%2C_Espa%C3%B1a%29.jpg/1280px-Mezquita_de_C%C3%B3rdoba_desde_el_aire_%28C%C3%B3rdoba%2C_Espa%C3%B1a%29.jpg)
 
+![Vue (ouest vers est). À gauche, la grille de la chapelle San Pablo](https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Spain_Andalusia_Cordoba_BW_2015-10-27_13-40-01.jpg/1280px-Spain_Andalusia_Cordoba_BW_2015-10-27_13-40-01.jpg)
+
+[Vue (ouest vers est). À gauche, la grille de la chapelle San Pablo](https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Spain_Andalusia_Cordoba_BW_2015-10-27_13-40-01.jpg/1280px-Spain_Andalusia_Cordoba_BW_2015-10-27_13-40-01.jpg)
+
 Départ en autocar de Séville pour l’excursion à Cordoue (temps de route 2h aller et 2h retour). Visite guidée
 de la ville. Déjeuner dans un restaurant. Cordoue, jadis capitale des Émirs et des Califes, située sur la rive
 nord du Guadalquivir, est un exemple vivant des diverses cultures qui s’y sont exprimées. Une harmonie
