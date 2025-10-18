@@ -20,7 +20,14 @@ réussie entre les peuples musulmans, juifs et catholiques qui marquèrent la ci
 incomparable. La superbe Mezquita (mosquée-cathédrale) est sans conteste l’emblème de cette splendeur
 passée. Après-midi libre. Retour à bord à Séville.
 Soirée libre à Séville.
-## 18/10/2025 - Jour 3 : SEVILLE - CADIX
+## 18/10/2025 - Jour 3 : Huelva - Isla minima- CADIX
+### Huelva 
+Sur la route Johannes, nous parle de la torromachie.
+#### Le monastère de la Rabida
+C’est un monastère franciscain de style gothique mudejar qui a été construit entre le XIVeme et le XVeme siècle. Christophe Colomb, alors qu’il planifié son départ pour le tours du monde, y séjourné. Une fresque de Daniel Vazquez Diaz datant de 1930 illustre l’épopée du navigateur et rappelle son rôle historique. Au fil des siècles, de nouvelles constructions agrandirent le monastère. 
+#### Parc des caravelles 
+C’est d’ici que le grand explorateur partit le 03 août 1492. Le site accueille les répliques grandeur nature de la Pinta, la Nina et la Santa Maria, les trois navires de l’expédition Christophe Colomb.
+
 Séville est une cité phare de l’histoire espagnole qui distille joie et animation dans chacune des rues et places
 de sa vieille ville. Cœur de l’Andalousie, Séville hérite de son riche passé de nombreux joyaux architecturaux.
 Le matin, visite guidée incluse : Séville à pied. Découvrez cette splendide ville et son riche passé arabe. La
@@ -47,7 +54,8 @@ migrateurs.
 ![Le Lynx d’Espagne, espèce menacée (statut critique) est un symbole du parc - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/c/c3/Iberian_Lynx_eating_bird.jpg)
 
 [Le Lynx d’Espagne, espèce menacée (statut critique) est un symbole du parc - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/c/c3/Iberian_Lynx_eating_bird.jpg)
-
+#### Isla minima
+Visite d’une hacienda andalouse.
 Arrivée en soirée à Cadix. Découverte avec l’équipe d’animation de Cadix "by night".
 
 ![Vue aérienne depuis l'est - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Vista_aerea_bahia_Cadiz.JPG/1280px-Vista_aerea_bahia_Cadiz.JPG)
