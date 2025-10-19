@@ -75,6 +75,8 @@ Le matin, excursion incluse à Jerez et spectacle équestre. Départ en autocar 
 
 [Le Coq Bleu - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Gallo_Azul_Jerez.JPG/800px-Gallo_Azul_Jerez.JPG)
 
+Sanlucar de Barrameda
+
 Puis vous visiterez un haras où vous aurez l’occasion d’assister à un spectacle dévoilant tout l'art équestre qui fait la renommée du pays.
 
 L’après-midi, visite incluse : Cadix. Départ à pied vers le centre historique de Cadix. 
