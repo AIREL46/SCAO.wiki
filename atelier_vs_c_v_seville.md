@@ -1,6 +1,6 @@
 # Les splendeurs de l'Andalousie au fil du Guadalquivir : [Séville](https://fr.wikipedia.org/wiki/S%C3%A9ville), [Grenade](https://fr.wikipedia.org/wiki/Grenade), [Cordoue](https://fr.wikipedia.org/wiki/Cordoue) et [Cadix](https://fr.wikipedia.org/wiki/Cadix)
 ![Belle de Cadix - Source : Croisi-Europe](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/andalousie/belle_de_cadix.png)
-## 16/10/2025 - Jour 1 : SEVILLE
+## 16/10/2025 - Jour 1 : Guérande - SEVILLE
 Embarquement à 18h. Présentation de l'équipage et cocktail de bienvenue. Soirée libre.
 ## 17/10/2025 - Jour 2 : SEVILLE - Cordoue - SEVILLE
 Journée d'excursion incluse : visite de [Cordoue](https://fr.wikipedia.org/wiki/Cordoue) et de sa [mosquée-cathédrale](https://fr.wikipedia.org/wiki/Mosqu%C3%A9e-cath%C3%A9drale_de_Cordoue).
@@ -24,9 +24,13 @@ Soirée libre à Séville.
 ### Huelva 
 Sur la route Johannes, nous parle de la torromachie.
 #### Le monastère de la Rabida
-C’est un monastère franciscain de style gothique mudejar qui a été construit entre le XIVeme et le XVeme siècle. Christophe Colomb, alors qu’il planifié son départ pour le tours du monde, y séjourné. Une fresque de Daniel Vazquez Diaz datant de 1930 illustre l’épopée du navigateur et rappelle son rôle historique. Au fil des siècles, de nouvelles constructions agrandirent le monastère. 
+Visite guidée du monastère franciscain de style gothique-mudéjar qui a été construit entre le XIVe et le XVe siècle.
+Christophe Colomb, alors qu’il planifiait son départ pour le nouveau monde, y séjourna. Une fresque de
+Daniel Vázquez Díaz datant de 1930 illustre l'épopée du navigateur et rappelle son rôle historique. Au fil
+des siècles, de nouvelles constructions agrandirent le monastère. C’est un monastère franciscain de style gothique mudejar qui a été construit entre le XIVeme et le XVeme siècle. Christophe Colomb, alors qu’il planifié son départ pour le tours du monde, y séjourné. Une fresque de Daniel Vazquez Diaz datant de 1930 illustre l’épopée du navigateur et rappelle son rôle historique. Au fil des siècles, de nouvelles constructions agrandirent le monastère. 
 #### Parc des caravelles 
-C’est d’ici que le grand explorateur partit le 03 août 1492. Le site accueille les répliques grandeur nature de la Pinta, la Nina et la Santa Maria, les trois navires de l’expédition Christophe Colomb.
+[le parc des caravelles de Christophe Colomb](https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.croisieurope.com/excursion/monastere-rabida-parc-caravelles&ved=2ahUKEwiq9sKikKSQAxUZa6QEHZrpBC8QFnoECBsQAQ&usg=AOvVaw2LcKEuyVMfDehHVKISxJ82), c’est d’ici que le grand explorateur partit le 03 août 1492. Le site accueille les répliques grandeur nature de la Pinta, la Nina et la Santa Maria, les trois navires de l’expédition Christophe Colomb. C’est d’ici que le grand explorateur partit le 3 août 1492. Le site accueille les répliques grandeur
+nature de la Pinta, la Niña et la Santa Maria, les trois navires de l'expédition de Christophe Colomb.
 
 Séville est une cité phare de l’histoire espagnole qui distille joie et animation dans chacune des rues et places
 de sa vieille ville. Cœur de l’Andalousie, Séville hérite de son riche passé de nombreux joyaux architecturaux.
@@ -55,14 +59,14 @@ migrateurs.
 
 [Le Lynx d’Espagne, espèce menacée (statut critique) est un symbole du parc - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/c/c3/Iberian_Lynx_eating_bird.jpg)
 #### Isla minima
-Visite d’une hacienda andalouse.
+Visite d’une hacienda andalouse. Après-midi en navigation vers [Isla Minima](https://commons.wikimedia.org/wiki/Isla_M%C3%ADnima_del_Guadalquivir). En soirée, visite incluse d’une [hacienda](https://fr.wikipedia.org/wiki/Hacienda) typique andalouse à Isla Minima située en bordure du Guadalquivir. L’Hacienda était à l’origine un ranch de brava. Début 1940, la famille Escobar acquit la quasi-totalité du lieu et y fonda la Finca de Isla Minima. Ce fut le lieu idéal, grâce à la qualité des pâturages, pour l’élevage du taureau et du cheval chartreux. Les maîtres des lieux en firent une ferme modèle. Retour au bateau après le spectacle.
 Arrivée en soirée à Cadix. Découverte avec l’équipe d’animation de Cadix "by night".
 
 ![Vue aérienne depuis l'est - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Vista_aerea_bahia_Cadiz.JPG/1280px-Vista_aerea_bahia_Cadiz.JPG)
 
 [Vue aérienne depuis l'est - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Vista_aerea_bahia_Cadiz.JPG/1280px-Vista_aerea_bahia_Cadiz.JPG)
 
-## 19/10/2025 - Jour 4 : CADIX - EL PUERTO DE SANTA MARIA(2)
+## 19/10/2025 - Jour 4 : CADIX - Jerez - Sanlucar - Cadix
 Le matin, excursion incluse à Jerez et spectacle équestre. Départ en autocar vers Jerez. 
 
 ![Catedral de Jerez de la Frontera](https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Catedral_de_Jerez.jpg/1280px-Catedral_de_Jerez.jpg)
@@ -92,17 +96,17 @@ Spectacle flamenco à bord. Le flamenco (cante flamenco) est un art créé par l
 la base d’un folklore populaire issu des diverses cultures qui s’épanouirent au long des siècles en Espagne.
 Plongez au cœur de la plus grande des traditions espagnoles. Dans la nuit, navigation vers El Puerto de
 Santa Maria(2).
-## 20/10/2025 - Jour 5 : [EL PUERTO DE SANTA MARIA](https://fr.wikipedia.org/wiki/El_Puerto_de_Santa_Mar%C3%ADa) (2) - ISLA MINIMA
+## 20/10/2025 - Jour 5 : [EL PUERTO DE SANTA MARIA](https://fr.wikipedia.org/wiki/El_Puerto_de_Santa_Mar%C3%ADa) (2) - Navigation vers Séville
 
 ![Castillo de San Marcos en El Puerto de Santa María - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Castillo_de_San_Marcos_en_El_Puerto_de_Santa_Mar%C3%ADa_1.JPG/1280px-Castillo_de_San_Marcos_en_El_Puerto_de_Santa_Mar%C3%ADa_1.JPG)
 
 [Castillo de San Marcos en El Puerto de Santa María - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Castillo_de_San_Marcos_en_El_Puerto_de_Santa_Mar%C3%ADa_1.JPG/1280px-Castillo_de_San_Marcos_en_El_Puerto_de_Santa_Mar%C3%ADa_1.JPG)
 
-Le matin, visite incluse d’une bodega et dégustation de vins. Départ à pied en compagnie de l’équipe
+Le matin, visite incluse d’une bodega (Osborne) et dégustation de vins. Départ à pied en compagnie de l’équipe
 d’animation vers la bodega. Dégustation de 3 vins accompagnés de tapas. Parmi les nombreuses traditions,
 le vin a de tout temps occupé une place prépondérante dans la culture andalouse. Les conditions climatiques
 exceptionnelles permettent de produire les vins de l’Appellation d’Origine Jerez-Xérès-Sherry.
-Après-midi en navigation vers [Isla Minima](https://commons.wikimedia.org/wiki/Isla_M%C3%ADnima_del_Guadalquivir). En soirée, visite incluse d’une [hacienda](https://fr.wikipedia.org/wiki/Hacienda) typique andalouse à Isla Minima située en bordure du Guadalquivir. L’Hacienda était à l’origine un ranch de brava. Début 1940, la famille Escobar acquit la quasi-totalité du lieu et y fonda la Finca de Isla Minima. Ce fut le lieu idéal, grâce à la qualité des pâturages, pour l’élevage du taureau et du cheval chartreux. Les maîtres des lieux en firent une ferme modèle. Retour au bateau après le spectacle. Départ du bateau vers Séville.
+ Départ du bateau vers Séville.
 ## 21/10/2025 - Jour 6 : SEVILLE - Grenade - SEVILLE
 
 ![Coucher de soleil sur le palais de Charles-Quint](https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Dawn_Charles_V_Palace_Alhambra_Granada_Andalusia_Spain.jpg/1280px-Dawn_Charles_V_Palace_Alhambra_Granada_Andalusia_Spain.jpg)
@@ -119,17 +123,7 @@ Journée incluse à la découverte de [Grenade](https://fr.wikipedia.org/wiki/Gr
 Retour en autocar vers Séville.
 ## 22/10/2025 - Jour 7 : SEVILLE
 
-![Couvent des pères franciscains](https://www.turismosevilla.org/sites/default/files/styles/grande_800x600_/public/2021-03/LEBRIJA-Convento%20Padres%20Franciscanos.jpg?h=a764e6b4&itok=doWbTpPP)
 
-[Couvent des pères franciscains](https://www.turismosevilla.org/sites/default/files/styles/grande_800x600_/public/2021-03/LEBRIJA-Convento%20Padres%20Franciscanos.jpg?h=a764e6b4&itok=doWbTpPP)
-
-Le matin, excursion incluse : [le parc des caravelles de Christophe Colomb](https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.croisieurope.com/excursion/monastere-rabida-parc-caravelles&ved=2ahUKEwiq9sKikKSQAxUZa6QEHZrpBC8QFnoECBsQAQ&usg=AOvVaw2LcKEuyVMfDehHVKISxJ82). Départ pour la visite guidée
-du monastère franciscain de style gothique-mudéjar qui a été construit entre le XIVe et le XVe siècle.
-Christophe Colomb, alors qu’il planifiait son départ pour le nouveau monde, y séjourna. Une fresque de
-Daniel Vázquez Díaz datant de 1930 illustre l'épopée du navigateur et rappelle son rôle historique. Au fil
-des siècles, de nouvelles constructions agrandirent le monastère. Puis route vers le parc des Caravelles
-à Huelva, c’est d’ici que le grand explorateur partit le 3 août 1492. Le site accueille les répliques grandeur
-nature de la Pinta, la Niña et la Santa Maria, les trois navires de l'expédition de Christophe Colomb.
 Retour à Séville. Après-midi libre à Séville. Profitez-en pour découvrir à votre rythme cette splendide ville.
 N’hésitez pas à rejoindre le [parc Maria Louisa](https://fr.wikipedia.org/wiki/Parc_de_Mar%C3%ADa_Luisa) pour retrouver un peu de fraîcheur ou encore le coeur historique pour vous imprégner de l’atmosphère conviviale et accueillante de la ville.
 Soirée de gala.
