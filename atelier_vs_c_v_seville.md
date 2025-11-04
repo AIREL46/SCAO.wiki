@@ -4,7 +4,7 @@
 
 [Belle de Cadix - Source : Croisi-Europe](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/andalousie/belle_de_cadix.png)
 
-Le bateau de croisière baptisé [La Belle de Cadix](https://fr.wikipedia.org/wiki/La_Belle_de_Cadix) emprunte son nom à une opérette française créée en 1945 dont le rôle principal est interprété par [Luis Mariano](https://fr.wikipedia.org/wiki/Luis_Mariano). Sur ce bateau Gwenola et Régis occupe une cabine pendant toute la durée du séjour. Le port d'attache est situé dans un quartier résidentiel de Séville à proximité immédiate de la place d'Espagne.
+Le bateau de croisière baptisé [La Belle de Cadix](https://fr.wikipedia.org/wiki/La_Belle_de_Cadix) emprunte son nom à une opérette française créée en 1945 dont le rôle principal est interprété par [Luis Mariano](https://fr.wikipedia.org/wiki/Luis_Mariano). Sur ce bateau Gwenola et Régis occupe une cabine pendant toute la durée du séjour. Son port d'attache est situé sur le [Canal Alphonse-XIII](https://fr.wikipedia.org/wiki/Canal_Alphonse-XIII) dans un quartier résidentiel de Séville à proximité immédiate de la place d'Espagne.
 
 ![Place d'Espagne de séville - Une des deux ailes du palais et son bâtiment intermédiaire. Au premier plan, les bancs des provinces espagnoles.](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Espagne_S%C3%A9ville_Place_d%27Espagne.JPG/1280px-Espagne_S%C3%A9ville_Place_d%27Espagne.JPG)
 
