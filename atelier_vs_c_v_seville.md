@@ -1,5 +1,19 @@
 # Les splendeurs de l'Andalousie au fil du Guadalquivir : [Séville](https://fr.wikipedia.org/wiki/S%C3%A9ville), [Grenade](https://fr.wikipedia.org/wiki/Grenade), [Cordoue](https://fr.wikipedia.org/wiki/Cordoue) et [Cadix](https://fr.wikipedia.org/wiki/Cadix)
+
 ![Belle de Cadix - Source : Croisi-Europe](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/andalousie/belle_de_cadix.png)
+
+[Belle de Cadix - Source : Croisi-Europe](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/andalousie/belle_de_cadix.png)
+
+Le bateau de croisière baptisé [La Belle de Cadix](https://fr.wikipedia.org/wiki/La_Belle_de_Cadix) emprunte son nom à une opérette française créée en 1945 dont le rôle principal est interprété par [Luis Mariano](https://fr.wikipedia.org/wiki/Luis_Mariano). Sur ce bateau Gwenola et Régis occupe une cabine pendant toute la durée du séjour. Le port d'attache est situé dans un quartier résidentiel de Séville à proximité immédiate de la place d'Espagne.
+
+![Place d'Espagne de séville - Une des deux ailes du palais et son bâtiment intermédiaire. Au premier plan, les bancs des provinces espagnoles.](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Espagne_S%C3%A9ville_Place_d%27Espagne.JPG/1280px-Espagne_S%C3%A9ville_Place_d%27Espagne.JPG)
+
+Cette place est conçue pour l'[Exposition ibéro-américaine de 1929](https://fr.wikipedia.org/wiki/Exposition_ib%C3%A9ro-am%C3%A9ricaine_de_1929).
+
+![Poster for the Ibero-American Exposition of 1929, held in Sevilla, Spain - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/c/c9/Expo_sevilla_1929_poster.jpg)
+
+[Poster for the Ibero-American Exposition of 1929, held in Sevilla, Spain - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/c/c9/Expo_sevilla_1929_poster.jpg)
+
 ## 16/10/2025 - Jour 1 : Guérande - SEVILLE
 Embarquement à 18h. Présentation de l'équipage et cocktail de bienvenue. Soirée libre.
 ## 17/10/2025 - Jour 2 : SEVILLE - Cordoue - SEVILLE
