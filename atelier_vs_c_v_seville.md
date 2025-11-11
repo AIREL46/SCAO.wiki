@@ -97,7 +97,7 @@ Puis, découvrez l’[Alcazar](https://fr.wikipedia.org/wiki/Alcazar_de_S%C3%A9v
 ![Patio de la Montería, desde donde se puede contemplar la fachada del palacio de Pedro I y la Casa de la contratación](https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Patio_de_la_Monter%C3%ADa%2C_01.jpg/1280px-Patio_de_la_Monter%C3%ADa%2C_01.jpg)
 
 [Patio de la Montería, desde donde se puede contemplar la fachada del palacio de Pedro I y la Casa de la contratación](https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Patio_de_la_Monter%C3%ADa%2C_01.jpg/1280px-Patio_de_la_Monter%C3%ADa%2C_01.jpg)
-
+#### Croisière
 En début d'après-midi, départ en navigation vers Cadix. Vous longerez le [parc de Doñana](https://fr.wikipedia.org/wiki/Parc_national_de_Do%C3%B1ana) classé par l’UNESCO "réserve
 naturelle de la Biosphère". Il s’étend sur la rive droite du Guadalquivir jusqu’à son estuaire. Situé entre
 l’Europe et l’Afrique, il constitue la plus importante zone humide d’Europe et attire plusieurs millions d’oiseaux
@@ -112,6 +112,7 @@ migrateurs.
 [Le Lynx d’Espagne, espèce menacée (statut critique) est un symbole du parc - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/c/c3/Iberian_Lynx_eating_bird.jpg)
 #### Isla minima
 Visite d’une hacienda andalouse. Après-midi en navigation vers [Isla Minima](https://commons.wikimedia.org/wiki/Isla_M%C3%ADnima_del_Guadalquivir). En soirée, visite incluse d’une [hacienda](https://fr.wikipedia.org/wiki/Hacienda) typique andalouse à Isla Minima située en bordure du Guadalquivir. L’Hacienda était à l’origine un ranch de brava. Début 1940, la famille Escobar acquit la quasi-totalité du lieu et y fonda la Finca de Isla Minima. Ce fut le lieu idéal, grâce à la qualité des pâturages, pour l’élevage du taureau et du cheval chartreux. Les maîtres des lieux en firent une ferme modèle. Retour au bateau après le spectacle.
+#### Cadix
 Arrivée en soirée à Cadix. Découverte avec l’équipe d’animation de Cadix "by night".
 
 ![Vue aérienne depuis l'est - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Vista_aerea_bahia_Cadiz.JPG/1280px-Vista_aerea_bahia_Cadiz.JPG)
