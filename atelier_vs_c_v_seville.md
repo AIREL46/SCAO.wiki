@@ -23,7 +23,8 @@ Le bateau de croisière baptisé [La Belle de Cadix](https://fr.wikipedia.org/wi
 [Parcours du fleuve Guadalquivir - Source : Wikimédia Commons](https://upload.wikimedia.org/wikipedia/commons/5/51/Guadalquivir.png)
 
 Le [Guadalquivir](https://fr.wikipedia.org/wiki/Guadalquivir) n'est pas navigeable entre Cordoue et Séville. Il est navigeable entre Séville et son estuaire dans l'océan Atlantique.
-A cet emplacement nous sommes situé aux abords du Parc Maria Luisa de Séville, comme indiqué sur le plan ci-dessous :
+
+La carte ci-dessous nous permet de situer l'emplacement de notre bateau et sa proximité avec le Parc Maria Luisa de Séville :
 
 ![Parc Maria Luisa - Source : google maps modifié avec le logiciel Inkscape](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/andalousie/parc_maria_luisa.png)
 
