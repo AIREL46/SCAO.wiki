@@ -111,7 +111,24 @@ migrateurs.
 
 [Le Lynx d’Espagne, espèce menacée (statut critique) est un symbole du parc - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/c/c3/Iberian_Lynx_eating_bird.jpg)
 #### Isla minima
-Visite d’une hacienda andalouse. Après-midi en navigation vers [Isla Minima](https://commons.wikimedia.org/wiki/Isla_M%C3%ADnima_del_Guadalquivir). En soirée, visite incluse d’une [hacienda](https://fr.wikipedia.org/wiki/Hacienda) typique andalouse à Isla Minima située en bordure du Guadalquivir. L’Hacienda était à l’origine un ranch de brava. Début 1940, la famille Escobar acquit la quasi-totalité du lieu et y fonda la Finca de Isla Minima. Ce fut le lieu idéal, grâce à la qualité des pâturages, pour l’élevage du taureau et du cheval chartreux. Les maîtres des lieux en firent une ferme modèle. Retour au bateau après le spectacle.
+
+![Isla minima - Source : Wikimédia Commons](https://upload.wikimedia.org/wikipedia/commons/8/84/Isla_Minima.jpg)
+
+[Isla minima - Source : Wikimédia Commons](https://upload.wikimedia.org/wikipedia/commons/8/84/Isla_Minima.jpg)
+
+![Arènes de Isla Minima - Source : Wikimédia Commons](https://commons.wikimedia.org/wiki/File:Isla_Minima_Ar%C3%A8nes_8.jpg)
+
+[Arènes de Isla Minima - Source : Wikimédia Commons](https://commons.wikimedia.org/wiki/File:Isla_Minima_Ar%C3%A8nes_8.jpg)
+
+![Isla minima - Arènes - détail d'une porte - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/andalousie/isla_minima_1.jpg)
+
+[Isla minima - Arènes - détail d'une porte - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/andalousie/isla_minima_1.jpg)
+
+![Isla minima - Spectacle équestre - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/andalousie/isla_minima_2.jpg)
+
+[Isla minima - Spectacle équestre - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/andalousie/isla_minima_2.jpg)
+
+Après-midi en navigation vers [Isla Minima](https://commons.wikimedia.org/wiki/Isla_M%C3%ADnima_del_Guadalquivir). En soirée, visite d’une [hacienda](https://fr.wikipedia.org/wiki/Hacienda) typique andalouse située en bordure du Guadalquivir. L’Hacienda était à l’origine un ranch de brava. Début 1940, la famille Escobar acquit la quasi-totalité du lieu et y fonda la Finca de Isla Minima. Ce fut le lieu idéal, grâce à la qualité des pâturages, pour l’élevage du taureau et du cheval chartreux. Les maîtres des lieux en firent une ferme modèle.
 #### Cadix
 Arrivée en soirée à Cadix. Découverte avec l’équipe d’animation de Cadix "by night".
 
