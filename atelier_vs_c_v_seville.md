@@ -16,7 +16,14 @@ L'Andalousie est divisée en provinces :
 
 [Carte des provinces d'Andalousie - Source : Wikimédia Commons](https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Provincias_de_Andaluc%C3%ADa.svg/1920px-Provincias_de_Andaluc%C3%ADa.svg.png)
 
-Le bateau de croisière baptisé [La Belle de Cadix](https://fr.wikipedia.org/wiki/La_Belle_de_Cadix) emprunte son nom à une opérette française créée en 1945 dont le rôle principal est interprété par [Luis Mariano](https://fr.wikipedia.org/wiki/Luis_Mariano). Sur ce bateau Gwenola et Régis occupe une cabine pendant toute la durée du séjour. Le port d'attache est situé sur le [Canal Alphonse-XIII](https://fr.wikipedia.org/wiki/Canal_Alphonse-XIII), également appelé darse du Guadalquivir. A cet emplacement nous sommes situé aux abords du Parc Maria Luisa de Séville, comme indiqué sur le plan ci-dessous :
+Le bateau de croisière baptisé [La Belle de Cadix](https://fr.wikipedia.org/wiki/La_Belle_de_Cadix) emprunte son nom à une opérette française créée en 1945 dont le rôle principal est interprété par [Luis Mariano](https://fr.wikipedia.org/wiki/Luis_Mariano). Sur ce bateau Gwenola et Régis occupe une cabine pendant toute la durée du séjour. Le port d'attache est situé sur le [Canal Alphonse-XIII](https://fr.wikipedia.org/wiki/Canal_Alphonse-XIII), également appelé darse du [Guadalquivir](https://fr.wikipedia.org/wiki/Guadalquivir). Le parcours du [Guadalquivir](https://fr.wikipedia.org/wiki/Guadalquivir) est représenté sur la carte ci-dessous :
+
+![Parcours du fleuve Guadalquivir - Source : Wikimédia Commons](https://upload.wikimedia.org/wikipedia/commons/5/51/Guadalquivir.png)
+
+[Parcours du fleuve Guadalquivir - Source : Wikimédia Commons](https://upload.wikimedia.org/wikipedia/commons/5/51/Guadalquivir.png)
+
+Le [Guadalquivir](https://fr.wikipedia.org/wiki/Guadalquivir) n'est pas navigeable entre Cordoue et Séville. Il est navigeable entre Séville et son estuaire dans l'océan Atlantique.
+A cet emplacement nous sommes situé aux abords du Parc Maria Luisa de Séville, comme indiqué sur le plan ci-dessous :
 
 ![Parc Maria Luisa - Source : google maps modifié avec le logiciel Inkscape](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/andalousie/parc_maria_luisa.png)
 
@@ -41,7 +48,7 @@ Le parc Maria Luisa
 _fut offert à la ville en [1893](https://fr.wikipedia.org/wiki/1893) par l'[infante María Luisa](https://fr.wikipedia.org/wiki/Louise_Fernande_de_Bourbon), [duchesse de Montpensier](https://fr.wikipedia.org/wiki/Liste_des_comtes_puis_ducs_de_Montpensier), et faisait à l'époque partie des jardins du [Palais de San Telmo](https://fr.wikipedia.org/wiki/Palais_de_San_Telmo). Il ne fut que peu modifié jusqu'en 1911 : seule fut créée l'avenue de las Acacias qui suivait les chemins existant auparavant. Le parc fut entièrement réaménagé à l'occasion de l'[Exposition ibéro-américaine de 1929](https://fr.wikipedia.org/wiki/Exposition_ib%C3%A9ro-am%C3%A9ricaine_de_1929) par l'ingénieur et paysagiste français [Jean Claude Nicolas Forestier](https://fr.wikipedia.org/wiki/Jean_Claude_Nicolas_Forestier), chargé des travaux en 1911, à qui on demanda de conserver le plus possible d'espèces végétales. Le parc fut ouvert au public en 1914. À la même époque y furent incorporés, toujours pour l'Exposition ibéro-américaine, les terrains de l'ancien Verger de Mariana (Huerta de Mariana), où se situe depuis la [place d'Amérique](https://fr.wikipedia.org/wiki/Plaza_de_Am%C3%A9rica), et d'autres situés à proximité du [Prado de San Sebastián](https://fr.wikipedia.org/wiki/Prado_de_San_Sebasti%C3%A1n) afin de créer la [place d'Espagne](https://fr.wikipedia.org/wiki/Plaza_de_Espa%C3%B1a_(S%C3%A9ville))._ (wikipédia)
 
 ## 16/10/2025 - Jour 1 : Guérande - SEVILLE
-Avec ma voiture, Marie nous conduit à l'aéroport de Nantes. Par un vol de la compagnie Transavia, nous arrivons à l'aéroport de Séville en milieu d'après-midi. Un taxi réservé par CroisiEurope, nous emmène jusqu'à la Belle de Cadix oû l'embarquement est prévu à 18h. Dans la foulée les festivités commencent : présentation de l'équipage et cocktail de bienvenue. Autour d'un verre, nous sympatisons avec un couple de Douai, Jacqueline et Jean-Claude, ainsi qu'avec André de Bruxelles, veuf depuis un peu plus d'un an. Profitant de cette complicité récente, un serveur nous affecte notre groupe à la table D4 du restaurant. Cette table sera la notre pour tout le séjour, plus question d'en changer.
+Avec ma voiture, Marie nous conduit à l'aéroport de Nantes. Par un vol de la compagnie Transavia, nous arrivons à l'aéroport de Séville en milieu d'après-midi. Un taxi réservé par CroisiEurope, nous emmène jusqu'à la Belle de Cadix oû l'embarquement est prévu à 18h. Dans la foulée les festivités commencent : présentation de l'équipage et cocktail de bienvenue. Autour d'un verre, nous sympatisons avec un couple de Douai, Jacqueline et Jean-Claude, ainsi qu'avec André de Bruxelles, veuf depuis un peu plus d'un an. Profitant de cette complicité récente, un serveur nous prévient de l'affection de notre groupe à la table D4 du restaurant. Cette table sera la notre pour tout le séjour, plus question d'en changer.
 ## 17/10/2025 - Jour 2 : SEVILLE - Cordoue - SEVILLE
 La journée est consacrée à la visite de [Cordoue](https://fr.wikipedia.org/wiki/Cordoue) et de sa [mosquée-cathédrale](https://fr.wikipedia.org/wiki/Mosqu%C3%A9e-cath%C3%A9drale_de_Cordoue). Le trajet se fait en car et représente aller-retour quatre bonnes de route. C'est là que nous nous apercevons de l'inconvénient de ce voyage proposé par [CroisiEurope](https://www.croisieurope.com). Ce temps de transport se resentira encore davantage lors de notre excursion à Grenade, 5h30 de trajet auquel il convient d'additionner le temps passer à la visite ainsi que celui passer au restaurant le midi, au point où  [CroisiEurope](https://www.croisieurope.com) déconseille d'y participer aux personnes dont la mobilité est restreinte.
 
@@ -53,16 +60,20 @@ La journée est consacrée à la visite de [Cordoue](https://fr.wikipedia.org/wi
 
 [Vue (ouest vers est). À gauche, la grille de la chapelle San Pablo](https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Spain_Andalusia_Cordoba_BW_2015-10-27_13-40-01.jpg/1280px-Spain_Andalusia_Cordoba_BW_2015-10-27_13-40-01.jpg)
 
-Départ en autocar de Séville pour l’excursion à Cordoue (temps de route 2h aller et 2h retour). Visite guidée
-de la ville. Déjeuner dans un restaurant. Cordoue, jadis capitale des Émirs et des Califes, située sur la rive
+Cordoue, jadis capitale des Émirs et des Califes, située sur la rive
 nord du Guadalquivir, est un exemple vivant des diverses cultures qui s’y sont exprimées. Une harmonie
 réussie entre les peuples musulmans, juifs et catholiques qui marquèrent la cité d’une richesse architecturale
 incomparable. La superbe Mezquita (mosquée-cathédrale) est sans conteste l’emblème de cette splendeur
-passée. Après-midi libre. Retour à bord à Séville.
-Soirée libre à Séville.
+passée.
 ## 18/10/2025 - Jour 3 : Huelva - Isla minima- CADIX
 ### Huelva 
-Sur la route Johannes, nous parle de la torromachie.
+Sur la route Johannes, nous parle de la [Feria](https://fr.wikipedia.org/wiki/Feria) et de la [torromachie](https://fr.wikipedia.org/wiki/Tauromachie).
+La carte ci-dessous, nous permet de situer Huelva et Séville. Elle est également intéressante pour imaginer le trajet de notre croisière future sur le [Guadalquivir](https://fr.wikipedia.org/wiki/Guadalquivir).
+
+![Carte Séville - Huelva - Cadix - Source : Google maps modifiée avec Inkscape](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/andalousie/carte_seville_huelva_cadix.png)
+
+[Carte Séville - Huelva - Cadix - Source : Google maps modifiée avec Inkscape](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/andalousie/carte_seville_huelva_cadix.png)
+
 #### Le monastère de la Rabida
 Visite guidée du monastère franciscain de style gothique-mudéjar qui a été construit entre le XIVe et le XVe siècle.
 Christophe Colomb, alors qu’il planifiait son départ pour le nouveau monde, y séjourna. Une fresque de
