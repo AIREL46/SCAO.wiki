@@ -95,10 +95,9 @@ Au fil des siècles, de nouvelles constructions agrandirent le monastère. Chris
 #### Parc des caravelles 
 [Le parc des caravelles de Christophe Colomb](https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.croisieurope.com/excursion/monastere-rabida-parc-caravelles&ved=2ahUKEwiq9sKikKSQAxUZa6QEHZrpBC8QFnoECBsQAQ&usg=AOvVaw2LcKEuyVMfDehHVKISxJ82), c’est d’ici que le grand explorateur partit le 03 août 1492. Le site accueille les répliques grandeur nature de la Pinta, la Nina et la Santa Maria, les trois navires de l’expédition Christophe Colomb.
 #### Croisière
-En début d'après-midi, départ en navigation vers Cadix. Vous longerez le [parc de Doñana](https://fr.wikipedia.org/wiki/Parc_national_de_Do%C3%B1ana) classé par l’UNESCO "réserve
-naturelle de la Biosphère". Il s’étend sur la rive droite du Guadalquivir jusqu’à son estuaire. Situé entre
-l’Europe et l’Afrique, il constitue la plus importante zone humide d’Europe et attire plusieurs millions d’oiseaux
-migrateurs.
+En début d'après-midi, au départ de Séville, nous démarons la navigation vers Cadix. Nous longeons le [parc de Doñana](https://fr.wikipedia.org/wiki/Parc_national_de_Do%C3%B1ana) classé par l’UNESCO "réserve
+naturelle de la Biosphère". Il s’étend sur la rive droite du Guadalquivir jusqu’à son estuaire. Situé entre l’Europe et l’Afrique, il constitue la plus importante zone humide d’Europe et attire plusieurs millions d’oiseaux
+migrateurs. Nous pouvons imaginer qu'il constitue une étape importante pour ces oiseaux migrateurs, en partance ou en provenance d'Afrique, leur permettant de se reposer et de se restaurer, avant ou après, le survol du détroit de Gibraltar large de quatorze kimomêtres.
 
 ![Parque Nacional de Doñana. Observatorio de aves - source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/El_Acebuche.jpg/1920px-El_Acebuche.jpg)
 
