@@ -49,7 +49,7 @@ Le parc Maria Luisa
 _fut offert à la ville en [1893](https://fr.wikipedia.org/wiki/1893) par l'[infante María Luisa](https://fr.wikipedia.org/wiki/Louise_Fernande_de_Bourbon), [duchesse de Montpensier](https://fr.wikipedia.org/wiki/Liste_des_comtes_puis_ducs_de_Montpensier), et faisait à l'époque partie des jardins du [Palais de San Telmo](https://fr.wikipedia.org/wiki/Palais_de_San_Telmo). Il ne fut que peu modifié jusqu'en 1911 : seule fut créée l'avenue de las Acacias qui suivait les chemins existant auparavant. Le parc fut entièrement réaménagé à l'occasion de l'[Exposition ibéro-américaine de 1929](https://fr.wikipedia.org/wiki/Exposition_ib%C3%A9ro-am%C3%A9ricaine_de_1929) par l'ingénieur et paysagiste français [Jean Claude Nicolas Forestier](https://fr.wikipedia.org/wiki/Jean_Claude_Nicolas_Forestier), chargé des travaux en 1911, à qui on demanda de conserver le plus possible d'espèces végétales. Le parc fut ouvert au public en 1914. À la même époque y furent incorporés, toujours pour l'Exposition ibéro-américaine, les terrains de l'ancien Verger de Mariana (Huerta de Mariana), où se situe depuis la [place d'Amérique](https://fr.wikipedia.org/wiki/Plaza_de_Am%C3%A9rica), et d'autres situés à proximité du [Prado de San Sebastián](https://fr.wikipedia.org/wiki/Prado_de_San_Sebasti%C3%A1n) afin de créer la [place d'Espagne](https://fr.wikipedia.org/wiki/Plaza_de_Espa%C3%B1a_(S%C3%A9ville))._ (wikipédia)
 
 ## 16/10/2025 - Jour 1 : Guérande - SEVILLE
-Avec ma voiture, Marie nous conduit à l'aéroport de Nantes. Par un vol de la compagnie Transavia, nous arrivons à l'aéroport de Séville en milieu d'après-midi. Un taxi réservé par CroisiEurope, nous emmène jusqu'à la Belle de Cadix oû l'embarquement est prévu à 18h. Dans la foulée les festivités commencent : présentation de l'équipage et cocktail de bienvenue. Autour d'un verre, nous sympatisons avec un couple de Douai, Jacqueline et Jean-Claude, ainsi qu'avec André de Bruxelles, veuf depuis un peu plus d'un an. Profitant de cette complicité récente, un serveur nous prévient de l'affection de notre groupe à la table D4 du restaurant. Cette table sera la notre pour tout le séjour, plus question d'en changer.
+Avec ma voiture, Marie nous conduit à l'aéroport de Nantes. Par un vol de la compagnie Transavia, nous arrivons à l'aéroport de Séville en milieu d'après-midi. Un taxi réservé par CroisiEurope, nous emmène jusqu'à la Belle de Cadix oû l'embarquement est prévu à 18h. Dans la foulée les festivités commencent : présentation de l'équipage et cocktail de bienvenue. Autour d'un verre, nous sympatisons avec un couple de Douai, Jacqueline et Jean-Claude, ainsi qu'avec André de Bruxelles, veuf depuis un peu plus d'un an. Profitant de cette complicité récente, un serveur nous prévient de l'affectation de notre groupe à la table D4 du restaurant. Cette table sera la notre pour tout le séjour, plus question d'en changer.
 ## 17/10/2025 - Jour 2 : SEVILLE - Cordoue - SEVILLE
 La journée est consacrée à la visite de [Cordoue](https://fr.wikipedia.org/wiki/Cordoue) et de sa [mosquée-cathédrale](https://fr.wikipedia.org/wiki/Mosqu%C3%A9e-cath%C3%A9drale_de_Cordoue). Le trajet se fait en car et représente aller-retour quatre bonnes de route. C'est là que nous nous apercevons de l'inconvénient de ce voyage proposé par [CroisiEurope](https://www.croisieurope.com). Ce temps de transport se resentira encore davantage lors de notre excursion à Grenade, 5h30 de trajet auquel il convient d'additionner le temps passer à la visite ainsi que celui passer au restaurant le midi, au point où  [CroisiEurope](https://www.croisieurope.com) déconseille d'y participer aux personnes dont la mobilité est restreinte.
 
@@ -68,7 +68,7 @@ incomparable. La superbe Mezquita (mosquée-cathédrale) est sans conteste l’e
 passée.
 ## 18/10/2025 - Jour 3 : Huelva - Isla minima- CADIX
 ### Huelva 
-Sur la route Johannes, nous parle de la [Feria](https://fr.wikipedia.org/wiki/Feria) et de la [torromachie](https://fr.wikipedia.org/wiki/Tauromachie).
+Sur la route, Johannes, notre accompagnateur, nous parle de la [Feria](https://fr.wikipedia.org/wiki/Feria) et de la [torromachie](https://fr.wikipedia.org/wiki/Tauromachie).
 La carte ci-dessous, nous permet de situer Huelva et Séville. Elle est également intéressante pour imaginer le trajet de notre croisière future sur le [Guadalquivir](https://fr.wikipedia.org/wiki/Guadalquivir).
 
 ![Carte Séville - Huelva - Cadix - Source : Google maps modifiée avec Inkscape](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/andalousie/carte_seville_huelva_cadix.png)
@@ -76,27 +76,21 @@ La carte ci-dessous, nous permet de situer Huelva et Séville. Elle est égaleme
 [Carte Séville - Huelva - Cadix - Source : Google maps modifiée avec Inkscape](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/andalousie/carte_seville_huelva_cadix.png)
 
 #### Le monastère de la Rabida
-Visite guidée du monastère franciscain de style gothique-mudéjar qui a été construit entre le XIVe et le XVe siècle.
-Christophe Colomb, alors qu’il planifiait son départ pour le nouveau monde, y séjourna. Une fresque de
-Daniel Vázquez Díaz datant de 1930 illustre l'épopée du navigateur et rappelle son rôle historique. Au fil
-des siècles, de nouvelles constructions agrandirent le monastère. C’est un monastère franciscain de style gothique mudejar qui a été construit entre le XIVeme et le XVeme siècle. Christophe Colomb, alors qu’il planifié son départ pour le tours du monde, y séjourné. Une fresque de Daniel Vazquez Diaz datant de 1930 illustre l’épopée du navigateur et rappelle son rôle historique. Au fil des siècles, de nouvelles constructions agrandirent le monastère. 
+![Monastère de la Rabida - Allée fleurie - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/andalousie/monastere_de_la_rabida_1.jpg)
+
+![Monastère de la Rabida - Source : Wikimédia Commons](https://upload.wikimedia.org/wikipedia/commons/9/99/Rabida1.jpg)
+
+[Monastère de la Rabida - Source : Wikimédia Commons](https://upload.wikimedia.org/wikipedia/commons/9/99/Rabida1.jpg)
+
+Nous visitons le [monastère franciscain](https://fr.wikipedia.org/wiki/Monast%C3%A8re_de_La_R%C3%A1bida) de style gothique-mudéjar qui a été construit entre le XIVe et le XVe siècle. Christophe Colomb, alors qu’il planifiait son départ pour le nouveau monde, y séjourna. Une fresque de Daniel Vázquez Díaz datant de 1930 illustre l'épopée du navigateur et rappelle son rôle historique. 
+
+![Daniel Vázquez Díaz (1882-1969) - Cycle Christophe Colomb (1930) - monastère de La Rábida - Source : Wikimédia Commons](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Huelva_Spain_08.jpg/1280px-Huelva_Spain_08.jpg)
+
+[Daniel Vázquez Díaz (1882-1969) - Cycle Christophe Colomb (1930) - monastère de La Rábida - Source : Wikimédia Commons](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Huelva_Spain_08.jpg/1280px-Huelva_Spain_08.jpg)
+
+Au fil des siècles, de nouvelles constructions agrandirent le monastère. Christophe Colomb, alors qu’il planifié son départ pour le tours du monde, y séjourna. Au fil des siècles, de nouvelles constructions agrandirent le monastère. 
 #### Parc des caravelles 
-[le parc des caravelles de Christophe Colomb](https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.croisieurope.com/excursion/monastere-rabida-parc-caravelles&ved=2ahUKEwiq9sKikKSQAxUZa6QEHZrpBC8QFnoECBsQAQ&usg=AOvVaw2LcKEuyVMfDehHVKISxJ82), c’est d’ici que le grand explorateur partit le 03 août 1492. Le site accueille les répliques grandeur nature de la Pinta, la Nina et la Santa Maria, les trois navires de l’expédition Christophe Colomb. C’est d’ici que le grand explorateur partit le 3 août 1492. Le site accueille les répliques grandeur
-nature de la Pinta, la Niña et la Santa Maria, les trois navires de l'expédition de Christophe Colomb.
-
-Séville est une cité phare de l’histoire espagnole qui distille joie et animation dans chacune des rues et places
-de sa vieille ville. Cœur de l’Andalousie, Séville hérite de son riche passé de nombreux joyaux architecturaux.
-Le matin, visite guidée incluse : Séville à pied. Découvrez cette splendide ville et son riche passé arabe. La
-capitale andalouse abrite un trésor inestimable de monuments inscrits au patrimoine mondial de l’UNESCO.
-Puis, découvrez l’[Alcazar](https://fr.wikipedia.org/wiki/Alcazar_de_S%C3%A9ville), véritable oasis en plein coeur de Séville, il se compose de palais et d’un jardin extraordinaire dans lequel des générations de monarques ont laissé leurs empreintes. 
-
-![Alcazar - la porte du Lion - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Alcazar_Sevilla-Espana1138.JPG/1280px-Alcazar_Sevilla-Espana1138.JPG)
-
-[Alcazar - la porte du Lion - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Alcazar_Sevilla-Espana1138.JPG/1280px-Alcazar_Sevilla-Espana1138.JPG)
-
-![Patio de la Montería, desde donde se puede contemplar la fachada del palacio de Pedro I y la Casa de la contratación](https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Patio_de_la_Monter%C3%ADa%2C_01.jpg/1280px-Patio_de_la_Monter%C3%ADa%2C_01.jpg)
-
-[Patio de la Montería, desde donde se puede contemplar la fachada del palacio de Pedro I y la Casa de la contratación](https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Patio_de_la_Monter%C3%ADa%2C_01.jpg/1280px-Patio_de_la_Monter%C3%ADa%2C_01.jpg)
+[Le parc des caravelles de Christophe Colomb](https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.croisieurope.com/excursion/monastere-rabida-parc-caravelles&ved=2ahUKEwiq9sKikKSQAxUZa6QEHZrpBC8QFnoECBsQAQ&usg=AOvVaw2LcKEuyVMfDehHVKISxJ82), c’est d’ici que le grand explorateur partit le 03 août 1492. Le site accueille les répliques grandeur nature de la Pinta, la Nina et la Santa Maria, les trois navires de l’expédition Christophe Colomb.
 #### Croisière
 En début d'après-midi, départ en navigation vers Cadix. Vous longerez le [parc de Doñana](https://fr.wikipedia.org/wiki/Parc_national_de_Do%C3%B1ana) classé par l’UNESCO "réserve
 naturelle de la Biosphère". Il s’étend sur la rive droite du Guadalquivir jusqu’à son estuaire. Situé entre
@@ -192,10 +186,22 @@ exceptionnelles permettent de produire les vins de l’Appellation d’Origine J
 Journée incluse à la découverte de [Grenade](https://fr.wikipedia.org/wiki/Grenade_(Espagne)). Départ en autocar vers Grenade (temps de route 3h alleret 3h retour). Vous visiterez l’[Alhambra](https://fr.wikipedia.org/wiki/Alhambra_(Grenade)), le [Generalife](https://fr.wikipedia.org/wiki/G%C3%A9n%C3%A9ralife) et le centre historique. Bâtie sur trois collines, avec en toile de fond, les cimes altières et enneigées de la Sierra Nevada, Grenade livre dès son arrivée, sonplus beau trésor, l’Alhambra. Dernière ville reconquise par les rois catholiques au XVe siècle, vous serez transporté dans une atmosphère orientale. Gastronomie, artisanat et architecture sont marqués par songlorieux passé.
 Retour en autocar vers Séville.
 ## 22/10/2025 - Jour 7 : SEVILLE
-
-
 Retour à Séville. Après-midi libre à Séville. Profitez-en pour découvrir à votre rythme cette splendide ville.
 N’hésitez pas à rejoindre le [parc Maria Louisa](https://fr.wikipedia.org/wiki/Parc_de_Mar%C3%ADa_Luisa) pour retrouver un peu de fraîcheur ou encore le coeur historique pour vous imprégner de l’atmosphère conviviale et accueillante de la ville.
 Soirée de gala.
+Séville est une cité phare de l’histoire espagnole qui distille joie et animation dans chacune des rues et places
+de sa vieille ville. Cœur de l’Andalousie, Séville hérite de son riche passé de nombreux joyaux architecturaux.
+Le matin, visite guidée incluse : Séville à pied. Découvrez cette splendide ville et son riche passé arabe. La
+capitale andalouse abrite un trésor inestimable de monuments inscrits au patrimoine mondial de l’UNESCO.
+Puis, découvrez l’[Alcazar](https://fr.wikipedia.org/wiki/Alcazar_de_S%C3%A9ville), véritable oasis en plein coeur de Séville, il se compose de palais et d’un jardin extraordinaire dans lequel des générations de monarques ont laissé leurs empreintes. 
+
+![Alcazar - la porte du Lion - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Alcazar_Sevilla-Espana1138.JPG/1280px-Alcazar_Sevilla-Espana1138.JPG)
+
+[Alcazar - la porte du Lion - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Alcazar_Sevilla-Espana1138.JPG/1280px-Alcazar_Sevilla-Espana1138.JPG)
+
+![Patio de la Montería, desde donde se puede contemplar la fachada del palacio de Pedro I y la Casa de la contratación](https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Patio_de_la_Monter%C3%ADa%2C_01.jpg/1280px-Patio_de_la_Monter%C3%ADa%2C_01.jpg)
+
+[Patio de la Montería, desde donde se puede contemplar la fachada del palacio de Pedro I y la Casa de la contratación](https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Patio_de_la_Monter%C3%ADa%2C_01.jpg/1280px-Patio_de_la_Monter%C3%ADa%2C_01.jpg)
+
 ## 23/10/2025 - Jour 8 : SEVILLE
 Petit déjeuner buffet à bord. Débarquement à 9h. Fin de nos services
