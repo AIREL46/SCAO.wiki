@@ -113,7 +113,7 @@ migrateurs.
 
 [Isla minima - Source : Wikimédia Commons](https://upload.wikimedia.org/wikipedia/commons/8/84/Isla_Minima.jpg)
 
-![Arènes de Isla Minima - Source : Wikimédia Commons](https://commons.wikimedia.org/wiki/File:Isla_Minima_Ar%C3%A8nes_8.jpg)
+![Arènes de Isla Minima - Source : Wikimédia Commons](https://upload.wikimedia.org/wikipedia/commons/5/53/Isla_Minima_Ar%C3%A8nes_8.jpg)
 
 [Arènes de Isla Minima - Source : Wikimédia Commons](https://commons.wikimedia.org/wiki/File:Isla_Minima_Ar%C3%A8nes_8.jpg)
 
