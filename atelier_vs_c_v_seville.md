@@ -76,7 +76,10 @@ La carte ci-dessous, nous permet de situer Huelva et Séville. Elle est égaleme
 [Carte Séville - Huelva - Cadix - Source : Google maps modifiée avec Inkscape](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/andalousie/carte_seville_huelva_cadix.png)
 
 #### Le monastère de la Rabida
+
 ![Monastère de la Rabida - Allée fleurie - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/andalousie/monastere_de_la_rabida_1.jpg)
+
+[Monastère de la Rabida - Allée fleurie - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/andalousie/monastere_de_la_rabida_1.jpg)
 
 ![Monastère de la Rabida - Source : Wikimédia Commons](https://upload.wikimedia.org/wikipedia/commons/9/99/Rabida1.jpg)
 
