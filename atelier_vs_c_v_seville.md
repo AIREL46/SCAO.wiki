@@ -109,6 +109,14 @@ Au fil des siècles, de nouvelles constructions agrandirent le monastère. Chris
 [Parc des caravelles - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/andalousie/parc_des_caravelles_2.jpg)
 )
 #### Croisière
+![Connexion du canal Alphonse XIII et le Guadalquivir - Source : Google maps modifiée avec le logiciel Inkscape](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/andalousie/connexion_canal_guadalquivir.png)
+
+[Connexion du canal Alphonse XIII et le Guadalquivir - Source : Google maps modifiée avec le logiciel Inkscape](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/andalousie/connexion_canal_guadalquivir.png)
+
+![Parcours de la croisière - Source : Google maps modifiée avec le logiciel Inkscape](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/andalousie/parcours_de_croisiere.png)
+
+[Parcours de la croisière - Source : Google maps modifiée avec le logiciel Inkscape](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/andalousie/parcours_de_croisiere.png)
+
 En début d'après-midi, au départ de Séville, nous démarons la navigation vers Cadix. Nous longeons le [parc de Doñana](https://fr.wikipedia.org/wiki/Parc_national_de_Do%C3%B1ana) classé par l’UNESCO "réserve
 naturelle de la Biosphère". Il s’étend sur la rive droite du Guadalquivir jusqu’à son estuaire. Situé entre l’Europe et l’Afrique, il constitue la plus importante zone humide d’Europe et attire plusieurs millions d’oiseaux
 migrateurs. Nous pouvons imaginer qu'il constitue une étape importante pour ces oiseaux migrateurs, en partance ou en provenance d'Afrique, leur permettant de se reposer et de se restaurer, avant ou après, le survol du détroit de Gibraltar large de quatorze kimomêtres.
