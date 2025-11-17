@@ -149,7 +149,9 @@ migrateurs. Nous pouvons imaginer qu'il constitue une étape importante pour ces
 
 [Isla minima - Spectacle équestre - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/andalousie/isla_minima_2.jpg)
 
-Après trois heures de navigation nous atteignons [Isla Minima](https://commons.wikimedia.org/wiki/Isla_M%C3%ADnima_del_Guadalquivir) où visite d’une [hacienda](https://fr.wikipedia.org/wiki/Hacienda) typique andalouse est prévue. L’Hacienda était à l’origine un ranch de brava. Début 1940, la famille Escobar acquit la quasi-totalité du lieu et y fonda la Finca de Isla Minima. Ce fut le lieu idéal, grâce à la qualité des pâturages, pour l’élevage du taureau et du cheval chartreux. Les maîtres des lieux en firent une ferme modèle.
+Après trois heures de navigation nous atteignons [Isla Minima](https://commons.wikimedia.org/wiki/Isla_M%C3%ADnima_del_Guadalquivir) où la visite d’une [hacienda](https://fr.wikipedia.org/wiki/Hacienda) typique andalouse est prévue. L’Hacienda était à l’origine un ranch de brava. Début 1940, la famille Escobar acquit la quasi-totalité du lieu et y fonda la Finca de Isla Minima. Ce fut le lieu idéal, grâce à la qualité des pâturages, pour l’élevage du taureau et du cheval chartreux. Les maîtres des lieux en firent une ferme modèle. Dans ce décor, nous assistons à un spectacle équestre suivi d'un concert de musique andalouse et de chants andaloux auxquels nous sommes invité à participer.
+
+Au milieu de la nuit, durant notre sommeil, nous arrivons au port de Cadix. C'est à notre réveil que nous nous apercevons ce grand port dimensionné pour accueillir d'immense paquebots à l'exemple du Mardi Gras que nous avons en vis-à-vis.
 #### Cadix
 Arrivée en soirée à Cadix. Découverte avec l’équipe d’animation de Cadix "by night".
 
