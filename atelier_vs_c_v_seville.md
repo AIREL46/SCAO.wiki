@@ -176,6 +176,15 @@ Arrivée en soirée à Cadix. Découverte avec l’équipe d’animation de Cadi
 ### Sanlucar de Barrameda
 
 Puis vous visiterez un haras où vous aurez l’occasion d’assister à un spectacle dévoilant tout l'art équestre qui fait la renommée du pays.
+
+![Centre équestre - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/andalousie/sanlucar_de_barrameda_2.jpg.jpg)
+
+[Centre équestre - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/andalousie/sanlucar_de_barrameda_2.jpg.jpg)
+
+![Spectacle équestre - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/andalousie/sanlucar_de_barrameda_1.jpg)
+
+[Spectacle équestre - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/andalousie/sanlucar_de_barrameda_1.jpg)
+
 ### Cadix
 L’après-midi, visite incluse : Cadix. Départ à pied vers le centre historique de Cadix. 
 
