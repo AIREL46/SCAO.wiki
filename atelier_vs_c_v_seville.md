@@ -160,7 +160,8 @@ Arrivée en soirée à Cadix. Découverte avec l’équipe d’animation de Cadi
 [Vue aérienne depuis l'est - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Vista_aerea_bahia_Cadiz.JPG/1280px-Vista_aerea_bahia_Cadiz.JPG)
 
 ## 19/10/2025 - Jour 4 : CADIX - Jerez - Sanlucar - Cadix
-Le matin, excursion incluse à Jerez et spectacle équestre. Départ en autocar vers Jerez. 
+### Jerez de la Frontera
+[Jerez de la Frontera](https://fr.wikipedia.org/wiki/Jerez_de_la_Frontera), aussi appelée Xérès en français, est célèbre pour la culture de la vigne. Jerez est héritière d'un riche patrimoine historique, conservé principalement dans le périmètre du centre, classé. Parmi les monuments les plus importants se trouvent l'[ancien hôtel de ville](https://fr.wikipedia.org/wiki/Ancien_h%C3%B4tel_de_ville_de_Jerez_de_la_Frontera), datant du XVIe siècle, et la [cathédrale El Salvador](https://fr.wikipedia.org/wiki/Cath%C3%A9drale_de_Jerez_de_la_Frontera), du [XVIIe siècle](https://fr.wikipedia.org/wiki/XVIIe_si%C3%A8cle), de styles [gothiques](https://fr.wikipedia.org/wiki/Architecture_gothique), [renaissance](https://fr.wikipedia.org/wiki/Architecture_Renaissance) et [baroque](https://fr.wikipedia.org/wiki/Architecture_baroque).
 
 ![Catedral de Jerez de la Frontera](https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Catedral_de_Jerez.jpg/1280px-Catedral_de_Jerez.jpg)
 
@@ -172,10 +173,10 @@ Le matin, excursion incluse à Jerez et spectacle équestre. Départ en autocar 
 
 [Le Coq Bleu - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Gallo_Azul_Jerez.JPG/800px-Gallo_Azul_Jerez.JPG)
 
-Sanlucar de Barrameda
+### Sanlucar de Barrameda
 
 Puis vous visiterez un haras où vous aurez l’occasion d’assister à un spectacle dévoilant tout l'art équestre qui fait la renommée du pays.
-
+### Cadix
 L’après-midi, visite incluse : Cadix. Départ à pied vers le centre historique de Cadix. 
 
 ![La cathédrale, vue depuis l'ouest - Source : wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/C%C3%A1diz_-_Cathedral_-_Exterior_-_2.jpg/1280px-C%C3%A1diz_-_Cathedral_-_Exterior_-_2.jpg)
