@@ -186,7 +186,11 @@ Puis vous visiterez un haras où vous aurez l’occasion d’assister à un spec
 [Spectacle équestre - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/andalousie/sanlucar_de_barrameda_1.jpg)
 
 ### Cadix
-L’après-midi, visite incluse : Cadix. Départ à pied vers le centre historique de Cadix. 
+L’après-midi, nous visitons à pied le centre historique. 
+
+![Carte de la ville de Cadix - Source : Google maps modifiée avec le logiciel Inkscape](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/andalousie/cadix_zoom.png)
+
+[Carte de la ville de Cadix - Source : Google maps modifiée avec le logiciel Inkscape](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/andalousie/cadix_zoom.png)
 
 ![La cathédrale, vue depuis l'ouest - Source : wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/C%C3%A1diz_-_Cathedral_-_Exterior_-_2.jpg/1280px-C%C3%A1diz_-_Cathedral_-_Exterior_-_2.jpg)
 
