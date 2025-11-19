@@ -199,17 +199,18 @@ L’après-midi, nous visitons à pied le centre historique.
 Dressée à l’extrémité d’une langue de terre, Cadix s’étend au cœur d’un littoral de lagunes, de plages et de marais salants.  Au cours de la visite, sur la plaza Mina, matérialisée par un beau jardin, la guide attire notre attention sur une plaque aposée sur la maison natale du compositeur [Manuel de Falla](https://fr.wikipedia.org/wiki/Manuel_de_Falla) (1876-1946). Pour découvrir l'oeuvre de Manuel de Falla tout en explorant le [Flamenco](https://fr.wikipedia.org/wiki/Flamenco), j'ai écouté le [Tricorne](https://fr.wikipedia.org/wiki/Le_Tricorne). Le Tricorne est un [ballet](https://fr.wikipedia.org/wiki/Ballet) en un acte. De ce ballet, la danse du gouverneur nous plonge dans l'Andalousie profonde. Pour en avoir une petite idée, l'interprétation de [Patrick Dupond](https://fr.wikipedia.org/wiki/Patrick_Dupond) (1959-2021) de cette danse, [farruca](https://fr.wikipedia.org/wiki/Farruca) (typique du [flamenco](https://fr.wikipedia.org/wiki/Flamenco)), à l'opéra de Paris est accessible sur Youtube par le lien suivant : [la danse du gouverneur](https://www.youtube.com/watch?v=9cpAMrFfEF4).
 
 Le soir, à bord du bateau, nous assistons à un spectacle de flamenco. Le flamenco (cante flamenco) est un art créé par le peuple gitan et andalou, sur la base d’un folklore populaire issu des diverses cultures qui s’épanouirent au long des siècles en Espagne. Mon opinion sur ce spectacle est défavorable. Mon resenti est : beaucoup de bruits sur la scène, une danseuse qui n'a pas l'allure d'une andalouse, nous sommes loin du cœur de la plus grande des traditions espagnoles vantées par CroisiEurope. Dommage, les deux spectacles équestres vus précédemment, traduisent correctement les traditions espagnoles tandis que ce spectacle de Flamenco décoit. Dans la nuit, nous reprenons la navigation vers El Puerto de Santa Maria.
-## 20/10/2025 - Jour 5 : [EL PUERTO DE SANTA MARIA](https://fr.wikipedia.org/wiki/El_Puerto_de_Santa_Mar%C3%ADa) (2) - Navigation vers Séville
+## 20/10/2025 - Jour 5 : [EL PUERTO DE SANTA MARIA](https://fr.wikipedia.org/wiki/El_Puerto_de_Santa_Mar%C3%ADa) (2) - 
 
 ![Castillo de San Marcos en El Puerto de Santa María - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Castillo_de_San_Marcos_en_El_Puerto_de_Santa_Mar%C3%ADa_1.JPG/1280px-Castillo_de_San_Marcos_en_El_Puerto_de_Santa_Mar%C3%ADa_1.JPG)
 
 [Castillo de San Marcos en El Puerto de Santa María - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Castillo_de_San_Marcos_en_El_Puerto_de_Santa_Mar%C3%ADa_1.JPG/1280px-Castillo_de_San_Marcos_en_El_Puerto_de_Santa_Mar%C3%ADa_1.JPG)
 
-Le matin, visite incluse d’une bodega (Osborne) et dégustation de vins. Départ à pied en compagnie de l’équipe
-d’animation vers la bodega. Dégustation de 3 vins accompagnés de tapas. Parmi les nombreuses traditions,
-le vin a de tout temps occupé une place prépondérante dans la culture andalouse. Les conditions climatiques
-exceptionnelles permettent de produire les vins de l’Appellation d’Origine Jerez-Xérès-Sherry.
- Départ du bateau vers Séville.
+Le matin, nous visitons à pied une bodega (Osborne). Nous dégustons 3 vins accompagnés de tapas. Parmi les nombreuses traditions, le vin a de tout temps occupé une place prépondérante dans la culture andalouse. Les conditions climatiques exceptionnelles permettent de produire les vins de l’Appellation d’Origine Jerez-Xérès-Sherry. A l'issue de la dégustation, nous prenons un café à une terrasse puis nous achetons des graines de tournesol dans une supérette. Sous le parapluie, ce sera la seule averse de tout le séjour, nous revenons pour le déjeuner à bord du bateau. Nous n'avons pas acheté de vin à la bodéga, cette dégustation présentait l'intérêt de la connaissance de ces vins, par contre nous n'avons pas été emballés au point d'en ramener une bouteille. Dans l'après-midi, nous reprenons la navigation vers Séville. C'est durant notre navigation que nous dégustons une paella :
+
+![Paella - De gauche à droite : André, Jean-Claude et Jacqueline, Gwenola et Régis - Crédit photo : un serveur de la Belle de Cadix](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/andalousie/paella.jpg)
+
+[Paella - De gauche à droite : André, Jean-Claude et Jacqueline, Gwenola et Régis - Crédit photo : un serveur de la Belle de Cadix](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/andalousie/paella.jpg)
+
 ## 21/10/2025 - Jour 6 : SEVILLE - Grenade - SEVILLE
 
 ![Coucher de soleil sur le palais de Charles-Quint](https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Dawn_Charles_V_Palace_Alhambra_Granada_Andalusia_Spain.jpg/1280px-Dawn_Charles_V_Palace_Alhambra_Granada_Andalusia_Spain.jpg)
