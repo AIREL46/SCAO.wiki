@@ -212,19 +212,29 @@ Le matin, nous visitons à pied une bodega (Osborne). Nous dégustons 3 vins acc
 [Paella - De gauche à droite : André, Jean-Claude et Jacqueline, Gwenola et Régis - Crédit photo : un serveur de la Belle de Cadix](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/andalousie/paella.jpg)
 
 ## 21/10/2025 - Jour 6 : SEVILLE - Grenade - SEVILLE
+Bâtie sur trois collines, avec en toile de fond, les cimes altières et enneigées de la Sierra Nevada, Grenade livre dès son arrivée, son plus beau trésor, l’[Alhambra](https://fr.wikipedia.org/wiki/Alhambra_(Grenade)). Dernière ville reconquise par les rois catholiques au XVe siècle, nous sommes transportés dans une atmosphère orientale.
 
 ![Coucher de soleil sur le palais de Charles-Quint](https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Dawn_Charles_V_Palace_Alhambra_Granada_Andalusia_Spain.jpg/1280px-Dawn_Charles_V_Palace_Alhambra_Granada_Andalusia_Spain.jpg)
 
 [Coucher de soleil sur le palais de Charles-Quint - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Dawn_Charles_V_Palace_Alhambra_Granada_Andalusia_Spain.jpg/1280px-Dawn_Charles_V_Palace_Alhambra_Granada_Andalusia_Spain.jpg)
-
 
 ![Vue du Generalife - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Vue_du_generalife.JPG/1280px-Vue_du_generalife.JPG)
 
 [Vue du Generalife - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Vue_du_generalife.JPG/1280px-Vue_du_generalife.JPG)
 
 
-Journée incluse à la découverte de [Grenade](https://fr.wikipedia.org/wiki/Grenade_(Espagne)). Départ en autocar vers Grenade (temps de route 3h alleret 3h retour). Vous visiterez l’[Alhambra](https://fr.wikipedia.org/wiki/Alhambra_(Grenade)), le [Generalife](https://fr.wikipedia.org/wiki/G%C3%A9n%C3%A9ralife) et le centre historique. Bâtie sur trois collines, avec en toile de fond, les cimes altières et enneigées de la Sierra Nevada, Grenade livre dès son arrivée, sonplus beau trésor, l’Alhambra. Dernière ville reconquise par les rois catholiques au XVe siècle, vous serez transporté dans une atmosphère orientale. Gastronomie, artisanat et architecture sont marqués par songlorieux passé.
-Retour en autocar vers Séville.
+Compte tenu du temps de route, trois heures, nous démarrons notre excursion vers [Grenade](https://fr.wikipedia.org/wiki/Grenade_(Espagne)) à sept heures. Nous visiterons l’[Alhambra](https://fr.wikipedia.org/wiki/Alhambra_(Grenade)), le [Generalife](https://fr.wikipedia.org/wiki/G%C3%A9n%C3%A9ralife) et le centre historique. Le car nous dépose à proximité de l'entrée de l'[Alhambra](https://fr.wikipedia.org/wiki/Alhambra_(Grenade)) où nous sommes pris en charge par un guide de petite taille qui plait beaucoup à Gwenola. Son discours et simple et efficace, il va droit au but. Il nous fait visiter l'[Alhambra](https://fr.wikipedia.org/wiki/Alhambra_(Grenade)), les jardins et le [Generalife](https://fr.wikipedia.org/wiki/G%C3%A9n%C3%A9ralife). Tout est beau et la promenade des jardins qui relient les deux palais est très agréable.
+
+![Palais de Charles Quint (Alhambra) - Source : Wikimédia Commons](https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Alhambra_-_Palacio_Carlos_V._-_South.jpg/2560px-Alhambra_-_Palacio_Carlos_V._-_South.jpg)
+
+[Palais de Charles Quint (Alhambra) - Source : Wikimédia Commons](https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Alhambra_-_Palacio_Carlos_V._-_South.jpg/2560px-Alhambra_-_Palacio_Carlos_V._-_South.jpg)
+
+
+![Intérieur du palais de Charles Quint (Alhambra) - Source : Wikimédia Commons](https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Granada_Alhambra_Palacio_Carlos_V_Interior.jpg/1280px-Granada_Alhambra_Palacio_Carlos_V_Interior.jpg)
+
+[Intérieur du palais de Charles Quint (Alhambra) - Source : Wikimédia Commons](https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Granada_Alhambra_Palacio_Carlos_V_Interior.jpg/1280px-Granada_Alhambra_Palacio_Carlos_V_Interior.jpg)
+
+
 ## 22/10/2025 - Jour 7 : SEVILLE
 Retour à Séville. Après-midi libre à Séville. Profitez-en pour découvrir à votre rythme cette splendide ville.
 N’hésitez pas à rejoindre le [parc Maria Louisa](https://fr.wikipedia.org/wiki/Parc_de_Mar%C3%ADa_Luisa) pour retrouver un peu de fraîcheur ou encore le coeur historique pour vous imprégner de l’atmosphère conviviale et accueillante de la ville.
