@@ -223,17 +223,18 @@ Bâtie sur trois collines, avec en toile de fond, les cimes altières et enneig�
 [Vue du Generalife - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Vue_du_generalife.JPG/1280px-Vue_du_generalife.JPG)
 
 
-Compte tenu du temps de route, trois heures, nous démarrons notre excursion vers [Grenade](https://fr.wikipedia.org/wiki/Grenade_(Espagne)) à sept heures. Nous visiterons l’[Alhambra](https://fr.wikipedia.org/wiki/Alhambra_(Grenade)), le [Generalife](https://fr.wikipedia.org/wiki/G%C3%A9n%C3%A9ralife) et le centre historique. Le car nous dépose à proximité de l'entrée de l'[Alhambra](https://fr.wikipedia.org/wiki/Alhambra_(Grenade)) où nous sommes pris en charge par un guide de petite taille qui plait beaucoup à Gwenola. Son discours et simple et efficace, il va droit au but. Il nous fait visiter l'[Alhambra](https://fr.wikipedia.org/wiki/Alhambra_(Grenade)), les jardins et le [Generalife](https://fr.wikipedia.org/wiki/G%C3%A9n%C3%A9ralife). Tout est beau et la promenade des jardins qui relient les deux palais est très agréable.
+Compte tenu du temps de route, trois heures, nous démarrons notre excursion vers [Grenade](https://fr.wikipedia.org/wiki/Grenade_(Espagne)) à sept heures. Nous visiterons l’[Alhambra](https://fr.wikipedia.org/wiki/Alhambra_(Grenade)), le [Generalife](https://fr.wikipedia.org/wiki/G%C3%A9n%C3%A9ralife) et le centre historique. Le car nous dépose à proximité de l'entrée de l'[Alhambra](https://fr.wikipedia.org/wiki/Alhambra_(Grenade)) où nous sommes pris en charge par un guide de petite taille qui plait beaucoup à Gwenola. Son discours et simple et efficace, il va droit au but. Il nous fait visiter l'[Alhambra](https://fr.wikipedia.org/wiki/Alhambra_(Grenade)), les jardins et le [Generalife](https://fr.wikipedia.org/wiki/G%C3%A9n%C3%A9ralife). Tout est beau et la promenade des jardins qui relient les deux palais est très agréable. L'alhambra est une ancienne cité [médiévale](https://fr.vikidia.org/wiki/Moyen_%C3%82ge) [fortifiée](https://fr.vikidia.org/wiki/Fortification) de l'[époque musulmane](https://fr.vikidia.org/wiki/Espagne_musulmane) (dynastie nasride, XIIIe - XVe siècles).
 
 ![Palais de Charles Quint (Alhambra) - Source : Wikimédia Commons](https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Alhambra_-_Palacio_Carlos_V._-_South.jpg/2560px-Alhambra_-_Palacio_Carlos_V._-_South.jpg)
 
 [Palais de Charles Quint (Alhambra) - Source : Wikimédia Commons](https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Alhambra_-_Palacio_Carlos_V._-_South.jpg/2560px-Alhambra_-_Palacio_Carlos_V._-_South.jpg)
 
 
-![Intérieur du palais de Charles Quint (Alhambra) - Source : Wikimédia Commons](https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Granada_Alhambra_Palacio_Carlos_V_Interior.jpg/1280px-Granada_Alhambra_Palacio_Carlos_V_Interior.jpg)
+![Cour intérieure du palais de Charles Quint (Alhambra) - Source : Wikimédia Commons](https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Granada_Alhambra_Palacio_Carlos_V_Interior.jpg/1280px-Granada_Alhambra_Palacio_Carlos_V_Interior.jpg)
 
-[Intérieur du palais de Charles Quint (Alhambra) - Source : Wikimédia Commons](https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Granada_Alhambra_Palacio_Carlos_V_Interior.jpg/1280px-Granada_Alhambra_Palacio_Carlos_V_Interior.jpg)
+[Cour intérieure du palais de Charles Quint (Alhambra) - Source : Wikimédia Commons](https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Granada_Alhambra_Palacio_Carlos_V_Interior.jpg/1280px-Granada_Alhambra_Palacio_Carlos_V_Interior.jpg)
 
+Après le déjeuner, nous visitons le centre historique et en particulier la cathédrale
 
 ## 22/10/2025 - Jour 7 : SEVILLE
 Retour à Séville. Après-midi libre à Séville. Profitez-en pour découvrir à votre rythme cette splendide ville.
