@@ -198,6 +198,10 @@ L’après-midi, nous visitons à pied le centre historique.
 
 Dressée à l’extrémité d’une langue de terre, Cadix s’étend au cœur d’un littoral de lagunes, de plages et de marais salants.  Au cours de la visite, sur la plaza Mina, matérialisée par un beau jardin, la guide attire notre attention sur une plaque aposée sur la maison natale du compositeur [Manuel de Falla](https://fr.wikipedia.org/wiki/Manuel_de_Falla) (1876-1946). Pour découvrir l'oeuvre de Manuel de Falla tout en explorant le [Flamenco](https://fr.wikipedia.org/wiki/Flamenco), j'ai écouté le [Tricorne](https://fr.wikipedia.org/wiki/Le_Tricorne). Le Tricorne est un [ballet](https://fr.wikipedia.org/wiki/Ballet) en un acte. De ce ballet, la danse du gouverneur nous plonge dans l'Andalousie profonde. Pour en avoir une petite idée, l'interprétation de [Patrick Dupond](https://fr.wikipedia.org/wiki/Patrick_Dupond) (1959-2021) de cette danse, [farruca](https://fr.wikipedia.org/wiki/Farruca) (typique du [flamenco](https://fr.wikipedia.org/wiki/Flamenco)), à l'opéra de Paris est accessible sur Youtube par le lien suivant : [la danse du gouverneur](https://www.youtube.com/watch?v=9cpAMrFfEF4).
 
+![Danseuses de Flamenco - Source : Wikimédia Commons](https://upload.wikimedia.org/wikipedia/commons/5/52/FlamencoSevilla.jpg)
+
+[Danseuses de Flamenco - Source : Wikimédia Commons](https://upload.wikimedia.org/wikipedia/commons/5/52/FlamencoSevilla.jpg)
+
 Le soir, à bord du bateau, nous assistons à un spectacle de flamenco. Le flamenco (cante flamenco) est un art créé par le peuple gitan et andalou, sur la base d’un folklore populaire issu des diverses cultures qui s’épanouirent au long des siècles en Espagne. Mon opinion sur ce spectacle est défavorable. Mon resenti est : beaucoup de bruits sur la scène, une danseuse qui n'a pas l'allure d'une andalouse, nous sommes loin du cœur de la plus grande des traditions espagnoles vantées par CroisiEurope. Dommage, les deux spectacles équestres vus précédemment, traduisent correctement les traditions espagnoles tandis que ce spectacle de Flamenco décoit. Dans la nuit, nous reprenons la navigation vers El Puerto de Santa Maria.
 ## 20/10/2025 - Jour 5 : [EL PUERTO DE SANTA MARIA](https://fr.wikipedia.org/wiki/El_Puerto_de_Santa_Mar%C3%ADa) (2) - 
 
@@ -234,17 +238,14 @@ Compte tenu du temps de route, trois heures, nous démarrons notre excursion ver
 
 [Cour intérieure du palais de Charles Quint (Alhambra) - Source : Wikimédia Commons](https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Granada_Alhambra_Palacio_Carlos_V_Interior.jpg/1280px-Granada_Alhambra_Palacio_Carlos_V_Interior.jpg)
 
-Après le déjeuner, nous visitons le centre historique et en particulier la cathédrale
+Après le déjeuner, nous visitons le centre historique et en particulier la [cathédrale](https://fr.wikipedia.org/wiki/Cath%C3%A9drale_de_l%27Incarnation_de_Grenade)
+
+![Cathédrale de l'Incarnation de Grenade - Source : Wikimédia Commons](https://fr.wikipedia.org/wiki/Cath%C3%A9drale_de_l%27Incarnation_de_Grenade#/media/Fichier:Afueras_de_la_Catedral.jpg)
+
+[Cathédrale de l'Incarnation de Grenade - Source : Wikimédia Commons](https://fr.wikipedia.org/wiki/Cath%C3%A9drale_de_l%27Incarnation_de_Grenade#/media/Fichier:Afueras_de_la_Catedral.jpg)
 
 ## 22/10/2025 - Jour 7 : SEVILLE
-Retour à Séville. Après-midi libre à Séville. Profitez-en pour découvrir à votre rythme cette splendide ville.
-N’hésitez pas à rejoindre le [parc Maria Louisa](https://fr.wikipedia.org/wiki/Parc_de_Mar%C3%ADa_Luisa) pour retrouver un peu de fraîcheur ou encore le coeur historique pour vous imprégner de l’atmosphère conviviale et accueillante de la ville.
-Soirée de gala.
-Séville est une cité phare de l’histoire espagnole qui distille joie et animation dans chacune des rues et places
-de sa vieille ville. Cœur de l’Andalousie, Séville hérite de son riche passé de nombreux joyaux architecturaux.
-Le matin, visite guidée incluse : Séville à pied. Découvrez cette splendide ville et son riche passé arabe. La
-capitale andalouse abrite un trésor inestimable de monuments inscrits au patrimoine mondial de l’UNESCO.
-Puis, découvrez l’[Alcazar](https://fr.wikipedia.org/wiki/Alcazar_de_S%C3%A9ville), véritable oasis en plein coeur de Séville, il se compose de palais et d’un jardin extraordinaire dans lequel des générations de monarques ont laissé leurs empreintes. 
+[Séville](https://fr.wikipedia.org/wiki/S%C3%A9ville) est une cité phare de l’histoire espagnole qui distille joie et animation dans chacune des rues et places de sa vieille ville. Cœur de l’Andalousie, Séville hérite de son riche passé de nombreux joyaux architecturaux. Après une grâce matinée bien méritée suivie du déjeuner et d'une sieste, nous prenons un taxi, avec Jacqueline et Jean-Claude, pour rejoindre notre groupe au départ de la visite de l’[Alcazar](https://fr.wikipedia.org/wiki/Alcazar_de_S%C3%A9ville). Après une longue attente suivie d'un contrôle de sécurité presque aussi sévère que dans un aéroport, nous entrons dans le prestigieux édifice. C'est un véritable oasis en plein coeur de la ville, il se compose de palais et d’un jardin extraordinaire dans lequel des générations de monarques ont laissé leurs empreintes. 
 
 ![Alcazar - la porte du Lion - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Alcazar_Sevilla-Espana1138.JPG/1280px-Alcazar_Sevilla-Espana1138.JPG)
 
@@ -253,6 +254,8 @@ Puis, découvrez l’[Alcazar](https://fr.wikipedia.org/wiki/Alcazar_de_S%C3%A9v
 ![Patio de la Montería, desde donde se puede contemplar la fachada del palacio de Pedro I y la Casa de la contratación](https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Patio_de_la_Monter%C3%ADa%2C_01.jpg/1280px-Patio_de_la_Monter%C3%ADa%2C_01.jpg)
 
 [Patio de la Montería, desde donde se puede contemplar la fachada del palacio de Pedro I y la Casa de la contratación](https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Patio_de_la_Monter%C3%ADa%2C_01.jpg/1280px-Patio_de_la_Monter%C3%ADa%2C_01.jpg)
+
+Le soir, nous réserve une soirée de gala, apéritif somptueux suivi d'un dîner festif, entre autres plats : foie gras et omelette norvégienne. Le service traine en longueur, le menu est trop copieux, j'ai des fourmis dans les jambes, par deux fois je monte sur le pont soleil pour m'y faire une promenade digestive. Nous sommes à la veille de notre retour, en rejoignant notre cabine pour la nuit, en consultant mon smartphone, un SMS de Transavia m'apprend l'annulation du vol en raison la tempête Benjamin qui traverse la Loire-Atlantique en cette nuit de mercredi à jeudi, soumettant le département à des perturbations et des vents forts. Transavia propose : l'annulation, un avoir ou un autre vol. Immédiatement j'essaie de trouver un autre vol, Transavia, même en attendant plusieurs jours, ne propose aucune alternative. Fatigué, je décide de dormir. Contrarié, je me réveille vers deux heures, après réflexion je me rend compte de la nécessité imminente de trouver une solution alternative. Je consulte Air-France qui propose un vol régulier pour l'aéroport de Roissy dans l'après-midi à un tarif "badaboum maximun". N'ayant pas d'autre solution, Gwenola dort profondément, pas question de la déranger dans son sommeil! En une heure sur mon smartphone, je m'affaire à suivre le long processus de réservation de nos deux places sur ce vol Air-France. Dans la foulée, je retrouve le sommeil.
 
 ## 23/10/2025 - Jour 8 : SEVILLE
 Petit déjeuner buffet à bord. Débarquement à 9h. Fin de nos services
