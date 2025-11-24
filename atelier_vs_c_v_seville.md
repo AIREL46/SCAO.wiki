@@ -16,7 +16,7 @@ L'Andalousie est divisée en provinces :
 
 [Carte des provinces d'Andalousie - Source : Wikimédia Commons](https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Provincias_de_Andaluc%C3%ADa.svg/1920px-Provincias_de_Andaluc%C3%ADa.svg.png)
 
-Le bateau de croisière baptisé [La Belle de Cadix](https://fr.wikipedia.org/wiki/La_Belle_de_Cadix) emprunte son nom à une opérette française créée en 1945 dont le rôle principal est interprété par [Luis Mariano](https://fr.wikipedia.org/wiki/Luis_Mariano). Sur ce bateau Gwenola et Régis occupe une cabine pendant toute la durée du séjour. Le port d'attache est situé sur le [Canal Alphonse-XIII](https://fr.wikipedia.org/wiki/Canal_Alphonse-XIII), également appelé darse du [Guadalquivir](https://fr.wikipedia.org/wiki/Guadalquivir). Le parcours du [Guadalquivir](https://fr.wikipedia.org/wiki/Guadalquivir) est représenté sur la carte ci-dessous :
+Le bateau de croisière baptisé [La Belle de Cadix](https://fr.wikipedia.org/wiki/La_Belle_de_Cadix) emprunte son nom à une opérette française créée en 1945 dont le rôle principal est interprété par [Luis Mariano](https://fr.wikipedia.org/wiki/Luis_Mariano). Sur ce bateau Gwenola et Régis occupe une cabine pendant toute la durée du séjour. Le port d'attache est situé à Séville sur le [Canal Alphonse-XIII](https://fr.wikipedia.org/wiki/Canal_Alphonse-XIII), également appelé darse du [Guadalquivir](https://fr.wikipedia.org/wiki/Guadalquivir). Le parcours du [Guadalquivir](https://fr.wikipedia.org/wiki/Guadalquivir) est représenté sur la carte ci-dessous :
 
 ![Parcours du fleuve Guadalquivir - Source : Wikimédia Commons](https://upload.wikimedia.org/wikipedia/commons/5/51/Guadalquivir.png)
 
@@ -33,6 +33,8 @@ La carte ci-dessous nous permet de situer l'emplacement de notre bateau et sa pr
 La place d'Espagne est située dans ce parc accessible en une quinzaine de minutes.
 
 ![Place d'Espagne de séville - Une des deux ailes du palais et son bâtiment intermédiaire. Au premier plan, les bancs des provinces espagnoles.](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Espagne_S%C3%A9ville_Place_d%27Espagne.JPG/1280px-Espagne_S%C3%A9ville_Place_d%27Espagne.JPG)
+
+[Place d'Espagne de séville - Une des deux ailes du palais et son bâtiment intermédiaire. Au premier plan, les bancs des provinces espagnoles.](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Espagne_S%C3%A9ville_Place_d%27Espagne.JPG/1280px-Espagne_S%C3%A9ville_Place_d%27Espagne.JPG)
 
 Cette place est conçue pour l'[Exposition ibéro-américaine de 1929](https://fr.wikipedia.org/wiki/Exposition_ib%C3%A9ro-am%C3%A9ricaine_de_1929).
 
