@@ -53,7 +53,11 @@ _fut offert à la ville en [1893](https://fr.wikipedia.org/wiki/1893) par l'[inf
 ## 16/10/2025 - Jour 1 : Guérande - SEVILLE
 Avec ma voiture, Marie nous conduit à l'aéroport de Nantes. Par un vol de la compagnie Transavia, nous arrivons à l'aéroport de Séville en milieu d'après-midi. Un taxi réservé par CroisiEurope, nous emmène jusqu'à la Belle de Cadix oû l'embarquement est prévu à 18h. Dans la foulée les festivités commencent : présentation de l'équipage et cocktail de bienvenue. Autour d'un verre, nous sympatisons avec un couple de Douai, Jacqueline et Jean-Claude, ainsi qu'avec André de Bruxelles, veuf depuis un peu plus d'un an. Profitant de cette complicité récente, un serveur nous prévient de l'affectation de notre groupe à la table D4 du restaurant. Cette table sera la notre pour tout le séjour, plus question d'en changer.
 ## 17/10/2025 - Jour 2 : SEVILLE - Cordoue - SEVILLE
-La journée est consacrée à la visite de [Cordoue](https://fr.wikipedia.org/wiki/Cordoue) et de sa [mosquée-cathédrale](https://fr.wikipedia.org/wiki/Mosqu%C3%A9e-cath%C3%A9drale_de_Cordoue). Le trajet se fait en car et représente aller-retour quatre bonnes de route. C'est là que nous nous apercevons de l'inconvénient de ce voyage proposé par [CroisiEurope](https://www.croisieurope.com). Ce temps de transport se resentira encore davantage lors de notre excursion à Grenade, 5h30 de trajet auquel il convient d'additionner le temps passer à la visite ainsi que celui passer au restaurant le midi, au point où  [CroisiEurope](https://www.croisieurope.com) déconseille d'y participer aux personnes dont la mobilité est restreinte.
+La journée est consacrée à la visite de [Cordoue](https://fr.wikipedia.org/wiki/Cordoue) et de sa [mosquée-cathédrale](https://fr.wikipedia.org/wiki/Mosqu%C3%A9e-cath%C3%A9drale_de_Cordoue). Le trajet se fait en car et représente aller-retour quatre bonnes de route. C'est là que nous nous apercevons de l'inconvénient de ce voyage proposé par [CroisiEurope](https://www.croisieurope.com). Ce temps de transport se resentira encore davantage lors de notre excursion à Grenade, 5h30 de trajet auquel il convient d'additionner le temps passer à la visite ainsi que celui passer au restaurant le midi, au point où  [CroisiEurope](https://www.croisieurope.com) déconseille d'y participer aux personnes dont la mobilité est restreinte. Cordoue, jadis capitale des Émirs et des Califes, située sur la rive nord du Guadalquivir, est un exemple vivant des diverses cultures qui s’y sont exprimées. Une harmonie réussie entre les peuples musulmans, juifs et catholiques qui marquèrent la cité d’une richesse architecturale incomparable. La superbe Mezquita (mosquée-cathédrale) est sans conteste l’emblème de cette splendeur passée. A notre arrivée, le car nous dépose à proximité du pont romain sur le fleuve Guadalquivir. Ce pont étroit est entièrement réservé aux piétons et il permet l'accès à la Mosquée-Cathédrale.  
+
+![Le Pont romain de Cordoue sur le fleuve Guadalquivir - Source : Wikimédia Commons](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Cordoba%2C_Spain_%2811174784126%29.jpg/2560px-Cordoba%2C_Spain_%2811174784126%29.jpg)
+
+[Le Pont romain de Cordoue sur le fleuve Guadalquivir - Source : Wikimédia Commons](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Cordoba%2C_Spain_%2811174784126%29.jpg/2560px-Cordoba%2C_Spain_%2811174784126%29.jpg)
 
 ![The Mezquita of Córdoba seen from the air (Córdoba, Spain)](https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Mezquita_de_C%C3%B3rdoba_desde_el_aire_%28C%C3%B3rdoba%2C_Espa%C3%B1a%29.jpg/1280px-Mezquita_de_C%C3%B3rdoba_desde_el_aire_%28C%C3%B3rdoba%2C_Espa%C3%B1a%29.jpg)
 
@@ -63,11 +67,7 @@ La journée est consacrée à la visite de [Cordoue](https://fr.wikipedia.org/wi
 
 [Vue (ouest vers est). À gauche, la grille de la chapelle San Pablo](https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Spain_Andalusia_Cordoba_BW_2015-10-27_13-40-01.jpg/1280px-Spain_Andalusia_Cordoba_BW_2015-10-27_13-40-01.jpg)
 
-Cordoue, jadis capitale des Émirs et des Califes, située sur la rive
-nord du Guadalquivir, est un exemple vivant des diverses cultures qui s’y sont exprimées. Une harmonie
-réussie entre les peuples musulmans, juifs et catholiques qui marquèrent la cité d’une richesse architecturale
-incomparable. La superbe Mezquita (mosquée-cathédrale) est sans conteste l’emblème de cette splendeur
-passée.
+
 ## 18/10/2025 - Jour 3 : Huelva - Isla minima- CADIX
 ### Huelva 
 Sur la route, Johannes, notre accompagnateur, nous parle de la [Feria](https://fr.wikipedia.org/wiki/Feria) et de la [torromachie](https://fr.wikipedia.org/wiki/Tauromachie).
