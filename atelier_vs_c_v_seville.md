@@ -67,6 +67,9 @@ La journée est consacrée à la visite de [Cordoue](https://fr.wikipedia.org/wi
 
 [Vue (ouest vers est). À gauche, la grille de la chapelle San Pablo](https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Spain_Andalusia_Cordoba_BW_2015-10-27_13-40-01.jpg/1280px-Spain_Andalusia_Cordoba_BW_2015-10-27_13-40-01.jpg)
 
+![Vue sur le maître-autel et le grand retable de la Capilla Mayor](https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Mezquita-catedral_de_C%C3%B3rdoba_interior_11.jpg/500px-Mezquita-catedral_de_C%C3%B3rdoba_interior_11.jpg)
+
+[Vue sur le maître-autel et le grand retable de la Capilla Mayor](https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Mezquita-catedral_de_C%C3%B3rdoba_interior_11.jpg/500px-Mezquita-catedral_de_C%C3%B3rdoba_interior_11.jpg)
 
 ## 18/10/2025 - Jour 3 : Huelva - Isla minima- CADIX
 ### Huelva 
