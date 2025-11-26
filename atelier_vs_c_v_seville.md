@@ -62,10 +62,20 @@ La journée est consacrée à la visite de [Cordoue](https://fr.wikipedia.org/wi
 ![The Mezquita of Córdoba seen from the air (Córdoba, Spain)](https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Mezquita_de_C%C3%B3rdoba_desde_el_aire_%28C%C3%B3rdoba%2C_Espa%C3%B1a%29.jpg/1280px-Mezquita_de_C%C3%B3rdoba_desde_el_aire_%28C%C3%B3rdoba%2C_Espa%C3%B1a%29.jpg)
 
 [The Mezquita of Córdoba seen from the air (Córdoba, Spain)](https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Mezquita_de_C%C3%B3rdoba_desde_el_aire_%28C%C3%B3rdoba%2C_Espa%C3%B1a%29.jpg/1280px-Mezquita_de_C%C3%B3rdoba_desde_el_aire_%28C%C3%B3rdoba%2C_Espa%C3%B1a%29.jpg)
-
+### La mosquée
 ![Vue (ouest vers est). À gauche, la grille de la chapelle San Pablo](https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Spain_Andalusia_Cordoba_BW_2015-10-27_13-40-01.jpg/1280px-Spain_Andalusia_Cordoba_BW_2015-10-27_13-40-01.jpg)
 
 [Vue (ouest vers est). À gauche, la grille de la chapelle San Pablo](https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Spain_Andalusia_Cordoba_BW_2015-10-27_13-40-01.jpg/1280px-Spain_Andalusia_Cordoba_BW_2015-10-27_13-40-01.jpg)
+
+![La mosquée - Source : Extrait de la brochure mise à disposition à la mosquée-cathédrale de Cordoue](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/andalousie/mosquee_cathedrale_1.pdf)
+
+[La mosquée - Source : Extrait de la brochure mise à disposition à la mosquée-cathédrale de Cordoue](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/andalousie/mosquee_cathedrale_1.pdf)
+
+L'originalité de la mosquée provient de la fixation du [module contructif](https://fr.wikipedia.org/wiki/Construction_modulaire) basé sur la superposition d'une double arche qui élève le toit. En outre, l'originalité est l'alternance de couleur apportée par la pierre et de la brique.
+
+![La mosquée - Module contructif - Source : Extrait de la brochure mise à disposition à la mosquée-cathédrale de Cordoue](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/andalousie/mosquee_cathedrale_2.pdf)
+
+[La mosquée - Module contructif - Source : Extrait de la brochure mise à disposition à la mosquée-cathédrale de Cordoue](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/andalousie/mosquee_cathedrale_2.pdf)
 
 ![Mosquée-Cathédrale - Vue sur le maître-autel et le grand retable de la Capilla Mayor](https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Mezquita-catedral_de_C%C3%B3rdoba_interior_11.jpg/500px-Mezquita-catedral_de_C%C3%B3rdoba_interior_11.jpg)
 
