@@ -68,9 +68,9 @@ La journée est consacrée à la visite de [Cordoue](https://fr.wikipedia.org/wi
 
 [Vue (ouest vers est). À gauche, la grille de la chapelle San Pablo](https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Spain_Andalusia_Cordoba_BW_2015-10-27_13-40-01.jpg/1280px-Spain_Andalusia_Cordoba_BW_2015-10-27_13-40-01.jpg)
 
-![La mosquée - Source : Extrait de la brochure mise à disposition à la mosquée-cathédrale de Cordoue](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/andalousie/mosquee_cathedrale_1.pdf)
+![La mosquée - Source : Extrait de la brochure mise à disposition à la mosquée-cathédrale de Cordoue](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/andalousie/mosquee_cathedrale_1.png)
 
-[La mosquée - Source : Extrait de la brochure mise à disposition à la mosquée-cathédrale de Cordoue](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/andalousie/mosquee_cathedrale_1.pdf)
+[La mosquée - Source : Extrait de la brochure mise à disposition à la mosquée-cathédrale de Cordoue](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/andalousie/mosquee_cathedrale_1.png)
 
 L'originalité de la mosquée provient de la fixation du [module contructif](https://fr.wikipedia.org/wiki/Construction_modulaire) basé sur la superposition d'une double arche qui élève le toit. En outre, l'originalité est l'alternance de couleur apportée par la pierre et la brique.
 
