@@ -4,7 +4,7 @@
 
 [Belle de Cadix - Source : Croisi-Europe](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/andalousie/belle_de_cadix.png)
 
-L'anniversaire des 80 ans de Gwenola est à l'origine de cette croisière fluviale en Andalousie sur le bateau [La Belle de Cadix](https://www.croisieurope.com/bateau/ms-la-belle-de-cadix). Lors de notre prospection, notre objectif était la  visite des sites traditionnels de l'Andalousie. Notre choix pour cette croisière fluviale proposée par [CroisiEurope](https://www.croisieurope.com) nous a paru un bon compromis correspondant à cet objectif et offrant en plus l'agrément et le confort de la croisière. Par rapport au circuit traditionnel, en se déplacant de ville en ville, nécessitant le changement fréquent de Chambres d'hôtels, cette solution de croisière nous a libéré du soucis d'avoir à refaire à chaque fois sa valise. La vie à bord est agréable. [La Belle de Cadix](https://fr.wikipedia.org/wiki/La_Belle_de_Cadix) emprunte son nom à une opérette française créée en 1945 dont le rôle principal est interprété par [Luis Mariano](https://fr.wikipedia.org/wiki/Luis_Mariano). Son port d'attache est situé à Séville sur le [Canal Alphonse-XIII](https://fr.wikipedia.org/wiki/Canal_Alphonse-XIII), également appelé darse du [Guadalquivir](https://fr.wikipedia.org/wiki/Guadalquivir). Le bateau accueille 176 passagers et 34 menbres d'équipage.Il est composé de quatres ponts, de bas en haut, le pont principal (cabines et restaurant), le pont intermédiaire (cabines et bar), le pont supérieur accueille  des cabines dont la notre, le pont soleil (promenade, piscine, transats, terrasse ombragée). Au début, il convient de mémoriser les fonctions des quatres ponts qui communiquent entre-eux par des escaliers symétriques situés sur babord et tribord. Quand nous sommes à bord, la vie est rythmée par des annonces trilingues (français, anglais, allemand) audibles dans la cabine aussi bien que sur les ponts : appels pour les repas, les spectacles, les jeux, les départs en excursion. A bord, les menbres de l'équipage ont à coeur de vous coucounez, dorlotez, vous n'avez pas le temps de vous ennuyer! Les repas sont de bonne qualité, les vins également. Le confort de la cabine est correct et il n'y a pas de bruits de voisinage. En résumé, c'est la belle vie. Le seul inconvénient et il est de taille, c'est l'omniprésence de la climatisation. C'est un circuit fermé idéal pour recycler les microbes. Vers la fin du séjour, j'attrape des maux de gorge qui se concrétise en gros rhume, pour Gwenola, c'est plus sévère, à son retour à Guérande, son médecin diagnostiquera une pneumonie et la mettra sous anti-biotique pendant une semaine.
+L'anniversaire des 80 ans de Gwenola est à l'origine de cette croisière fluviale en Andalousie sur le bateau [La Belle de Cadix](https://www.croisieurope.com/bateau/ms-la-belle-de-cadix). Lors de notre prospection, notre objectif était la  visite des sites traditionnels de l'Andalousie. Notre choix pour cette croisière fluviale proposée par [CroisiEurope](https://www.croisieurope.com) nous a paru un bon compromis correspondant à cet objectif et offrant en plus l'agrément et le confort de la croisière. Par rapport au circuit traditionnel, en se déplacant de ville en ville, nécessitant le changement fréquent de Chambres d'hôtels, cette solution de croisière nous a libéré du soucis d'avoir à refaire à chaque fois sa valise. La vie à bord est agréable. [La Belle de Cadix](https://fr.wikipedia.org/wiki/La_Belle_de_Cadix) emprunte son nom à une opérette française créée en 1945 dont le rôle principal est interprété par [Luis Mariano](https://fr.wikipedia.org/wiki/Luis_Mariano). Son port d'attache est situé à Séville sur le [Canal Alphonse-XIII](https://fr.wikipedia.org/wiki/Canal_Alphonse-XIII), également appelé darse du [Guadalquivir](https://fr.wikipedia.org/wiki/Guadalquivir). Le bateau accueille 176 passagers et 34 menbres d'équipage. Il est composé de quatre ponts, de bas en haut, le pont principal (cabines et restaurant), le pont intermédiaire (cabines et bar), le pont supérieur accueille  des cabines dont la notre, le pont soleil (promenade, piscine, transats, terrasse ombragée). Au début, il convient de mémoriser les fonctions de ces quatre ponts qui communiquent entre-eux par des escaliers symétriques situés sur babord et tribord. Quand nous sommes à bord, la vie est rythmée par des annonces trilingues (français, anglais, allemand) audibles dans la cabine aussi bien que sur les ponts : appels pour les repas, les spectacles, les jeux, les départs en excursion. A bord, les menbres de l'équipage ont à coeur de vous coucounez, dorlotez, vous n'avez pas le temps de vous ennuyer! Les repas sont de bonne qualité, les vins également. Le confort de la cabine est correct et il n'y a pas de bruits de voisinage. En résumé, c'est la belle vie. Le seul inconvénient et il est de taille, c'est l'omniprésence de la climatisation. C'est un circuit fermé idéal pour recycler les microbes. Vers la fin du séjour, j'attrape des maux de gorge qui se concrétise en gros rhume, pour Gwenola, c'est plus sévère, à son retour à Guérande, son médecin diagnostiquera une pneumonie et la mettra sous anti-biotique pendant une semaine.
 
 L'Andalousie est l'une des dix-sept [communautés autonomes](https://fr.wikipedia.org/wiki/Communaut%C3%A9s_autonomes_d%27Espagne) d'[Espagne](https://fr.wikipedia.org/wiki/Espagne).
 
@@ -54,36 +54,41 @@ Le parc Maria Luisa
 _fut offert à la ville en [1893](https://fr.wikipedia.org/wiki/1893) par l'[infante María Luisa](https://fr.wikipedia.org/wiki/Louise_Fernande_de_Bourbon), [duchesse de Montpensier](https://fr.wikipedia.org/wiki/Liste_des_comtes_puis_ducs_de_Montpensier), et faisait à l'époque partie des jardins du [Palais de San Telmo](https://fr.wikipedia.org/wiki/Palais_de_San_Telmo). Il ne fut que peu modifié jusqu'en 1911 : seule fut créée l'avenue de las Acacias qui suivait les chemins existant auparavant. Le parc fut entièrement réaménagé à l'occasion de l'[Exposition ibéro-américaine de 1929](https://fr.wikipedia.org/wiki/Exposition_ib%C3%A9ro-am%C3%A9ricaine_de_1929) par l'ingénieur et paysagiste français [Jean Claude Nicolas Forestier](https://fr.wikipedia.org/wiki/Jean_Claude_Nicolas_Forestier), chargé des travaux en 1911, à qui on demanda de conserver le plus possible d'espèces végétales. Le parc fut ouvert au public en 1914. À la même époque y furent incorporés, toujours pour l'Exposition ibéro-américaine, les terrains de l'ancien Verger de Mariana (Huerta de Mariana), où se situe depuis la [place d'Amérique](https://fr.wikipedia.org/wiki/Plaza_de_Am%C3%A9rica), et d'autres situés à proximité du [Prado de San Sebastián](https://fr.wikipedia.org/wiki/Prado_de_San_Sebasti%C3%A1n) afin de créer la [place d'Espagne](https://fr.wikipedia.org/wiki/Plaza_de_Espa%C3%B1a_(S%C3%A9ville))._ (wikipédia).
 
 ## 16/10/2025 - Jour 1 : Guérande - SEVILLE
-Avec ma voiture, Marie nous conduit à l'aéroport de Nantes. Par un vol de la compagnie Transavia, nous arrivons à l'aéroport de Séville en milieu d'après-midi. Un taxi réservé par CroisiEurope, nous emmène jusqu'à la Belle de Cadix oû l'embarquement est prévu à 18h. Dans la foulée les festivités commencent : présentation de l'équipage et cocktail de bienvenue. Autour d'un verre, nous sympatisons avec un couple de Douai, Jacqueline et Jean-Claude, ainsi qu'avec André de Bruxelles, veuf depuis un peu plus d'un an. Profitant de cette complicité récente, un serveur nous prévient de l'affectation de notre groupe à la table D4 du restaurant. Cette table sera la notre pour tout le séjour, plus question d'en changer.
+Avec ma voiture, Marie nous conduit à l'aéroport de Nantes. Par un vol de la compagnie Transavia, nous arrivons à l'aéroport de Séville en milieu d'après-midi. Un taxi réservé par CroisiEurope, nous emmène jusqu'à la Belle de Cadix oû l'embarquement est prévu à 18h. Dans la foulée les festivités commencent : présentation de l'équipage et cocktail de bienvenue. Autour d'un verre, nous sympatisons avec un couple de Douai, Jacqueline et Jean-Claude, ainsi qu'avec André de Bruxelles, veuf depuis un peu plus d'un an. Profitant de cette complicité récente, un serveur nous prévient de l'affectation de notre groupe à la table D4 du restaurant. Cette table sera la notre pour tout le séjour, plus question d'en changer. Dès ce premier jour, je prends l'habitude d'une promenade digestive avec André. Avec l'aide de mon GPS, nous traversons le parc Maria Louisa et rejoignons la place d'Espagne.
+
+![Séville - Place d'Espagne la nuit - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/andalousie/place_d_espagne.jpg)
+
+[Séville - Place d'Espagne la nuit - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/andalousie/place_d_espagne.jpg)
+
 ## 17/10/2025 - Jour 2 : SEVILLE - Cordoue - SEVILLE
-La journée est consacrée à la visite de [Cordoue](https://fr.wikipedia.org/wiki/Cordoue) et de sa [mosquée-cathédrale](https://fr.wikipedia.org/wiki/Mosqu%C3%A9e-cath%C3%A9drale_de_Cordoue). Le trajet se fait en car et représente aller-retour quatre bonnes de route. C'est là que nous nous apercevons de l'inconvénient de ce voyage proposé par [CroisiEurope](https://www.croisieurope.com). Ce temps de transport se resentira encore davantage lors de notre excursion à Grenade, 5h30 de trajet auquel il convient d'additionner le temps passer à la visite ainsi que celui passer au restaurant le midi, au point où  [CroisiEurope](https://www.croisieurope.com) déconseille d'y participer aux personnes dont la mobilité est restreinte. Cordoue, jadis capitale des Émirs et des Califes, située sur la rive nord du Guadalquivir, est un exemple vivant des diverses cultures qui s’y sont exprimées. Une harmonie réussie entre les peuples musulmans, juifs et catholiques qui marquèrent la cité d’une richesse architecturale incomparable. La superbe Mezquita (mosquée-cathédrale) est sans conteste l’emblème de cette splendeur passée. A notre arrivée, le car nous dépose à proximité du pont romain sur le fleuve Guadalquivir. Ce pont étroit est entièrement réservé aux piétons et il permet l'accès à la Mosquée-Cathédrale.  
+La journée est consacrée à la visite de [Cordoue](https://fr.wikipedia.org/wiki/Cordoue) et de sa [mosquée-cathédrale](https://fr.wikipedia.org/wiki/Mosqu%C3%A9e-cath%C3%A9drale_de_Cordoue). Le trajet se fait en car et représente aller-retour quatre bonnes heures de route. C'est là que nous nous apercevons de l'inconvénient de ce voyage proposé par [CroisiEurope](https://www.croisieurope.com). Ce temps de transport se resentira encore davantage lors de notre excursion à Grenade, 5h30 de trajet auquel il convient d'additionner le temps passer à la visite ainsi que celui passer au restaurant le midi, au point où  [CroisiEurope](https://www.croisieurope.com) déconseille d'y participer aux personnes dont la mobilité est restreinte. Cordoue, jadis capitale des Émirs et des Califes, située sur la rive nord du Guadalquivir, est un exemple vivant des diverses cultures qui s’y sont exprimées. Une harmonie réussie entre les peuples musulmans, juifs et catholiques qui marquèrent la cité d’une richesse architecturale incomparable. La superbe Mezquita (mosquée-cathédrale) est sans conteste l’emblème de cette splendeur passée. A notre arrivée, le car nous dépose à proximité du pont romain sur le fleuve Guadalquivir. Ce pont étroit est entièrement réservé aux piétons et il permet l'accès à la Mosquée-Cathédrale.  
 
 ![Le Pont romain de Cordoue sur le fleuve Guadalquivir - Source : Wikimédia Commons](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Cordoba%2C_Spain_%2811174784126%29.jpg/2560px-Cordoba%2C_Spain_%2811174784126%29.jpg)
 
 [Le Pont romain de Cordoue sur le fleuve Guadalquivir - Source : Wikimédia Commons](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Cordoba%2C_Spain_%2811174784126%29.jpg/2560px-Cordoba%2C_Spain_%2811174784126%29.jpg)
 
-![The Mezquita of Córdoba seen from the air (Córdoba, Spain)](https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Mezquita_de_C%C3%B3rdoba_desde_el_aire_%28C%C3%B3rdoba%2C_Espa%C3%B1a%29.jpg/1280px-Mezquita_de_C%C3%B3rdoba_desde_el_aire_%28C%C3%B3rdoba%2C_Espa%C3%B1a%29.jpg)
+![Cordoue - La mosquée-cathédrale vue du ciel](https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Mezquita_de_C%C3%B3rdoba_desde_el_aire_%28C%C3%B3rdoba%2C_Espa%C3%B1a%29.jpg/1280px-Mezquita_de_C%C3%B3rdoba_desde_el_aire_%28C%C3%B3rdoba%2C_Espa%C3%B1a%29.jpg)
 
-[The Mezquita of Córdoba seen from the air (Córdoba, Spain)](https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Mezquita_de_C%C3%B3rdoba_desde_el_aire_%28C%C3%B3rdoba%2C_Espa%C3%B1a%29.jpg/1280px-Mezquita_de_C%C3%B3rdoba_desde_el_aire_%28C%C3%B3rdoba%2C_Espa%C3%B1a%29.jpg)
+[Cordoue - La mosquée-cathédrale vue du ciel](https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Mezquita_de_C%C3%B3rdoba_desde_el_aire_%28C%C3%B3rdoba%2C_Espa%C3%B1a%29.jpg/1280px-Mezquita_de_C%C3%B3rdoba_desde_el_aire_%28C%C3%B3rdoba%2C_Espa%C3%B1a%29.jpg)
 ### La mosquée
 
-![Vue (ouest vers est). À gauche, la grille de la chapelle San Pablo](https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Spain_Andalusia_Cordoba_BW_2015-10-27_13-40-01.jpg/1280px-Spain_Andalusia_Cordoba_BW_2015-10-27_13-40-01.jpg)
+![Cordoue - La mosquée-cathédrale - À gauche, la grille de la chapelle San Pablo](https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Spain_Andalusia_Cordoba_BW_2015-10-27_13-40-01.jpg/1280px-Spain_Andalusia_Cordoba_BW_2015-10-27_13-40-01.jpg)
 
-[Vue (ouest vers est). À gauche, la grille de la chapelle San Pablo](https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Spain_Andalusia_Cordoba_BW_2015-10-27_13-40-01.jpg/1280px-Spain_Andalusia_Cordoba_BW_2015-10-27_13-40-01.jpg)
+[Cordoue - La mosquée-cathédrale - À gauche, la grille de la chapelle San Pablo](https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Spain_Andalusia_Cordoba_BW_2015-10-27_13-40-01.jpg/1280px-Spain_Andalusia_Cordoba_BW_2015-10-27_13-40-01.jpg)
 
-![La mosquée - Source : Extrait de la brochure mise à disposition à la mosquée-cathédrale de Cordoue](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/andalousie/mosquee_cathedrale_1.png)
+![Cordoue - La mosquée - Source : Extrait de la brochure mise à disposition à la mosquée-cathédrale de Cordoue](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/andalousie/mosquee_cathedrale_1.png)
 
-[La mosquée - Source : Extrait de la brochure mise à disposition à la mosquée-cathédrale de Cordoue](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/andalousie/mosquee_cathedrale_1.png)
+[Cordoue - La mosquée - Source : Extrait de la brochure mise à disposition à la mosquée-cathédrale de Cordoue](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/andalousie/mosquee_cathedrale_1.png)
 
 L'originalité de la mosquée provient de la fixation du [module contructif](https://fr.wikipedia.org/wiki/Construction_modulaire) basé sur la superposition d'une double arche qui élève le toit. En outre, l'originalité est l'alternance de couleur apportée par la pierre et la brique.
 
-![La mosquée - Module contructif - Source : Extrait de la brochure mise à disposition à la mosquée-cathédrale de Cordoue](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/andalousie/mosquee_cathedrale_2.png)
+![Cordoue - La mosquée - Module contructif - Source : Extrait de la brochure mise à disposition à la mosquée-cathédrale de Cordoue](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/andalousie/mosquee_cathedrale_2.png)
 
-[La mosquée - Module contructif - Source : Extrait de la brochure mise à disposition à la mosquée-cathédrale de Cordoue](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/andalousie/mosquee_cathedrale_2.png)
+[Cordoue - La mosquée - Module contructif - Source : Extrait de la brochure mise à disposition à la mosquée-cathédrale de Cordoue](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/andalousie/mosquee_cathedrale_2.png)
 
-![Mosquée-Cathédrale - Vue sur le maître-autel et le grand retable de la Capilla Mayor](https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Mezquita-catedral_de_C%C3%B3rdoba_interior_11.jpg/500px-Mezquita-catedral_de_C%C3%B3rdoba_interior_11.jpg)
+![Cordoue - Mosquée-Cathédrale - Vue sur le maître-autel et le grand retable de la Capilla Mayor](https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Mezquita-catedral_de_C%C3%B3rdoba_interior_11.jpg/500px-Mezquita-catedral_de_C%C3%B3rdoba_interior_11.jpg)
 
-[Mosquée-Cathédrale - Vue sur le maître-autel et le grand retable de la Capilla Mayor](https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Mezquita-catedral_de_C%C3%B3rdoba_interior_11.jpg/500px-Mezquita-catedral_de_C%C3%B3rdoba_interior_11.jpg)
+[Cordoue - Mosquée-Cathédrale - Vue sur le maître-autel et le grand retable de la Capilla Mayor](https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Mezquita-catedral_de_C%C3%B3rdoba_interior_11.jpg/500px-Mezquita-catedral_de_C%C3%B3rdoba_interior_11.jpg)
 
 ## 18/10/2025 - Jour 3 : Huelva - Isla minima- CADIX
 ### Huelva 
@@ -104,13 +109,13 @@ La carte ci-dessous, nous permet de situer Huelva et Séville. Elle est égaleme
 
 [Monastère de la Rabida - Source : Wikimédia Commons](https://upload.wikimedia.org/wikipedia/commons/9/99/Rabida1.jpg)
 
-Nous visitons le [monastère franciscain](https://fr.wikipedia.org/wiki/Monast%C3%A8re_de_La_R%C3%A1bida) de style gothique-mudéjar qui a été construit entre le XIVe et le XVe siècle. Christophe Colomb, alors qu’il planifiait son départ pour le nouveau monde, y séjourna. Une fresque de Daniel Vázquez Díaz datant de 1930 illustre l'épopée du navigateur et rappelle son rôle historique. 
+Nous visitons le [monastère franciscain](https://fr.wikipedia.org/wiki/Monast%C3%A8re_de_La_R%C3%A1bida) de style gothique-mudéjar qui a été construit entre le XIVe et le XVe siècle. [Christophe Colomb](https://fr.wikipedia.org/wiki/Christophe_Colomb), alors qu’il planifiait son départ pour le nouveau monde, y séjourna. Une fresque de [Daniel Vázquez Díaz](https://fr.wikipedia.org/wiki/Daniel_V%C3%A1zquez_D%C3%ADaz) (1882-1969) datant de 1930 illustre l'épopée du navigateur et rappelle son rôle historique. 
 
 ![Daniel Vázquez Díaz (1882-1969) - Cycle Christophe Colomb (1930) - monastère de La Rábida - Source : Wikimédia Commons](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Huelva_Spain_08.jpg/1280px-Huelva_Spain_08.jpg)
 
 [Daniel Vázquez Díaz (1882-1969) - Cycle Christophe Colomb (1930) - monastère de La Rábida - Source : Wikimédia Commons](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Huelva_Spain_08.jpg/1280px-Huelva_Spain_08.jpg)
 
-Au fil des siècles, de nouvelles constructions agrandirent le monastère. Christophe Colomb, alors qu’il planifié son départ pour le tours du monde, y séjourna. Au fil des siècles, de nouvelles constructions agrandirent le monastère. 
+Au fil des siècles, de nouvelles constructions agrandirent le monastère. Christophe Colomb, alors qu’il planifié son départ pour le tour du monde, y séjourna. Au fil des siècles, de nouvelles constructions agrandirent le monastère. 
 #### Parc des caravelles 
 
 ![Parc des caravelles - Source : Wikimédia commons](https://upload.wikimedia.org/wikipedia/commons/5/54/TresCarabelas.jpg)
@@ -129,6 +134,7 @@ Au fil des siècles, de nouvelles constructions agrandirent le monastère. Chris
 )
 #### Croisière
 Comme nous l'avons vu plus haut, La Belle de Cadix est basée dans le port de Séville sur le canal Alphonse III. En début d'après-midi, en référence à la carte ci-dessous, notre navigation commence sur ce canal par lequel nous allons rejoindre l'écluse du Guadalquivir.
+
 ![Connexion du canal Alphonse XIII et le Guadalquivir - Source : Google maps modifiée avec le logiciel Inkscape](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/andalousie/connexion_canal_guadalquivir.png)
 
 [Connexion du canal Alphonse XIII et le Guadalquivir - Source : Google maps modifiée avec le logiciel Inkscape](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/andalousie/connexion_canal_guadalquivir.png)
@@ -156,6 +162,8 @@ migrateurs. Nous pouvons imaginer qu'il constitue une étape importante pour ces
 
 [Isla minima - Source : Wikimédia Commons](https://upload.wikimedia.org/wikipedia/commons/8/84/Isla_Minima.jpg)
 
+Après trois heures de navigation nous atteignons [Isla Minima](https://commons.wikimedia.org/wiki/Isla_M%C3%ADnima_del_Guadalquivir) où la visite d’une [hacienda](https://fr.wikipedia.org/wiki/Hacienda) typique andalouse est prévue. L’Hacienda était à l’origine un ranch de brava. Début 1940, la famille Escobar acquit la quasi-totalité du lieu et y fonda la Finca de Isla Minima. Ce fut le lieu idéal, grâce à la qualité des pâturages, pour l’élevage du taureau et du cheval chartreux. Les maîtres des lieux en firent une ferme modèle. Dans ce décor, nous assistons à un spectacle équestre suivi d'un concert de musique andalouse et de chants andaloux auxquels nous sommes invité à participer.
+
 ![Arènes de Isla Minima - Source : Wikimédia Commons](https://upload.wikimedia.org/wikipedia/commons/5/53/Isla_Minima_Ar%C3%A8nes_8.jpg)
 
 [Arènes de Isla Minima - Source : Wikimédia Commons](https://commons.wikimedia.org/wiki/File:Isla_Minima_Ar%C3%A8nes_8.jpg)
@@ -168,17 +176,22 @@ migrateurs. Nous pouvons imaginer qu'il constitue une étape importante pour ces
 
 [Isla minima - Spectacle équestre - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/andalousie/isla_minima_2.jpg)
 
-Après trois heures de navigation nous atteignons [Isla Minima](https://commons.wikimedia.org/wiki/Isla_M%C3%ADnima_del_Guadalquivir) où la visite d’une [hacienda](https://fr.wikipedia.org/wiki/Hacienda) typique andalouse est prévue. L’Hacienda était à l’origine un ranch de brava. Début 1940, la famille Escobar acquit la quasi-totalité du lieu et y fonda la Finca de Isla Minima. Ce fut le lieu idéal, grâce à la qualité des pâturages, pour l’élevage du taureau et du cheval chartreux. Les maîtres des lieux en firent une ferme modèle. Dans ce décor, nous assistons à un spectacle équestre suivi d'un concert de musique andalouse et de chants andaloux auxquels nous sommes invité à participer.
 
-Au milieu de la nuit, durant notre sommeil, nous arrivons au port de Cadix. C'est à notre réveil que nous nous apercevons ce grand port dimensionné pour accueillir d'immense paquebots à l'exemple du Mardi Gras que nous avons en vis-à-vis.
-#### Cadix
-Arrivée en soirée à Cadix. Découverte avec l’équipe d’animation de Cadix "by night".
+A l'issue de cette visite, nous reprenons notre navigation. Au milieu de la nuit, durant notre sommeil, nous arrivons au port de Cadix. 
+
+## 19/10/2025 - Jour 4 : CADIX - Jerez - Sanlucar - Cadix
+C'est à notre réveil que nous nous apercevons ce grand port dimensionné pour accueillir d'immense paquebots à l'exemple du [Mardi Gras](https://fr.wikipedia.org/wiki/Mardi_Gras_%28paquebot%29) que nous avons en vis-à-vis. A coté de notre Belle de Cadix, ses dimensions sont gigantesques et il est conçu pour accueillir 6500 passagers et 2000 menbres d'équipage. Pour préserver notre intimité, j'ai une nette préférence pour notre bateau.
+
+![Paquebot Mardi Gras - Source : Wikimedia Commons](https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Mardi_Gras_ship_22-12-2020_front_view.jpg/2560px-Mardi_Gras_ship_22-12-2020_front_view.jpg)
+
+[Paquebot Mardi Gras - Source : Wikimedia Commons](https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Mardi_Gras_ship_22-12-2020_front_view.jpg/2560px-Mardi_Gras_ship_22-12-2020_front_view.jpg)
+[Cadix](https://fr.wikipedia.org/wiki/Cadix) est la capitale de la province de Cadix. La vue aérienne ci-dessous donne une première idée de la topographie des lieux :
 
 ![Vue aérienne depuis l'est - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Vista_aerea_bahia_Cadiz.JPG/1280px-Vista_aerea_bahia_Cadiz.JPG)
 
 [Vue aérienne depuis l'est - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Vista_aerea_bahia_Cadiz.JPG/1280px-Vista_aerea_bahia_Cadiz.JPG)
 
-## 19/10/2025 - Jour 4 : CADIX - Jerez - Sanlucar - Cadix
+Notre matinée est consacrée aux visites de Jerez de la Frontera et de Sanlucar de Barrameda. La visite de Cadix se fera dans l'après-midi et en fin de soirée nous reprendrons la navigation vers El Puerto de Santa Maria.
 ### Jerez de la Frontera
 [Jerez de la Frontera](https://fr.wikipedia.org/wiki/Jerez_de_la_Frontera), aussi appelée Xérès en français, est célèbre pour la culture de la vigne. Jerez est héritière d'un riche patrimoine historique, conservé principalement dans le périmètre du centre, classé. Parmi les monuments les plus importants se trouvent l'[ancien hôtel de ville](https://fr.wikipedia.org/wiki/Ancien_h%C3%B4tel_de_ville_de_Jerez_de_la_Frontera), datant du XVIe siècle, et la [cathédrale El Salvador](https://fr.wikipedia.org/wiki/Cath%C3%A9drale_de_Jerez_de_la_Frontera), du [XVIIe siècle](https://fr.wikipedia.org/wiki/XVIIe_si%C3%A8cle), de styles [gothiques](https://fr.wikipedia.org/wiki/Architecture_gothique), [renaissance](https://fr.wikipedia.org/wiki/Architecture_Renaissance) et [baroque](https://fr.wikipedia.org/wiki/Architecture_baroque).
 
@@ -186,7 +199,8 @@ Arrivée en soirée à Cadix. Découverte avec l’équipe d’animation de Cadi
 
 [Catedral de Jerez de la Frontera](https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Catedral_de_Jerez.jpg/1280px-Catedral_de_Jerez.jpg)
 
-[Jerez](https://fr.wikipedia.org/wiki/Jerez_de_la_Frontera) est une commune opulente et animée qui s’est enrichie grâce au commerce du vin. De plus, ses traditions équestres*et le flamenco ont depuis bien longtemps dépassé les frontières. Un tour de ville vous permettra de découvrir les principaux monuments. 
+[Jerez](https://fr.wikipedia.org/wiki/Jerez_de_la_Frontera) est une commune opulente et animée qui s’est enrichie grâce au commerce du vin. De plus, ses traditions équestres et le flamenco ont depuis bien longtemps dépassé les frontières. Un tour de ville vous permet de découvrir les principaux monuments. 
+De l'architecte [Aníbal González Álvarez-Ossorio](https://fr.wikipedia.org/wiki/An%C3%ADbal_Gonz%C3%A1lez_(architecte)), nous admirons l'une de ses oeuvres, le Coq Bleu, en dégustant un café. C'est ce même architecte qui fut l'architecte en chef de l’[Exposition ibéro-américaine de 1929](https://fr.wikipedia.org/wiki/Exposition_ib%C3%A9ro-am%C3%A9ricaine_de_1929).
 
 ![Le Coq Bleu - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Gallo_Azul_Jerez.JPG/800px-Gallo_Azul_Jerez.JPG)
 
@@ -194,11 +208,11 @@ Arrivée en soirée à Cadix. Découverte avec l’équipe d’animation de Cadi
 
 ### Sanlucar de Barrameda
 
-Puis vous visiterez un haras où vous aurez l’occasion d’assister à un spectacle dévoilant tout l'art équestre qui fait la renommée du pays.
-
 ![Centre équestre - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/andalousie/sanlucar_de_barrameda_2.jpg.jpg)
 
 [Centre équestre - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/andalousie/sanlucar_de_barrameda_2.jpg.jpg)
+
+Nous visitons les écuries et nous assistons à un spectacle équestre.
 
 ![Spectacle équestre - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/andalousie/sanlucar_de_barrameda_1.jpg)
 
@@ -222,6 +236,7 @@ Dressée à l’extrémité d’une langue de terre, Cadix s’étend au cœur d
 [Danseuses de Flamenco - Source : Wikimédia Commons](https://upload.wikimedia.org/wikipedia/commons/5/52/FlamencoSevilla.jpg)
 
 Le soir, à bord du bateau, nous assistons à un spectacle de flamenco. Le flamenco (cante flamenco) est un art créé par le peuple gitan et andalou, sur la base d’un folklore populaire issu des diverses cultures qui s’épanouirent au long des siècles en Espagne. Mon opinion sur ce spectacle est défavorable. Mon resenti est : beaucoup de bruits sur la scène, une danseuse qui n'a pas l'allure d'une andalouse, nous sommes loin du cœur de la plus grande des traditions espagnoles vantées par CroisiEurope. Dommage, les deux spectacles équestres vus précédemment, traduisent correctement les traditions espagnoles tandis que ce spectacle de Flamenco décoit. Dans la nuit, nous reprenons la navigation vers El Puerto de Santa Maria.
+
 ## 20/10/2025 - Jour 5 : [EL PUERTO DE SANTA MARIA](https://fr.wikipedia.org/wiki/El_Puerto_de_Santa_Mar%C3%ADa) (2) - 
 
 ![Castillo de San Marcos en El Puerto de Santa María - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Castillo_de_San_Marcos_en_El_Puerto_de_Santa_Mar%C3%ADa_1.JPG/1280px-Castillo_de_San_Marcos_en_El_Puerto_de_Santa_Mar%C3%ADa_1.JPG)
@@ -235,6 +250,8 @@ Le matin, nous visitons à pied une bodega (Osborne). Nous dégustons 3 vins acc
 [Paella - De gauche à droite : André, Jean-Claude et Jacqueline, Gwenola et Régis - Crédit photo : un serveur de la Belle de Cadix](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/andalousie/paella.jpg)
 
 ## 21/10/2025 - Jour 6 : SEVILLE - Grenade - SEVILLE
+Compte tenu du temps de route, trois heures, nous démarrons notre excursion vers [Grenade](https://fr.wikipedia.org/wiki/Grenade_(Espagne)) à sept heures. Nous visiterons l’[Alhambra](https://fr.wikipedia.org/wiki/Alhambra_(Grenade)), le [Generalife](https://fr.wikipedia.org/wiki/G%C3%A9n%C3%A9ralife) et le centre historique.
+
 Bâtie sur trois collines, avec en toile de fond, les cimes altières et enneigées de la Sierra Nevada, Grenade livre dès son arrivée, son plus beau trésor, l’[Alhambra](https://fr.wikipedia.org/wiki/Alhambra_(Grenade)). Dernière ville reconquise par les rois catholiques au XVe siècle, nous sommes transportés dans une atmosphère orientale.
 
 ![Coucher de soleil sur le palais de Charles-Quint](https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Dawn_Charles_V_Palace_Alhambra_Granada_Andalusia_Spain.jpg/1280px-Dawn_Charles_V_Palace_Alhambra_Granada_Andalusia_Spain.jpg)
@@ -246,7 +263,7 @@ Bâtie sur trois collines, avec en toile de fond, les cimes altières et enneig�
 [Vue du Generalife - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Vue_du_generalife.JPG/1280px-Vue_du_generalife.JPG)
 
 
-Compte tenu du temps de route, trois heures, nous démarrons notre excursion vers [Grenade](https://fr.wikipedia.org/wiki/Grenade_(Espagne)) à sept heures. Nous visiterons l’[Alhambra](https://fr.wikipedia.org/wiki/Alhambra_(Grenade)), le [Generalife](https://fr.wikipedia.org/wiki/G%C3%A9n%C3%A9ralife) et le centre historique. Le car nous dépose à proximité de l'entrée de l'[Alhambra](https://fr.wikipedia.org/wiki/Alhambra_(Grenade)) où nous sommes pris en charge par un guide de petite taille qui plait beaucoup à Gwenola. Son discours et simple et efficace, il va droit au but. Il nous fait visiter l'[Alhambra](https://fr.wikipedia.org/wiki/Alhambra_(Grenade)), les jardins et le [Generalife](https://fr.wikipedia.org/wiki/G%C3%A9n%C3%A9ralife). Tout est beau et la promenade des jardins qui relient les deux palais est très agréable. L'alhambra est une ancienne cité [médiévale](https://fr.vikidia.org/wiki/Moyen_%C3%82ge) [fortifiée](https://fr.vikidia.org/wiki/Fortification) de l'[époque musulmane](https://fr.vikidia.org/wiki/Espagne_musulmane) (dynastie nasride, XIIIe - XVe siècles).
+ Le car nous dépose à proximité de l'entrée de l'[Alhambra](https://fr.wikipedia.org/wiki/Alhambra_(Grenade)) où nous sommes pris en charge par un guide de petite taille qui plait beaucoup à Gwenola. Son discours et simple et efficace, il va droit au but. Il nous fait visiter l'[Alhambra](https://fr.wikipedia.org/wiki/Alhambra_(Grenade)), les jardins et le [Generalife](https://fr.wikipedia.org/wiki/G%C3%A9n%C3%A9ralife). Tout est beau et la promenade des jardins qui relient les deux palais est très agréable. L'alhambra est une ancienne cité [médiévale](https://fr.vikidia.org/wiki/Moyen_%C3%82ge) [fortifiée](https://fr.vikidia.org/wiki/Fortification) de l'[époque musulmane](https://fr.vikidia.org/wiki/Espagne_musulmane) (dynastie nasride, XIIIe - XVe siècles).
 
 ![Palais de Charles Quint (Alhambra) - Source : Wikimédia Commons](https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Alhambra_-_Palacio_Carlos_V._-_South.jpg/2560px-Alhambra_-_Palacio_Carlos_V._-_South.jpg)
 
@@ -258,10 +275,6 @@ Compte tenu du temps de route, trois heures, nous démarrons notre excursion ver
 [Cour intérieure du palais de Charles Quint (Alhambra) - Source : Wikimédia Commons](https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Granada_Alhambra_Palacio_Carlos_V_Interior.jpg/1280px-Granada_Alhambra_Palacio_Carlos_V_Interior.jpg)
 
 Après le déjeuner, nous visitons le centre historique et en particulier la [cathédrale](https://fr.wikipedia.org/wiki/Cath%C3%A9drale_de_l%27Incarnation_de_Grenade)
-
-![Cathédrale de l'Incarnation de Grenade - Source : Wikimédia Commons](https://fr.wikipedia.org/wiki/Cath%C3%A9drale_de_l%27Incarnation_de_Grenade#/media/Fichier:Afueras_de_la_Catedral.jpg)
-
-[Cathédrale de l'Incarnation de Grenade - Source : Wikimédia Commons](https://fr.wikipedia.org/wiki/Cath%C3%A9drale_de_l%27Incarnation_de_Grenade#/media/Fichier:Afueras_de_la_Catedral.jpg)
 
 ## 22/10/2025 - Jour 7 : SEVILLE
 [Séville](https://fr.wikipedia.org/wiki/S%C3%A9ville) est une cité phare de l’histoire espagnole qui distille joie et animation dans chacune des rues et places de sa vieille ville. Cœur de l’Andalousie, Séville hérite de son riche passé de nombreux joyaux architecturaux. Après une grâce matinée bien méritée suivie du déjeuner et d'une sieste, nous prenons un taxi, avec Jacqueline et Jean-Claude, pour rejoindre notre groupe au départ de la visite de l’[Alcazar](https://fr.wikipedia.org/wiki/Alcazar_de_S%C3%A9ville). Après une longue attente suivie d'un contrôle de sécurité presque aussi sévère que dans un aéroport, nous entrons dans le prestigieux édifice. C'est un véritable oasis en plein coeur de la ville, il se compose de palais et d’un jardin extraordinaire dans lequel des générations de monarques ont laissé leurs empreintes. 
