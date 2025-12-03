@@ -185,6 +185,7 @@ C'est à notre réveil que nous nous apercevons ce grand port dimensionné pour 
 ![Paquebot Mardi Gras - Source : Wikimedia Commons](https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Mardi_Gras_ship_22-12-2020_front_view.jpg/2560px-Mardi_Gras_ship_22-12-2020_front_view.jpg)
 
 [Paquebot Mardi Gras - Source : Wikimedia Commons](https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Mardi_Gras_ship_22-12-2020_front_view.jpg/2560px-Mardi_Gras_ship_22-12-2020_front_view.jpg)
+
 [Cadix](https://fr.wikipedia.org/wiki/Cadix) est la capitale de la province de Cadix. La vue aérienne ci-dessous donne une première idée de la topographie des lieux :
 
 ![Vue aérienne depuis l'est - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Vista_aerea_bahia_Cadiz.JPG/1280px-Vista_aerea_bahia_Cadiz.JPG)
@@ -300,3 +301,4 @@ Ayant rejoint avec ce mode de transport, Roissy-Pôle, nous nous orientons vers 
 ## 24/10/2025 - Jour 9 : Roissy Charles de Gaulle -> Saint-Molf
 Gwenola reste se reposer dans la chambre tandis que je vais prendre mon petit déjeuner. Dans ce monde hôtelier, au sein d'un complexe aèroportuaire gigantesque où l'ère du numérique domine, l'ambiance est glacante. L'anonymat est roi, nous sommes loin de la convivialité des petits hôtels de province. Après un rapide coup d'oeil, je m'oriente vers une cafétaria. Paradoxalment, l'accueil y est excellent. Deux charmantes femmes qui y sont affairées pour satisfaire la clientèle. Aimablement, l'une des deux femmes m'indique une table pour m'installer. Je me restaure copieusement. Avant de sortir, au buffet, je rassemble sachets de tisane et quelques viennoiseries pour Gwenola, j'en ai plein les mains, la deuxième des deux femmes me remarque et me propose un joli petit sac pour rassembler le tout. Voila, je pense à l'expression bien connue : un peu de douceur dans un monde de brutes. La suite de notre voyage se déroule normalement, Nous retrouvons Marie et ma voiture à la gare de Pornichet. La résultante de cette galère est bien évidemment beaucoup de fatigue.
 ## Conclusion
+La découverte de l'Andalousie en une semaine est un objectif qui semble quelque peu présomptueux. Parler de survol, pour en avoir une overview comme disent les anglais, me paraît plus adapté.
