@@ -6,6 +6,12 @@ Ce voyage aux Pays-Bas avec Gwenola se déroule en 2 séjours distincts :
 
 [Source : Google map - Carte partielle de la province de la Drenthe aux Pays-Bas](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe/carte.png)
 
+* En complément, dans la province voisine de l'[Overijssel](https://fr.wikipedia.org/wiki/Overijssel), a été tourné le film [Reedland](https://en.wikipedia.org/wiki/Reedland), dans le [parc national Weerribben-Wieden](https://fr.wikipedia.org/wiki/Parc_national_Weerribben-Wieden) en voici l'affiche :
+
+![Poster du film Reedland - Source : Wikimedia Commons](https://upload.wikimedia.org/wikipedia/en/7/72/Reedland_poster.jpg)
+
+[Poster du film Reedland - Source : Wikimedia Commons](https://upload.wikimedia.org/wikipedia/en/7/72/Reedland_poster.jpg)
+
 * le second dans la province de la Hollande Méridionnale à Leiden où Hanneke et Han, des amis de Gwenola, habitent.
 ## Trajet de Saint-Molf à Witteveen le 04 juin 2024
 Avec ma voiture, Marie nous dépose en fin de matinée à l'aéroport de Nantes où nous prenons un vol pour Schiphol, l'aéroport d'Amsterdam. À notre arrivée à Schiphol, nous prenons un train en direction de la Drenthe.
