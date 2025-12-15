@@ -1,18 +1,20 @@
 # Voyage aux Pays-Bas du 04 au 14 juin 2024
 Ce voyage aux Pays-Bas avec Gwenola se déroule en 2 séjours distincts :
-* le premier, à Witteveen à trois kilomètres à l'est d'[Orvelte](https://lh5.googleusercontent.com/p/AF1QipMjkmwtOlML7dggoJz80BoVKKLsWuItxnd4V9jq=w408-h306-k-no) sur la carte ci-dessous, dans la province de la Drenthe où Vincent a vécu à l'automne 1883. Ce séjour est la suite de celui que j'ai fait à Assen en décembre 2023 à l'occasion de la très belle exposition "Travel with Vincent" dont le récit est accessible par le lien [Drenthe](https://github.com/AIREL46/SCAO/wiki/atelier_ve_carnet_voyages_2023_drenthe).
+* le **premier**, à Witteveen à trois kilomètres à l'est d'[Orvelte](https://lh5.googleusercontent.com/p/AF1QipMjkmwtOlML7dggoJz80BoVKKLsWuItxnd4V9jq=w408-h306-k-no) sur la carte ci-dessous, dans la province de la Drenthe où Vincent a vécu à l'automne 1883. Ce séjour est la suite de celui que j'ai fait à Assen en décembre 2023 à l'occasion de la très belle exposition "Travel with Vincent" dont le récit est accessible par le lien [Drenthe](https://github.com/AIREL46/SCAO/wiki/atelier_ve_carnet_voyages_2023_drenthe).
 
 ![Source : Google map - Carte partielle de la province de la Drenthe aux Pays-Bas](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe/carte.png)
 
 [Source : Google map - Carte partielle de la province de la Drenthe aux Pays-Bas](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe/carte.png)
 
-* En complément, dans la province voisine de l'[Overijssel](https://fr.wikipedia.org/wiki/Overijssel), a été tourné le film [Reedland](https://en.wikipedia.org/wiki/Reedland), dans le [parc national Weerribben-Wieden](https://fr.wikipedia.org/wiki/Parc_national_Weerribben-Wieden) en voici l'affiche :
+* En **complément**, dans la province voisine de l'[Overijssel](https://fr.wikipedia.org/wiki/Overijssel), a été tourné le film [Reedland](https://en.wikipedia.org/wiki/Reedland), dans le [parc national Weerribben-Wieden](https://fr.wikipedia.org/wiki/Parc_national_Weerribben-Wieden) en voici l'affiche :
 
 ![Poster du film Reedland - Source : Wikimedia Commons](https://upload.wikimedia.org/wikipedia/en/7/72/Reedland_poster.jpg)
 
 [Poster du film Reedland - Source : Wikimedia Commons](https://upload.wikimedia.org/wikipedia/en/7/72/Reedland_poster.jpg)
 
-* le second dans la province de la Hollande Méridionnale à Leiden où Hanneke et Han, des amis de Gwenola, habitent.
+Ce film, je l'ai vu en compagnie de Marie au cinéma Katorza de Nantes le 09 décembre 2025.
+
+* le **second** dans la province de la Hollande Méridionnale à Leiden où Hanneke et Han, des amis de Gwenola, habitent.
 ## Trajet de Saint-Molf à Witteveen le 04 juin 2024
 Avec ma voiture, Marie nous dépose en fin de matinée à l'aéroport de Nantes où nous prenons un vol pour Schiphol, l'aéroport d'Amsterdam. À notre arrivée à Schiphol, nous prenons un train en direction de la Drenthe.
 
