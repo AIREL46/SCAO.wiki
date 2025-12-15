@@ -6,7 +6,7 @@ Ce voyage aux Pays-Bas avec Gwenola se déroule en 2 séjours distincts :
 
 [Source : Google map - Carte partielle de la province de la Drenthe aux Pays-Bas](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/drenthe/carte.png)
 
-* En **complément**, dans la province voisine de l'[Overijssel](https://fr.wikipedia.org/wiki/Overijssel) (Son chef-lieu est [Zwolle](https://fr.wikipedia.org/wiki/Zwolle)), a été tourné le film [Reedland](https://en.wikipedia.org/wiki/Reedland), dans le [parc national Weerribben-Wieden](https://fr.wikipedia.org/wiki/Parc_national_Weerribben-Wieden) en voici l'affiche :
+* En **complément**, dans la province voisine de l'[Overijssel](https://fr.wikipedia.org/wiki/Overijssel) (chef-lieu : [Zwolle](https://fr.wikipedia.org/wiki/Zwolle)), a été tourné le film [Reedland](https://en.wikipedia.org/wiki/Reedland), dans le [parc national Weerribben-Wieden](https://fr.wikipedia.org/wiki/Parc_national_Weerribben-Wieden) en voici l'affiche :
 
 ![Poster du film Reedland - Source : Wikimedia Commons](https://upload.wikimedia.org/wikipedia/en/7/72/Reedland_poster.jpg)
 
