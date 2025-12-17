@@ -87,6 +87,23 @@ L'originalité de la mosquée provient de la fixation du [module contructif](htt
 
 [Cordoue - La mosquée - Module contructif - Source : Extrait de la brochure mise à disposition à la mosquée-cathédrale de Cordoue](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/andalousie/mosquee_cathedrale_2.png)
 
+**Légende du module constructif** :
+
+**[1] :** Colonne
+
+**[2] :** Cimaise
+
+**[3] :** Modillon à copeaux
+
+**[4] :** Pilastre
+
+**[5] :** Arc outrepassé
+
+**[6] :** Voussoir
+
+**[7] :** Arc en plein ceintre
+
+
 ![Cordoue - Mosquée-Cathédrale - Vue sur le maître-autel et le grand retable de la Capilla Mayor](https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Mezquita-catedral_de_C%C3%B3rdoba_interior_11.jpg/500px-Mezquita-catedral_de_C%C3%B3rdoba_interior_11.jpg)
 
 [Cordoue - Mosquée-Cathédrale - Vue sur le maître-autel et le grand retable de la Capilla Mayor](https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Mezquita-catedral_de_C%C3%B3rdoba_interior_11.jpg/500px-Mezquita-catedral_de_C%C3%B3rdoba_interior_11.jpg)
