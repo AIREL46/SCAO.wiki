@@ -18,8 +18,9 @@ Elle est divisée en provinces :
 
 [Carte des provinces d'Andalousie - Source : Wikimédia Commons](https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Provincias_de_Andaluc%C3%ADa.svg/1920px-Provincias_de_Andaluc%C3%ADa.svg.png)
 
+Au nord de la région, l'élément principal du relief est la vallée du [Guadalquivir](https://fr.wikipedia.org/wiki/Guadalquivir), située entre deux chaînes de montagnes, la [sierra Morena](https://fr.wikipedia.org/wiki/Sierra_Morena) au nord et les [cordillères Bétiques](https://fr.wikipedia.org/wiki/Cordill%C3%A8res_B%C3%A9tiques) au sud (dont fait partie la [Sierra Nevada](https://fr.wikipedia.org/wiki/Sierra_Nevada_(Espagne))).
 
-Le parcours du [Guadalquivir](https://fr.wikipedia.org/wiki/Guadalquivir) est représenté sur la carte ci-dessous :
+Le parcours du [Guadalquivir](https://fr.wikipedia.org/wiki/Guadalquivir), long de 657 km, est représenté sur la carte ci-dessous :
 
 ![Parcours du fleuve Guadalquivir - Source : Wikimédia Commons](https://upload.wikimedia.org/wikipedia/commons/5/51/Guadalquivir.png)
 
