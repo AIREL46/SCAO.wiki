@@ -89,7 +89,7 @@ L'originalité de la mosquée provient de la fixation du [module contructif](htt
 
 **Légende du module constructif** :
 
-**[1] :** Colonne
+**[1] :** Colonne (**a** : Base, **b** : Fût, **c** : Chapiteau)
 
 **[2] :** Cimaise
 
@@ -102,6 +102,8 @@ L'originalité de la mosquée provient de la fixation du [module contructif](htt
 **[6] :** Voussoir
 
 **[7] :** Arc en plein ceintre
+
+**Module constructif** : Au travers de l'influence reçue des aqueducs et arcs de triomphe de l'ancienne Rome, l'espace est formé par un ensemble de colonnes sur lesquelles repose un système de double arcatures superposées. Cette solution créative, qui intégre divers éléments architectoniques, est audacieuse et très personnelle, tout en transmettant une grande sensation de transparence, sveltesse et légèreté (extrait de la brochure de la mosquée-cathédrale).
 
 
 ![Cordoue - Mosquée-Cathédrale - Vue sur le maître-autel et le grand retable de la Capilla Mayor](https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Mezquita-catedral_de_C%C3%B3rdoba_interior_11.jpg/500px-Mezquita-catedral_de_C%C3%B3rdoba_interior_11.jpg)
@@ -317,6 +319,12 @@ A l'issue du petit déjeuner, la prestation de CroisiEurope est terminée à l'e
 
 Ayant rejoint avec ce mode de transport, Roissy-Pôle, nous nous orientons vers l'hôtel Ibis où une file d'attente importante nous attend. Après quelques complications, du style trouver le bon ascenseur, bien-sûr, ce n'est pas un hôtel de province, des ascenseurs, il y en a plusieurs! Epuisés, nous trouvons enfin une chambre confortable où nous coucherons sans dîner.
 ## 24/10/2025 - Jour 9 : Roissy Charles de Gaulle -> Saint-Molf
-Gwenola reste se reposer dans la chambre tandis que je vais prendre mon petit déjeuner. Dans ce monde hôtelier, au sein d'un complexe aèroportuaire gigantesque où l'ère du numérique domine, l'ambiance est glacante. L'anonymat est roi, nous sommes loin de la convivialité des petits hôtels de province. Après un rapide coup d'oeil, je m'oriente vers une cafétaria. Paradoxalment, l'accueil y est excellent. Deux charmantes femmes qui y sont affairées pour satisfaire la clientèle. Aimablement, l'une des deux femmes m'indique une table pour m'installer. Je me restaure copieusement. Avant de sortir, au buffet, je rassemble sachets de tisane et quelques viennoiseries pour Gwenola, j'en ai plein les mains, la deuxième des deux femmes me remarque et me propose un joli petit sac pour rassembler le tout. Voila, je pense à l'expression bien connue : un peu de douceur dans un monde de brutes. La suite de notre voyage se déroule normalement, Nous retrouvons Marie et ma voiture à la gare de Pornichet. La résultante de cette galère est bien évidemment beaucoup de fatigue.
+Gwenola reste se reposer dans la chambre tandis que je vais prendre mon petit déjeuner. Dans ce monde hôtelier, au sein d'un complexe aèroportuaire gigantesque où l'ère du numérique domine, l'ambiance est glacante. L'anonymat est roi, nous sommes loin de la convivialité des petits hôtels de province. 
+
+![Aéroport internationnal Charles de Gaulle - Source : Wikimédia Commons](https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/CDG_P1020431.JPG/1280px-CDG_P1020431.JPG)
+
+[Aéroport internationnal Charles de Gaulle - Source : Wikimédia Commons](https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/CDG_P1020431.JPG/1280px-CDG_P1020431.JPG)
+
+Après un rapide coup d'oeil, je m'oriente vers une cafétaria. Paradoxalment, l'accueil y est excellent. Deux charmantes femmes qui y sont affairées pour satisfaire la clientèle. Aimablement, l'une des deux femmes m'indique une table pour m'installer. Je me restaure copieusement. Avant de sortir, au buffet, je rassemble sachets de tisane et quelques viennoiseries pour Gwenola, j'en ai plein les mains, la deuxième des deux femmes me remarque et me propose un joli petit sac pour rassembler le tout. Voila, je pense à l'expression bien connue : un peu de douceur dans un monde de brutes. La suite de notre voyage se déroule normalement, Nous retrouvons Marie et ma voiture à la gare de Pornichet. La résultante de cette galère est bien évidemment beaucoup de fatigue.
 ## Conclusion
-La découverte de l'Andalousie en une semaine est un objectif qui semble quelque peu présomptueux. Parler de survol, pour en avoir une overview comme disent les anglais, me paraît plus adapté. Ce joli pays donne envi d'y retourner selon une organisation moins stressante. Consacrer une semaine à chaque ville d'importance (Cadix, Cordoue, Grenade, Séville) me semble intéressant, sous la forme d'un séjour hôtelier limité à la ville choisie.
+La découverte de l'Andalousie en une semaine est un objectif qui semble quelque peu présomptueux. Parler de survol, pour en avoir une overview comme disent les anglais, me paraît plus adapté. Ce joli pays donne envi d'y retourner avec une organisation moins stressante. Consacrer une semaine à chaque ville d'importance (Cadix, Cordoue, Grenade, Séville) me semble intéressant, sous la forme d'un séjour hôtelier limité à la ville choisie.
