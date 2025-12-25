@@ -12,7 +12,7 @@ Johannes Vermeer, Diane et ses compagnes, vers 1653-1656, [La Haye](https://fr.w
 La robe est verte, un symbole de purification se dégage de part le lavement des pieds de Diane.
 
 ## Le christ chez Marthe et Marie
-![Le christ chez Marthe et marie](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Johannes_Vermeer_-_Christ_in_the_House_of_Martha_and_Mary_-_NG_1670_-_National_Galleries_of_Scotland.jpg/640px-Johannes_Vermeer_-_Christ_in_the_House_of_Martha_and_Mary_-_NG_1670_-_National_Galleries_of_Scotland.jpg)
+![Le christ chez Marthe et Marie](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Johannes_Vermeer_-_Christ_in_the_House_of_Martha_and_Mary_-_NG_1670_-_National_Galleries_of_Scotland.jpg/640px-Johannes_Vermeer_-_Christ_in_the_House_of_Martha_and_Mary_-_NG_1670_-_National_Galleries_of_Scotland.jpg)
 
 [Le Christ dans la maison de Marthe et Marie](https://fr.wikipedia.org/wiki/Le_Christ_dans_la_maison_de_Marthe_et_Marie), vers 1654-1656, [Édimbourg](https://fr.wikipedia.org/wiki/%C3%89dimbourg), [Galerie nationale d'Écosse](https://fr.wikipedia.org/wiki/Galerie_nationale_d%27%C3%89cosse)
 
