@@ -8,3 +8,5 @@ Trois artistes :
 * [Jota Monbaça](https://pt.wikipedia.org/wiki/Jota_Momba%C3%A7a)
 
 * [Ohan Breiding](https://www.ohanbreiding.com/)
+
+### [Récit suivant](https://github.com/AIREL46/SCAO/wiki/atelier_ve_carnet_voyages_2023_drenthe)
