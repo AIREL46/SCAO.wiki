@@ -15,3 +15,4 @@ Arrivé à Auvers-sur-Oise le 20 mai 1890, Vincent van Gogh y décède le 29 jui
 Cette exposition est la première consacrée aux œuvres produites par Vincent van Gogh (1853-1890) durant les deux derniers mois de sa vie, à Auvers-sur-Oise, près de Paris. En deux mois, le peintre a produit 74 tableaux et 33 dessins, parmi lesquels des œuvres iconiques : Le Docteur Paul Gachet, l’Eglise d’Auvers-sur-Oise ou encore Champ de blé aux corbeaux.
 
 
+### [Récit suivant](https://github.com/AIREL46/SCAO/wiki/atelier_vd_carnet_voyages_2023_la_paroisse)
