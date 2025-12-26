@@ -132,4 +132,4 @@ Concert de jazz 3 - Crédit photo : Régis Leruste
 
     Musée des Beaux Arts de Tournai - Crédit photo : [Wikimedia Commons](https://commons.wikimedia.org/w/index.php?search=musee+des+beaux+arts+Tournai&title=Special:MediaSearch&go=Go&type=image)
 ### De Mons à Luxembourg puis retour à St Molf
-[Voir le détail de ce troisième séjour](https://github.com/AIREL46/SCAO/wiki/atelier_v2_carnet_voyages_2023_luxembourg)
+### [Récit suivant : (troisième séjour)](https://github.com/AIREL46/SCAO/wiki/atelier_v2_carnet_voyages_2023_luxembourg)
