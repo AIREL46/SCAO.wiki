@@ -114,3 +114,5 @@ Accédez, téléchargez puis jouez les fichiers son .mp3 suivants :
 * [6-Etincelle de feu](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/divali/6-etincelle-de-feu.mp3)
 
 * [7-Sama du Kafiristan](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/divali/7-sama-du-kafiristan.mp3)
+
+### [Récit suivant](https://github.com/AIREL46/SCAO/wiki/atelier_vi_carnet_voyages_2024_joaquim_sorolla)
