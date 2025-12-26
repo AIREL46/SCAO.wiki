@@ -65,3 +65,5 @@ Dès le lever, un remue-ménage se met en place, il est rythmé par le bruit des
 Alain hissé en tête de mat - Crédit photo : [Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/croisiere/alain.JPG)
 
 Dans la foulée, une bonne douche récompense nos travaux. J’en profite ensuite pour faire la connaissance du peintre Barazer. Artiste local, dans sa galerie, il peint et expose ses œuvres. L’endroit est également dédié aux spectacles musicaux. Une de ses œuvres de grand format décore le restaurant où nous mangeons avant de repartir en covoiturage vers [La Turballe](https://fr.wikipedia.org/wiki/La_Turballe). Au préalable, le transbordement des bagages a été assuré à l’aide de grandes brouettes mises à la disposition des plaisanciers.
+
+### [Récit suivant](https://github.com/AIREL46/SCAO/wiki/atelier_v8_carnet_voyages_2023_douarnenez)
