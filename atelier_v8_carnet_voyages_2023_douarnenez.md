@@ -8,3 +8,5 @@ Au petit déjeuner [Marie](http://marie.loisonleruste.free.fr/Marie_Loison-Lerus
 
 ## Mercredi 02 août 2023
 Au petit déjeuner, je tente d'inciter Raphaël et Corentin à prolonger leur effort au bridge. Par deux fois je relance le même sujet de conversation, la première fois en présence d'Arnaud et la seconde fois en présence de Marie. Je les invite à consultater le site Internet de la [Fédération française de bridge](https://www.ffbridge.fr/) pour trouver facilement des clubs de bridge sur Versailles. De plus, je leur indique que la fédération a mis en place des cours selon une méthode pédagogique très adaptée. Je constate dans les deux situations une montée de boucliers immédiate. Les enfants ont déjà un emploi du temps très chargé, ce supplément d'activité ne semble pas possible. Aujourd'hui la météo est médiocre, je préfère repartir tôt. Je vais sur le port pour acheter un sandwhiche à la boulangerie et dans foulée, je retrouve Annick au café de L'Yser. Je rentre sur Saint-Molf en surveillant la consommation de la voiture sur ses batteries de traction.
+
+### [Récit suivant](https://github.com/AIREL46/SCAO/wiki/atelier_v9_carnet_voyages_2023_pont_aven)
