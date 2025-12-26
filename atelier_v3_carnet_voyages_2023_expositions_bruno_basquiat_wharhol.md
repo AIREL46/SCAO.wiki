@@ -48,3 +48,4 @@ Je quitte l'appartement de Micheline suffisament tôt pour me permettre de prend
 
 ![Bar du café Gaité et son serveur](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/bruno_basquiat_warhol/cafe_gaite.JPG)
 
+### [Récit suivant](https://github.com/AIREL46/SCAO/wiki/atelier_v3a_carnet_voyages_2023_conference_vermeer)
