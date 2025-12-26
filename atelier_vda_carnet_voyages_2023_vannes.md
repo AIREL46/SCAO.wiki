@@ -23,3 +23,5 @@ Sur le chemin du retour, nous faisons une halte au manoir de Bonnervo, propriét
 ![Manoir de Bonnervo](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/vannes/manoir_bonnervo.jpg)
 
 [Manoir de Bonnervo - Photo prise par Marie Surel](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/vannes/manoir_bonnervo.jpg)
+
+### [Récit suivant](https://github.com/AIREL46/SCAO/wiki/atelier_vdb_carnet_voyages_2023_nantes)
