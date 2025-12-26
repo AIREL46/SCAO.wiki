@@ -341,3 +341,4 @@ Je suis accueilli par un Van Gogh déguisé en père Noël dessiné à même la 
 ## 28 décembre 2023
 
 
+### [Récit suivant](https://github.com/AIREL46/SCAO/wiki/atelier_vg_carnet_voyages_2024_ukraine)
