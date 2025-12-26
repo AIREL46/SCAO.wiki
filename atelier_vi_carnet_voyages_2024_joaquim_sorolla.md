@@ -218,3 +218,5 @@ Elle porte un manteau noir avec un col de fourrure, derrière elle, les sommets 
 [Source : WikiArt.org - Joaquim Sorolla (1863-1923) - Maria peignant au Pardo (1907) - Collection privée](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/saint_nazaire/sorolla_maria_peignant_au_pardo.jpg)
 
 Maria est convalescence, sa santé s'améliore, le parasol est ici représenté dans son entièreté, sur ses genoux, est posé la boîte de couleurs, nous sommes à la sortie de l'hiver 1906-1907, elle marche sur les traces de son père. Elle ne deviendra pas peintre professionnel, toutefois, elle épousera un peintre et mettra au monde une fille qui le deviendra.
+
+### [Récit suivant](https://github.com/AIREL46/SCAO/wiki/atelier_vj_carnet_voyages_2024_frans_hals)
