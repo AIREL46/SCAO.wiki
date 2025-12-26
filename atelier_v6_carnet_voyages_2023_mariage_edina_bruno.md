@@ -29,3 +29,4 @@ Maisons-Laffitte -> Munich -> Vienne -> Budapest -> Zagreb -> Zadar -> Split -> 
 ## Photos
 [Photos](https://9jcuk.r.a.d.sendibm1.com/mk/cl/f/sh/1f8JIKXwHGYoxC5Bgm6mXsGbrB/iQH8movAm0-l)
 
+### [Récit suivant](https://github.com/AIREL46/SCAO/wiki/atelier_v7_carnet_voyages_2023_croisiere_masculine)
