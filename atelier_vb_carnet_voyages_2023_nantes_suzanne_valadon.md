@@ -13,3 +13,5 @@ Nous participons à l'exposition [Suzanne Valadon (1865 - 1938)](https://fr.wiki
 ![Maurice Utrillo (son fils)](https://upload.wikimedia.org/wikipedia/commons/1/10/Maurice_Utrillo%2C_par_Suzanne_Valadon.jpg)
 
 [Portrait de [Maurice Utrillo (son fils)](https://fr.wikipedia.org/wiki/Maurice_Utrillo) (1921), huile sur toile, [Paris](https://fr.wikipedia.org/wiki/Paris), [musée de Montmartre](https://fr.wikipedia.org/wiki/Mus%C3%A9e_de_Montmartre).]
+
+### [Récit suivant](https://github.com/AIREL46/SCAO/wiki/atelier_vc_carnet_voyages_2023_la_baule_VVG)
