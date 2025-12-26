@@ -9,3 +9,6 @@ Quelques semaines plus tard, je séjourne chez Caroline, ma belle soeur et grand
 ![Source : Wikipédia - Vincent Van Gogh (1853-1890) d'après Jean-François Millet- Les bêcheurs (1880) - Arthothèque de Mons](https://upload.wikimedia.org/wikipedia/commons/6/69/Les_b%C3%AAcheurs%2C_Vincent_Van_Gogh.jpg)
 
 [Source : Wikipédia - Vincent Van Gogh (1853-1890) d'après Jean-François Millet- Les bêcheurs (1880) - Arthothèque de Mons](https://upload.wikimedia.org/wikipedia/commons/6/69/Les_b%C3%AAcheurs%2C_Vincent_Van_Gogh.jpg)
+
+### [Récit suivant](https://github.com/AIREL46/SCAO/wiki/atelier_v0b_carnet_voyages_2020%E2%80%9021_arles)
+
