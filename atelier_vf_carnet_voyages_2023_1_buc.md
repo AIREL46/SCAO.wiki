@@ -13,3 +13,5 @@ je suis accueilli par Marie, ma belle-fille et leur deux enfants Raphaël et Cor
 Une version en format pdf, des deux arbres généalogiques, est accessible, par les deux liens [Raphaël](https://github.com/AIREL46/SCAO/blob/master/atelier_e/genealogie/arbres/raphael.pdf) et [Corentin](https://github.com/AIREL46/SCAO/blob/master/atelier_e/genealogie/arbres/corentin.pdf).
 ## 25 décembre 2023
 Le déjeuner de Noël se déroule en présence de Martine mon ex-épouse et de la même assemblée que pour le réveillon. Martine est atteinte de la [Maladie_d'Alzheimer](https://fr.wikipedia.org/wiki/Maladie_d%27Alzheimer) qui s'est délarée il y a environ 5 ans. Elle, qui avait une excellente mémoire, souffre aujourd'hui de la perte de la mémoire immédiate. Elle vit dans le passé des années 1970/1990. Elle pense ses parents toujours en vie et son père toujours au travail. Elle ne me reconnait pas vraiment et ne sait plus son age.
+
+### [Récit suivant](https://github.com/AIREL46/SCAO/wiki/atelier_vf_carnet_voyages_2023_2_auvers)
