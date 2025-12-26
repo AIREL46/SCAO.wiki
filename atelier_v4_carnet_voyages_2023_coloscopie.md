@@ -18,3 +18,4 @@ Après avoir obtenu un très bref compte-rendu du Dr Holtzscherer : tout s’es
 
 En souvenir, des problèmes de polypes des deux précédentes coloscopies, j’en déduis que je suis comme le bon vin qui bonifie en vieillissant !
 
+### [Récit suivant](https://github.com/AIREL46/SCAO/wiki/atelier_v5_carnet_voyages_2023_paris_amsterdam_dublin)
