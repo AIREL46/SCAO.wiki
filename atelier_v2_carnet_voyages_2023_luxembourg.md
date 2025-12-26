@@ -57,3 +57,4 @@ Voila, ce fut un séjour éclair, l'objectif initial n'a pas été atteint, par 
 
 Treize mois plus tard, je rencontre lors d'une [cure ayurvédique à Divali](https://github.com/AIREL46/SCAO/wiki/atelier_vh_carnet_voyages_2024_divali), Marcel et Éva, couple très sympathique, qui habitent Luxembourg Ville.
 
+### [Récit suivant](https://github.com/AIREL46/SCAO/wiki/atelier_v3_carnet_voyages_2023_expositions_bruno_basquiat_wharhol)
