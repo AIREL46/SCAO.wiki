@@ -20,4 +20,4 @@ Stéphane-Vincent est mon neveu, il est le fils aîné de mon frère aîné Sté
 * [Arbre généalogique ascendant en éventail de Stéphane-Vincent](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/paris_auvers/photos-pour_stephane/arbre_genealogique_stephane_vincent.pdf)
 * [Arbre généalogique descendant de Stéphane-Armand](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/paris_auvers/photos-pour_stephane/arbre_genealogique_stephane_armand.pdf)
 
-
+### [Récit suivant](https://github.com/AIREL46/SCAO/wiki/atelier_vb_carnet_voyages_2023_nantes_suzanne_valadon)
