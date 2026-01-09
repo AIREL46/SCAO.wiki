@@ -42,7 +42,9 @@ Cette esquise est réalisée à partir des fichiers suivants :
 
 [Crédit photo : Régis Leruste - Shield du MKR wifi 1010 - Version filaire](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-filaire/shield_mkr_wifi_1010.JPG)
 
-#### Tests du circuit nu :
+#### Tests du shield MKR wifi 1010
+Je connecte la plateforme MKR wifi 1010 montée sur le shield. C'est là que je m'aperçois d'une erreur concernant l'orientation de la plateforme. Pour fonctionner correctement, elle nécessite une rotation de 180°. cette erreur devra être corrigée, par contre, les tests peuvent continuer en montant correctement la plateforme.
+
 ##### Tests des leds :
 * Appliquer 3.3V en D5 → Allumage de la diode D1 verte → OK
 * Appliquer 3.3V en D6 → Allumage de la diode D4 jaune → OK
@@ -68,10 +70,25 @@ Cette esquise est réalisée à partir des fichiers suivants :
 * Appliquer 3.3V 
 * mesurer la tension sur A0 → 1.649 V (pour une valeur théorique de 1.65 V)
 * mesurer la tension sur le 3 de J1. → 3.291 V (pour une valeur théorique de 3.3 V).
+* tester la mesure de température à l'aide du programme de test ?.ino téléveré dans le MKr wifi 1010, le résultat est OK.
+##### Test du speaker
+* téléverser le programme [test_speaker.ino](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-wifi/test_speaker/test_speaker.ino). Résultat : le speaker fonctionne correctement.
+#### Nouvelle commande Atexa
+* le schéma électrique reste identique :
+
+![Schéma électrique du shield MKR wifi 1010 en version filaire - Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-filaire/e-p-filaire.png)
+
+[Schéma électrique du shield MKR wifi 1010 en version filaire - Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-filaire/e-p-filaire.png)
+
+* l'esquisse (schéma mécanique) est modifié pour indiquer la position de la pin AREF par rapport au shield MKR wifi 1010
+
+![Esquisse du shield MKR wifi 1010 en version filaire - Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/Ping/LibreCAD/MKR1010-shield.png)
+
+[Esquisse du shield MKR wifi 1010 en version filaire - Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/Ping/LibreCAD/MKR1010-shield.png)
+
 ### Assemblage de la e-poignée filaire
 
 ![Assemblage de la e-poignée filaire - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-filaire/e-p-filaire.JPG)
 
 [Assemblage de la e-poignée filaire - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-filaire/e-p-filaire.JPG)
 
-Avant de tester l'assemblage, je fais la [Mise à niveau d'Ubuntu de la 20.04 LTS la 24.04 LTS](https://archive.fablabo.net/wiki/Atelier_logiciel#Mise_.C3.A0_niveau_d.27Ubuntu_de_la_version_20.04_LTS_.C3.A0_la_version_24.04_LTS) ainsi que l'installation des logiciels dont l'Arduino IDE sur l'ordinateur de l'atelier salon. Ensuite, je connecte la plateforme MKR wifi 1010 montée sur le shield. C'est là que je m'aperçois d'une erreur de ma part concernant l'orientation de la plateforme. Pour fonctionner correctement, elle nécessite une rotation de 180°. cette erreur devra être corrigée, par contre, les tests peuvent continuer en montant correctement la plateforme. L'étape suivante est le test du [thermomètre digital D18B20](https://arduino-france.site/ds18b20-arduino/). Avant d'effectuer le test, il convient de consulter [capture de la température](https://github.com/AIREL46/SCAO/wiki/Prototypage-de-la-e-poign%C3%A9e-433MHZ-V2#a-capture-de-la-temp%C3%A9rature-thermom%C3%A8tres-digitaux).
