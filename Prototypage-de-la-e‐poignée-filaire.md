@@ -86,6 +86,18 @@ Je connecte la plateforme MKR wifi 1010 montée sur le shield. C'est là que je 
 
 [Esquisse du shield MKR wifi 1010 en version filaire - Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/Ping/LibreCAD/MKR1010-shield.png)
 
+* la nomenclature reste inchangée :
+
+![Nomenclature du shield MKR wifi 1010 en version filaire - Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-filaire/nono_shield_mkr_wifi_1010_filaire.png)
+
+[Nomenclature du shield MKR wifi 1010 en version filaire - Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-filaire/nono_shield_mkr_wifi_1010_filaire.png)
+
+* l'implantation TOP fournie par Atexa :
+
+![Implantation TOP du shield MKR wifi 1010 en version filaire - Atexa électronique](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-filaire/implantation_TOP.png)
+
+[Implantation TOP du shield MKR wifi 1010 en version filaire - Atexa électronique](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-filaire/implantation_TOP.png)
+
 ### Assemblage de la e-poignée filaire
 
 ![Assemblage de la e-poignée filaire - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-filaire/e-p-filaire.JPG)
