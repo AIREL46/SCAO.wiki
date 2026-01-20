@@ -97,6 +97,13 @@ Je connecte la plateforme MKR wifi 1010 montée sur le shield. C'est là que je 
 ![Implantation TOP du shield MKR wifi 1010 en version filaire - Atexa électronique](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-filaire/implantation_TOP.png)
 
 [Implantation TOP du shield MKR wifi 1010 en version filaire - Atexa électronique](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-filaire/implantation_TOP.png)
+#### Nouvelle commande LNA
+##### Emboîtement des 4 plots du logo dans les 4 cylindres du top
+La problématique est l'ajustement des différents rayons afin d'obtenir un assemblage correct. Le représentation ci-dessous met en évidence ces différents rayons :
+
+![Emboîtement du plot dans le cylindre - Régis Leruste - Openscad](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/willy/plot_cylindre.png)
+
+[Emboîtement du plot dans le cylindre - Régis Leruste - Openscad](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/willy/plot_cylindre.png)
 
 ### Assemblage de la e-poignée filaire
 
