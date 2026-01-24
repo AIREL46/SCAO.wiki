@@ -106,9 +106,12 @@ La problématique est l'ajustement des différents rayons afin d'obtenir un asse
 [Emboîtement du plot dans le cylindre - Régis Leruste - Openscad](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/willy/plot_cylindre.png)
 ##### Fichiers .stl communiqués à LNA :
 * fichier de la jupe : [SCAO/Ping/openscad/willy/jupe_wifi.stl](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/willy/jupe_wifi.stl), un fichier.png permet la visualisation de ce fichier :
+
 ![La jupe - Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/willy/jupe_wifi.png)
 
-* fichier du top : [](), un fichier.png permet la visualisation de ce fichier :
+[La jupe - Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/willy/jupe_wifi.png)
+
+* fichier du top : [Le top - Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/willy/top.stl), un fichier.png permet la visualisation de ce fichier :
 
 ![Le top - Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/willy/top.png)
 
@@ -119,6 +122,7 @@ La problématique est l'ajustement des différents rayons afin d'obtenir un asse
 ![Le logo - Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/willy/logo.png)
 
 [Le logo - Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/willy/logo.png)
+
 ![L'entretoise - Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/willy/ent_R.png)
 
 * fichier de l'entretoise : [SCAO/Ping/openscad/willy/ent_R.stl](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/willy/ent_R.stl), un fichier.png permet la visualisation de ce fichier :
