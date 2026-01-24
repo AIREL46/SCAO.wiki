@@ -104,6 +104,15 @@ La problématique est l'ajustement des différents rayons afin d'obtenir un asse
 ![Emboîtement du plot dans le cylindre - Régis Leruste - Openscad](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/willy/plot_cylindre.png)
 
 [Emboîtement du plot dans le cylindre - Régis Leruste - Openscad](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/willy/plot_cylindre.png)
+##### La couleur et les quantités:
+La couleur est le rouge groseille pour toutes les pièces, les exeptions :
+* les 4 plots du top
+* l'intérieur des cylindres verticaux de la jupe
+* les entretoises.
+La composition **RVB** du rouge groseille est : **207,10,29**.
+Les quantités sont :
+* unitaires pour la jupe, le top et le logo
+* huit pour les entretoises.
 ##### Fichiers .stl communiqués à LNA :
 * fichier de la jupe : [SCAO/Ping/openscad/willy/jupe_wifi.stl](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/willy/jupe_wifi.stl), un fichier.png permet la visualisation de ce fichier :
 
