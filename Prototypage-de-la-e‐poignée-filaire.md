@@ -119,11 +119,9 @@ La problématique est l'ajustement des différents rayons afin d'obtenir un asse
 
 * fichier du logo : [SCAO/Ping/openscad/willy/Logo.stl](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/willy/Logo.stl), un fichier.png permet la visualisation de ce fichier :
 
-![Le logo - Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/willy/logo.png)
+![Le logo - Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/willy/Logo.png)
 
-[Le logo - Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/willy/logo.png)
-
-![L'entretoise - Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/willy/ent_R.png)
+[Le logo - Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/willy/Logo.png)
 
 * fichier de l'entretoise : [SCAO/Ping/openscad/willy/ent_R.stl](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/willy/ent_R.stl), un fichier.png permet la visualisation de ce fichier :
 
