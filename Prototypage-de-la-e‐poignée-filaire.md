@@ -121,7 +121,7 @@ La problématique est l'ajustement des différents rayons afin d'obtenir un asse
 [Le logo - Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/willy/logo.png)
 ![L'entretoise - Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/willy/ent_R.png)
 
-* fichier de l'entrtoise : [SCAO/Ping/openscad/willy/ent_R.stl](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/willy/ent_R.stl)
+* fichier de l'entretoise : [SCAO/Ping/openscad/willy/ent_R.stl](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/willy/ent_R.stl), un fichier.png permet la visualisation de ce fichier :
 
 ![L'entretoise - Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/willy/ent_R.png)
 
