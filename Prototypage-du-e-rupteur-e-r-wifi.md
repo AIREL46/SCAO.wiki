@@ -134,7 +134,7 @@ Accessible localement avec la commande :
 [Liaison filaire](https://github.com/AIREL46/SCAO/blob/master/kicad/e-r-wifi/e-r-wifi-lf/e-r-wifi-lf.pro)
 Accessible localement avec la commande :
 
-<code>kicad SCAO/blob/master/kicad/e-r-wifi/e-r-wifi-lf/e-r-wifi-lf.pro</code>
+<code>kicad SCAO/kicad/e-r-wifi/e-r-wifi-lf/e-r-wifi-lf.pro</code>
 * interface P230V selon le schéma 
 ![Interface P230V](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-r-wifi/interface_P230V.png)
 
