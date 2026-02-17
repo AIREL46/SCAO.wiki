@@ -109,11 +109,9 @@ La couleur proposée est le rouge groseille pour toutes les pièces, les exeptio
 * les 4 plots du top
 * l'intérieur des cylindres verticaux de la jupe
 * les entretoises.
-La composition **RVB** du rouge groseille est : **207,10,29**.
+* La composition **RVB** du rouge groseille est : **207,10,29**.
 Suite aux échanges avec LNA, le rouge groseille n'est pas retenu et il est remplacé par le **rouge brillant** correspondant au **RAL 3024**, voir le [nuancier RAL](https://www.toutes-les-couleurs.com/nuancier-ral.php).
-Les quantités sont :
-* unitaires pour la jupe, le top et le logo
-* huit pour les entretoises.
+* Les quantités sont : unitaires pour la jupe, le top et le logo, huit pour les entretoises.
 ##### Fichiers .stl communiqués à LNA :
 * fichier de la jupe : [SCAO/Ping/openscad/willy/jupe_wifi.stl](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/willy/jupe_wifi.stl), un fichier.png permet la visualisation de ce fichier :
 
