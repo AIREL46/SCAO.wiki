@@ -124,21 +124,3 @@ Un chargeur 5 Volts connecté sur la même ligne que la table de cuisson fournit
 Un essai de connection directe de la sortie 3.3V du e-rupteur (Arduino Uno) a montré que le MKR wifi 1010 n'accepté pas la connection d'une deuxième source d'alimentation. Pour régler ce problème, un optocoupleur assure l'isolation galvanique.
 ![Interface P230V](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-r-wifi/interface_P230V.png)
 
-# Regroupement sur un CI unique des fonctions suivantes :
-* carte commande relais selon le projet kicad
-[Carte commande relais Celduc](https://github.com/AIREL46/SCAO/blob/master/kicad/e-r-wifi/e-r-wifi.pro)
-Accessible localement avec la commande :
-
-<code>kicad SCAO/kicad/e-r-wifi/e-r-wifi.pro</code>
-* liaison filaire
-[Liaison filaire](https://github.com/AIREL46/SCAO/blob/master/kicad/e-r-wifi/e-r-wifi-lf/e-r-wifi-lf.pro)
-Accessible localement avec la commande :
-
-<code>kicad SCAO/kicad/e-r-wifi/e-r-wifi-lf/e-r-wifi-lf.pro</code>
-* interface P230V selon le schéma 
-![Interface P230V](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-r-wifi/interface_P230V.png)
-
-[Interface P230V](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-r-wifi/interface_P230V.png)
-
-* mesure de courant
-
