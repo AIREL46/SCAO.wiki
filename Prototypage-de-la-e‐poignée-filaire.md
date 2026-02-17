@@ -105,11 +105,12 @@ La problématique est l'ajustement des différents rayons afin d'obtenir un asse
 
 [Emboîtement du plot dans le cylindre - Régis Leruste - Openscad](https://github.com/AIREL46/SCAO/blob/master/Ping/openscad/willy/plot_cylindre.png)
 ##### La couleur et les quantités:
-La couleur est le rouge groseille pour toutes les pièces, les exeptions :
+La couleur proposée est le rouge groseille pour toutes les pièces, les exeptions :
 * les 4 plots du top
 * l'intérieur des cylindres verticaux de la jupe
 * les entretoises.
 La composition **RVB** du rouge groseille est : **207,10,29**.
+Suite aux échanges avec LNA, le rouge groseille n'est pas retenu et il est remplacé par le **rouge brillant** correspondant au **RAL 3024**, voir le [nuancier RAL](https://www.toutes-les-couleurs.com/nuancier-ral.php).
 Les quantités sont :
 * unitaires pour la jupe, le top et le logo
 * huit pour les entretoises.
