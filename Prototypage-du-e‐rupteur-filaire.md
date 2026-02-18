@@ -5,8 +5,16 @@ Dans le cadre du projet d'invention du Système de Cuisson Intelligente (SCI), l
 Il reprend les éléments constitutifs de l'[e-r-wifi](https://github.com/AIREL46/SCAO/wiki/Prototypage-du-e-rupteur-e-r-wifi)
 ## Plan d'actions :
 * Intégration dans le coffret électronique Transrack l'ensemble des sous-ensembles constituants sur : la platine, la face avant, à l'arrière du coffret.
-
-# Regroupement sur un CI unique des fonctions suivantes :
+## Coffret Transrack
+### Face avant :
+* 4 leds : verte pour 230V, verte pour le 230V secouru (230VS), orange pour la Dich, rouge pour failure.
+* 1 bouton poussoir pour le Reset.
+* une embase USB traversanteen magasin.
+* une embase Ethernet traversante : TRU COMPONENTS - [Conrad 2388661 - 62](https://www.conrad.fr/fr/p/tru-components-tc-9554644-embase-femelle-rj45-a-montage-sur-panneau-d-forme-6-femelle-droit-nombre-de-poles-8p8c-noir-2388661.html?experience=b2c&qwer=Cj0KCQiA49XMBhDRARIsAOOKJHYUKqEAbFq09C1sLhXqh4KswVne5mN1sfxwgJpv73M5IgKugqPkTVMaAih1EALw_wcB&utm_source=google&utm_medium=cpc&utm_campaign=SH+-+FR+-+Performance+max+-+High&utm_id=17690685297&gad_source=1&gad_campaignid=22006254941&gclid=Cj0KCQiA49XMBhDRARIsAOOKJHYUKqEAbFq09C1sLhXqh4KswVne5mN1sfxwgJpv73M5IgKugqPkTVMaAih1EALw_wcB)
+* un interrupteur double pour 230V et 230VS en magasin.
+* 1 câble Ethernet 30 cm : [Conrad 1916907 - 62](https://www.conrad.fr/fr/p/lindy-47730-rj45-cable-reseau-cable-patch-cat-6-s-ftp-0-30-m-rouge-1-pc-s-1916907.html)
+### Face arrière
+### Regroupement sur un CI unique des fonctions suivantes :
 * carte commande relais selon le projet kicad
 [Carte commande relais Celduc](https://github.com/AIREL46/SCAO/blob/master/kicad/e-r-wifi/e-r-wifi.pro)
 Accessible localement avec la commande :
