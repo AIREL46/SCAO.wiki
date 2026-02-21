@@ -2,7 +2,7 @@
 ## Objet
 Dans le cadre du projet d'invention du Système de Cuisson Intelligente (SCI), l'objet du prototypage du e-rupteur filaire est la finalisation du prototype (2025).
 ## Constitution
-Il reprend les éléments constitutifs de l'[e-r-wifi](https://github.com/AIREL46/SCAO/wiki/Prototypage-du-e-rupteur-e-r-wifi)
+Il reprend les éléments constitutifs de l'[e-r-wifi](https://github.com/AIREL46/SCAO/wiki/Prototypage-du-e-rupteur-e-r-wifi) ainsi que ceux [Dossier-de-modification-de-la-e-p-wifi](https://github.com/AIREL46/SCAO/wiki/Dossier-de-modification-de-la-e-p-wifi)
 ## Plan d'actions :
 * Intégration dans le coffret électronique Transrack l'ensemble des sous-ensembles constituants sur : la platine, la face avant, à l'arrière du coffret.
 ## Coffret Transrack
@@ -30,5 +30,5 @@ Accessible localement avec la commande :
 
 [Interface P230V](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-r-wifi/interface_P230V.png)
 
-* mesure de courant
+* mesure de courant à l'aide du module [Phidgets 1122](https://www.phidgets.com/?tier=3&catid=3&pcid=14&prodid=93), il est alimenté par une tension de 5V (+ fil rouge, - fil noir), il délivre (fil blanc) une tension itc (intensité table cuisson) proportionnelle au courant traversé dans les deux foyers rayonnants de la table de cuisson. itc est appliqué sur l'entrée A5 du microcontrôleur MKR wifi 1010 qui effectue une conversion analogique-digitale.
 
