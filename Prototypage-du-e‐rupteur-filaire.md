@@ -31,4 +31,5 @@ Accessible localement avec la commande :
 [Interface P230V](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-r-wifi/interface_P230V.png)
 
 * mesure de courant à l'aide du module [Phidgets 1122](https://www.phidgets.com/?tier=3&catid=3&pcid=14&prodid=93), il est alimenté par une tension de 5V (+ fil rouge, - fil noir), il délivre (fil blanc) une tension itc (intensité table cuisson) proportionnelle au courant traversé dans les deux foyers rayonnants de la table de cuisson. itc est appliqué sur l'entrée A5 du microcontrôleur MKR wifi 1010 qui effectue une conversion analogique-digitale.
+Le [Mechanical drawing](https://www.phidgets.com/productfiles/1122/1122_0/Documentation/1122_0_Mechanical.pdf).
 
