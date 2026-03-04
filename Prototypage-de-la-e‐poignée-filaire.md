@@ -169,7 +169,7 @@ k_sleep.h</code>
 <code>e-p-wifi.arduino.samd.mkrwifi1010.bin
 e-p-wifi.arduino.samd.mkrwifi1010.elf</code>
 
-**Tutoriel : **
+**Tutoriel :**
 
 <code>tutoriel.txt</code>
 
