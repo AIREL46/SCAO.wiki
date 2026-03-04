@@ -164,7 +164,7 @@ i_reg_temp.h
 j_visu_ech.h
 k_sleep.h</code>
 
-**Fichiers .bin et elf**
+**Fichiers .bin et elf :**
 
 <code>e-p-wifi.arduino.samd.mkrwifi1010.bin
 e-p-wifi.arduino.samd.mkrwifi1010.elf</code>
