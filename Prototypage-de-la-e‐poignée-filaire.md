@@ -146,7 +146,7 @@ Suite aux échanges avec LNA, le rouge groseille n'est pas retenu et il est remp
 #### Ensemble des fichiers et sous-répertoires du répertoire SCAO/Arduino/e-p-wifi
 **Programme principal : <code>e-p-wifi.ino</code>**
 
-**Librairies locales : **
+**Librairies locales :**
 
 <code>1_communs.h
 1_def_mat.h
