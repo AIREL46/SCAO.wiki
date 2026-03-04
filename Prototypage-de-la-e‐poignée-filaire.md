@@ -144,9 +144,10 @@ Suite aux échanges avec LNA, le rouge groseille n'est pas retenu et il est remp
 [Assemblage de la e-poignée filaire - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-filaire/e-p-filaire.JPG)
 ### Adaptation du logiciel e-p-wifi.ino
 #### Ensemble des fichiers et sous-répertoires du répertoire SCAO/Arduino/e-p-wifi
-Programme principal : <code>e-p-wifi.ino</code>
+**Programme principal : <code>e-p-wifi.ino</code>**
 
-Librairies locales : 
+**Librairies locales : **
+
 <code>1_communs.h
 1_def_mat.h
 a_ihm.h
@@ -163,27 +164,31 @@ i_reg_temp.h
 j_visu_ech.h
 k_sleep.h</code>
 
-Fichiers .bin et elf
-e-p-wifi.arduino.samd.mkrwifi1010.bin
-e-p-wifi.arduino.samd.mkrwifi1010.elf
+**Fichiers .bin et elf**
 
-Tutoriel : 
-tutoriel.txt
+<code>e-p-wifi.arduino.samd.mkrwifi1010.bin
+e-p-wifi.arduino.samd.mkrwifi1010.elf</code>
 
-Autres fichiers :
-b_speaker.pdf
+**Tutoriel : **
+
+<code>tutoriel.txt</code>
+
+**Autres fichiers :**
+
+<code>b_speaker.pdf
 b_speaker.png
 isp.png
 e-p-wifi.csv
 e-p-wifi.ods
 isp.JPG
-stsp.odt
+stsp.odt</code>
 
-Répertoires :
-dia
+**Répertoires :**
+
+<code>dia
 flash_from_SD
 test_led
 test_speaker
-test_temp
+test_temp</code>
 
 
