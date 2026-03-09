@@ -142,8 +142,9 @@ Suite aux échanges avec LNA, le rouge groseille n'est pas retenu et il est remp
 ![Assemblage de la e-poignée filaire - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-filaire/e-p-filaire.JPG)
 
 [Assemblage de la e-poignée filaire - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-filaire/e-p-filaire.JPG)
-### Adaptation du logiciel e-p-wifi.ino
-#### Ensemble des fichiers et sous-répertoires du répertoire SCAO/Arduino/e-p-wifi
+### Etat des lieux du logiciel e-p-wifi.ino et de ses fichiers associés
+Ensemble des fichiers et sous-répertoires du répertoire SCAO/Arduino/e-p-wifi :
+
 **Programme principal : <code>e-p-wifi.ino</code>**
 
 **Librairies locales :**
@@ -191,4 +192,8 @@ test_led
 test_speaker
 test_temp</code>
 
-
+### Création du logiciel e-p-wifi.ino et de ses fichiers associés
+Les étapes de cette création sont :
+* Création d'un nouveau répertoire : <code>SCAO/Arduino/e-p-filaire</code>
+* Dans ce répertoire, copier le contenu : <code>SCAO/Arduino/e-p-wifi</code>
+* Supprimer les fichiers inutiles.
