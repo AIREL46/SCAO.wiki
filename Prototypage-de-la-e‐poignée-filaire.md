@@ -11,9 +11,9 @@ Elle reprend les éléments constitutifs du [Dossier de modification de la e-p-w
 La réalisation est confiée à Atexa Electronique atexa@wanadoo.fr, le dossier qui accompagne est constitué de : 
 #### Le schéma électrique ci-dessous :
 
-![Schéma electrique du shield mkr_wifi_1010](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-filaire/e-p-wifi.png)
+![Schéma électrique du shield mkr_wifi_1010 - version filaire](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-filaire/e-p-filaire.png)
 
-[schema_electrique_shield_mkr_wifi_1010.png](SCAO/kicad/e-p-filaire/schema_electrique_shield_mkr_wifi_1010.png)
+[Schéma électrique du shield mkr_wifi_1010 - version filaire](https://github.com/AIREL46/SCAO/blob/master/kicad/e-p-filaire/e-p-filaire.png)
 
 #### Une esquisse du CI qui indique ses dimensions ainsi que l'implantation des principaux composants :
 
