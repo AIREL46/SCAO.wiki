@@ -198,7 +198,17 @@ Les étapes de cette création sont :
 * Dans ce répertoire, copier le contenu : <code>SCAO/Arduino/e-p-wifi</code>
 * Supprimer les fichiers inutiles
 * Modification des fichiers.
-#### Enchainement des modules logiciels
+#### Organisation des logiciels Arduino
+![Organisation des logiciels Arduino](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-filaire/dia/organisation_arduino_files.png)
+
+[Organisation des logiciels Arduino](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-filaire/dia/organisation_arduino_files.png)
+
+#### Organisation des logiciels SCI
+![Organisation des logiciels SCI](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-filaire/dia/organisation_logiciel_sci.png)
+
+[Organisation des logiciels SCI](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-filaire/dia/organisation_logiciel_sci.png)
+
+#### Enchainement des modules logiciels e-p-filaire
 ![Enchainement des modules logiciels](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-filaire/dia/modules_logiciel.png)
 
 [Enchainement des modules logiciels](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-filaire/dia/modules_logiciel.png)
