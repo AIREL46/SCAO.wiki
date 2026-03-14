@@ -196,4 +196,9 @@ test_temp</code>
 Les étapes de cette création sont :
 * Création d'un nouveau répertoire : <code>SCAO/Arduino/e-p-filaire</code>
 * Dans ce répertoire, copier le contenu : <code>SCAO/Arduino/e-p-wifi</code>
-* Supprimer les fichiers inutiles.
+* Supprimer les fichiers inutiles
+* Modification des fichiers.
+#### Enchainement des modules logiciels
+![Enchainement des modules logiciels](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-filaire/dia/modules_logiciel.tiff)
+
+[Enchainement des modules logiciels](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-filaire/dia/modules_logiciel.tiff)
