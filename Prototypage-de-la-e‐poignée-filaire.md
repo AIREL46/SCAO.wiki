@@ -199,6 +199,6 @@ Les étapes de cette création sont :
 * Supprimer les fichiers inutiles
 * Modification des fichiers.
 #### Enchainement des modules logiciels
-![Enchainement des modules logiciels](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-filaire/dia/modules_logiciel.tiff)
+![Enchainement des modules logiciels](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-filaire/dia/modules_logiciel.png)
 
-[Enchainement des modules logiciels](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-filaire/dia/modules_logiciel.tiff)
+[Enchainement des modules logiciels](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-filaire/dia/modules_logiciel.png)
