@@ -193,6 +193,11 @@ test_speaker
 test_temp</code>
 
 ### Création du logiciel e-p-wifi.ino et de ses fichiers associés
+
+![Synoptique du SCI filaire](https://github.com/AIREL46/SCAO/blob/master/wiki/sci_filaire.png)
+
+[Synoptique du SCI filaire](https://github.com/AIREL46/SCAO/blob/master/wiki/sci_filaire.png)
+
 Les étapes de cette création sont :
 * Création d'un nouveau répertoire : <code>SCAO/Arduino/e-p-filaire</code>
 * Dans ce répertoire, copier le contenu : <code>SCAO/Arduino/e-p-wifi</code>
