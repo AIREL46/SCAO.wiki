@@ -203,6 +203,14 @@ Les étapes de cette création sont :
 * Dans ce répertoire, copier le contenu : <code>SCAO/Arduino/e-p-wifi</code>
 * Supprimer les fichiers inutiles
 * Modification des fichiers.
+
+L'organisation du logiciel du SCI résidant après téléversement dans le microcontrôleur MKR wifi 1010 de la e-poignée en version filaire repose sur ****plusieurs piliers****. ****Le premier**** est celui liée à une bonne pratique de programmation, quand les programmes deviennent longs et que des parties de programmes sont utilisables dans différents programmes, est de mettre les définitions, fonctions, modules dans des fichiers séparés et les appeler avec l'ordre <code>#include</code>. Le mécanisme est bien connu pour les librairies Arduino, qui sont dans une zone mémoire réservée. ****Le second**** est celui lié à la structure en cinq parties des programmes :
+1. 1. Introduction
+Initialisation des paramêtres
+Fonction spécifique
+Setup
+Loop
+et connue du compilateur.
 #### Organisation des logiciels Arduino
 ![Organisation des logiciels Arduino](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-filaire/dia/organisation_arduino_files.png)
 
