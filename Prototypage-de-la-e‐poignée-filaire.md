@@ -192,7 +192,7 @@ test_led
 test_speaker
 test_temp</code>
 
-### Création du logiciel e-p-wifi.ino et de ses fichiers associés
+### Création du logiciel e-p-filaire.ino et de ses fichiers associés
 
 ![Synoptique du SCI filaire](https://github.com/AIREL46/SCAO/blob/master/wiki/sci_filaire.png)
 
@@ -204,12 +204,12 @@ Les étapes de cette création sont :
 * Supprimer les fichiers inutiles
 * Modification des fichiers.
 
-L'organisation du logiciel du SCI résidant après téléversement dans le microcontrôleur MKR wifi 1010 de la e-poignée en version filaire repose sur ****plusieurs piliers****. ****Le premier**** est celui liée à une bonne pratique de programmation, quand les programmes deviennent longs et que des parties de programmes sont utilisables dans différents programmes, est de mettre les définitions, fonctions, modules dans des fichiers séparés et les appeler avec l'ordre <code>#include</code>. Le mécanisme est bien connu pour les librairies Arduino, qui sont dans une zone mémoire réservée et connue du compilateur. ****Le second**** est celui lié à la structure en cinq parties des programmes intitulées :
-* 1 Introduction qui comporte uniquement un texte de présentation du programme, de son auteur et de ses droits.
-* 2 Initialisation des paramêtres qui comme son nom l'indique initialize les différents paramêtres nécessaires au programme, il s'agit d'une série d'instructions exécutées une seule fois.
-* 3 Fonctions spécifiques qui comme son nom l'indique correspond à des fonctions spécifiques contenant une séries d'instructions exécutées à chaque fois que la fonction est appellée.
-* 4 Setup qui comporte une série d'instructions exécutées une seule fois.
-* 5 Loop qui comporte une série d'instructions exécutées à chaque itération (30 secondes pour le SCI).
+L'organisation du logiciel du SCI repose sur ****deux principes****. ****Le premier**** est une bonne pratique de programmation, quand les programmes deviennent longs et que des parties de programmes sont utilisables dans différents programmes, est de mettre les définitions, fonctions, modules dans des fichiers séparés et les appeler avec l'ordre <code>#include</code>. Le mécanisme est bien connu pour les librairies Arduino, qui sont dans une zone mémoire réservée et connue du compilateur.On parlera alors de programme principal, e-p-filaire.ino, et de plusieurs programmes élémentaires (ou fonctions élémentaires, ou librairies locales, ou modules logiciels) qui ont pour extension .h. ****Le second**** est la décomposition en cinq parties de ces deux catégories de programmes intitulées :
+* **1 Introduction** qui comporte uniquement un texte de présentation du programme. Cette introduction est précédée par la citation de son auteur et de ses droits.
+* **2 Initialisation** des paramêtres qui comme son nom l'indique initialize les différents paramêtres nécessaires au programme, il s'agit d'une série d'instructions exécutées une seule fois.
+* 3 **Fonctions spécifiques** qui comme son nom l'indique correspond à des fonctions spécifiques contenant une séries d'instructions exécutées à chaque fois que la fonction est appellée. N.B. : les fonctions spécifiques peuvent être inclues dans le programme principal quand elles sont courtes où dans d'autres fichiers comme expliqué ci-dessus.
+* 4 **Setup** qui comporte une série d'instructions exécutées une seule fois.
+* 5 **Loop** qui comporte une série d'instructions exécutées à chaque itération (30 secondes pour le SCI).
 
 #### Organisation des logiciels Arduino
 ![Organisation des logiciels Arduino](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-filaire/dia/organisation_arduino_files.png)
