@@ -204,22 +204,24 @@ Les étapes de cette création sont :
 * Supprimer les fichiers inutiles
 * Modification des fichiers.
 
-L'organisation du logiciel du SCI repose sur ****deux principes****. ****Le premier**** est une bonne pratique de programmation, quand les programmes deviennent longs et que des parties de programmes sont utilisables dans différents programmes, est de mettre les définitions, fonctions, modules dans des fichiers séparés et les appeler avec l'ordre <code>#include</code>. Le mécanisme est bien connu pour les librairies Arduino, qui sont dans une zone mémoire réservée et connue du compilateur. Dans notre cas, on parlera alors de programme principal, e-p-filaire.ino, et de plusieurs programmes élémentaires (ou fonctions élémentaires, ou librairies locales, ou modules logiciels) qui ont pour extension .h. ****Le second**** est la décomposition en cinq parties de ces deux catégories de programmes intitulées :
+L'organisation du logiciel du SCI repose sur ****trois principes****. ****Le premier**** est une bonne pratique de programmation, quand les programmes deviennent longs et que des parties de programmes sont utilisables dans différents programmes, est de mettre les définitions, fonctions, modules dans des fichiers séparés et les appeler avec l'ordre <code>#include</code>. Le mécanisme est bien connu pour les librairies Arduino, qui sont dans une zone mémoire réservée et connue du compilateur. Dans notre cas, on parlera alors de programme principal, e-p-filaire.ino, et de plusieurs programmes élémentaires (ou fonctions élémentaires, ou librairies locales, ou modules logiciels) qui ont pour extension .h (voir le diagramme d'organisation des logiciels Arduino). ****Le second**** est l'édition en cinq parties de ces deux catégories de programmes intitulées (voir :
 * **1 Introduction** qui comporte uniquement un texte de présentation du programme. Cette introduction est précédée par la citation de son auteur et de ses droits.
 * **2 Initialisation** des paramêtres qui comme son nom l'indique initialize les différents paramêtres nécessaires au programme, il s'agit d'une série d'instructions exécutées une seule fois.
 * **3 Fonctions spécifiques** qui comme son nom l'indique correspond à des fonctions spécifiques contenant une séries d'instructions exécutées à chaque fois que la fonction est appellée. N.B. : les fonctions spécifiques peuvent être inclues dans le programme principal quand elles sont courtes où dans d'autres fichiers comme expliqué ci-dessus.
 * **4 Setup** qui comporte une série d'instructions exécutées une seule fois.
 * **5 Loop** qui comporte une série d'instructions exécutées à chaque itération (30 secondes pour le SCI).
 
+**Le troisième** est spécifique de ce projet et consiste en l'enchaînement des modules logiciels
+
 #### Organisation des logiciels Arduino
 ![Organisation des logiciels Arduino](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-filaire/dia/organisation_arduino_files.png)
 
 [Organisation des logiciels Arduino](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-filaire/dia/organisation_arduino_files.png)
 
-#### Organisation des logiciels SCI
-![Organisation des logiciels SCI](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-filaire/dia/organisation_logiciel_sci.png)
+#### Edition des logiciels Arduino
+![Edition des logiciels Arduino](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-filaire/dia/organisation_logiciel_sci.png)
 
-[Organisation des logiciels SCI](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-filaire/dia/organisation_logiciel_sci.png)
+[Edition des logiciels Arduino](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-filaire/dia/organisation_logiciel_sci.png)
 
 #### Enchainement des modules logiciels e-p-filaire
 ![Enchainement des modules logiciels](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-filaire/dia/modules_logiciel.png)
