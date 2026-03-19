@@ -211,7 +211,7 @@ L'organisation du logiciel du SCI repose sur ****trois principes****. ****Le pre
 * **4 Setup** qui comporte une série d'instructions exécutées une seule fois.
 * **5 Loop** qui comporte une série d'instructions exécutées à chaque itération (30 secondes pour le SCI).
 
-**Le troisième** est spécifique de ce projet et consiste en l'enchaînement des modules logiciels
+**Le troisième** est spécifique de ce projet et consiste en l'enchaînement des modules logiciels de l'<code>e-p-filaire.ino</code>.
 
 #### Organisation des logiciels Arduino
 ![Organisation des logiciels Arduino](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-filaire/dia/organisation_arduino_files.png)
