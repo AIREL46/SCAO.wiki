@@ -219,7 +219,7 @@ L'organisation du logiciel du SCI repose sur ****trois principes****. ****Le pre
 [Organisation des logiciels Arduino](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-filaire/dia/organisation_arduino_files.png)
 
 #### Edition des logiciels Arduino
-![Edition des logiciels Arduino](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-filaire/dia/organisation_logiciel_sci.png)
+![Edition des logiciels Arduino](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-filaire/dia/edition_logiciel_arduino.png)
 
 [Edition des logiciels Arduino](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-filaire/dia/organisation_logiciel_sci.png)
 
