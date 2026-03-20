@@ -25,7 +25,13 @@ Ce voyage l'invite à un changement de thèmes et de style : à son retour en Es
 [Source : https://arthive.com/es - Joaquim Sorolla (1863-1923) - L'Enterrement du Christ - Tableau détruit par l'artiste](https://arthive.com/res/media/img/orig/work/683/317993.webp)
 
 
-En 1888, il épouse Clotilde et ils partent en Italie, à [Assise](https://fr.wikipedia.org/wiki/Assise_(Italie)). Sa bourse arrive à échéance. Il faut qu'il vende ses tableaux pour faire vivre sa famille. Clotilde devient l'un de ses sujets et elle l'aide à résoudre ses problèmes. De retour en Espagne, ils lancent sa carrière en parallèle de leur vie familiale. En 1890, Maria, leur première fille née. En 1892, c'est la naissance de leur fils Joaquim qui prend le même prénom que son père. En peinture, la famille devient le sujet favori.
+En 1888, il épouse Clotilde et ils partent en Italie, à [Assise](https://fr.wikipedia.org/wiki/Assise_(Italie)). Sa bourse arrive à échéance. Il faut qu'il vende ses tableaux pour faire vivre sa famille. Clotilde devient l'un de ses sujets et elle l'aide à résoudre ses problèmes. De retour en Espagne, ils lancent sa carrière en parallèle de leur vie familiale.
+
+![Joaquim Sorolla (1863-1923) - Clotilde García del Castillo, son épouse (1910) - Musée Sorolla, Madrid](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Joaqu%C3%ADn_Sorolla_y_Bastida_-_Clotilde_in_evening_dress_-_Google_Art_Project.jpg/960px-Joaqu%C3%ADn_Sorolla_y_Bastida_-_Clotilde_in_evening_dress_-_Google_Art_Project.jpg)
+
+[Joaquim Sorolla (1863-1923) - Clotilde García del Castillo, son épouse (1910) - Musée Sorolla, Madrid](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Joaqu%C3%ADn_Sorolla_y_Bastida_-_Clotilde_in_evening_dress_-_Google_Art_Project.jpg/960px-Joaqu%C3%ADn_Sorolla_y_Bastida_-_Clotilde_in_evening_dress_-_Google_Art_Project.jpg)
+
+En 1890, Maria, leur première fille née. En 1892, c'est la naissance de leur fils Joaquim qui prend le même prénom que son père. En peinture, la famille devient le sujet favori.
 
 ![Source : Wikipédia - Joaquim Sorolla (1863-1923) - Vente des melons (1890) - Malaga, musée Carmen Thyssen](https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Vendiendo_melones_%281890%29%2C_por_Joaqu%C3%ADn_Sorolla_y_Bastida.jpg/1280px-Vendiendo_melones_%281890%29%2C_por_Joaqu%C3%ADn_Sorolla_y_Bastida.jpg)
 
