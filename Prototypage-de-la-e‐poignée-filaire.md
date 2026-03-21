@@ -228,7 +228,9 @@ L'organisation du logiciel du SCI repose sur ****trois principes****. ****Le pre
 
 [Enchainement des modules logiciels](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-filaire/dia/modules_logiciel.png)
 ##### e-p-filaire.ino
-Lien d'accès au fichier : [e-p-filaire.ino](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-filaire/e-p-filaire.ino)
+Lien d'accès Github au fichier : [e-p-filaire.ino](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-filaire/e-p-filaire.ino)
+
+Lien d'accès local au fichier : <code>SCAO/Arduino/e-p-filaire/e-p-filaire.ino<code>
 ##### 1_communs.h
 Lien d'accès au fichier : [1_communs.h](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-filaire/1_communs.h)
 ##### 1_def_mat.h
