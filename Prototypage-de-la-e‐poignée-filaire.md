@@ -232,34 +232,60 @@ Lien d'accès Github au fichier : [e-p-filaire.ino](https://github.com/AIREL46/S
 
 Lien d'accès local au fichier : <code>SCAO/Arduino/e-p-filaire/e-p-filaire.ino</code>
 ##### 1_communs.h
-Lien d'accès au fichier : [1_communs.h](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-filaire/1_communs.h)
+Lien d'accès Github au fichier : [1_communs.h](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-filaire/1_communs.h)
 
 Lien d'accès local au fichier : <code>SCAO/Arduino/e-p-filaire/1_communs.h</code>
 ##### 1_def_mat.h
 Lien d'accès Github au fichier : [1_def_mat.h](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-filaire/1_def_mat.h)
+
+Lien d'accès local au fichier : <code>SCAO/Arduino/e-p-filaire/1_def_mat.h</code>
 ##### a_ihm.h
-Lien d'accès au fichier : [a_ihm.h](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-filaire/a_ihm.h)
+Lien d'accès Github au fichier : [a_ihm.h](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-filaire/a_ihm.h)
+
+Lien d'accès local au fichier : <code>SCAO/Arduino/e-p-filaire/a_ihm.h</code>
 ##### arduino_secrets.h
-Lien d'accès au fichier : [arduino_secrets.h](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-filaire/arduino_secrets.h)
+Lien d'accès Github au fichier : [arduino_secrets.h](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-filaire/arduino_secrets.h)
+
+Lien d'accès local au fichier : <code>SCAO/Arduino/e-p-filaire/arduino_secrets.h</code>
 ##### b_speaker.h
-Lien d'accès au fichier : [b_speaker.h](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-filaire/b_speaker.h)
+Lien d'accès Github au fichier : [b_speaker.h](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-filaire/b_speaker.h)
+
+Lien d'accès local au fichier : <code>SCAO/Arduino/e-p-filaire/b_speaker.h</code>
 ##### c_acq_temp.h
-Lien d'accès au fichier : [c_acq_temp.h](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-filaire/c_acq_temp.h)
+Lien d'accès Github au fichier : [c_acq_temp.h](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-filaire/c_acq_temp.h)
+
+Lien d'accès local au fichier : <code>SCAO/Arduino/e-p-filaire/c_acq_temp.h</code>
 ##### d_mes_tensions.h
-Lien d'accès au fichier : [d_mes_tensions.h](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-filaire/d_mes_tensions.h)
+Lien d'accès Github au fichier : [d_mes_tensions.h](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-filaire/d_mes_tensions.h)
+
+Lien d'accès local au fichier : <code>SCAO/Arduino/e-p-filaire/d_mes_tensions.h</code>
 ##### e_bite.h
-Lien d'accès au fichier : [e_bite.h](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-filaire/e_bite.h)
+Lien d'accès Github au fichier : [e_bite.h](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-filaire/e_bite.h)
+
+Lien d'accès local au fichier : <code>SCAO/Arduino/e-p-filaire/e_bite.h</code>
 ##### f_communication.h
-Lien d'accès au fichier : [f_communication.h](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-filaire/f_communication.h)
-##### 
-Lien d'accès au fichier : [](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-filaire/)
+Lien d'accès Github au fichier : [f_communication.h](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-filaire/f_communication.h)
+
+Lien d'accès local au fichier : <code>SCAO/Arduino/e-p-filaire/f_communication.h</code>
+
 ##### g_horo_chrono.h
-Lien d'accès au fichier : [g_horo_chrono.h](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-filaire/g_horo_chrono.h)
+Lien d'accès Github au fichier : [g_horo_chrono.h](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-filaire/g_horo_chrono.h)
+
+Lien d'accès local au fichier : <code>SCAO/Arduino/e-p-filaire/g_horo_chrono.h</code>
+
 ##### h_bilan_eng.h
-Lien d'accès au fichier : [h_bilan_eng.h](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-filaire/h_bilan_eng.h)
+Lien d'accès Github au fichier : [h_bilan_eng.h](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-filaire/h_bilan_eng.h)
+
+Lien d'accès local au fichier : <code>SCAO/Arduino/e-p-filaire/h_bilan_eng.h</code>
 ##### i_reg_temp.h
-Lien d'accès au fichier : [i_reg_temp.h](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-filaire/i_reg_temp.h)
+Lien d'accès Github au fichier : [i_reg_temp.h](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-filaire/i_reg_temp.h)
+
+Lien d'accès local au fichier : <code>SCAO/Arduino/e-p-filaire/i_reg_temp.h</code>
 ##### j_visu_ech.h
-Lien d'accès au fichier : [j_visu_ech.h](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-filaire/j_visu_ech.h)
+Lien d'accès Github au fichier : [j_visu_ech.h](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-filaire/j_visu_ech.h)
+
+Lien d'accès local au fichier : <code>SCAO/Arduino/e-p-filaire/j_visu_ech.h</code>
 ##### k_sleep.h
-Lien d'accès au fichier : [k_sleep.h](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-filaire/k_sleep.h)
+Lien d'accès Github au fichier : [k_sleep.h](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-filaire/k_sleep.h)
+
+Lien d'accès local au fichier : <code>SCAO/Arduino/e-p-filaire/k_sleep.h</code>
