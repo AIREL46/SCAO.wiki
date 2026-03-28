@@ -243,10 +243,6 @@ Lien d'accès local au fichier : <code>SCAO/Arduino/e-p-filaire/1_def_mat.h</cod
 Lien d'accès Github au fichier : [a_ihm.h](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-filaire/a_ihm.h)
 
 Lien d'accès local au fichier : <code>SCAO/Arduino/e-p-filaire/a_ihm.h</code>
-##### arduino_secrets.h
-Lien d'accès Github au fichier : [arduino_secrets.h](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-filaire/arduino_secrets.h)
-
-Lien d'accès local au fichier : <code>SCAO/Arduino/e-p-filaire/arduino_secrets.h</code>
 ##### b_speaker.h
 Lien d'accès Github au fichier : [b_speaker.h](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-filaire/b_speaker.h)
 
