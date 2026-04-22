@@ -285,3 +285,14 @@ Lien d'accès local au fichier : <code>SCAO/Arduino/e-p-filaire/j_visu_ech.h</co
 Lien d'accès Github au fichier : [k_sleep.h](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-filaire/k_sleep.h)
 
 Lien d'accès local au fichier : <code>SCAO/Arduino/e-p-filaire/k_sleep.h</code>
+
+#### Organigramme de programmation
+Un [Organigramme de programmation](https://fr.wikipedia.org/wiki/Organigramme_de_programmation) (parfois appelé algorigramme, logigramme ou plus rarement ordinogramme) est une représentation graphique normalisée de l'enchaînement des opérations et des décisions effectuées par un [programme d'ordinateur](https://fr.wikipedia.org/wiki/Programme_informatique).
+
+[Définition Wikipédia d'algorithme](https://fr.wikipedia.org/wiki/Algorithme)
+
+[Cours sur l'algorithmie](https://www.mytopschool.net/mysti2d/activites/polynesie2/ETT/C043/23/algo/index.html?Cours.html)
+
+{Définition Wikipédia de ISO 5807](https://fr.wikipedia.org/wiki/ISO_5807)
+
+[Logiciel Algobox](https://www.useworkspace.dk/en/docs/getting-started/introduction)
