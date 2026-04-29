@@ -296,3 +296,43 @@ Un [Organigramme de programmation](https://fr.wikipedia.org/wiki/Organigramme_de
 {Définition Wikipédia de ISO 5807](https://fr.wikipedia.org/wiki/ISO_5807)
 
 [Logiciel Algobox](https://www.useworkspace.dk/en/docs/getting-started/introduction)
+#### Migration
+Il est d'usage de séparer prototype (déclaration) et implémentation (définition) de classe dans deux fichiers : la déclaration se fait dans un **fichier header** (dont l'extension est **.h**) alors que la définition se fait dans un **fichier source** (d'extension : **cpp**). 
+Cette migration passe par une réorganisation des fichiers. Les fichiers de type header de l'ancienne version garde uniquement la déclaration et un nouveau fichier .cpp est créé dans lequel est inclus l'implémentation.
+Dans l'exemple du fichier e-p-filaire.ino, la fonction IHM est incluse par l'instruction : 
+
+<code>**#include "a_ihm.h"**</code>
+
+Dans le fichier a_ihm.h, la :
+
+<code>#ifndef A_IHM_H
+#define A_IHM_H
+#include <Arduino.h>
+extern float Gabarit1[];
+extern float Gabarit2[];
+extern float Gabarit3[];
+extern float Gabarit4[];
+extern float Gabarit5[];
+extern float Gabarit6[];
+extern float Gabarit7[];
+extern float Gabarit8[];
+extern float Gabarit9[];
+extern int p;//période
+extern float G;//Gain
+extern float I;//Intensité
+extern float Tu;//Température d'utilisation
+extern double Tm;//Temps de montée
+extern int Tau;//Tau
+extern float Vc;//Vitesse de consigne
+extern float A_c;//Accélération de consigne
+extern int ta;//temps d'anticipation
+extern long DC1;//Création de la variable Durée de Chauffe (DC1)
+extern long DC2;//Création de la variable Durée de Cuisson (DC2)
+extern bool FC1;//Création de la variable Fin de Chauffe (FC1)
+extern bool FC2;//variable Fin de Cuisson (FC2)
+extern int Gabarit;//variable Gabarit
+void visu_DC_G();
+void cli_4leds();
+void saisie();
+void setup_a ();
+#endif</code>
