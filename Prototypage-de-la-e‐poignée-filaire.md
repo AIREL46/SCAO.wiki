@@ -234,7 +234,7 @@ Lien d'accès local au fichier : <code>SCAO/Arduino/e-p-filaire/e-p-filaire.ino<
 ##### communs.h
 Lien d'accès Github au fichier : [communs.h](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-filaire/communs.h)
 
-Lien d'accès local au fichier : <code>SCAO/Arduino/e-p-filaire/1_communs.h</code>
+Lien d'accès local au fichier : <code>SCAO/Arduino/e-p-filaire/communs.h</code>
 ##### def_mat.h
 Lien d'accès Github au fichier : [def_mat.h](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-filaire/def_mat.h)
 
