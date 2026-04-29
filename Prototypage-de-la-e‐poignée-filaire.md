@@ -303,38 +303,18 @@ Dans l'exemple du fichier e-p-filaire.ino, la fonction IHM est incluse par l'ins
 
 <code>**#include "a_ihm.h"**</code>
 
-Dans le fichier a_ihm.h, le code est encadré par les instructions, au début : <code>#ifndef A_IHM_H, #define A_IHM_H, #include <Arduino.h> et se termine par #endif</code>. A l'intérieur, les variables sont déclarées par <code>extern</code> et ne sont pas définies. Les fonctions sont déclarées et ne sont pas implémentées.
+Dans le fichier a_ihm.h, le code est encadré par les instructions, au début : <code>#ifndef A_IHM_H, #define A_IHM_H, #include <Arduino.h> et se termine par #endif</code>. A l'intérieur, les variables sont déclarées par <code>extern</code> et ne sont pas définies. Les fonctions sont déclarées et ne sont pas implémentées. L'extrait du fichier a_ihm.h illustre cette explication :
 
 ![Extrait du fichier a_ihm.h](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-filaire/a_ihm.png)
 [Extrait du fichier a_ihm.h](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-filaire/a_ihm.png)
-<code>#ifndef A_IHM_H
-#define A_IHM_H
-#include <Arduino.h>
-extern float Gabarit1[];
-extern float Gabarit2[];
-extern float Gabarit3[];
-extern float Gabarit4[];
-extern float Gabarit5[];
-extern float Gabarit6[];
-extern float Gabarit7[];
-extern float Gabarit8[];
-extern float Gabarit9[];
-extern int p;//période
-extern float G;//Gain
-extern float I;//Intensité
-extern float Tu;//Température d'utilisation
-extern double Tm;//Temps de montée
-extern int Tau;//Tau
-extern float Vc;//Vitesse de consigne
-extern float A_c;//Accélération de consigne
-extern int ta;//temps d'anticipation
-extern long DC1;//Création de la variable Durée de Chauffe (DC1)
-extern long DC2;//Création de la variable Durée de Cuisson (DC2)
-extern bool FC1;//Création de la variable Fin de Chauffe (FC1)
-extern bool FC2;//variable Fin de Cuisson (FC2)
-extern int Gabarit;//variable Gabarit
-void visu_DC_G();
-void cli_4leds();
-void saisie();
-void setup_a ();
-#endif</code>
+
+Dans le fichier a_ihm.cpp, le code commence par trois instructions : #include <Arduino.h>, #include "a_ihm.h", #include "def_mat.h" et continu par l'implémentation des fonctions. L'extrait du fichier a_ihm.h illustre cette explication :
+
+![Extrait du fichier a_ihm.cpp](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-filaire/a_ihm_cpp_1.png)
+
+[Extrait du fichier a_ihm.cpp](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-filaire/a_ihm_cpp_1.png)
+
+![Extrait du fichier a_ihm.cpp](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-filaire/a_ihm_cpp_2.png)
+
+[Extrait du fichier a_ihm.cpp](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-filaire/a_ihm_cpp_2.png)
+
