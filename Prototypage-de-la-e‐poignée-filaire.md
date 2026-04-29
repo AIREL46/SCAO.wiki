@@ -305,6 +305,8 @@ Dans l'exemple du fichier e-p-filaire.ino, la fonction IHM est incluse par l'ins
 
 Dans le fichier a_ihm.h, le code est encadré par les instructions, au début : <code>#ifndef A_IHM_H, #define A_IHM_H, #include <Arduino.h> et se termine par #endif</code>. A l'intérieur, les variables sont déclarées par <code>extern</code> et ne sont pas définies. Les fonctions sont déclarées et ne sont pas implémentées.
 
+![Extrait du fichier a_ihm.h](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-filaire/a_ihm.png)
+[Extrait du fichier a_ihm.h](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-filaire/a_ihm.png)
 <code>#ifndef A_IHM_H
 #define A_IHM_H
 #include <Arduino.h>
