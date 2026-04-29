@@ -231,14 +231,14 @@ L'organisation du logiciel du SCI repose sur ****trois principes****. ****Le pre
 Lien d'accès Github au fichier : [e-p-filaire.ino](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-filaire/e-p-filaire.ino)
 
 Lien d'accès local au fichier : <code>SCAO/Arduino/e-p-filaire/e-p-filaire.ino</code>
-##### 1_communs.h
-Lien d'accès Github au fichier : [1_communs.h](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-filaire/1_communs.h)
+##### communs.h
+Lien d'accès Github au fichier : [communs.h](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-filaire/communs.h)
 
 Lien d'accès local au fichier : <code>SCAO/Arduino/e-p-filaire/1_communs.h</code>
-##### 1_def_mat.h
-Lien d'accès Github au fichier : [1_def_mat.h](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-filaire/1_def_mat.h)
+##### def_mat.h
+Lien d'accès Github au fichier : [def_mat.h](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-filaire/def_mat.h)
 
-Lien d'accès local au fichier : <code>SCAO/Arduino/e-p-filaire/1_def_mat.h</code>
+Lien d'accès local au fichier : <code>SCAO/Arduino/e-p-filaire/def_mat.h</code>
 ##### a_ihm.h
 Lien d'accès Github au fichier : [a_ihm.h](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-filaire/a_ihm.h)
 
