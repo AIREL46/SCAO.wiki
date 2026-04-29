@@ -303,7 +303,7 @@ Dans l'exemple du fichier e-p-filaire.ino, la fonction IHM est incluse par l'ins
 
 <code>**#include "a_ihm.h"**</code>
 
-Dans le fichier a_ihm.h, la :
+Dans le fichier a_ihm.h, le code est encadré par les instructions, au début : <code>#ifndef A_IHM_H, #define A_IHM_H, #include <Arduino.h> et se termine par #endif</code>
 
 <code>#ifndef A_IHM_H
 #define A_IHM_H
