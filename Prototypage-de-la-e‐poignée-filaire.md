@@ -312,7 +312,7 @@ Dans le fichier a_ihm.cpp, le code commence par trois instructions : #include <A
 
 ![Extrait 1/2 du fichier a_ihm.cpp](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-filaire/a_ihm_cpp_1.png)
 
-[Extrait du 1/2 du fichier a_ihm.cpp](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-filaire/a_ihm_cpp_1.png)
+[Extrait 1/2 du fichier a_ihm.cpp](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-filaire/a_ihm_cpp_1.png)
 
 ![Extrait 2/2 du fichier a_ihm.cpp](https://github.com/AIREL46/SCAO/blob/master/Arduino/e-p-filaire/a_ihm_cpp_2.png)
 
