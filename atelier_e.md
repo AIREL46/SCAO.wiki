@@ -121,7 +121,7 @@ Van Gogh appartient au [post‑impressionnisme](https://fr.wikipedia.org/wiki/Po
 Ce mouvement dépasse l’observation pour exprimer le monde intérieur et ouvre la voie à l’art moderne.
 ![Affiche de Manet and the Post-Impressionists (1910), pour l'exposition londonienne montée par [Roger Fry](https://fr.wikipedia.org/wiki/Roger_Fry).](https://upload.wikimedia.org/wikipedia/commons/4/4f/Poster_Manet_and_the_Post-Impressionists%2C_Grafton_Galleries_1910.jpg)
 
-[Affiche de Manet and the Post-Impressionists (1910), pour l'exposition londonienne montée par [Roger Fry](https://fr.wikipedia.org/wiki/Roger_Fry).](https://upload.wikimedia.org/wikipedia/commons/4/4f/Poster_Manet_and_the_Post-Impressionists%2C_Grafton_Galleries_1910.jpg)
+[Affiche de Manet and the Post-Impressionists (1910), pour l'exposition londonienne montée par Roger Fry](https://upload.wikimedia.org/wikipedia/commons/4/4f/Poster_Manet_and_the_Post-Impressionists%2C_Grafton_Galleries_1910.jpg)
 
 Résumé :
 Le réalisme observe le réel. Van Gogh exprime l’émotion.
