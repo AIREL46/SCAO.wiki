@@ -94,6 +94,39 @@ Le fichier chronologique de la vie de Vincent Van Gogh est un fichier de type ta
 ### Hommage à Vincent Van Gogh les 30 et 31 juillet 2022
 * [Hommage à Vincent Van Gogh les 30 et 31 juillet 2022 Interview de Pascal TIERCE](https://youtu.be/hR8Rq2GxHJM)
 * [Hommage à Vincent Van Gogh les 30 et 31 juillet 2022](https://dodoc.ecriredanslaville.net/_publications/marcasse-b)
+### Pourquoi Van Gogh n’est pas classé parmi les réalistes ?
+Cette question est posée à chatgpt le 3 mai 2026, voici sa réponse :
+
+On pourrait croire que Van Gogh est réaliste parce qu’il peint des paysages, des paysans et des objets du quotidien.
+Pourtant, il n’est pas classé dans le réalisme pour plusieurs raisons essentielles.
+
+1) Le réalisme cherche à montrer le monde tel qu’il est
+Le mouvement réaliste voulait représenter la réalité de façon objective, presque documentaire.
+Les peintres réalistes cherchaient à peindre fidèlement la vie quotidienne, sans dramatisation ni effets émotionnels.
+
+2) Van Gogh peint ce qu’il ressent, pas ce qu’il voit
+Van Gogh transforme la réalité pour exprimer ses émotions et son état intérieur.
+Il déforme volontairement les couleurs, les formes, la perspective et la lumière.
+
+3) Des couleurs irréalistes et symboliques
+Les réalistes utilisent des couleurs proches du réel.
+Van Gogh utilise des couleurs expressives et symboliques : jaunes intenses, bleus profonds, contrastes forts.
+
+4) Une peinture gestuelle et visible
+Chez les réalistes, les coups de pinceau sont souvent discrets.
+Chez Van Gogh, ils sont épais, visibles et chargés d’énergie.
+
+5) Le post‑impressionnisme
+Van Gogh appartient au [post‑impressionnisme](https://fr.wikipedia.org/wiki/Postimpressionnisme).
+Ce mouvement dépasse l’observation pour exprimer le monde intérieur et ouvre la voie à l’art moderne.
+![Affiche de Manet and the Post-Impressionists (1910), pour l'exposition londonienne montée par [Roger Fry](https://fr.wikipedia.org/wiki/Roger_Fry).](https://upload.wikimedia.org/wikipedia/commons/4/4f/Poster_Manet_and_the_Post-Impressionists%2C_Grafton_Galleries_1910.jpg)
+
+[Affiche de Manet and the Post-Impressionists (1910), pour l'exposition londonienne montée par [Roger Fry](https://fr.wikipedia.org/wiki/Roger_Fry).](https://upload.wikimedia.org/wikipedia/commons/4/4f/Poster_Manet_and_the_Post-Impressionists%2C_Grafton_Galleries_1910.jpg)
+
+Résumé :
+Le réalisme observe le réel. Van Gogh exprime l’émotion.
+Il peint la réalité ressentie, pas la réalité visible.
+
 ### Un projet unique
 * Saison 1 : Souvenirs de jeunesse
 * Saison 2 : sans titre pour le moment, cette saison correspondra à ma période d'activité
