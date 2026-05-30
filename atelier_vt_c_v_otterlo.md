@@ -1,5 +1,5 @@
 # Voyage à Otterlo
-
+## Préparation
 ![Vincent van Gogh (1853-1890) - Musée Kröller-Müller - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Vincent_Willem_van_Gogh_-_Cafe_Terrace_at_Night_%28Yorck%29.jpg/960px-Vincent_Willem_van_Gogh_-_Cafe_Terrace_at_Night_%28Yorck%29.jpg)
 
 [Vincent van Gogh (1853-1890) - Musée Kröller-Müller - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Vincent_Willem_van_Gogh_-_Cafe_Terrace_at_Night_%28Yorck%29.jpg/960px-Vincent_Willem_van_Gogh_-_Cafe_Terrace_at_Night_%28Yorck%29.jpg)
@@ -20,3 +20,43 @@ Le [musée Kröller-Müller](https://fr.wikipedia.org/wiki/Mus%C3%A9e_Kr%C3%B6ll
 [Carte d'Otterlo - Source : Google maps](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/otterlo_map.png)
 
 Le musée Kröller-Müller dispose notamment de la deuxième collection mondiale de [tableaux](https://fr.wikipedia.org/wiki/Tableau_(beaux-arts)) de [Vincent van Gogh](https://fr.wikipedia.org/wiki/Vincent_van_Gogh) après celle du [musée Van Gogh](https://fr.wikipedia.org/wiki/Mus%C3%A9e_Van_Gogh) d'[Amsterdam](https://fr.wikipedia.org/wiki/Amsterdam), avec 180 dessins et 92 toiles, telles que [Terrasse du café le soir](https://fr.wikipedia.org/wiki/Terrasse_du_caf%C3%A9_le_soir), [Portrait de Paul-Eugène Milliet](https://fr.wikipedia.org/wiki/Portrait_de_Paul-Eug%C3%A8ne_Milliet) ou [Vergers fleurissants](https://fr.wikipedia.org/wiki/Vergers_fleurissants). D'autres artistes majeurs de la génération de Van Gogh et de l'[avant-garde](https://fr.wikipedia.org/wiki/Avant-garde_(art)) du début du XXe siècle sont aussi représentés comme [Georges Seurat](https://fr.wikipedia.org/wiki/Georges_Seurat) avec la plus importante collection au monde (hors esquisses), [Piet Mondrian](https://fr.wikipedia.org/wiki/Piet_Mondrian), [Paul Gauguin](https://fr.wikipedia.org/wiki/Paul_Gauguin), [Odilon Redon](https://fr.wikipedia.org/wiki/Odilon_Redon), [James Ensor](https://fr.wikipedia.org/wiki/James_Ensor), [Georges Braque](https://fr.wikipedia.org/wiki/Georges_Braque), [Picasso](https://fr.wikipedia.org/wiki/Pablo_Picasso), [Juan Gris](https://fr.wikipedia.org/wiki/Juan_Gris), [Wassily Kandinsky](https://fr.wikipedia.org/wiki/Wassily_Kandinsky), [Fernand Léger](https://fr.wikipedia.org/wiki/Fernand_L%C3%A9ger), etc.
+## Le Voyage
+### Mardi 19
+En voiture, je quitte Saint-Molf vers 11h, en oubliant l’essentiel : smartphone, portefeuille et porte-monnaie !  Bravo Régis !
+C’est Nathalie qui a prévenu Gwenola, cette dernière m’en a averti et j’ai été bon d’un aller retour supplémentaire pour réparer ma faute.
+
+Lors de l’achat de nos billets d’avion j’avais coche la case de demande d’assistance à l’arrivée de l’aéroport d’Amsterdam. Dans les faits, lors de notre arrivée, suite à mon questionnement, l’hôtesse de l’air m’a indiqué que nous n’étions pas sur la liste. Dans l’aérogare,  nous en avons parlé à un responsable de l’assistance qui a résolu nôtre problème en nous véhiculant, à bord d’un petit véhicule électrique, jusqu'au hall de récupération des bagages, puis Gwenola a terminé le parcours en fauteuil roulant jusqu'à la gare ferroviaire. Où 
+nous remercions  chaleureusement l’employé et nous prenons notre train en direction d’Ede.
+![]()
+### Mercredi 20
+Je visite seul le parc  national et le musée Kroller Muller. C’est un émerveillement. Parmi les 93 tableaux de Vincent, la majorité ont été récemment re-encadre. Vincent attachait beaucoup d’importance à la qualité des cadres. De nos jours, la majorité d’entre-eux sont en plâtre recouvert de dorure, principalement, ceux de nos musées  nationaux. Vincent, dans l’une de ses lettres à Théo, pre conisait des cadres simples fait de bois. En ce sens, je ne peux que féliciter les conservateurs du musée Kroller Muller pour avoir finalement opter pour cette simplicité.
+### Jeudi 21
+Gwenola m’a accompagné dans le même périmètre qu’hier.
+Notre attention s’est portée sur Hélene Muller. Une présentation inscrite à même le mur explicite les différentes phases d’acquisition des tableaux. Cette présentation, soigneusement constituée est impressionnante, elle indique chronologiquement pour chaque groupe de tableaux acquis, le nom du galieriste ainsi que la ville où la vente a eu lieu et pour chaque tableau son coût d’acquisition.
+### Vendredi 22
+Le café de nuit est parti au Japon jusqu'au mois de septembre.
+Four Sunflowers gone to seed
+Portrait de Joseph Roulin
+Still life with the plate of onions
+Path in the Park
+The Green wineyard
+Pont de Langlois
+La berceuse (portrait de madame Roullin)
+Les mangeurs de pdt
+At éternity gate
+
+Marlow Moss - Composition in white  yelow, blue and black, with black lines
+J'ai photographie la présentation des acquisitions d’Hélene Muller.
+Immersion dans le jardin des sculptures.
+
+### Samedi 23
+Arnhem open air museum
+C'est la reconstitution d’un village néerlandais au 19eme siècle. Un circuit de tramway encercle le village. Dès l’entrée,   nous l’empruntons et nous en descendons à l’arrêt Dorp (village en néerlandais). La gare habrite, sur des voies adjacentes, une collection de tramways, tous,  beaux et en très bon état. Nous abordons le village, sa forge, puis ses commerces, boulangerie pâtisserie, glacier et "Poffertjes", spécialité néerlandaise que nous dégustons. Il s’agit d’un beignet en forme de coquillage cuisiné dans une poele en fonte multi-alvéolee. Il est servit avec du beurre et saupoudré de sucre parfumé de cannelle.
+Nous visitons la maison d’un notable, un riche marchand, son bureau lui permet la réception de ses clients, deux salles à manger en enfilade, un jardin coquet, les pièces d’intendance et un atelier de tisserand.
+### Dimanche 24
+Visite du parc d’Otterlo en vélo.
+Sous un soleil estival, nous empruntons chacun un vélo blanc, pour rejoindre la maison de campagne d’Hélene et Anton Kroller Muller. La maison est visitable mais il aurait fallu faire une réservation préalable sur INTERNET.
+
+### Lundi 25 Pencote
+### Mardi 26 
+
