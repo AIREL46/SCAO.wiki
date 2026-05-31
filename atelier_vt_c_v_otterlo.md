@@ -30,6 +30,13 @@ nous remercions  chaleureusement l’employé et nous prenons notre train en dir
 ![]()
 ### Mercredi 20
 Je visite seul le parc  national et le musée Kroller Muller. C’est un émerveillement. Parmi les 93 tableaux de Vincent, la majorité ont été récemment re-encadre. Vincent attachait beaucoup d’importance à la qualité des cadres. De nos jours, la majorité d’entre-eux sont en plâtre recouvert de dorure, principalement, ceux de nos musées  nationaux. Vincent, dans l’une de ses lettres à Théo, pre conisait des cadres simples fait de bois. En ce sens, je ne peux que féliciter les conservateurs du musée Kroller Muller pour avoir finalement opter pour cette simplicité.
+#### Le musée Kröller Müller
+_Le bâtiment d'origine en briques, conçu par [Henry van de Velde](https://fr.wikipedia.org/wiki/Henry_Van_de_Velde), est à peine assez grand pour abriter la collection de peintures d'[Hélène Kröller Müller](https://fr.wikipedia.org/wiki/Helene_Kr%C3%B6ller-M%C3%BCller). Bram Hammacher, directeur du musée Kröller Müller de 1947 à 1963, réalise une première extension en 1954 : un auditorium pour les conférences et les concerts, ainsi qu'une galerie de sculptures dotée de hautes fenêtres offrant une vue imprenable sur la nature environnante. Les sculptures de [Jean Arp](https://fr.wikipedia.org/wiki/Jean_Arp), [Ossip Zadkine](https://fr.wikipedia.org/wiki/Ossip_Zadkine), [Aristide Maillol](https://fr.wikipedia.org/wiki/Aristide_Maillol) et [Auguste Rodin](https://fr.wikipedia.org/wiki/Auguste_Rodin), puis plus tard celles de [Barbara Hepworth](https://fr.wikipedia.org/wiki/Barbara_Hepworth) et [Mariono Marini](https://fr.wikipedia.org/wiki/Marino_Marini_(sculpteur)), y occupent une place de choix._
+
+_[Cliquer sur le lien pour en savoir plus sur l'histoire du musée Kröller Müller](https://krollermuller.nl/en/timeline/a-museum-of-international-allure)_
+
+
+### 
 ### Jeudi 21
 Gwenola m’a accompagné dans le même périmètre qu’hier.
 Notre attention s’est portée sur Hélene Muller. Une présentation inscrite à même le mur explicite les différentes phases d’acquisition des tableaux. Cette présentation, soigneusement constituée est impressionnante, elle indique chronologiquement pour chaque groupe de tableaux acquis, le nom du galieriste ainsi que la ville où la vente a eu lieu et pour chaque tableau son coût d’acquisition.
