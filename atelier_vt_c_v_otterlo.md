@@ -42,7 +42,7 @@ _[Cliquer sur le lien pour en savoir plus sur l'histoire du musée Kröller Mül
 
 Le texte ci-dessus résulte d'un texte de présentation en anglais photographié, traduit en français à l'aide de Google traduction et enrichi de liens hypertextes par Régis Leruste. La photo est accessible par le lien [Historique du musée Kröller Müller](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/mkm_historic.jpg)
 
-Le texte ci-dessous est la traduction française à l'aide de Google traduction de l'article **"100 years of Van Gogh"** appartenant à la rubrique **A museum of international allure**.
+Le texte ci-dessous est la traduction française à l'aide de Google traduction de l'article **"100 years of Van Gogh"** appartenant à la rubrique **A museum of international allure** du site internet du [musée Kröller Müller](https://krollermuller.nl/en/timeline/a-museum-of-international-allure).
 
 _En 1953, en collaboration avec le Gemeentemuseum de La Haye et le Stedelijk Museum d'Amsterdam, une importante exposition commémorative est organisée pour célébrer le centenaire de la naissance de Vincent van Gogh. Elle rassemble la quasi-totalité de l'œuvre de l'artiste : toutes les œuvres de la « collection de Mme Kröller », ainsi que l'ancienne collection de Theo et Jo Van Gogh-Bonger, désormais propriété de leur fils Vincent Willem van Gogh, et quelques prêts internationaux. Otterlo est le premier des trois lieux d'exposition. L'inauguration a lieu en présence de la [reine Juliana](https://fr.wikipedia.org/wiki/Juliana_(reine_des_Pays-Bas))._
 
