@@ -42,7 +42,13 @@ _[Cliquer sur le lien pour en savoir plus sur l'histoire du musée Kröller Mül
 
 Le texte ci-dessus résulte d'un texte de présentation en anglais photographié, traduit en français à l'aide de Google traduction et enrichi de liens hypertextes par Régis Leruste. La photo est accessible par le lien [Historique du musée Kröller Müller](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/mkm_historic.jpg)
 
+Le texte ci-dessous est la traduction française à l'aide de Google traduction de l'article **"100 years of Van Gogh"** appartenant à la rubrique **A museum of international allure**.
 
+_En 1953, en collaboration avec le Gemeentemuseum de La Haye et le Stedelijk Museum d'Amsterdam, une importante exposition commémorative est organisée pour célébrer le centenaire de la naissance de Vincent van Gogh. Elle rassemble la quasi-totalité de l'œuvre de l'artiste : toutes les œuvres de la « collection de Mme Kröller », ainsi que l'ancienne collection de Theo et Jo Van Gogh-Bonger, désormais propriété de leur fils Vincent Willem van Gogh, et quelques prêts internationaux. Otterlo est le premier des trois lieux d'exposition. L'inauguration a lieu en présence de la [reine Juliana](https://fr.wikipedia.org/wiki/Juliana_(reine_des_Pays-Bas))._
+
+_La seconde exposition organisée dans le cadre de l'année commémorative Van Gogh est probablement une idée de Jan Hendrik Reinink, secrétaire général du ministère de l'Éducation, des Arts et des Sciences. « Franse tijdgenoten van Vincent van Gogh » (Contemporains français de Vincent van Gogh) présente des œuvres d'art créées entre 1881 et 1890 par l'avant-garde de l'époque et que Van Gogh a pu voir de son vivant._
+
+_Après cette exposition, Vincent Willem van Gogh prête la collection de ses parents au musée. Dans « De verzameling van Theo van Gogh » (La collection de Théo van Gogh), sont présentées des œuvres d'artistes tels que Breitner, Daumier, Corot, Gauguin, Israëls, Manet, Millet, Monticelli, Pissarro et Toulouse-Lautrec. Grâce notamment aux efforts du ministère de l'Éducation, des Arts et des Sciences, cette exposition Van Gogh est également présentée à Saint-Louis, Philadelphie et Toledo (Ohio). Plus de 150 000 visiteurs découvrent l'œuvre de Van Gogh à Saint-Louis seulement._
 ### 
 ### Jeudi 21
 Gwenola m’a accompagné dans le même périmètre qu’hier.
