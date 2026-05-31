@@ -34,11 +34,13 @@ Je visite seul le parc  national et le musée Kroller Muller. C’est un émerve
 
 ![Musée Kröller Müller - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Otterloo_kroller_muller_pano_bis.jpg/1920px-Otterloo_kroller_muller_pano_bis.jpg)
 
-![Musée Kröller Müller - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Otterloo_kroller_muller_pano_bis.jpg/1920px-Otterloo_kroller_muller_pano_bis.jpg)
+[Musée Kröller Müller - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Otterloo_kroller_muller_pano_bis.jpg/1920px-Otterloo_kroller_muller_pano_bis.jpg)
 
 _Le bâtiment d'origine en briques, conçu par [Henry van de Velde](https://fr.wikipedia.org/wiki/Henry_Van_de_Velde), est à peine assez grand pour abriter la collection de peintures d'[Hélène Kröller Müller](https://fr.wikipedia.org/wiki/Helene_Kr%C3%B6ller-M%C3%BCller). Bram Hammacher, directeur du musée Kröller Müller de 1947 à 1963, réalise une première extension en 1954 : un auditorium pour les conférences et les concerts, ainsi qu'une galerie de sculptures dotée de hautes fenêtres offrant une vue imprenable sur la nature environnante. Les sculptures de [Jean Arp](https://fr.wikipedia.org/wiki/Jean_Arp), [Ossip Zadkine](https://fr.wikipedia.org/wiki/Ossip_Zadkine), [Aristide Maillol](https://fr.wikipedia.org/wiki/Aristide_Maillol) et [Auguste Rodin](https://fr.wikipedia.org/wiki/Auguste_Rodin), puis plus tard celles de [Barbara Hepworth](https://fr.wikipedia.org/wiki/Barbara_Hepworth) et [Mariono Marini](https://fr.wikipedia.org/wiki/Marino_Marini_(sculpteur)), y occupent une place de choix._
 
 _[Cliquer sur le lien pour en savoir plus sur l'histoire du musée Kröller Müller](https://krollermuller.nl/en/timeline/a-museum-of-international-allure)_
+
+Le texte ci-dessus résulte d'un texte de présentation en anglais photographié, traduit en français à l'aide de Google traduction et enrichi de liens hypertextes par Régis Leruste. La photo est accessible par le lien [Historique du musée Kröller Müller](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/mkm_historic.jpg)
 
 
 ### 
