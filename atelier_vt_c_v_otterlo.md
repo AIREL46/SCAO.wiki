@@ -42,7 +42,33 @@ _[Cliquer sur le lien pour en savoir plus sur l'histoire du musée Kröller Mül
 
 Le texte ci-dessus résulte d'un texte de présentation en anglais photographié, traduit en français à l'aide de Google traduction et enrichi de liens hypertextes par Régis Leruste. La photo est accessible par le lien [Historique du musée Kröller Müller](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/mkm_historic.jpg)
 
-Le texte ci-dessous est la traduction française à l'aide de Google traduction de l'article **"100 years of Van Gogh"** appartenant à la rubrique **A museum of international allure** du site internet du [musée Kröller Müller](https://krollermuller.nl/en/timeline/a-museum-of-international-allure).
+Les textes ci-dessous sont traduit en français à l'aide de Google traduction des l'articles :
+**a) Architecture d'hier et d'aujourd'hui**
+
+Le musée Kröller-Müller est l'œuvre de toute une vie pour Helene Kröller-Müller. Entre 1907 et 1922, avec son époux Anton Kröller, elle constitue près de 11 500 œuvres d'art : l'une des plus importantes collections privées du XXe siècle. Helene rêve d'une « maison-musée », un lieu où elle pourrait partager sa passion pour l'art avec tous. Lorsque le musée Kröller-Müller ouvre ses portes en 1938, son rêve devient réalité. Sous ses successeurs, le musée s'agrandit avec de nouveaux bâtiments et un vaste jardin de sculptures.
+
+**Le « Musée Kröller » à La Haye**
+
+Dès 1913, Helene Kröller-Müller expose sa collection d'art sur la Lange Voorhout à La Haye. La collection est visible sur rendez-vous. Initialement, l'emplacement prévu pour sa « maison-musée » de rêve est le domaine d'Ellenwoude à Wassenaar, près de La Haye, que Hélène et son mari Anton acquièrent en 1911. Les Kröller collaborent avec les architectes Peter Behrens et Ludwig Mies (qui prendra plus tard le nom de Mies van der Rohe), mais finalement, Hélène choisit Berlage, sur les conseils de H.P. Bremmer.
+
+**Berlage et Van de Velde sur la Veluwe**
+
+Hélène décide qu'elle préfère construire son musée sur la Veluwe, au cœur de la nature. Il se doit d'être un musée grandiose et, en 1918, Berlage présente ses esquisses pour un bâtiment gigantesque comprenant des espaces de vie et d'exposition. Cependant, les relations entre Hélène et Berlage se détériorent et le projet est abandonné. Le successeur de Berlage est l'architecte belge Henry van de Velde, concepteur du musée Folkwang et professeur au précurseur du Bauhaus. Les plans qu'il présente à l'automne 1920, également pour un immense musée, sont accueillis avec enthousiasme et la construction débute en 1921. Cependant, après seulement six mois, Müller & Co rencontre des difficultés financières et les travaux sont interrompus.
+
+**Le « musée de transition » d'Henry Van de Velde**
+
+Afin de préserver l'immense collection d'art, celle-ci est placée dans une fondation en 1928, puis léguée à l'État néerlandais en 1935. Henry van de Velde est chargé de concevoir un musée beaucoup plus modeste, qui ouvre ses portes en 1938 et suscite un vif intérêt national et international, grâce à la beauté de sa collection, l'élégance de son bâtiment et son emplacement exceptionnel. Hélène, qui rêve encore de son « grand musée », s'obstine à le qualifier de « musée de transition ». Pourtant, le nouveau musée correspond à ses souhaits : des espaces intimes et chaleureux, une douce lumière zénithale, une « maison-musée », comme elle l'appelle, où les visiteurs peuvent s'approcher au plus près des œuvres. Le bâtiment, en briques, est presque entièrement clos afin de maximiser la surface murale consacrée aux nombreuses peintures.
+
+**Extension avec une galerie de sculptures**
+
+Beeldenzaal, Van de Velde. Après le décès d'Helene en 1939 et la fin de la Seconde Guerre mondiale, Bram Hammacher prend la direction du musée Kröller-Müller. Il introduit la sculpture au sein du musée, en complément de la collection de peintures d'Helene. Le musée est agrandi avec une galerie de sculptures et un auditorium, également conçus par Van de Velde. Contrastant avec le caractère fermé du reste du bâtiment, la galerie de sculptures possède des murs entièrement vitrés offrant une vue panoramique sur les bois environnants.
+
+**Inauguration du jardin de sculptures**
+
+Suite à la réalisation de la galerie de sculptures, le projet d'un jardin de sculptures est lancé. En étroite collaboration avec Hammacher, l'architecte paysagiste Jan Bijhouwer conçoit un jardin de sculptures labyrinthique où nature et sculpture sont considérées comme égales, un concept novateur pour l'époque. Le jardin de sculptures ouvre ses portes en 1961 avec des œuvres d'Auguste Rodin, Marta Pan et Henry Moore, entre autres. Dès lors, le musée Kröller-Müller s'impose comme l'un des plus importants musées internationaux de sculpture moderne.
+
+
+**"b) 100 years of Van Gogh"** appartenant à la rubrique **A museum of international allure** du site internet du [musée Kröller Müller](https://krollermuller.nl/en/timeline/a-museum-of-international-allure).
 
 _En 1953, en collaboration avec le Gemeentemuseum de La Haye et le Stedelijk Museum d'Amsterdam, une importante exposition commémorative est organisée pour célébrer le centenaire de la naissance de Vincent van Gogh. Elle rassemble la quasi-totalité de l'œuvre de l'artiste : toutes les œuvres de la « collection de Mme Kröller », ainsi que l'ancienne collection de Theo et Jo Van Gogh-Bonger, désormais propriété de leur fils Vincent Willem van Gogh, et quelques prêts internationaux. Otterlo est le premier des trois lieux d'exposition. L'inauguration a lieu en présence de la [reine Juliana](https://fr.wikipedia.org/wiki/Juliana_(reine_des_Pays-Bas))._
 
