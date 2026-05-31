@@ -43,6 +43,7 @@ _[Cliquer sur le lien pour en savoir plus sur l'histoire du musée Kröller Mül
 Le texte ci-dessus résulte d'un texte de présentation en anglais photographié, traduit en français à l'aide de Google traduction et enrichi de liens hypertextes par Régis Leruste. La photo est accessible par le lien [Historique du musée Kröller Müller](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/mkm_historic.jpg)
 
 Les textes ci-dessous sont traduit en français à l'aide de Google traduction des l'articles :
+
 **a) Architecture d'hier et d'aujourd'hui**
 
 Le musée Kröller-Müller est l'œuvre de toute une vie pour Helene Kröller-Müller. Entre 1907 et 1922, avec son époux Anton Kröller, elle constitue près de 11 500 œuvres d'art : l'une des plus importantes collections privées du XXe siècle. Helene rêve d'une « maison-musée », un lieu où elle pourrait partager sa passion pour l'art avec tous. Lorsque le musée Kröller-Müller ouvre ses portes en 1938, son rêve devient réalité. Sous ses successeurs, le musée s'agrandit avec de nouveaux bâtiments et un vaste jardin de sculptures.
