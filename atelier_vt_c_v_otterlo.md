@@ -1,4 +1,5 @@
 # Voyage à Otterlo
+L’œuvre d’Hélène Kröller-Müller est un joyau des Pays-Bas, elle se situe au sein de la province de Gueldre dont le boisement et les paysages sont remarquables, dans un parc de 55 km² constitué de forêts et de dunes, devenu aujourd’hui un parc national géré par une société privée au milieu duquel se trouve un musée qui porte son nom et se caractérise, dans ses bâtiments, par des salles d’exposition dédiées à ses collections de peintures, dont celle de Vincent van Gogh qui vient en deuxième position mondiale après celle d’Amsterdam, complétée de nombreux tableaux de peintres du XIXème siècle jusqu’à nos jours ainsi que de sculptures.
 ## Préparation
 ![Vincent van Gogh (1853-1890) - Musée Kröller-Müller - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Vincent_Willem_van_Gogh_-_Cafe_Terrace_at_Night_%28Yorck%29.jpg/960px-Vincent_Willem_van_Gogh_-_Cafe_Terrace_at_Night_%28Yorck%29.jpg)
 
