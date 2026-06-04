@@ -31,7 +31,10 @@ Lien du musée Réattu d'Arles : [Lettre autographe de Vincent van Gogh à Paul 
 Avec Gwenola, nous séjournons chez son fils Damien, partons une première excursion dans le Borinage, visitons l'Atonium, passons une soirée au théâtre de la monaie, visitons la grand place et les galeries Saint-Hubert.
 ## 24 - Paris
 ## 25 - Mons et Amsterdam
-## 26 - Mons
+## 26 - Mons - Du 29 au 31/07/2022 - Hommage à Vincent van Gogh - 132ème anniversaire de sa mort
+Les fichiers relatifs à cet événement sont accessible dans le répertoire [atelier_e/marcasse](https://github.com/AIREL46/SCAO/tree/master/atelier_e/marcasse)
+
+Ce voyage fait l'objet d'un wiki accessible par le lien [anniversaire_vvg](https://github.com/AIREL46/SCAO/wiki/atelier_v1_voyages-2022_anniversaire_vvg)
 ## 27 - Paturages et Paris
 ## 28 - St Albans
 ## 29 - [Caro Borinage Luxembourg du 03/02 au 16/02/2023](https://github.com/AIREL46/SCAO/wiki/atelier_v2_carnet_voyages_2023_caro_borinage_luxembourg)
