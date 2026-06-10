@@ -2,9 +2,9 @@
 Je suis allé à Otterlo pour découvrir une partie de l'œuvre de Vincent van Gogh et j'y ai découvert l’œuvre d'une autre artiste, celle d'Hélène kröller-Müller.
 ## L’œuvre d'Hélène kröller-Müller
 
-![Hélène Kröller-Müller - Crédit photo : Régis Leruste - Poster exposé au musée Kröller-Müller](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/helene_kroller_muller.jpg)
+![Hélène Kröller-Müller (1869-1939) - Crédit photo : Régis Leruste - Poster exposé au musée Kröller-Müller](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/helene_kroller_muller.jpg)
 
-[Hélène Kröller-Müller - Crédit photo : Régis Leruste - Poster exposé au musée Kröller-Müller](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/helene_kroller_muller.jpg)
+[Hélène Kröller-Müller (1869-1939) - Crédit photo : Régis Leruste - Poster exposé au musée Kröller-Müller](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/helene_kroller_muller.jpg)
 
 Version chatgpt modifié par mes soins : Aux Pays-Bas, à deux heures de trajets par les transports en commun d’Amsterdam, Otterlo est un petit village paisible situé au cœur de la Veluwe, vaste région naturelle. Pourtant, derrière ses paysages de forêts, de landes et de dunes de sable se cache l’un des projets culturels les plus ambitieux du début du XXᵉ siècle : le rêve d’Hélène Kröller-Müller de créer un véritable paradis terrestre où l’art et la nature seraient accessibles à tous.
 
@@ -21,6 +21,10 @@ Née en Allemagne en 1869, Hélène Kröller-Müller épouse Anton Kröller en 1
 À partir de 1909, Hélène se rapproche du critique d’art et pédagogue H.P. Bremmer. Celui-ci devient son conseiller et son mentor. C’est notamment sous son influence qu’elle découvre l’œuvre de Vincent van Gogh, dont elle perçoit très tôt la portée révolutionnaire. Ensemble, ils acquièrent peintures, dessins et lettres de l’artiste à une époque où sa renommée est encore loin d’être universelle. Grâce à cette intuition exceptionnelle, le musée conserve aujourd’hui la deuxième plus importante collection de Van Gogh au monde, après celle du Musée Van Gogh à Amsterdam. Cette collection unique permet de suivre l’évolution artistique du peintre à travers toutes les périodes majeures de sa création.
 
 Mais l’ambition d’Hélène dépasse largement la simple constitution d’une collection. Son projet consiste à créer un lieu où les œuvres seraient découvertes dans un environnement naturel préservé, loin de l’agitation des grandes villes. Pour cela, le couple acquiert progressivement plus de cinq mille hectares de terres qui formeront le noyau de l’actuel Parc national De Hoge Veluwe.
+
+![La pelle - Après l'arrêt du bus n° 106 et sur le chemin du Musée Kröller-Müller](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/pelle.jpg)
+
+[La pelle - Après l'arrêt du bus n° 106 et sur le chemin du Musée Kröller-Müller](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/pelle.jpg)
 
 Ce parc est aujourd’hui l’un des aspects les plus singuliers de l’expérience Kröller-Müller. Ici, les voitures sont rares. Les visiteurs parcourent le domaine à pied, en autobus ou, plus emblématiquement encore, grâce aux célèbres bicyclettes blanches mises à leur disposition et incluses dans le droit d'entrée du parc. Le vélo devient alors bien plus qu’un moyen de transport : il fait partie intégrante de la visite. On traverse les forêts de pins, les étendues de bruyères et les dunes de sable au rythme du pédalage, dans un silence seulement interrompu par le chant des oiseaux ou le bruissement du vent.
 
