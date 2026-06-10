@@ -22,9 +22,9 @@ Née en Allemagne en 1869, Hélène Kröller-Müller épouse Anton Kröller en 1
 
 Mais l’ambition d’Hélène dépasse largement la simple constitution d’une collection. Son projet consiste à créer un lieu où les œuvres seraient découvertes dans un environnement naturel préservé, loin de l’agitation des grandes villes. Pour cela, le couple acquiert progressivement plus de cinq mille hectares de terres qui formeront le noyau de l’actuel Parc national De Hoge Veluwe.
 
-![La pelle - Après l'arrêt du bus n° 106 et sur le chemin du Musée Kröller-Müller](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/pelle.jpg)
+![La pelle - Après l'arrêt du bus n° 106 et sur le chemin du Musée Kröller-Müller - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/pelle.jpg)
 
-[La pelle - Après l'arrêt du bus n° 106 et sur le chemin du Musée Kröller-Müller](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/pelle.jpg)
+[La pelle - Après l'arrêt du bus n° 106 et sur le chemin du Musée Kröller-Müller - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/pelle.jpg)
 
 Ce parc est aujourd’hui l’un des aspects les plus singuliers de l’expérience Kröller-Müller. Ici, les voitures sont rares. Les visiteurs parcourent le domaine à pied, en autobus ou, plus emblématiquement encore, grâce aux célèbres bicyclettes blanches mises à leur disposition et incluses dans le droit d'entrée du parc. Le vélo devient alors bien plus qu’un moyen de transport : il fait partie intégrante de la visite. On traverse les forêts de pins, les étendues de bruyères et les dunes de sable au rythme du pédalage, dans un silence seulement interrompu par le chant des oiseaux ou le bruissement du vent.
 
