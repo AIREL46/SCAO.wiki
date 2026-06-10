@@ -1,7 +1,16 @@
 # Voyage à Otterlo
-Version chatgpt modifié par mes soins : Aux Pays-Bas, à deux heures de trajets d’Amsterdam, par les transports en commun, Otterlo est un petit village paisible situé au cœur de la Veluwe, vaste région naturelle des Pays-Bas. Pourtant, derrière ses paysages de forêts, de landes et de dunes de sable se cache l’un des projets culturels les plus ambitieux du début du XXᵉ siècle : le rêve d’Hélène Kröller-Müller de créer un véritable paradis terrestre où l’art et la nature seraient accessibles à tous.
+## L’œuvre d'Hélène kröller-Müller
+![Hélène Kröller-Müller - Crédit photo : Régis Leruste - Poster exposé au musée Kröller-Müller](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/helene_kroller_muller.jpg)
+
+[Hélène Kröller-Müller - Crédit photo : Régis Leruste - Poster exposé au musée Kröller-Müller](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/helene_kroller_muller.jpg)
+
+Version chatgpt modifié par mes soins : Aux Pays-Bas, à deux heures de trajets par les transports en commun d’Amsterdam, Otterlo est un petit village paisible situé au cœur de la Veluwe, vaste région naturelle. Pourtant, derrière ses paysages de forêts, de landes et de dunes de sable se cache l’un des projets culturels les plus ambitieux du début du XXᵉ siècle : le rêve d’Hélène Kröller-Müller de créer un véritable paradis terrestre où l’art et la nature seraient accessibles à tous.
 
 Née en Allemagne en 1869, Hélène Kröller-Müller épouse Anton Kröller en 1888. À la tête d’un important groupe commercial et industriel, Anton fournit les moyens financiers qui permettront à son épouse de constituer une collection d’art exceptionnelle et d’acquérir de vastes terrains dans la Veluwe. Si Hélène est la visionnaire du projet, Anton en est le partenaire indispensable, convaincu lui aussi que richesse matérielle et enrichissement spirituel peuvent se rejoindre dans une œuvre commune.
+
+![Rodo](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/rodo.jpg)
+
+[Rodo](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/rodo.jpg)
 
 À partir de 1909, Hélène se rapproche du critique d’art et pédagogue H.P. Bremmer. Celui-ci devient son conseiller et son mentor. C’est notamment sous son influence qu’elle découvre l’œuvre de Vincent van Gogh, dont elle perçoit très tôt la portée révolutionnaire. Ensemble, ils acquièrent peintures, dessins et lettres de l’artiste à une époque où sa renommée est encore loin d’être universelle. Grâce à cette intuition exceptionnelle, le musée conserve aujourd’hui la deuxième plus importante collection de Van Gogh au monde, après celle du Musée Van Gogh à Amsterdam. Cette collection unique permet de suivre l’évolution artistique du peintre à travers toutes les périodes majeures de sa création.
 
