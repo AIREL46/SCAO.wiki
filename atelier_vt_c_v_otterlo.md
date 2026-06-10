@@ -1,16 +1,22 @@
 # Voyage à Otterlo
+Je suis allé à Otterlo pour découvrir une partie de l'œuvre de Vincent van Gogh et j'y ai découvert l’œuvre d'une autre artiste, celle d'Hélène kröller-Müller.
 ## L’œuvre d'Hélène kröller-Müller
+
 ![Hélène Kröller-Müller - Crédit photo : Régis Leruste - Poster exposé au musée Kröller-Müller](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/helene_kroller_muller.jpg)
 
 [Hélène Kröller-Müller - Crédit photo : Régis Leruste - Poster exposé au musée Kröller-Müller](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/helene_kroller_muller.jpg)
 
 Version chatgpt modifié par mes soins : Aux Pays-Bas, à deux heures de trajets par les transports en commun d’Amsterdam, Otterlo est un petit village paisible situé au cœur de la Veluwe, vaste région naturelle. Pourtant, derrière ses paysages de forêts, de landes et de dunes de sable se cache l’un des projets culturels les plus ambitieux du début du XXᵉ siècle : le rêve d’Hélène Kröller-Müller de créer un véritable paradis terrestre où l’art et la nature seraient accessibles à tous.
 
+![Rhododendrons - Crédit photo : Régis leruste - Jardin des sculptures du musée Kröller-Müller](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/rodo.jpg)
+
+[Rhododendrons - Crédit photo : Régis leruste - Jardin des sculptures du musée Kröller-Müller](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/rodo.jpg)
+
 Née en Allemagne en 1869, Hélène Kröller-Müller épouse Anton Kröller en 1888. À la tête d’un important groupe commercial et industriel, Anton fournit les moyens financiers qui permettront à son épouse de constituer une collection d’art exceptionnelle et d’acquérir de vastes terrains dans la Veluwe. Si Hélène est la visionnaire du projet, Anton en est le partenaire indispensable, convaincu lui aussi que richesse matérielle et enrichissement spirituel peuvent se rejoindre dans une œuvre commune.
 
-![Rodo](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/rodo.jpg)
+![Vincent van Gogh (1853-1890) - Musée Kröller-Müller - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Vincent_Willem_van_Gogh_-_Cafe_Terrace_at_Night_%28Yorck%29.jpg/960px-Vincent_Willem_van_Gogh_-_Cafe_Terrace_at_Night_%28Yorck%29.jpg)
 
-[Rodo](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/rodo.jpg)
+[Vincent van Gogh (1853-1890) - Musée Kröller-Müller - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Vincent_Willem_van_Gogh_-_Cafe_Terrace_at_Night_%28Yorck%29.jpg/960px-Vincent_Willem_van_Gogh_-_Cafe_Terrace_at_Night_%28Yorck%29.jpg)
 
 À partir de 1909, Hélène se rapproche du critique d’art et pédagogue H.P. Bremmer. Celui-ci devient son conseiller et son mentor. C’est notamment sous son influence qu’elle découvre l’œuvre de Vincent van Gogh, dont elle perçoit très tôt la portée révolutionnaire. Ensemble, ils acquièrent peintures, dessins et lettres de l’artiste à une époque où sa renommée est encore loin d’être universelle. Grâce à cette intuition exceptionnelle, le musée conserve aujourd’hui la deuxième plus importante collection de Van Gogh au monde, après celle du Musée Van Gogh à Amsterdam. Cette collection unique permet de suivre l’évolution artistique du peintre à travers toutes les périodes majeures de sa création.
 
@@ -18,28 +24,49 @@ Mais l’ambition d’Hélène dépasse largement la simple constitution d’une
 
 Ce parc est aujourd’hui l’un des aspects les plus singuliers de l’expérience Kröller-Müller. Ici, les voitures sont rares. Les visiteurs parcourent le domaine à pied, en autobus ou, plus emblématiquement encore, grâce aux célèbres bicyclettes blanches mises à leur disposition et incluses dans le droit d'entrée du parc. Le vélo devient alors bien plus qu’un moyen de transport : il fait partie intégrante de la visite. On traverse les forêts de pins, les étendues de bruyères et les dunes de sable au rythme du pédalage, dans un silence seulement interrompu par le chant des oiseaux ou le bruissement du vent.
 
+![Le parc national De Hoge Veluwe - Le paysage de la mer de sable rappelle certaines zones subsahéliennes - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/b/b0/Sand_Area_Hoge_Veluwe.jpg)
+
+[Le parc national De Hoge Veluwe - Le paysage de la mer de sable rappelle certaines zones subsahéliennes - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/b/b0/Sand_Area_Hoge_Veluwe.jpg)
+
 L’atmosphère qui règne dans le parc contraste fortement avec celle des grands musées des capitales mondiales. Ici, point de longues files d’attente sur des trottoirs encombrés ni de visiteurs en tenue de ville venus cocher une étape culturelle. On croise des familles à vélo, des promeneurs équipés de chaussures de marche, des joggeurs profitant des sentiers forestiers, des cyclistes portant casque et vêtements de sport. Certains arrivent directement du parc, les joues rougies par l’effort ou par le vent, avant d’entrer dans les salles du musée. L’art y apparaît comme une prolongation naturelle de la promenade plutôt qu’une activité séparée du quotidien.
+
+![Le parc national De Hoge Veluwe - Piste cyclable - Source : De Hoge Veluwe National Park](https://hogeveluwe.nl/media/hjaj1wxx/fietsen-de-hoge-veluwe-jurjen-drenth-4.jpg?width=888&height=888&format=webp&v=1dbb427da6d9320)
+
+[Le parc national De Hoge Veluwe - Piste cyclable - Source : De Hoge Veluwe National Park](https://hogeveluwe.nl/media/hjaj1wxx/fietsen-de-hoge-veluwe-jurjen-drenth-4.jpg?width=888&height=888&format=webp&v=1dbb427da6d9320)
 
 Cette vision originale se retrouve dans l’architecture du domaine. Pour lui donner forme, Hélène et Anton font appel à l’architecte belge Henry van de Velde, l’une des grandes figures de l’Art nouveau et du modernisme européen. Dès 1915, celui-ci imagine un vaste complexe muséal destiné à devenir le cœur du domaine. Les bouleversements économiques du début du siècle empêcheront la réalisation complète du projet initial, mais Van de Velde demeure l’artisan principal de l’ensemble.
 
 Le musée qu’il conçoit finalement, inauguré en 1938, se distingue par son élégance sobre et sa parfaite intégration dans le paysage. Rien n’y évoque les palais monumentaux de certaines institutions urbaines. L’architecture accompagne les œuvres sans les dominer, dans un dialogue permanent avec la lumière et la nature environnante.
 
+![Vue du bâtiment originel du musée par Van de Velde. - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/0/06/Otterloo_kroller_muller_pano_bis.jpg)
+
+[Vue du bâtiment originel du musée par Van de Velde. - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/0/06/Otterloo_kroller_muller_pano_bis.jpg)
+
 Cette harmonie atteint son apogée dans la résidence de campagne Saint Hubertus, également dessinée par Henry van de Velde. Construite entre 1915 et 1920, elle constitue l’un des joyaux architecturaux des Pays-Bas. Dominant les paysages de la Veluwe, elle symbolise l’idéal poursuivi par le couple : faire de l’art, de l’architecture et de la nature les composantes d’un même univers.
 
+![Résidence de campagne Saint Hubert - Source : China Crisis pour Wikipédia](https://upload.wikimedia.org/wikipedia/commons/a/a5/Hubertusslot.jpg)
+
+[Résidence de campagne Saint Hubert - Source : China Crisis pour Wikipédia](https://upload.wikimedia.org/wikipedia/commons/a/a5/Hubertusslot.jpg)
+
 Après les difficultés financières de la fin des années 1920, Hélène et Anton choisissent de transmettre leur collection et leur domaine à l’État néerlandais afin d’en garantir la préservation. Ce geste permet de réaliser pleinement le rêve qui les animait depuis des décennies : partager avec le public un patrimoine exceptionnel plutôt que de le réserver à quelques privilégiés.
+
+![Vincent van Gogh (1853-1890) - Quatre tournesols fanés (1887) - Musée Kröller-Müller](https://upload.wikimedia.org/wikipedia/commons/6/6f/Four_Withered_Sunflowers.jpg)
+
+[Vincent van Gogh (1853-1890) - Quatre tournesols fanés (1887) - Musée Kröller-Müller](https://upload.wikimedia.org/wikipedia/commons/6/6f/Four_Withered_Sunflowers.jpg)
 
 Aujourd’hui, le Musée Kröller-Müller demeure l’une des institutions culturelles les plus originales d’Europe. Ses collections réunissent Van Gogh, Seurat, Picasso, Mondrian, Léger et de nombreux maîtres de l’art moderne. 
 
 Après la visite des salles d'exposition du musée, le visiteur quitte l'air-conditionné et pénètre dans le jardin de sculptures, étendu sur 25 hectares, le plus grand d’Europe, il a l'impression de visiter un second musée, celui-ci à ciel ouvert. Il découvre des œuvres d’Auguste Rodin, [Marta Pan](https://fr.wikipedia.org/wiki/Marta_Pan) (1923-2008), Henry Moore, Barbara Hepworth, Jean Dubuffet ou Claes Oldenburg dans un dialogue permanent avec les arbres, les rhododendrons, les clairières et les paysages. 
+
+![Martha Pan (1923-2008) - Amphithéâtre pour enfants (2007) - Musée Kröller-Müller](https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Marta_pan_theatre.jpg/1280px-Marta_pan_theatre.jpg)
+
+[Martha Pan (1923-2008) - Amphithéâtre pour enfants (2007) - Musée Kröller-Müller](https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Marta_pan_theatre.jpg/1280px-Marta_pan_theatre.jpg)
 
 À Otterlo, la visite d’un musée ne commence pas au seuil d’un bâtiment. Elle débute dès l’entrée dans le parc, au guidon d’une bicyclette blanche ou au détour d’un sentier forestier. C’est sans doute là que réside l’héritage le plus précieux d’Hélène Kröller-Müller : avoir démontré que l’art peut être vécu comme une respiration, une promenade et une rencontre avec la nature. Plus qu’un musée, elle a créé un monde où la culture s’épanouit à ciel ouvert, dans ce qui demeure l’une des plus belles incarnations européennes du rêve d’un paradis terrestre.
 L'œuvre d'Hélène Kröller-Müller dépasse largement le cadre d'une collection d'art : elle a imaginé une véritable philosophie du rapport entre l'être humain, la nature et la création artistique. À une époque où les grands musées se concentraient dans les capitales et les centres urbains, elle choisit délibérément la forêt, les landes et le silence de la Veluwe. Le visiteur n'est pas conduit directement devant les chefs-d'œuvre ; il les mérite en quelque sorte après avoir traversé le paysage. Le trajet à vélo, la marche ou la contemplation de la nature font partie intégrante de l'expérience esthétique. À Otterlo, l'art ne se visite pas seulement : il se rejoint. Entre deux coups de pédale, au détour d'un chemin bordé de bruyères ou dans le silence d'une clairière, le visiteur découvre que le véritable chef-d'œuvre imaginé par Hélène Kröller-Müller n'est peut-être ni un tableau de Van Gogh ni une sculpture monumentale, mais l'harmonie qu'elle a su créer entre l'art, l'architecture et la nature.
 
 Ma version : Aux Pays-Bas, à deux heures de trajets d’Amsterdam, par les transports en commun, Otterlo est un petit village, de 2500 habitants, situé dans la province de la Gueldre dont le boisement et les paysages sont remarquables. À première vue, à une vingtaine de kilométrés d’Arnhem, capitale de cette province, ce petit village n’a rien pour attirer le touriste sinon son immédiate proximité avec un parc national. C’est dans ce parc de 55 km², qui fut la propriété d’Hélène et Anton Kröller-Müller, qu’Hélène (1869-1939), collectionneuse d'œuvres d’art, y a créé un paradis terrestre au sein de forêts et de dunes. Devenu aujourd’hui parc national, il est géré par une société privée. C'est au milieu de ce parc que se trouve un musée qui porte son nom et se caractérise, dans ses bâtiments, par des salles d’exposition dédiées à ses collections de peintures, dont celle de Vincent van Gogh qui vient en deuxième position mondiale après celle d’Amsterdam, complétée de nombreux tableaux de peintres du XIXème siècle jusqu’à nos jours ainsi que des sculptures. Tandis que le couple habite La Haye, pour parfaire ce joyau, Hélène, avec l'aide de son mari, y a fait construire une résidence de campagne, qu’elle a habitée à la fin de sa vie et jusqu'à sa mort en 1939, à l'age de 70 ans. Cette résidence lui a permit d’assurer in-situ la direction du musée ainsi que le suivi des travaux, dirigés par ses architectes, qui ont conduit à l'aboutissement de son chef-d'œuvre . En outre, cette maison, largement dimensionnée, lui a permis de recevoir les personnalités qui ont participé à son projet. Dans ce travail créatif, elle a été conseillée par Henk Bremmer (1871-1956) dont elle fut l'élève (1906-1907). C'est lui qui l'aida à constituer sa collection d'œuvres d'art. Elle a confié la réalisation : des bâtiments du musée à l'architecte belge [Henry van de Velde](https://en.wikipedia.org/wiki/Henry_van_de_Velde) (1863-1957) et de la maison de campagne à l'architecte et designer néerlandais [Hendrik Petrus Berlage](https://en.wikipedia.org/wiki/H._P._Berlage) (1856-1934). Après sa mort en 1939, les directeurs successifs du musée ont complété son œuvre, notamment par la création, dans le parc, d'un musée à ciel ouvert dédié à la sculpture. C'est cette création qui donne à l'ensemble muséal une dimension supplémentaire. Contrairement aux pratiques dans nos grands musées mondiaux, le visiteur y arrive sur une bicyclette blanche, équipé de son casque à vélo, habillé sportivement, il s'émerveille à l'approche du musée, d'abord par la découverte des beautés du parc national, ensuite ayant déposé sa bicyclette, il entre dans le musée et découvre les collections de peinture et de sculpture, il s’échappe ensuite de l'air conditionné des bâtiments pour découvrir un second musée, paysagé, bucolique, rempli de fleurs et de forêt, où il découvre une collection de sculptures. Après sa visite, il reprendra une autre bicyclette blanche pour encore se régaler des beautés du parc qu'il pourra compléter par la visite de la maison de campagne d'Hélène.
 ## Préparation
-![Vincent van Gogh (1853-1890) - Musée Kröller-Müller - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Vincent_Willem_van_Gogh_-_Cafe_Terrace_at_Night_%28Yorck%29.jpg/960px-Vincent_Willem_van_Gogh_-_Cafe_Terrace_at_Night_%28Yorck%29.jpg)
-
-[Vincent van Gogh (1853-1890) - Musée Kröller-Müller - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Vincent_Willem_van_Gogh_-_Cafe_Terrace_at_Night_%28Yorck%29.jpg/960px-Vincent_Willem_van_Gogh_-_Cafe_Terrace_at_Night_%28Yorck%29.jpg)
 
 ![Source : wikipédia - Carte des douze provinces des Pays-Bas](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Map_provinces_Netherlands-fr.svg/960px-Map_provinces_Netherlands-fr.svg.png)
 
