@@ -3,7 +3,19 @@ L'objet de l'atelier d'écriture est le regroupement chronologique des différen
 ## Atelier Reconnaissance optique de caractères (OCR)
 La [reconnaissance optique de caractères](https://fr.wikipedia.org/wiki/Reconnaissance_optique_de_caract%C3%A8res) désigne les procédés informatiques pour la transcription d'images de textes imprimés ou dactylographiés en fichiers de texte.
 ### OCR sous Ubuntu 24.04 LTS
-Procédure pour scanner et générer un PDF avec OCR fiable (langue française), cette procédure a été mise au point en relation avec Chatgpt.
+#### Procédure pour scanner, plusieurs feuilles, et générer un PDF avec OCR fiable (langue anglaise), cette procédure a été mise au point en relation avec Chatgpt.
+a) Une commande qui combine le scan des pages du chargeur de l'imprimante, regroupe les pages générées en un seul fichier et effectue la reconnaissance de caractère, en langue anglaise en générant le fichier scan_ocr.pdf
+<code>scanimage ... --batch=page-%03d.pnm img2pdf page-*.pnm -o scan.pdf ocrmypdf -l eng scan.pdf scan_ocr.pdf</code>
+b) Extraire le texte brut avec pdftotext
+
+<code>pdftotext scan_ocr.pdf scan_ocr.txt</code>
+
+c) Nettoyer le fichier avec le script python nettoie_ocr.py
+
+<code>python3 nettoie_ocr.py scan_ocr.txt scan_ocr_n.txt</code>
+
+d) Ouvrir scan_ocr_n.txt dans Libreoffice Writer et utiliser le correcteur d’orthographe.
+#### Procédure pour scanner, une seule feuille, et générer un PDF avec OCR fiable (langue française), cette procédure a été mise au point en relation avec Chatgpt.
 
 a) Scanner en haute qualité (400 DPI, niveaux de gris, format TIFF)
 
