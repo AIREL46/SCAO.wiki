@@ -7,6 +7,7 @@ La [reconnaissance optique de caractères](https://fr.wikipedia.org/wiki/Reconna
 a) Une commande qui combine le scan des pages du chargeur de l'imprimante, regroupe les pages générées en un seul fichier et effectue la reconnaissance de caractère, en langue anglaise en générant le fichier scan_ocr.pdf :
 
 <code>scanimage ... --batch=page-%03d.pnm img2pdf page-*.pnm -o scan.pdf ocrmypdf -l eng scan.pdf scan_ocr.pdf</code>
+
 b) Extraire le texte brut avec pdftotext
 
 <code>pdftotext scan_ocr.pdf scan_ocr.txt</code>
