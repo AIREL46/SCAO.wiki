@@ -43,6 +43,10 @@ d) Nettoyer le fichier avec le script python nettoie_ocr.py
 <code>python3 nettoie_ocr.py scan_ocr.txt scan_ocr_n.txt</code>
 
 e) Ouvrir scan_ocr_n.txt dans Libreoffice Writer et utiliser le correcteur d’orthographe.
+### Traduction en ligne de commande avec le logiciel trans
+
+<code>trans -b -no-ansi -no-color -t fr -i scan_test.txt > scan_fr.txt</code>
+
 ## Atelier numérique
 Il s'agit d'un atelier numérique organisé par la mairie de Saint-Molf. Il se déroule à la mairie d'Asserac, le professeur est [Hervé Bard](https://www.monassistantnumerique.com/assistant-numerique/inclusion-numerique-saint-nazaire). Les cours sont axés sur l'utilisation de la tablette et du smartphone. C'est l'occasion pour moi de poser des questions à Hervé. En particulier, sur les éditeur de texte "intelligent", il m'oriente sur l'[auto-completion](https://fr.wikipedia.org/wiki/Auto-compl%C3%A9tion) qui me fait aboutir sur la suite bureautique KOffice remplacé par [Calligra Suite](https://fr.wikipedia.org/wiki/Calligra_Suite) dont le traitement de texte est [Calligra Words](https://fr.wikipedia.org/wiki/Calligra_Words).
 ## Livre numérique
