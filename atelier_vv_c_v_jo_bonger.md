@@ -1,6 +1,4 @@
 # The woman who made Vincent Famous
-<details>
-<summary>🇫🇷 Français</summary>
 
 ![Photographie de Johanna van Gogh en avril 1889 - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/8/88/Jo_van_Gogh-Bonger%2C_by_Woodbury_and_Page.jpg)
 
@@ -81,7 +79,6 @@ Cette traduction fait suite à l'édition néerlandaise Alles voor Vincent : Het
 quelques changements mineurs. Il y a également deux révisions importantes. Tout d’abord, l’année où Vincent est devenu majeur. C'était en 1911, et non en 1915. La deuxième révision concerne une note importante faite par Gustave Coquiot (voir chapitre 14 (p. 266). Il voulait en savoir plus sur Van Gogh, c'est pourquoi, en juin 1922, il rendit visite à Jo au 77 Koninginneweg à Amsterdam. Coquiot nota ce qu'il y vit et entendit dans un petit carnet ; plus tard, il tapa ses observations et les ajouta à sa vaste documentation sur Van Gogh, qui il a conservé dans un grand cahier. Ce livre révèle qu'Anton Kröller et Helene Kröller-Müller ont proposé un jour d'acheter toute la collection à Jo. " Sur cette révélation, voir Zwikker 2021.
 
 Dans cette biographie, je montre comment Jo s'est mise au travail, les chemins qu'elle a parcourus, les décisions qu'elle a prises, les personnes qu'elle a rencontrées, bref, comment elle a réussi à accomplir la tâche qu'elle s'était fixée. Le fait qu'elle ait aussi eu une vie quotidienne, avec des hôtes en pension, des femmes de chambre, un fils en pleine croissance, des parents, des frères et sœurs, des amis, des livres, des animaux de compagnie et un jardin plein de fleurs, jouera pleinement son rôle dans les chapitres qui suivront, ne serait-ce que parce que Jo appréciait particulièrement ces détails intimes dans une biographie. Écrivant sur la biographie de George Eliot dans son journal, elle a déclaré qu'elle contenait tout sur la relation intellectuelle entre Eliot et son partenaire George Henry Lewes, mais malheureusement rien sur les détails et particularités de leur relation : « quelque chose dans leur vie quotidienne – ces petits détails révélateurs manquent ». Pour elle, c’était clairement une occasion manquée. Jo a été une lectrice passionnée et une amoureuse des biographies tout au long de sa vie. L’un de ses premiers portraits la montre assise avec un livre sur ses genoux.
-</details>
 
 <details>
 <summary>🇬🇧 English</summary>
