@@ -86,6 +86,9 @@ Dans cette biographie, je montre comment Jo s'est mise au travail, les chemins q
 
 </details>
 
+<details>
+<summary>🇬🇧 English</summary>
+
 ## Introduction "An Amsterdam girl" (english version)
 The Van Gogh Museum in Amsterdam is one of the most famous museums in the world. It attracts millions of visitors every year, and even people who have never been there know that it exists. Few people, however, know about the background to this museum—how it came into being, its foundation, its history. And even fewer know that the greater part of the collection of Van Gogh paintings in the
 museum today was once stored in the attic of a large detached house in Bussum, a small town some eighteen miles to the south-east of Amsterdam.
@@ -184,6 +187,8 @@ few minor changes. There are also two important revisions. Firstly, the year in 
 
 In this biography I show how Jo went to work, the paths she trod, the decisions she took, the people she met—in short, how she managed to accomplish the task she had set herself. The fact that she also had an everyday life, with boarding house guests, maids, a growing son, parents, brothers and sisters, friends, books, pets and a garden full of flowers, will play its full part in the chapters that follow, if for no other reason than that Jo particularly appreciated this intimate minutiae in a biography. Writing about the biography of George Eliot in her diary, she commented that it contained everything about
 the intellectual relationship between Eliot and her partner George Henry Lewes, but regrettably nothing about the details and particulars of their relationship: ‘something about their daily life—those small, revealing features are missing. To her that was clearly a missed opportunity. Jo was a passionate reader and lover of biographies throughout her life. One of her earliest portrait photographs shows her sitting with a book on her lap.
+
+</details>
 
 ## Hélène Kröller-Müller
 Le livre comporte un paragraphe sur Hélène Kröller-Müller, le texte anglais/français ci-dessous a été obtenu grace à la reconnaissance de caractère et à la traduction de l'anglais vers le français avec Google traduction.
