@@ -1,4 +1,9 @@
 # The woman who made Vincent Famous
+## Choisissez votre langue / Choose your language
+
+🇫🇷 [Français](Accueil-FR)
+
+🇬🇧 [English](Home-EN)
 
 ![Photographie de Johanna van Gogh en avril 1889 - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/8/88/Jo_van_Gogh-Bonger%2C_by_Woodbury_and_Page.jpg)
 
