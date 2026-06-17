@@ -5,6 +5,7 @@
 [Photographie de Johanna van Gogh en avril 1889 - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/8/88/Jo_van_Gogh-Bonger%2C_by_Woodbury_and_Page.jpg)
 
 Il s'agit d'une biographie de Jo van Gogh-Bonger dont je possède la version anglaise.
+
 <details>
 <summary>🇫🇷 Français</summary>
 
@@ -84,6 +85,7 @@ quelques changements mineurs. Il y a également deux révisions importantes. Tou
 Dans cette biographie, je montre comment Jo s'est mise au travail, les chemins qu'elle a parcourus, les décisions qu'elle a prises, les personnes qu'elle a rencontrées, bref, comment elle a réussi à accomplir la tâche qu'elle s'était fixée. Le fait qu'elle ait aussi eu une vie quotidienne, avec des hôtes en pension, des femmes de chambre, un fils en pleine croissance, des parents, des frères et sœurs, des amis, des livres, des animaux de compagnie et un jardin plein de fleurs, jouera pleinement son rôle dans les chapitres qui suivront, ne serait-ce que parce que Jo appréciait particulièrement ces détails intimes dans une biographie. Écrivant sur la biographie de George Eliot dans son journal, elle a déclaré qu'elle contenait tout sur la relation intellectuelle entre Eliot et son partenaire George Henry Lewes, mais malheureusement rien sur les détails et particularités de leur relation : « quelque chose dans leur vie quotidienne – ces petits détails révélateurs manquent ». Pour elle, c’était clairement une occasion manquée. Jo a été une lectrice passionnée et une amoureuse des biographies tout au long de sa vie. L’un de ses premiers portraits la montre assise avec un livre sur ses genoux.
 
 </details>
+
 ## Introduction "An Amsterdam girl" (english version)
 The Van Gogh Museum in Amsterdam is one of the most famous museums in the world. It attracts millions of visitors every year, and even people who have never been there know that it exists. Few people, however, know about the background to this museum—how it came into being, its foundation, its history. And even fewer know that the greater part of the collection of Van Gogh paintings in the
 museum today was once stored in the attic of a large detached house in Bussum, a small town some eighteen miles to the south-east of Amsterdam.
