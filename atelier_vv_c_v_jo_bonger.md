@@ -1,3 +1,9 @@
+# Deux mois et une éternité
+Deux mois et une éternité est le titre d'un documentaire d'Anne Richard diffusé sur Arte qui relate le combat mené par Jo Bonger pour valoriser l'œuvre de Vincent. Voir la [critique de Télérama](https://www.telerama.fr/television/van-gogh-deux-mois-et-une-eternite-pourquoi-celle-qui-a-revele-vincent-a-ete-si-longtemps-ignoree-7017651.php?destination=/television/van-gogh-deux-mois-et-une-eternite-pourquoi-celle-qui-a-revele-vincent-a-ete-si-longtemps-ignoree-7017651.php).
+Ce documentaire est enregistré sur le disque dur externe **2TO** à l'adresse :
+
+<code>'/media/airel/Seagate Expansion Drive/van_gogh/jo_bonger.ogv'</code>
+
 # The woman who made Vincent Famous
 
 ![Photographie de Johanna van Gogh en avril 1889 - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/8/88/Jo_van_Gogh-Bonger%2C_by_Woodbury_and_Page.jpg)
