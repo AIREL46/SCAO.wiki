@@ -12,10 +12,11 @@ Ce documentaire est enregistré sur le disque dur externe **2TO** à l'adresse :
 
 Il s'agit d'une biographie de Jo van Gogh-Bonger dont je possède la version anglaise.
 
-<details>
-<summary>🇫🇷 Français</summary>
-
 ## Introduction "Une fille d'Amsterdam" (version française)
+
+<details>
+<summary>🇫🇷 Cliquer ici pour lire la version française</summary>
+
 Le musée Van Gogh d'Amsterdam est l'un des musées les plus célèbres au monde. Il attire des millions de visiteurs chaque année, et même ceux qui n’y sont jamais allés savent qu’il existe. Cependant, peu de gens connaissent l’histoire de ce musée : comment il a vu le jour, sa fondation, son histoire. Et encore moins savent que la plus grande partie de la collection de peintures de Van Gogh du
 musée d'aujourd'hui était autrefois conservé dans le grenier d'une grande maison individuelle à Bussum, une petite ville située à environ dix-huit kilomètres au sud-est d'Amsterdam.
 
@@ -92,10 +93,11 @@ Dans cette biographie, je montre comment Jo s'est mise au travail, les chemins q
 
 </details>
 
-<details>
-<summary>🇬🇧 English</summary>
-
 ## Introduction "An Amsterdam girl" (english version)
+
+<details>
+<summary>🇬🇧 Click here to read the English version</summary>
+
 The Van Gogh Museum in Amsterdam is one of the most famous museums in the world. It attracts millions of visitors every year, and even people who have never been there know that it exists. Few people, however, know about the background to this museum—how it came into being, its foundation, its history. And even fewer know that the greater part of the collection of Van Gogh paintings in the
 museum today was once stored in the attic of a large detached house in Bussum, a small town some eighteen miles to the south-east of Amsterdam.
 
