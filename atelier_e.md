@@ -1,5 +1,32 @@
 # Atelier d'écriture
 L'objet de l'atelier d'écriture est le regroupement chronologique des différents événements et documents écrits par Régis Leruste ainsi que tous les outils logiciels nécessaires à cet atelier.
+## Github pages
+J'ai installé Github pages avec l'aide de chatgpt, voici l'accès au [site SCAO](https://airel46.github.io/SCAO/).
+Ci-dessous quelques conseils de Chatgpt :
+* 🚀 Maintenant tu peux faire
+
+    ajouter des pages HTML dans le repo
+
+    organiser ton wiki / documentation
+
+    utiliser /Projet_SCAO/, /Documentation/, etc.
+
+    GitHub Pages se mettra à jour automatiquement à chaque git push
+
+* 💡 Petite recommandation (optionnel mais utile)
+
+Pour éviter les futurs soucis GitHub Pages :
+
+    garde toujours un index.html ou index.md à la racine
+
+    évite les submodules sauf si volontaire
+
+    reste en SSH (tu es déjà bien configuré)
+
+* Si tu veux, prochaine étape intéressante :
+👉 transformer ton site en vrai site structuré (menu, navigation, wiki propre, Jekyll ou simple HTML)
+
+* Mais pour l’instant : tout est fonctionnel 👍
 ## Atelier Reconnaissance optique de caractères (OCR)
 La [reconnaissance optique de caractères](https://fr.wikipedia.org/wiki/Reconnaissance_optique_de_caract%C3%A8res) désigne les procédés informatiques pour la transcription d'images de textes imprimés ou dactylographiés en fichiers de texte.
 ### OCR sous Ubuntu 24.04 LTS
