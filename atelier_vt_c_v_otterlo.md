@@ -1,32 +1,32 @@
 # Voyage à Otterlo
-Je suis allé à Otterlo pour découvrir une partie de l'œuvre de Vincent van Gogh et j'y ai découvert l’œuvre d'une autre artiste, celle d'Hélène kröller-Müller.
+Je suis allé à Otterlo pour découvrir une partie de l'œuvre de Vincent van Gogh et ce que j'y ai découvert, c'est l’œuvre d'Hélène kröller-Müller.
 ## L’œuvre d'Hélène kröller-Müller
 
 ![Hélène Kröller-Müller (1869-1939) - Crédit photo : Régis Leruste - Poster exposé au musée Kröller-Müller](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/helene_kroller_muller.jpg)
 
 [Hélène Kröller-Müller (1869-1939) - Crédit photo : Régis Leruste - Poster exposé au musée Kröller-Müller](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/helene_kroller_muller.jpg)
 
-Aux Pays-Bas, à deux heures de trajets par les transports en commun d’Amsterdam, Otterlo est un petit village paisible situé au cœur de la Veluwe, vaste région naturelle. Pourtant, derrière ses paysages de forêts, de landes et de dunes de sable se cache l’un des projets culturels les plus ambitieux du début du XXᵉ siècle : le rêve d’Hélène Kröller-Müller de créer un véritable paradis terrestre où l’art et la nature seraient accessibles à tous.
+Aux Pays-Bas, à deux heures d’Amsterdam, par les transports en commun , Otterlo est un petit village paisible situé au cœur de la Veluwe, vaste région naturelle. Pourtant, derrière ses paysages de forêts, de landes et de dunes de sable, se cache l’un des projets culturels les plus ambitieux du début du XXᵉ siècle : créer un véritable paradis terrestre où l’art et la nature sont accessibles à tous, le rêve d’Hélène Kröller-Müller.
 
 ![Rhododendrons - Crédit photo : Régis leruste - Jardin des sculptures du musée Kröller-Müller](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/rodo.jpg)
 
 [Rhododendrons - Crédit photo : Régis leruste - Jardin des sculptures du musée Kröller-Müller](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/rodo.jpg)
 
-Née en Allemagne en 1869, Hélène Kröller-Müller épouse Anton Kröller en 1888. À la tête d’un important groupe commercial et industriel, Anton fournit les moyens financiers qui permettront à son épouse de constituer une collection d’art exceptionnelle et d’acquérir de vastes terrains dans la Veluwe. Si Hélène est la visionnaire du projet, Anton en est le partenaire indispensable, convaincu lui aussi que richesse matérielle et enrichissement spirituel peuvent se rejoindre dans une œuvre commune.
+Née en Allemagne en 1869, Hélène Kröller-Müller épouse Anton Kröller en 1888. À la tête d’un important groupe commercial et industriel, Anton fournit les moyens financiers qui permettront à son épouse de constituer une collection d’art exceptionnelle et d’acquérir de vastes terrains dans la Veluwe. Si Hélène est la visionnaire du projet, Anton en est le partenaire indispensable, convaincu lui aussi que richesse matérielle et enrichissement spirituel se rejoingne dans une œuvre commune.
 
 ![Vincent van Gogh (1853-1890) - Musée Kröller-Müller - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Vincent_Willem_van_Gogh_-_Cafe_Terrace_at_Night_%28Yorck%29.jpg/960px-Vincent_Willem_van_Gogh_-_Cafe_Terrace_at_Night_%28Yorck%29.jpg)
 
 [Vincent van Gogh (1853-1890) - Musée Kröller-Müller - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Vincent_Willem_van_Gogh_-_Cafe_Terrace_at_Night_%28Yorck%29.jpg/960px-Vincent_Willem_van_Gogh_-_Cafe_Terrace_at_Night_%28Yorck%29.jpg)
 
-À partir de 1909, Hélène se rapproche du critique d’art et pédagogue H.P. Bremmer. Celui-ci devient son conseiller et son mentor. C’est notamment sous son influence qu’elle découvre l’œuvre de Vincent van Gogh, dont elle perçoit très tôt la portée révolutionnaire. Ensemble, ils acquièrent peintures, dessins et lettres de l’artiste à une époque où sa renommée est encore loin d’être universelle. Grâce à cette intuition exceptionnelle, le musée conserve aujourd’hui la deuxième plus importante collection de Van Gogh au monde, après celle du Musée Van Gogh à Amsterdam. Cette collection unique permet de suivre l’évolution artistique du peintre à travers toutes les périodes majeures de sa création.
+À partir de 1909, le critique d’art et pédagogue H.P. Bremmer devient son conseiller et mentor d'Hélène. C’est notamment sous son influence qu’elle découvre l’œuvre de Vincent van Gogh, dont elle perçoit très tôt la portée révolutionnaire. Ensemble, ils acquièrent peintures, dessins et lettres de l’artiste à une époque où sa renommée est encore loin d’être universelle. Grâce à cette intuition exceptionnelle, le musée conserve aujourd’hui la deuxième plus importante collection de Van Gogh au monde après celle du Musée Van Gogh d'Amsterdam. Cette collection unique permet de suivre l’évolution artistique du peintre à travers toutes les périodes majeures de sa création.
 
-Mais l’ambition d’Hélène dépasse largement la simple constitution d’une collection. Son projet consiste à créer un lieu où les œuvres seraient découvertes dans un environnement naturel préservé, loin de l’agitation des grandes villes. Pour cela, le couple acquiert progressivement plus de cinq mille hectares de terres qui formeront le noyau de l’actuel Parc national De Hoge Veluwe.
+Mais l’ambition d’Hélène dépasse largement la simple constitution d’une collection. Son projet consiste à créer un lieu où les œuvres seraient découvertes dans un environnement naturel préservé, loin de l’agitation des grandes villes. Pour cela, Hélène et Anton acquierent progressivement plus de cinq mille hectares de terres qui formeront le noyau de l’actuel Parc national De Hoge Veluwe.
 
 ![La pelle - Après l'arrêt du bus n° 106 et sur le chemin du Musée Kröller-Müller - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/pelle.jpg)
 
 [La pelle - Après l'arrêt du bus n° 106 et sur le chemin du Musée Kröller-Müller - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/pelle.jpg)
 
-Ce parc est aujourd’hui l’un des aspects les plus singuliers de l’expérience Kröller-Müller. Ici, les voitures sont rares. Les visiteurs parcourent le domaine à pied, en autobus ou, plus emblématiquement encore, grâce aux célèbres bicyclettes blanches mises à leur disposition et incluses dans le droit d'entrée du parc. Le vélo devient alors bien plus qu’un moyen de transport : il fait partie intégrante de la visite. On traverse les forêts de pins, les étendues de bruyères et les dunes de sable au rythme du pédalage, dans un silence seulement interrompu par le chant des oiseaux ou le bruissement du vent.
+Ce parc est aujourd’hui l’un des aspects les plus singuliers de l’expérience Kröller-Müller. Ici, les voitures sont rares. Les visiteurs parcourent le domaine à pied, en autobus ou, plus emblématiquement encore, grâce aux célèbres bicyclettes blanches incluses dans le droit d'entrée du parc. Le vélo devient alors bien plus qu’un moyen de transport : il fait partie intégrante de la visite. On traverse les forêts de pins, les étendues de bruyères et les dunes de sable au rythme du pédalage, dans un silence seulement interrompu par le chant des oiseaux ou le bruissement du vent.
 
 ![Le parc national De Hoge Veluwe - Le paysage de la mer de sable rappelle certaines zones subsahéliennes - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/b/b0/Sand_Area_Hoge_Veluwe.jpg)
 
@@ -38,9 +38,9 @@ L’atmosphère qui règne dans le parc contraste fortement avec celle des grand
 
 [Le parc national De Hoge Veluwe - Piste cyclable - Source : De Hoge Veluwe National Park](https://hogeveluwe.nl/media/hjaj1wxx/fietsen-de-hoge-veluwe-jurjen-drenth-4.jpg?width=888&height=888&format=webp&v=1dbb427da6d9320)
 
-Cette vision originale se retrouve dans l’architecture du domaine. Pour lui donner forme, Hélène et Anton font appel à l’architecte belge Henry van de Velde, l’une des grandes figures de l’Art nouveau et du modernisme européen. Dès 1915, celui-ci imagine un vaste complexe muséal destiné à devenir le cœur du domaine. Les bouleversements économiques du début du siècle empêcheront la réalisation complète du projet initial, mais Van de Velde demeure l’artisan principal de l’ensemble.
+Cette vision originale se retrouve dans l’architecture du domaine. Pour lui donner forme, Hélène et Anton font appel à l’architecte belge Henry van de Velde, l’une des grandes figures de l’Art nouveau et du modernisme européen. Dès 1915, celui-ci imagine un vaste complexe muséal destiné à devenir le cœur du domaine. Les bouleversements économiques du début du siècle empêcheront la réalisation complète du projet initial mais Van de Velde demeure l’artisan principal de l’ensemble.
 
-Le musée qu’il conçoit finalement, inauguré en 1938, se distingue par son élégance sobre et sa parfaite intégration dans le paysage. Rien n’y évoque les palais monumentaux de certaines institutions urbaines. L’architecture accompagne les œuvres sans les dominer, dans un dialogue permanent avec la lumière et la nature environnante.
+Finalement, le musée inauguré en 1938, se distingue par son élégance sobre et sa parfaite intégration dans le paysage. L’architecture accompagne les œuvres sans les dominer, dans un dialogue permanent avec la lumière et la nature environnante.
 
 ![Vue du bâtiment originel du musée par Van de Velde. - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/0/06/Otterloo_kroller_muller_pano_bis.jpg)
 
