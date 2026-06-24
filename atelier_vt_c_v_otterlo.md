@@ -22,9 +22,9 @@ Née en Allemagne en 1869, Hélène Kröller-Müller épouse Anton Kröller en 1
 
 Mais l’ambition d’Hélène dépasse largement la simple constitution d’une collection. Son projet consiste à créer un lieu où les œuvres seraient découvertes dans un environnement naturel préservé, loin de l’agitation des grandes villes. Pour cela, Hélène et Anton acquierent progressivement plus de cinq mille hectares de terres qui formeront le noyau de l’actuel Parc national De Hoge Veluwe.
 
-![La pelle - Après l'arrêt du bus n° 106 et sur le chemin du Musée Kröller-Müller - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/pelle.jpg)
+![Claes Oldenburg (1929-2022) - La truelle (1971-1976) - Après l'arrêt du bus n° 106 et sur le chemin du Musée Kröller-Müller - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/pelle.jpg)
 
-[La pelle - Après l'arrêt du bus n° 106 et sur le chemin du Musée Kröller-Müller - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/pelle.jpg)
+[Claes Oldenburg (1929-2022) - La truelle (1971-1976) - Après l'arrêt du bus n° 106 et sur le chemin du Musée Kröller-Müller - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/pelle.jpg)
 
 Ce parc est aujourd’hui l’un des aspects les plus singuliers de l’expérience Kröller-Müller. Ici, les voitures sont rares. Les visiteurs parcourent le domaine à pied, en autobus ou, plus emblématiquement encore, grâce aux célèbres bicyclettes blanches incluses dans le droit d'entrée du parc. Le vélo devient alors bien plus qu’un moyen de transport : il fait partie intégrante de la visite. On traverse les forêts de pins, les étendues de bruyères et les dunes de sable au rythme du pédalage, dans un silence seulement interrompu par le chant des oiseaux ou le bruissement du vent.
 
@@ -80,7 +80,7 @@ Otterlo (en [vieux néerlandais](https://fr.wikipedia.org/wiki/Vieux_n%C3%A9erla
 
 Entre [1812](https://fr.wikipedia.org/wiki/1812) et [1818](https://fr.wikipedia.org/wiki/1818), Otterlo constituait une commune indépendante. Aujourd'hui, elle comprend une partie de la [Veluwe](https://fr.wikipedia.org/wiki/Veluwe) incluse dans le parc national.
 
-Le [musée Kröller-Müller](https://fr.wikipedia.org/wiki/Mus%C3%A9e_Kr%C3%B6ller-M%C3%BCller) [site web](http://www.kmm.nl/), fondé en l'honneur du couple de collectionneurs d'art [Anton](https://fr.wikipedia.org/wiki/Anton_Kr%C3%B6ller) et [Helene Kröller-Müller](https://fr.wikipedia.org/wiki/Helene_Kr%C3%B6ller-M%C3%BCller)[[1]](https://fr.wikipedia.org/wiki/Otterlo#cite_note-1), se trouve à proximité immédiate de la localité et possède une importante collection de [tableaux](https://fr.wikipedia.org/wiki/Tableau_(beaux-arts)) de [Vincent van Gogh](https://fr.wikipedia.org/wiki/Vincent_van_Gogh).
+Le [musée Kröller-Müller](https://fr.wikipedia.org/wiki/Mus%C3%A9e_Kr%C3%B6ller-M%C3%BCller) [site web](http://www.kmm.nl/), fondé en l'honneur du couple de collectionneurs d'art [Anton](https://fr.wikipedia.org/wiki/Anton_Kr%C3%B6ller) et [Hélène Kröller-Müller](https://fr.wikipedia.org/wiki/Helene_Kr%C3%B6ller-M%C3%BCller)[[1]](https://fr.wikipedia.org/wiki/Otterlo#cite_note-1), se trouve à proximité immédiate de la localité et possède une importante collection de [tableaux](https://fr.wikipedia.org/wiki/Tableau_(beaux-arts)) de [Vincent van Gogh](https://fr.wikipedia.org/wiki/Vincent_van_Gogh).
 
 ![Carte d'Otterlo - Source : Google maps](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/otterlo_map.png)
 
@@ -107,19 +107,19 @@ _[Cliquer sur le lien pour en savoir plus sur l'histoire du musée Kröller Mül
 
 Le texte écrit en anglais, traduit en français à l'aide de Google traduction a été enrichi de liens hypertextes par Régis Leruste. La photo est accessible par le lien [Historique du musée Kröller Müller](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/mkm_historic.jpg)
 
-Les textes ci-dessous sont également traduit en français à l'aide de Google traduction des l'articles :
+Les textes ci-dessous proviennent du site Internet du [musée Kröller-Müller](https://www.krollermuller.nl/en/about-us/history-and-timeline) et sont également traduit en français à l'aide de Google traduction :
 
 **a) Architecture d'hier et d'aujourd'hui**
 
-Le musée Kröller-Müller est l'œuvre de toute une vie pour Helene Kröller-Müller. Entre 1907 et 1922, avec son époux Anton Kröller, elle constitue près de 11 500 œuvres d'art : l'une des plus importantes collections privées du XXe siècle. Helene rêve d'une « maison-musée », un lieu où elle pourrait partager sa passion pour l'art avec tous. Lorsque le musée Kröller-Müller ouvre ses portes en 1938, son rêve devient réalité. Sous ses successeurs, le musée s'agrandit avec de nouveaux bâtiments et un vaste jardin de sculptures.
+Le musée Kröller-Müller est l'œuvre de toute une vie pour Hélène Kröller-Müller. Entre 1907 et 1922, avec son époux Anton Kröller, elle constitue la collection de près de 11 500 œuvres d'art : l'une des plus importantes collections privées du XXe siècle. Hélène rêve d'une « maison-musée », un lieu où elle pourrait partager sa passion pour l'art avec tous. Lorsque le musée Kröller-Müller ouvre ses portes en 1938, son rêve devient réalité. Sous ses successeurs, le musée s'agrandit avec de nouveaux bâtiments et un vaste jardin de sculptures.
 
 **Le « Musée Kröller » à La Haye**
 
-Dès 1913, Helene Kröller-Müller expose sa collection d'art sur la Lange Voorhout à La Haye. La collection est visible sur rendez-vous. Initialement, l'emplacement prévu pour sa « maison-musée » de rêve est le domaine d'Ellenwoude à Wassenaar, près de La Haye, que Hélène et son mari Anton acquièrent en 1911. Les Kröller collaborent avec les architectes Peter Behrens et Ludwig Mies (qui prendra plus tard le nom de Mies van der Rohe), mais finalement, Hélène choisit Berlage, sur les conseils de H.P. Bremmer.
+Dès 1913, Hélène Kröller-Müller expose sa collection d'art sur la Lange Voorhout à La Haye. La collection est visible sur rendez-vous. Initialement, l'emplacement prévu pour sa « maison-musée » de rêve est le domaine d'Ellenwoude à Wassenaar, près de La Haye, acquise par Hélène et son mari Anton 1911. Les Kröller collaborent avec les architectes Peter Behrens et Ludwig Mies (qui prendra plus tard le nom de Mies van der Rohe), mais finalement, Hélène choisit Berlage, sur les conseils de H.P. Bremmer.
 
 **Berlage et Van de Velde sur la Veluwe**
 
-Hélène décide qu'elle préfère construire son musée sur la Veluwe, au cœur de la nature. Il se doit d'être un musée grandiose et, en 1918, Berlage présente ses esquisses pour un bâtiment gigantesque comprenant des espaces de vie et d'exposition. Cependant, les relations entre Hélène et Berlage se détériorent et le projet est abandonné. Le successeur de Berlage est l'architecte belge Henry van de Velde, concepteur du musée Folkwang et professeur au précurseur du Bauhaus. Les plans qu'il présente à l'automne 1920, également pour un immense musée, sont accueillis avec enthousiasme et la construction débute en 1921. Cependant, après seulement six mois, Müller & Co rencontre des difficultés financières et les travaux sont interrompus.
+Hélène décide qu'elle préfère construire son musée sur la Veluwe, au cœur de la nature. Il se doit d'être un musée grandiose et, en 1918, Berlage présente ses esquisses pour un bâtiment gigantesque comprenant des espaces de vie et d'exposition. Cependant, les relations entre Hélène et Berlage se détériorent et le projet est abandonné. Le successeur de Berlage est l'architecte belge Henry van de Velde, concepteur du musée Folkwang et professeur du précurseur Bauhaus. Les plans qu'il présente à l'automne 1920, également pour un immense musée, sont accueillis avec enthousiasme et la construction débute en 1921. Cependant, après seulement six mois, Müller & Co rencontre des difficultés financières et les travaux sont interrompus.
 
 **Le « musée de transition » d'Henry Van de Velde**
 
@@ -127,7 +127,7 @@ Afin de préserver l'immense collection d'art, celle-ci est placée dans une fon
 
 **Extension avec une galerie de sculptures**
 
-Beeldenzaal, Van de Velde. Après le décès d'Helene en 1939 et la fin de la Seconde Guerre mondiale, Bram Hammacher prend la direction du musée Kröller-Müller. Il introduit la sculpture au sein du musée, en complément de la collection de peintures d'Helene. Le musée est agrandi avec une galerie de sculptures et un auditorium, également conçus par Van de Velde. Contrastant avec le caractère fermé du reste du bâtiment, la galerie de sculptures possède des murs entièrement vitrés offrant une vue panoramique sur les bois environnants.
+Beeldenzaal, Van de Velde. Après le décès d'Hélène en 1939 et la fin de la Seconde Guerre mondiale, Bram Hammacher prend la direction du musée Kröller-Müller. Il introduit la sculpture au sein du musée, en complément de la collection de peintures d'Hélène. Le musée est agrandi avec une galerie de sculptures et un auditorium, également conçus par Van de Velde. Contrastant avec le caractère fermé du reste du bâtiment, la galerie de sculptures possède des murs entièrement vitrés offrant une vue panoramique sur les bois environnants.
 
 **Inauguration du jardin de sculptures**
 
@@ -143,32 +143,32 @@ _La seconde exposition organisée dans le cadre de l'année commémorative Van G
 _Après cette exposition, Vincent Willem van Gogh prête la collection de ses parents au musée. Dans « De verzameling van Theo van Gogh » (La collection de Théo van Gogh), sont présentées des œuvres d'artistes tels que Breitner, Daumier, Corot, Gauguin, Israëls, Manet, Millet, Monticelli, Pissarro et Toulouse-Lautrec. Grâce notamment aux efforts du ministère de l'Éducation, des Arts et des Sciences, cette exposition Van Gogh est également présentée à Saint-Louis, Philadelphie et Toledo (Ohio). Plus de 150 000 visiteurs découvrent l'œuvre de Van Gogh à Saint-Louis seulement._
 ### 
 ### Jeudi 21
-Gwenola m’a accompagné dans le même périmètre qu’hier.
-Notre attention s’est portée sur Hélene Muller. Une présentation inscrite à même le mur explicite les différentes phases d’acquisition des tableaux. Cette présentation, soigneusement constituée est impressionnante, elle indique chronologiquement pour chaque groupe de tableaux acquis, le nom du galieriste ainsi que la ville où la vente a eu lieu et pour chaque tableau son coût d’acquisition.
+Aujourd'hui, Gwenola m'accompagne. Notre attention se porte sur une présentation inscrite à même le mur qui explicite les différentes phases d’acquisition par Hélène Müller des tableaux. Soigneusement constituée, elle indique chronologiquement pour chaque groupe de tableaux acquis, le nom du galieriste, le lieu de vente et pour chaque tableau, son coût d’acquisition.
 ### Vendredi 22
-Le café de nuit est parti au Japon jusqu'au mois de septembre.
-Four Sunflowers gone to seed
-Portrait de Joseph Roulin
-Still life with the plate of onions
-Path in the Park
-The Green wineyard
-Pont de Langlois
-La berceuse (portrait de madame Roullin)
-Les mangeurs de pdt
-At éternity gate
+J'apprends que le tableau de Vincent "Le café de nuit" est parti au Japon jusqu'au mois de septembre.
+Je regarde les autres :
+* Four Sunflowers gone to seed
+* Portrait de Joseph Roulin
+* Still life with the plate of onions
+* Path in the Park
+* The Green wineyard
+* Pont de Langlois
+* La berceuse (portrait de madame Roullin)
+* Les mangeurs de pommes de terre
+* At éternity gate
+Dans une autre salle, je regarde :
+* Marlow Moss - Composition in white  yelow, blue and black, with black lines
+Par ailleurs, j'ai photographie la présentation des acquisitions d’Hélène MÜller.
 
-Marlow Moss - Composition in white  yelow, blue and black, with black lines
-J'ai photographie la présentation des acquisitions d’Hélene Muller.
-Immersion dans le jardin des sculptures.
+Pour terminer la journée : Immersion dans le jardin des sculptures.
 
 ### Samedi 23
 Arnhem open air museum
-C'est la reconstitution d’un village néerlandais au 19eme siècle. Un circuit de tramway encercle le village. Dès l’entrée,   nous l’empruntons et nous en descendons à l’arrêt Dorp (village en néerlandais). La gare habrite, sur des voies adjacentes, une collection de tramways, tous,  beaux et en très bon état. Nous abordons le village, sa forge, puis ses commerces, boulangerie pâtisserie, glacier et "Poffertjes", spécialité néerlandaise que nous dégustons. Il s’agit d’un beignet en forme de coquillage cuisiné dans une poele en fonte multi-alvéolee. Il est servit avec du beurre et saupoudré de sucre parfumé de cannelle.
-Nous visitons la maison d’un notable, un riche marchand, son bureau lui permet la réception de ses clients, deux salles à manger en enfilade, un jardin coquet, les pièces d’intendance et un atelier de tisserand.
+Reconstitution d’un village néerlandais au 19eme siècle. Un circuit de tramway encercle le village. Dès l’entrée,   nous l’empruntons et nous en descendons à l’arrêt Dorp (village en néerlandais). La gare abrite, sur des voies adjacentes, une collection de tramways, tous beaux et en très bon état. Nous abordons le village, sa forge, puis ses commerces, boulangerie pâtisserie, glacier et "Poffertjes", spécialité néerlandaise que nous dégustons. Il s’agit d’un beignet en forme de coquillage cuisiné dans une poêle en fonte multi-alvéolee, servit avec du beurre et saupoudré de sucre parfumé à la cannelle.
+Nous visitons la maison d’un riche marchand : son bureau où il recevait ses clients, deux salles à manger en enfilade, un jardin coquet, les pièces d’intendance et un atelier de tisserand.
 ### Dimanche 24
-Visite du parc d’Otterlo en vélo.
-Sous un soleil estival, nous empruntons chacun un vélo blanc, pour rejoindre la maison de campagne d’Hélene et Anton Kroller Muller. La maison est visitable mais il aurait fallu faire une réservation préalable sur INTERNET.
+Visite du parc d’Otterlo. Sous un soleil estival, nous empruntons chacun un vélo blanc pour rejoindre la résidence de campagne d’Hélène et Anton Kröller-Müller. La maison est visitable mais il aurait fallu faire une réservation préalable sur Internet.
 
-### Lundi 25 Pencote
+### Lundi 25 Pencôte
 ### Mardi 26 
 
