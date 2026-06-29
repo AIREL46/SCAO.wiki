@@ -1,5 +1,6 @@
 # Voyage à Otterlo
 Je suis allé à Otterlo pour découvrir une partie de l'œuvre de Vincent van Gogh et ce que j'y ai découvert, c'est l’œuvre d'Hélène kröller-Müller.
+
 ## L’œuvre d'Hélène kröller-Müller
 
 ![Hélène Kröller-Müller (1869-1939) - Crédit photo : Régis Leruste - Poster exposé au musée Kröller-Müller](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/helene_kroller_muller.jpg)
