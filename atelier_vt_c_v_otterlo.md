@@ -93,7 +93,7 @@ Le musée Kröller-Müller dispose notamment de la deuxième collection mondiale
 En voiture, je quitte Saint-Molf vers 11h, en oubliant l’essentiel : smartphone, portefeuille et porte-monnaie !  Bravo Régis ! J’ai été bon d’un aller retour supplémentaire (Saint-Molf-Guérande) pour réparer ma faute.
 
 Lors de l’achat de nos billets d’avion j’avais demandé une assistance, pourtant à notre arrivée à l’aéroport d’Amsterdam, l’hôtesse de l’air m’a indiqué que nous n’étions pas sur la liste. Mais notre problème a été vite résolu, nous avons été véhiculé jusqu'au hall de récupération des bagages, puis Gwenola a terminé le parcours en fauteuil roulant jusqu'à la gare ferroviaire. Où nous avons remercié chaleureusement l’employé et nous prenons notre train en direction d’Ede.
-![]()
+
 ### Mercredi 20
 Je visite seul le parc  national et le musée Kroller Muller. C’est un émerveillement. Parmi les 93 tableaux de Vincent, la majorité ont été récemment re-encadrés. Vincent attachait beaucoup d’importance à la qualité des cadres. De nos jours, la majorité d’entre-eux sont en plâtre recouvert de dorure, principalement, ceux de nos musées  nationaux. Vincent, dans l’une de ses lettres à Théo, préconisait des cadres simples en bois. En ce sens, je ne peux que féliciter les conservateurs du musée Kroller Muller pour avoir finalement opter pour cette simplicité.
 #### Le musée Kröller Müller
