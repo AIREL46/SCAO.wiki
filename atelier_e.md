@@ -1,7 +1,12 @@
 # Atelier d'écriture
 L'objet de l'atelier d'écriture est le regroupement chronologique des différents événements et documents écrits par Régis Leruste ainsi que tous les outils logiciels nécessaires à cet atelier.
+
 ## Github pages
-J'ai installé Github pages avec l'aide de chatgpt, en prenant l'exemple de la modification du wiki <code>atelier_vt_c_v_otterlo</code> voici les différentes étapes :
+Github pages est un service gratuit d'hébergement de sites statiques ou pages web statiques. Une page web statique est une [page web](https://fr.wikipedia.org/wiki/Page_web) dont le contenu ne varie pas en fonction des caractéristiques de la demande, c'est-à-dire qu'à un moment donné tous les internautes qui demandent la page reçoivent le même contenu. Une page web statique n'est programmée qu'avec les langages de programmation de base : [HTML](https://fr.wikipedia.org/wiki/HTML) et [CSS](https://fr.wikipedia.org/wiki/Feuilles_de_style_en_cascade).
+
+J'ai installé Github pages avec l'aide de chatgpt, 
+
+en prenant l'exemple de la modification du wiki <code>atelier_vt_c_v_otterlo</code> voici les différentes étapes :
 * se mettre dans le répertoire SCAO.wiki et faire <code>git pull</code> pour récupérer le fichier .md modifié
 * se mettre dans le répertoire SCAO et faire <code>pandoc \
   ../SCAO.wiki/atelier_vt_c_v_otterlo.md \
