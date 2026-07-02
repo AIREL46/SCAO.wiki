@@ -12,19 +12,14 @@ L'organisation des répertoires est la suivante :
 * SCAO qui contient les fichiers HTML générés par le [logiciel de conversion pandoc](https://fr.wikipedia.org/wiki/Pandoc) à partir des fichiers markdown
 * SCAO/css qui contient le fichier scao.css de la feuille de style.
 
-J'ai installé Github pages avec l'aide de chatgpt avec lequel nous avons mis au point progressivement un [script shell](https://fr.wikipedia.org/wiki/Script_shell). Ce script exécute une succession de [blocs informatiques (Blocs de base)](https://fr.wikipedia.org/wiki/Bloc_de_base). Ces blocs sont : la prise en compte du nom de la page à générer, la préparation du fichier markdown, la conversion avec pandoc, la publication et la mise à disposition de l'url de la page web. L'exécution du script s'établit à partir de la commande : 
+J'ai installé Github pages avec l'aide de chatgpt avec lequel nous avons mis au point progressivement un [script shell](https://fr.wikipedia.org/wiki/Script_shell). Ce script exécute une succession de [blocs informatiques (Blocs de base)](https://fr.wikipedia.org/wiki/Bloc_de_base). Ces blocs sont : la prise en compte du nom de la page à générer, la préparation du fichier markdown, la conversion avec pandoc, la publication et la mise à disposition de l'url de la page web. La préparation du fichier markdown corrige l'adresse des photos personnelles.
+
+N.B. : Lors l'édition du wiki, concernant les illustrations, ne pas créer deux lignes successives de légendes. 
+
+L'exécution du script s'établit à partir de la commande : 
 * <code>./maj_page.sh "nom du wiki"</code>
 * par exemple : <code>./maj_page.sh atelier_vt_c_v_otterlo</code>.
 
-en prenant l'exemple de la modification du wiki <code>atelier_vt_c_v_otterlo</code> voici les différentes étapes :
-* se mettre dans le répertoire SCAO.wiki et faire <code>git pull</code> pour récupérer le fichier .md modifié
-* se mettre dans le répertoire SCAO et faire <code>pandoc \
-  ../SCAO.wiki/atelier_vt_c_v_otterlo.md \
-  -f markdown \
-  -t html5 \
-  --standalone \
-  --css=scc/scao.css \
-  -o atelier_vt_c_v_otterlo.html</code>
 ## Atelier Reconnaissance optique de caractères (OCR)
 La [reconnaissance optique de caractères](https://fr.wikipedia.org/wiki/Reconnaissance_optique_de_caract%C3%A8res) désigne les procédés informatiques pour la transcription d'images de textes imprimés ou dactylographiés en fichiers de texte.
 ### OCR sous Ubuntu 24.04 LTS
