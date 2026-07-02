@@ -1,4 +1,3 @@
-Modification
 # Voyage à Otterlo
 Je suis allé à Otterlo pour découvrir une partie de l'œuvre de Vincent van Gogh et ce que j'y ai découvert, c'est l’œuvre d'Hélène kröller-Müller.
 
