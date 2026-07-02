@@ -96,6 +96,7 @@ Lors de l’achat de nos billets d’avion j’avais demandé une assistance, po
 
 ### Mercredi 20
 Je visite seul le parc  national et le musée Kroller Muller. C’est un émerveillement. Parmi les 93 tableaux de Vincent, la majorité ont été récemment re-encadrés. Vincent attachait beaucoup d’importance à la qualité des cadres. De nos jours, la majorité d’entre-eux sont en plâtre recouvert de dorure, principalement, ceux de nos musées  nationaux. Vincent, dans l’une de ses lettres à Théo, préconisait des cadres simples en bois. En ce sens, je ne peux que féliciter les conservateurs du musée Kroller Muller pour avoir finalement opter pour cette simplicité.
+
 #### Le musée Kröller Müller
 
 ![Musée Kröller Müller - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Otterloo_kroller_muller_pano_bis.jpg/1920px-Otterloo_kroller_muller_pano_bis.jpg)
