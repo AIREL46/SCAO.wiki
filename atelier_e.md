@@ -7,14 +7,14 @@ Github pages est un service gratuit d'hébergement de sites statiques ou pages w
 La feuille de style (css) est la même pour tous les pages web en voie de création. Le fichier HTML est contruit à partir du fichier markdown, lui-même issu du wiki.
 
 L'organisation des répertoires est la suivante :
-* SCAO pour le ["Repo" Dépôt (informatique)](https://fr.wikipedia.org/wiki/D%C3%A9p%C3%B4t_(informatique))
+* SCAO pour le ["Repo" (Dépôt informatique)](https://fr.wikipedia.org/wiki/D%C3%A9p%C3%B4t_(informatique))
 * SCAO.wiki qui contient les fichiers markdown constitués à partir des wikis de la plateforme Github
 * SCAO qui contient les fichiers HTML générés par le [logiciel de conversion pandoc](https://fr.wikipedia.org/wiki/Pandoc) à partir des fichiers markdown
 * SCAO/css qui contient le fichier scao.css de la feuille de style.
 
 J'ai installé Github pages avec l'aide de chatgpt avec lequel nous avons mis au point progressivement un [script shell](https://fr.wikipedia.org/wiki/Script_shell). Ce script exécute une succession de [blocs informatiques (Blocs de base)](https://fr.wikipedia.org/wiki/Bloc_de_base). Ces blocs sont : la prise en compte du nom de la page à générer, la préparation du fichier markdown, la conversion avec pandoc, la publication et la mise à disposition de l'url de la page web. La préparation du fichier markdown corrige l'adresse des photos personnelles.
 
-N.B. : Lors l'édition du wiki, concernant les illustrations, ne pas créer deux lignes successives de légendes. 
+N.B. : Lors l'édition du wiki, concernant les illustrations, ne pas créer deux lignes successives de légende. 
 
 L'exécution du script s'établit à partir de la commande : 
 * <code>./maj_page.sh "nom du wiki"</code>
