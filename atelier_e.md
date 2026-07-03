@@ -18,7 +18,8 @@ N.B. : Lors l'édition du wiki, concernant les illustrations, ne pas créer deux
 
 L'exécution du script s'établit à partir de la commande : 
 * <code>./maj_page.sh "nom du wiki"</code>
-* par exemple : <code>./maj_page.sh atelier_vt_c_v_otterlo</code>.
+* par exemple : <code>./maj_page.sh atelier_vt_c_v_otterlo</code>
+* l'accès à la page web est <code>https://airel46.github.io/SCAO/atelier_vt_c_v_otterlo</code>.
 
 ## Atelier Reconnaissance optique de caractères (OCR)
 La [reconnaissance optique de caractères](https://fr.wikipedia.org/wiki/Reconnaissance_optique_de_caract%C3%A8res) désigne les procédés informatiques pour la transcription d'images de textes imprimés ou dactylographiés en fichiers de texte.
