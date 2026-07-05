@@ -124,6 +124,7 @@ Aujourd'hui, Gwenola m'accompagne. Notre attention se porte sur une présentatio
 ### Vendredi 22
 J'apprends que le tableau de Vincent "Le café de nuit" est parti au Japon jusqu'au mois de septembre.
 Je regarde les autres :
+
 * Four Sunflowers gone to seed
 * Portrait de Joseph Roulin
 * Still life with the plate of onions
@@ -134,6 +135,7 @@ Je regarde les autres :
 * Les mangeurs de pommes de terre
 * At éternity gate
 Dans une autre salle, je regarde :
+
 * Marlow Moss - Composition in white  yelow, blue and black, with black lines
 Par ailleurs, j'ai photographie la présentation des acquisitions d’Hélène MÜller.
 
