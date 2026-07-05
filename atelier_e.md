@@ -12,13 +12,25 @@ L'organisation des répertoires est la suivante :
 * SCAO qui contient les fichiers HTML générés par le [logiciel de conversion pandoc](https://fr.wikipedia.org/wiki/Pandoc) à partir des fichiers markdown
 * SCAO/css qui contient le fichier scao.css de la feuille de style.
 
-J'ai installé Github pages avec l'aide de chatgpt avec lequel nous avons mis au point progressivement un [script shell](https://fr.wikipedia.org/wiki/Script_shell). Ce script exécute une succession de [blocs informatiques (Blocs de base)](https://fr.wikipedia.org/wiki/Bloc_de_base). Ces blocs sont : la prise en compte du nom de la page à générer, la préparation du fichier markdown, la conversion avec pandoc, la publication et la mise à disposition de l'url de la page web. La préparation du fichier markdown corrige l'adresse des photos personnelles.
+J'ai installé Github pages avec l'aide de chatgpt avec lequel nous avons mis au point progressivement deux [scripts shell](https://fr.wikipedia.org/wiki/Script_shell). Ces scripts exécutent une succession de [blocs informatiques (Blocs de base)](https://fr.wikipedia.org/wiki/Bloc_de_base). Ces blocs sont : 
 
-N.B. : Lors l'édition du wiki, concernant les illustrations, ne pas créer deux lignes successives de légende. 
+* pour le premier, la prise en compte du nom de la page à générer, la préparation du fichier markdown, la conversion avec pandoc. La préparation du fichier markdown corrige l'adresse des photos personnelles.
+* pour le second, la publication et la mise à disposition de l'url de la page web. 
 
-L'exécution du script s'établit à partir de la commande : 
-* <code>./maj_page.sh "nom du wiki"</code>
-* par exemple : <code>./maj_page.sh atelier_vt_c_v_otterlo</code>
+N.B. : 
+
+* Lors l'édition du wiki, concernant les illustrations, ne pas créer deux lignes successives de légende.
+* Ménager une ligne vide avant une liste.
+
+L'exécution du **premier script** s'établit à partir de la commande : 
+
+* <code>./genere_html.sh "nom du wiki"</code>
+* par exemple : <code>./genere_html.sh atelier_vt_c_v_otterlo</code>
+* l'accès au rendu : <code>firefox atelier_vt_c_v_otterlo</code>
+
+L'exécution du **second script** s'établit à partir de la commande : 
+
+* <code>./publie_html.sh "nom du wiki"</code>
 * l'accès à la page web est <code>https://airel46.github.io/SCAO/atelier_vt_c_v_otterlo.html</code>.
 
 ## Atelier Reconnaissance optique de caractères (OCR)
