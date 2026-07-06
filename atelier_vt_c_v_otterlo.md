@@ -69,9 +69,16 @@ Le musée Kröller-Müller dispose notamment de la deuxième collection mondiale
 ### Mardi 19
 En voiture, je quitte Saint-Molf vers 11h, en oubliant l’essentiel : smartphone, portefeuille et porte-monnaie !  Bravo Régis ! J’ai été bon d’un aller retour supplémentaire (Saint-Molf-Guérande) pour réparer ma faute.
 
+![Tiny House - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/tiny_house_2.jpg)
+
 Lors de l’achat de nos billets d’avion j’avais demandé une assistance, pourtant à notre arrivée à l’aéroport d’Amsterdam, l’hôtesse de l’air m’a indiqué que nous n’étions pas sur la liste. Mais notre problème a été vite résolu, nous avons été véhiculé jusqu'au hall de récupération des bagages, puis Gwenola a terminé le parcours en fauteuil roulant jusqu'à la gare ferroviaire. Où nous avons remercié chaleureusement l’employé et nous prenons notre train en direction d’Ede.
 
+![Tiny House - Assemblage de bois - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/tiny_house_3.jpg)
+
 ### Mercredi 20
+
+![Vincent van Gogh (1853-1890) - À la porte de l'éternité (1890) - Crédit photo : Régis Leruste (2026)](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/vvg_eternity_gate.jpg)
+
 Je visite seul le parc  national et le musée Kroller Muller. C’est un émerveillement. Parmi les 93 tableaux de Vincent, la majorité ont été récemment re-encadrés. Vincent attachait beaucoup d’importance à la qualité des cadres. De nos jours, la majorité d’entre-eux sont en plâtre recouvert de dorure, principalement, ceux de nos musées  nationaux. Vincent, dans l’une de ses lettres à Théo, préconisait des cadres simples en bois. En ce sens, je ne peux que féliciter les conservateurs du musée Kroller Muller pour avoir finalement opter pour cette simplicité.
 
 #### Le musée Kröller Müller
@@ -123,6 +130,11 @@ _Après cette exposition, Vincent Willem van Gogh prête la collection de ses pa
 Aujourd'hui, Gwenola m'accompagne. Notre attention se porte sur une présentation inscrite à même le mur qui explicite les différentes phases d’acquisition par Hélène Müller des tableaux. Soigneusement constituée, elle indique chronologiquement pour chaque groupe de tableaux acquis, le nom du galieriste, le lieu de vente et pour chaque tableau, son coût d’acquisition.
 ### Vendredi 22
 J'apprends que le tableau de Vincent "Le café de nuit" est parti au Japon jusqu'au mois de septembre.
+
+![Vincent van Gogh (1853-1890) - La vigne verte (1888) - Kröller-Müller museum - Pays-Bas, Otterlo](https://upload.wikimedia.org/wikipedia/commons/e/ef/Vincent_Van_Gogh_-_The_Green_Vineyard_%281888%29.jpg)
+
+![Vincent van Gogh (1853-1890) - La vigne verte, détail (1888) - Kröller-Müller museum - Pays-Bas, Otterlo- Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/vvg_vignes_vertes_details.jpg)
+
 Je regarde les autres :
 
 * Four Sunflowers gone to seed
