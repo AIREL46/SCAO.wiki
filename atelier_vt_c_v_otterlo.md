@@ -79,17 +79,17 @@ Lors de l’achat de nos billets d’avion j’avais demandé une assistance, po
 
 ![Vincent van Gogh (1853-1890) - À la porte de l'éternité (1890) - Crédit photo : Régis Leruste (2026)](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/vvg_eternity_gate.jpg)
 
-Je visite seul le parc  national et le musée Kroller Muller. C’est un émerveillement. Parmi les 93 tableaux de Vincent, la majorité ont été récemment re-encadrés. Vincent attachait beaucoup d’importance à la qualité des cadres. De nos jours, la majorité d’entre-eux sont en plâtre recouvert de dorure, principalement, ceux de nos musées  nationaux. Vincent, dans l’une de ses lettres à Théo, préconisait des cadres simples en bois. En ce sens, je ne peux que féliciter les conservateurs du musée Kroller Muller pour avoir finalement opter pour cette simplicité.
+Je visite seul le parc  national et le musée Kröller-Müller. C’est un émerveillement. Parmi les 93 tableaux de Vincent, la majorité ont été récemment re-encadrés. Vincent attachait beaucoup d’importance à la qualité des cadres. De nos jours, la majorité d’entre-eux sont en plâtre recouvert de dorure, principalement, ceux de nos musées  nationaux. Vincent, dans l’une de ses lettres à Théo, préconisait des cadres simples en bois. En ce sens, je ne peux que féliciter les conservateurs du musée Kröller-Müller pour avoir finalement opter pour cette simplicité.
 
-#### Le musée Kröller Müller
+#### Le musée Kröller-Müller
 
-![Musée Kröller Müller - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Otterloo_kroller_muller_pano_bis.jpg/1920px-Otterloo_kroller_muller_pano_bis.jpg)
+![Musée Kröller-Müller - Source : Wikipédia](https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Otterloo_kroller_muller_pano_bis.jpg/1920px-Otterloo_kroller_muller_pano_bis.jpg)
 
-_Le bâtiment d'origine en briques, conçu par [Henry van de Velde](https://fr.wikipedia.org/wiki/Henry_Van_de_Velde), est à peine assez grand pour abriter la collection de peintures d'[Hélène Kröller Müller](https://fr.wikipedia.org/wiki/Helene_Kr%C3%B6ller-M%C3%BCller). Bram Hammacher, directeur du musée Kröller Müller de 1947 à 1963, réalise une première extension en 1954 : un auditorium pour les conférences et les concerts, ainsi qu'une galerie de sculptures dotée de hautes fenêtres offrant une vue imprenable sur la nature environnante. Les sculptures de [Jean Arp](https://fr.wikipedia.org/wiki/Jean_Arp), [Ossip Zadkine](https://fr.wikipedia.org/wiki/Ossip_Zadkine), [Aristide Maillol](https://fr.wikipedia.org/wiki/Aristide_Maillol) et [Auguste Rodin](https://fr.wikipedia.org/wiki/Auguste_Rodin), puis plus tard celles de [Barbara Hepworth](https://fr.wikipedia.org/wiki/Barbara_Hepworth) et [Mariono Marini](https://fr.wikipedia.org/wiki/Marino_Marini_(sculpteur)), y occupent une place de choix._
+_Le bâtiment d'origine en briques, conçu par [Henry van de Velde](https://fr.wikipedia.org/wiki/Henry_Van_de_Velde), est à peine assez grand pour abriter la collection de peintures d'[Hélène Kröller-Müller](https://fr.wikipedia.org/wiki/Helene_Kr%C3%B6ller-M%C3%BCller). Bram Hammacher, directeur du musée Kröller-Müller de 1947 à 1963, réalise une première extension en 1954 : un auditorium pour les conférences et les concerts, ainsi qu'une galerie de sculptures dotée de hautes fenêtres offrant une vue imprenable sur la nature environnante. Les sculptures de [Jean Arp](https://fr.wikipedia.org/wiki/Jean_Arp), [Ossip Zadkine](https://fr.wikipedia.org/wiki/Ossip_Zadkine), [Aristide Maillol](https://fr.wikipedia.org/wiki/Aristide_Maillol) et [Auguste Rodin](https://fr.wikipedia.org/wiki/Auguste_Rodin), puis plus tard celles de [Barbara Hepworth](https://fr.wikipedia.org/wiki/Barbara_Hepworth) et [Mariono Marini](https://fr.wikipedia.org/wiki/Marino_Marini_(sculpteur)), y occupent une place de choix._
 
-_[Cliquer sur le lien pour en savoir plus sur l'histoire du musée Kröller Müller](https://krollermuller.nl/en/timeline/a-museum-of-international-allure)_
+_[Cliquer sur le lien pour en savoir plus sur l'histoire du musée Kröller-Müller](https://krollermuller.nl/en/timeline/a-museum-of-international-allure)_
 
-Le texte écrit en anglais, traduit en français à l'aide de Google traduction a été enrichi de liens hypertextes par Régis Leruste. La photo est accessible par le lien [Historique du musée Kröller Müller](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/mkm_historic.jpg)
+Le texte écrit en anglais, traduit en français à l'aide de Google traduction a été enrichi de liens hypertextes par Régis Leruste. La photo est accessible par le lien [Historique du musée Kröller-Müller](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/mkm_historic.jpg)
 
 Les textes ci-dessous proviennent du site Internet du [musée Kröller-Müller](https://www.krollermuller.nl/en/about-us/history-and-timeline) et sont également traduit en français à l'aide de Google traduction :
 
@@ -118,7 +118,7 @@ Beeldenzaal, Van de Velde. Après le décès d'Hélène en 1939 et la fin de la 
 Suite à la réalisation de la galerie de sculptures, le projet d'un jardin de sculptures est lancé. En étroite collaboration avec Hammacher, l'architecte paysagiste Jan Bijhouwer conçoit un jardin de sculptures labyrinthique où nature et sculpture sont considérées comme égales, un concept novateur pour l'époque. Le jardin de sculptures ouvre ses portes en 1961 avec des œuvres d'Auguste Rodin, Marta Pan et Henry Moore, entre autres. Dès lors, le musée Kröller-Müller s'impose comme l'un des plus importants musées internationaux de sculpture moderne.
 
 
-**"b) 100 years of Van Gogh"** appartenant à la rubrique **A museum of international allure** du site internet du [musée Kröller Müller](https://krollermuller.nl/en/timeline/a-museum-of-international-allure).
+**"b) 100 years of Van Gogh"** appartenant à la rubrique **A museum of international allure** du site internet du [musée Kröller-Müller](https://krollermuller.nl/en/timeline/a-museum-of-international-allure).
 
 _En 1953, en collaboration avec le Gemeentemuseum de La Haye et le Stedelijk Museum d'Amsterdam, une importante exposition commémorative est organisée pour célébrer le centenaire de la naissance de Vincent van Gogh. Elle rassemble la quasi-totalité de l'œuvre de l'artiste : toutes les œuvres de la « collection de Mme Kröller », ainsi que l'ancienne collection de Theo et Jo Van Gogh-Bonger, désormais propriété de leur fils Vincent Willem van Gogh, et quelques prêts internationaux. Otterlo est le premier des trois lieux d'exposition. L'inauguration a lieu en présence de la [reine Juliana](https://fr.wikipedia.org/wiki/Juliana_(reine_des_Pays-Bas))._
 
@@ -127,6 +127,9 @@ _La seconde exposition organisée dans le cadre de l'année commémorative Van G
 _Après cette exposition, Vincent Willem van Gogh prête la collection de ses parents au musée. Dans « De verzameling van Theo van Gogh » (La collection de Théo van Gogh), sont présentées des œuvres d'artistes tels que Breitner, Daumier, Corot, Gauguin, Israëls, Manet, Millet, Monticelli, Pissarro et Toulouse-Lautrec. Grâce notamment aux efforts du ministère de l'Éducation, des Arts et des Sciences, cette exposition Van Gogh est également présentée à Saint-Louis, Philadelphie et Toledo (Ohio). Plus de 150 000 visiteurs découvrent l'œuvre de Van Gogh à Saint-Louis seulement._
  
 ### Jeudi 21
+
+![Vincent van Gogh (1853-1890) - Bord d'un bois (1882) - Kröller-Müller Museum - Pays-Bas, Otterlo](https://upload.wikimedia.org/wikipedia/commons/f/f2/Van_Gogh_-_Waldrand.jpeg)
+
 Aujourd'hui, Gwenola m'accompagne. Notre attention se porte sur une présentation inscrite à même le mur qui explicite les différentes phases d’acquisition par Hélène Müller des tableaux. Soigneusement constituée, elle indique chronologiquement pour chaque groupe de tableaux acquis, le nom du galieriste, le lieu de vente et pour chaque tableau, son coût d’acquisition.
 ### Vendredi 22
 J'apprends que le tableau de Vincent "Le café de nuit" est parti au Japon jusqu'au mois de septembre.
@@ -163,4 +166,3 @@ Visite du parc d’Otterlo. Sous un soleil estival, nous empruntons chacun un v�
 
 ### Lundi 25 Pencôte
 ### Mardi 26 
-
