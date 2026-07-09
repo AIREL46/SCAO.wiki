@@ -1,6 +1,7 @@
 # Atelier d'écriture
 L'objet de l'atelier d'écriture est le regroupement chronologique des différents événements et documents écrits par Régis Leruste ainsi que tous les outils logiciels nécessaires à cet atelier.
-
+## Gimp
+Voir [Fablabo Atelier logiciel - Les_logiciels_applicatifs](https://fablabo.net/index.php/Atelier_logiciel#Les_logiciels_applicatifs)
 ## Github pages
 Github pages est un service gratuit d'hébergement de sites statiques ou pages web statiques. Une page web statique est une [page web](https://fr.wikipedia.org/wiki/Page_web) dont le contenu ne varie pas en fonction des caractéristiques de la demande, c'est-à-dire qu'à un moment donné tous les internautes qui demandent la page reçoivent le même contenu. Elle n'est programmée qu'avec les langages de programmation de base : [HTML](https://fr.wikipedia.org/wiki/HTML) et [CSS](https://fr.wikipedia.org/wiki/Feuilles_de_style_en_cascade). Dans notre projet, nous nous limiterons à ces deux langages, le HTML qui contient le contenu ; texte et illustrations, le css, la feuille de style qui contient des informations telles que la couleur des caractères, leur police et leur taille, etc... 
 
