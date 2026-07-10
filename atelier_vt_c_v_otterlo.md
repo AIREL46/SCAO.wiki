@@ -134,6 +134,8 @@ Aujourd'hui, Gwenola m'accompagne. Notre attention se porte sur une présentatio
 
 ![Présentation des acquisitions Kröller-Müller - Année 1908 - Source : Kröller-Müller Museum - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/presentation_1a.jpg)
 
+J'ai photographié l'ensemble de la présentation sous la forme de plusieurs photos dont celle ci-dessus, les autres sont accessibles par les liens : [1908 à 1911](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/presentation_1.jpg), [1911 à 1915](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/presentation_2.jpg), [1915 à 1920](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/presentation_3.jpg), [1922 à 1929](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/presentation_4.jpg), [Commentaire d'introduction](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/presentation_5.jpg), [Commentaire Guilder](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/presentation_6.jpg).
+
 ### Vendredi 22
 J'apprends que le tableau de Vincent "Le café de nuit" est parti au Japon jusqu'au mois de septembre.
 
