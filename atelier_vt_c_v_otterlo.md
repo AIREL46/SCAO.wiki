@@ -130,7 +130,10 @@ _Après cette exposition, Vincent Willem van Gogh prête la collection de ses pa
 
 ![Vincent van Gogh (1853-1890) - Bord d'un bois (1882) - Kröller-Müller Museum - Pays-Bas, Otterlo](https://upload.wikimedia.org/wikipedia/commons/f/f2/Van_Gogh_-_Waldrand.jpeg)
 
-Aujourd'hui, Gwenola m'accompagne. Notre attention se porte sur une présentation inscrite à même le mur qui explicite les différentes phases d’acquisition par Hélène Müller des tableaux. Soigneusement constituée, elle indique chronologiquement pour chaque groupe de tableaux acquis, le nom du galieriste, le lieu de vente et pour chaque tableau, son coût d’acquisition.
+Aujourd'hui, Gwenola m'accompagne. Notre attention se porte sur une présentation inscrite à même le mur qui explicite les différentes phases d’acquisition, de 1908 à 1929, par Hélène Müller des tableaux. Soigneusement constituée, elle indique chronologiquement pour chaque groupe de tableaux acquis, le nom du galieriste, le lieu de vente et pour chaque tableau, son coût d’acquisition. L'illustration ci-dessous montre pour l'année 1908 l'acquisition de trois tableaux dont le premier acquis, Bord d'un bois (Bosrand en néerlandais), est représenté ci-dessus.
+
+![Présentation des acquisitions Kröller-Müller - Année 1908 - Source : Kröller-Müller Museum - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/presentation_1a.jpg)
+
 ### Vendredi 22
 J'apprends que le tableau de Vincent "Le café de nuit" est parti au Japon jusqu'au mois de septembre.
 
