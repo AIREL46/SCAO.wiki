@@ -166,6 +166,8 @@ Pour terminer la journée : Immersion dans le jardin des sculptures.
 
 ![Auguste Rodin (1840-1917) - Femme accroupie (1882) - Source : Musée Kröller-Müller - Crédit photo : Régis Leruste (2026)](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/rodin52130.jpg)
 
+![Emilio Greco (1913-1995) - Grande baigneuse n°3 (1957) ? - Source : Musée Kröller-Müller - Crédit photo : Régis Leruste (2026)](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/sculpteur_italien.jpg)
+
 ![Jean Dubuffet (1901-1985) - Jardin d'émail (1974) -  - Source : Musée Kröller-Müller - Crédit photo : Régis Leruste (2026)](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/email.jpg)
 ### Samedi 23
 Arnhem open air museum
