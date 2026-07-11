@@ -149,9 +149,9 @@ Je regarde les autres :
 * Portrait de Joseph Roulin
 * Still life with the plate of onions
 * Path in the Park
-* The Green wineyard
+* The Green wineyard représenté ci-dessus
 * Pont de Langlois
-* La berceuse (portrait de madame Roullin)
+* La berceuse (portrait de madame Roulin)
 * Les mangeurs de pommes de terre
 * At éternity gate
 
@@ -162,6 +162,11 @@ Par ailleurs, j'ai photographie la présentation des acquisitions d’Hélène 
 
 Pour terminer la journée : Immersion dans le jardin des sculptures.
 
+![Aristide Maillol (1861-1944) - L'Air (1938) - Source : Musée Kröller-Müller - Crédit photo : Régis Leruste (2026)](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/maillol.jpg)
+
+![Auguste Rodin (1840-1917) - Femme accroupie (1882) - Source : Musée Kröller-Müller - Crédit photo : Régis Leruste (2026)](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/rodin52130.jpg)
+
+![Jean Dubuffet (1901-1985) - Jardin d'émail (1974) -  - Source : Musée Kröller-Müller - Crédit photo : Régis Leruste (2026)](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/email.jpg)
 ### Samedi 23
 Arnhem open air museum
 Reconstitution d’un village néerlandais au 19eme siècle. Un circuit de tramway encercle le village. Dès l’entrée,   nous l’empruntons et nous en descendons à l’arrêt Dorp (village en néerlandais). La gare abrite, sur des voies adjacentes, une collection de tramways, tous beaux et en très bon état. Nous abordons le village, sa forge, puis ses commerces, boulangerie pâtisserie, glacier et "Poffertjes", spécialité néerlandaise que nous dégustons. Il s’agit d’un beignet en forme de coquillage cuisiné dans une poêle en fonte multi-alvéolee, servit avec du beurre et saupoudré de sucre parfumé à la cannelle.
