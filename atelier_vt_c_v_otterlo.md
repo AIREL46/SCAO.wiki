@@ -170,9 +170,8 @@ Je regarde les autres :
 Dans une autre salle, je regarde :
 
 * Marlow Moss - Composition in white  yelow, blue and black, with black lines
-Par ailleurs, j'ai photographie la présentation des acquisitions d’Hélène MÜller.
 
-![Marlow Moss (1889-1958) - ? - Kröller-Müller museum - Pays-Bas, Otterlo - Crédit photo : Régis Leruste (2026)](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/marlow_moss.jpg)
+![Marlow Moss (1889-1958) - Composition in white yelow, blue and black, with black lines - Kröller-Müller museum - Pays-Bas, Otterlo - Crédit photo : Régis Leruste (2026)](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/marlow_moss.jpg)
 
 Pour terminer la journée : Immersion dans le jardin des sculptures.
 
