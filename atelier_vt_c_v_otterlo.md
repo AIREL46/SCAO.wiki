@@ -76,6 +76,12 @@ Lors de l’achat de nos billets d’avion j’avais demandé une assistance, po
 ![Tiny House - Assemblage de bois - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/tiny_house_3.jpg)
 
 ![Sentier pédestre dans le Natuurpark Hoefbos - Crédit photo : Régis leruste (2026)](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/foret.jpg)
+
+Le centre ville d'Otterlo offre assez peu d'attraits. Les bars-restaurants-terrasses longent la route nationale. Le super-marché Spar est pratique pour nos approvisionnements de nourriture. Une banderolle touristique incite le visiteur en lui suggérant la présence de Vincent. L'église réformée protestante est représentée ci-dessous. 
+
+![Eglise réformée protestante d'otterlo - Source : Wikimédia](https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Ede-Otterlo%2C_de_Hervormde_kerk_RM14486_IMG_0043_2024-03-03_11.27.jpg/1280px-Ede-Otterlo%2C_de_Hervormde_kerk_RM14486_IMG_0043_2024-03-03_11.27.jpg)
+
+![Banderolle touristique - Vincent van Gogh - Crédit photo : Régis Leruste (2026)](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/vvg_pub.jpg)
 ### Mercredi 20
 
 ![Vincent van Gogh (1853-1890) - À la porte de l'éternité (1890) - Crédit photo : Régis Leruste (2026)](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/vvg_eternity_gate.jpg)
