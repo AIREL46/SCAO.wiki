@@ -66,7 +66,7 @@ Le musée Kröller-Müller dispose notamment de la deuxième collection mondiale
 
 ## Le Voyage
 
-### Mardi 19
+### Mardi 19 - Le voyage jusquà la tiny-house
 En voiture, je quitte Saint-Molf vers 11h, en oubliant l’essentiel : smartphone, portefeuille et porte-monnaie !  Bravo Régis ! J’ai été bon d’un aller retour supplémentaire (Saint-Molf-Guérande) pour réparer ma faute.
 
 ![Tiny House - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/tiny_house_2.jpg)
@@ -87,7 +87,7 @@ N.B. : la langue française est quasiment absente dans cette région, les langue
 
 L'Hôtel 4 étoiles de Sterrenberg est proche de l'entrée du Nationaal Park De Hoge Veluwe où se situe le musée Kröller-Müller. Il constitue une solution idéale pour le voyageur pressé et peu soucieux du coût journalier de la chambre (177 € pour 2 personnes en 2026). Il faut noter : qu'aucune possibilité d'hébergement n'est proposé à l'intérieur du parc national.
 
-### Mercredi 20
+### Mercredi 20 - Le musée Kröller-Müller
 
 ![Vincent van Gogh (1853-1890) - À la porte de l'éternité (1890) - Crédit photo : Régis Leruste (2026)](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/vvg_eternity_gate.jpg)
 
@@ -138,7 +138,7 @@ _La seconde exposition organisée dans le cadre de l'année commémorative Van G
 
 _Après cette exposition, Vincent Willem van Gogh prête la collection de ses parents au musée. Dans « De verzameling van Theo van Gogh » (La collection de Théo van Gogh), sont présentées des œuvres d'artistes tels que Breitner, Daumier, Corot, Gauguin, Israëls, Manet, Millet, Monticelli, Pissarro et Toulouse-Lautrec. Grâce notamment aux efforts du ministère de l'Éducation, des Arts et des Sciences, cette exposition Van Gogh est également présentée à Saint-Louis, Philadelphie et Toledo (Ohio). Plus de 150 000 visiteurs découvrent l'œuvre de Van Gogh à Saint-Louis seulement._
  
-### Jeudi 21
+### Jeudi 21 - L'acquisition des tableaux
 
 ![Vincent van Gogh (1853-1890) - Bord d'un bois (1882) - Kröller-Müller Museum - Pays-Bas, Otterlo](https://upload.wikimedia.org/wikipedia/commons/f/f2/Van_Gogh_-_Waldrand.jpeg)
 
@@ -148,12 +148,12 @@ Aujourd'hui, Gwenola m'accompagne. Notre attention se porte sur une présentatio
 
 J'ai photographié l'ensemble de la présentation sous la forme de plusieurs photos dont celle ci-dessus, les autres sont accessibles par les liens : [1908 à 1911](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/presentation_1.jpg), [1911 à 1915](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/presentation_2.jpg), [1915 à 1920](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/presentation_3.jpg), [1922 à 1929](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/presentation_4.jpg), [Commentaire d'introduction](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/presentation_5.jpg), [Commentaire Guilder](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/presentation_6.jpg).
 
-### Vendredi 22
+### Vendredi 22 Les tableaux de vincent et le jardin des sculptures
 J'apprends que le tableau de Vincent "Le café de nuit" est parti au Japon jusqu'au mois de septembre.
 
 ![Vincent van Gogh (1853-1890) - La vigne verte (1888) - Kröller-Müller museum - Pays-Bas, Otterlo](https://upload.wikimedia.org/wikipedia/commons/e/ef/Vincent_Van_Gogh_-_The_Green_Vineyard_%281888%29.jpg)
 
-![Vincent van Gogh (1853-1890) - La vigne verte, détail (1888) - Kröller-Müller museum - Pays-Bas, Otterlo- Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/vvg_vignes_vertes_details.jpg)
+![Vincent van Gogh (1853-1890) - La vigne verte, détail (1888) - Kröller-Müller museum - Pays-Bas, Otterlo - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/vvg_vignes_vertes_details.jpg)
 
 Je regarde les autres :
 
@@ -172,6 +172,8 @@ Dans une autre salle, je regarde :
 * Marlow Moss - Composition in white  yelow, blue and black, with black lines
 Par ailleurs, j'ai photographie la présentation des acquisitions d’Hélène MÜller.
 
+![Marlow Moss (1889-1958) - ? - Kröller-Müller museum - Pays-Bas, Otterlo - Crédit photo : Régis Leruste (2026)](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/marlow_moss.jpg)
+
 Pour terminer la journée : Immersion dans le jardin des sculptures.
 
 ![Aristide Maillol (1861-1944) - L'Air (1938) - Source : Musée Kröller-Müller - Crédit photo : Régis Leruste (2026)](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/maillol.jpg)
@@ -181,6 +183,7 @@ Pour terminer la journée : Immersion dans le jardin des sculptures.
 ![Emilio Greco (1913-1995) - Grande baigneuse n°3 (1957) ? - Source : Musée Kröller-Müller - Crédit photo : Régis Leruste (2026)](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/sculpteur_italien.jpg)
 
 ![Jean Dubuffet (1901-1985) - Jardin d'émail (1974) -  - Source : Musée Kröller-Müller - Crédit photo : Régis Leruste (2026)](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/email.jpg)
+
 ### Samedi 23 - Arnhem open air museum
 Reconstitution d’un village néerlandais au 19eme siècle. Un circuit de tramway encercle le village. Dès l’entrée,   nous l’empruntons et nous en descendons à l’arrêt Dorp (village en néerlandais). La gare abrite, sur des voies adjacentes, une collection de tramways, tous beaux et en très bon état. 
 
@@ -192,8 +195,10 @@ Nous visitons la maison d’un riche marchand : son bureau où il recevait ses c
 ![Arnhem open air museum - Devant un marchand de glaces - Crédit photo : Régis Leruste (2026)](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/village_1.jpg)
 
 ![Arnhem open air museum - Moulin - Crédit photo : Régis Leruste (2026)](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/village_moulin_1.jpg)
-### Dimanche 24
+### Dimanche 24 - La résidence de campagne
 Visite du parc d’Otterlo. Sous un soleil estival, nous empruntons chacun un vélo blanc pour rejoindre la résidence de campagne d’Hélène et Anton Kröller-Müller. La maison est visitable mais il aurait fallu faire une réservation préalable sur Internet.
 
-### Lundi 25 Pencôte
-### Mardi 26 
+![Parc national De Hoge Veluwe - Résidence de campagne Saint-Hubert - Crédit photo : Régis Leruste (2026)](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/hubertus_2.jpg)
+
+### Lundi 25 Pencôte - Dernière journée au paradis terrestre
+### Mardi 26 - Retour
