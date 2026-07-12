@@ -181,10 +181,17 @@ Pour terminer la journée : Immersion dans le jardin des sculptures.
 ![Emilio Greco (1913-1995) - Grande baigneuse n°3 (1957) ? - Source : Musée Kröller-Müller - Crédit photo : Régis Leruste (2026)](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/sculpteur_italien.jpg)
 
 ![Jean Dubuffet (1901-1985) - Jardin d'émail (1974) -  - Source : Musée Kröller-Müller - Crédit photo : Régis Leruste (2026)](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/email.jpg)
-### Samedi 23
-Arnhem open air museum
-Reconstitution d’un village néerlandais au 19eme siècle. Un circuit de tramway encercle le village. Dès l’entrée,   nous l’empruntons et nous en descendons à l’arrêt Dorp (village en néerlandais). La gare abrite, sur des voies adjacentes, une collection de tramways, tous beaux et en très bon état. Nous abordons le village, sa forge, puis ses commerces, boulangerie pâtisserie, glacier et "Poffertjes", spécialité néerlandaise que nous dégustons. Il s’agit d’un beignet en forme de coquillage cuisiné dans une poêle en fonte multi-alvéolee, servit avec du beurre et saupoudré de sucre parfumé à la cannelle.
+### Samedi 23 - Arnhem open air museum
+Reconstitution d’un village néerlandais au 19eme siècle. Un circuit de tramway encercle le village. Dès l’entrée,   nous l’empruntons et nous en descendons à l’arrêt Dorp (village en néerlandais). La gare abrite, sur des voies adjacentes, une collection de tramways, tous beaux et en très bon état. 
+
+![Arnhem open air museum - Tramway - Crédit photo : Régis Leruste (2026)](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/village_tramway.jpg)
+
+Nous abordons le village, sa forge, puis ses commerces, boulangerie pâtisserie, glacier et "Poffertjes", spécialité néerlandaise que nous dégustons. Il s’agit d’un beignet en forme de coquillage cuisiné dans une poêle en fonte multi-alvéolee, servit avec du beurre et saupoudré de sucre parfumé à la cannelle.
 Nous visitons la maison d’un riche marchand : son bureau où il recevait ses clients, deux salles à manger en enfilade, un jardin coquet, les pièces d’intendance et un atelier de tisserand.
+
+![Arnhem open air museum - Devant un marchand de glaces - Crédit photo : Régis Leruste (2026)](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/village_1.jpg)
+
+![Arnhem open air museum - Moulin - Crédit photo : Régis Leruste (2026)](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/village_moulin_1.jpg)
 ### Dimanche 24
 Visite du parc d’Otterlo. Sous un soleil estival, nous empruntons chacun un vélo blanc pour rejoindre la résidence de campagne d’Hélène et Anton Kröller-Müller. La maison est visitable mais il aurait fallu faire une réservation préalable sur Internet.
 
