@@ -77,11 +77,16 @@ Lors de l’achat de nos billets d’avion j’avais demandé une assistance, po
 
 ![Sentier pédestre dans le Natuurpark Hoefbos - Crédit photo : Régis leruste (2026)](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/foret.jpg)
 
-Le centre ville d'Otterlo offre assez peu d'attraits. Les bars-restaurants-terrasses longent la route nationale. Le super-marché Spar est pratique pour nos approvisionnements de nourriture. Une banderolle touristique incite le visiteur en lui suggérant la présence de Vincent. L'église réformée protestante est représentée ci-dessous. 
+Le centre ville du village d'Otterlo offre assez peu d'attraits. Les bars-restaurants-terrasses longent la route nationale. Le super-marché Spar est pratique pour nos approvisionnements de nourriture. Une banderolle touristique incite le visiteur en lui souhaitant la bienvenue en 6 langues dont le français et en lui suggérant la présence de Vincent devant un four à pizza. L'église réformée protestante est représentée ci-dessous. 
+
+N.B. : la langue française est quasiment absente dans cette région, les langues dominates sont : l'anglais, l'allemand et le néerlandais langue nationale.
 
 ![Eglise réformée protestante d'otterlo - Source : Wikimédia](https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Ede-Otterlo%2C_de_Hervormde_kerk_RM14486_IMG_0043_2024-03-03_11.27.jpg/1280px-Ede-Otterlo%2C_de_Hervormde_kerk_RM14486_IMG_0043_2024-03-03_11.27.jpg)
 
 ![Banderolle touristique - Vincent van Gogh - Crédit photo : Régis Leruste (2026)](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/vvg_pub.jpg)
+
+L'Hôtel 4 étoiles de Sterrenberg est situé à l'entrée du Nationaal Park De Hoge Veluwe où se situe le musée Kröller-Müller. Il constitue une solution idéale pour le voyageur pressé et peu soucieux du coût journalier de la chambre (177 € pour 2 personnes en 2026). Il faut noter : qu'aucune possibilité d'hébergement n'est proposé à l'intérieur du parc national.
+
 ### Mercredi 20
 
 ![Vincent van Gogh (1853-1890) - À la porte de l'éternité (1890) - Crédit photo : Régis Leruste (2026)](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/vvg_eternity_gate.jpg)
