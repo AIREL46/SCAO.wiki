@@ -27,7 +27,7 @@ L'exécution du **premier script** s'établit à partir de la commande :
 
 * <code>./genere_html.sh "nom du wiki"</code>
 * par exemple : <code>./genere_html.sh atelier_vt_c_v_otterlo</code>
-* l'accès au rendu : <code>firefox atelier_vt_c_v_otterlo</code>
+* l'accès au rendu : <code>firefox atelier_vt_c_v_otterlo.html</code>
 
 L'exécution du **second script** s'établit à partir de la commande : 
 
