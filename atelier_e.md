@@ -1,5 +1,7 @@
 # Atelier d'écriture
 L'objet de l'atelier d'écriture est le regroupement chronologique des différents événements et documents écrits par Régis Leruste ainsi que tous les outils logiciels nécessaires à cet atelier.
+## Couleurs rvb
+[Couleurs rvb](https://www.toutes-les-couleurs.com/code-couleur-rvb.php)
 ## Gimp
 Voir [Fablabo Atelier logiciel - Les_logiciels_applicatifs](https://fablabo.net/index.php/Atelier_logiciel#Les_logiciels_applicatifs)
 ## Github pages
