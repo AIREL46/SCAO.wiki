@@ -50,6 +50,10 @@ Après la visite des salles d'exposition du musée, le visiteur quitte l'air-con
 À Otterlo, la visite d’un musée ne commence pas au seuil d’un bâtiment. Elle débute dès l’entrée dans le parc, au guidon d’une bicyclette blanche ou au détour d’un sentier forestier. C’est sans doute là que réside l’héritage le plus précieux d’Hélène Kröller-Müller : l’art peut être vécu comme une respiration, une promenade et une rencontre avec la nature. Plus qu’un musée, elle a créé un monde où la culture s’épanouit à ciel ouvert, dans ce qui demeure l’une des plus belles incarnations européennes du rêve d’un paradis terrestre.
 L'œuvre d'Hélène Kröller-Müller dépasse largement le cadre d'une collection d'art : elle a imaginé une véritable philosophie du lien entre l'être humain, la nature et la création artistique. À une époque où les grands musées se concentraient dans les capitales et les centres urbains, elle choisit délibérément la forêt, les landes et le silence de la Veluwe. Le visiteur n'est pas conduit directement devant les chefs-d'œuvre : il les mérite. La traversée du paysage et la contemplation de la nature font partie intégrante de l'expérience esthétique. À Otterlo, l'art ne se visite pas seulement : il se rejoint. Entre deux coups de pédale, au détour d'un chemin bordé de bruyères ou dans le silence d'une clairière, le visiteur découvre que le véritable chef-d'œuvre imaginé par Hélène Kröller-Müller n'est peut-être ni un tableau de Van Gogh ni une sculpture monumentale, mais l'harmonie qu'elle a su créer entre l'art, l'architecture et la nature.
 
+### Biographie d'Hélène Kröller-Müller
+En langue française, la biographie d'Hélène Kröller-Müller est pauvre. Celle qui est la plus complète est écrite en néerlandais par [Eva Rovers](https://nl.wikipedia.org/wiki/Eva_Rovers). Au milieu, d'autres femmes collectionneuses, [Julie Verlaine](https://expertes.fr/expertes/67102-julie-verlaine/) écrit : Femmes collectionneuses d'art et mécènes, de 1880 à nos jours. Dans ce livre, elle consacre un chapitre à Hélène Kröller-Müller. Toutefois, les sites de [Wikipédia](https://fr.wikipedia.org/wiki/Helene_Kr%C3%B6ller-M%C3%BCller) et du [musée Kröller-Müller](https://www.krollermuller.nl/en) sont riches d'informations.
+
+
 ## Préparation
 
 ![Source : wikipédia - Carte des douze provinces des Pays-Bas](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Map_provinces_Netherlands-fr.svg/960px-Map_provinces_Netherlands-fr.svg.png)
@@ -148,7 +152,7 @@ Aujourd'hui, Gwenola m'accompagne. Notre attention se porte sur une présentatio
 
 J'ai photographié l'ensemble de la présentation sous la forme de plusieurs photos dont celle ci-dessus, les autres sont accessibles par les liens : [1908 à 1911](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/presentation_1.jpg), [1911 à 1915](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/presentation_2.jpg), [1915 à 1920](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/presentation_3.jpg), [1922 à 1929](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/presentation_4.jpg), [Commentaire d'introduction](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/presentation_5.jpg), [Commentaire Guilder](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/presentation_6.jpg).
 
-### Vendredi 22 Les tableaux de vincent et le jardin des sculptures
+### Vendredi 22 Les tableaux de Vincent et le jardin des sculptures
 J'apprends que le tableau de Vincent "Le café de nuit" est parti au Japon jusqu'au mois de septembre.
 
 ![Vincent van Gogh (1853-1890) - La vigne verte (1888) - Kröller-Müller museum - Pays-Bas, Otterlo](https://upload.wikimedia.org/wikipedia/commons/e/ef/Vincent_Van_Gogh_-_The_Green_Vineyard_%281888%29.jpg)
@@ -184,7 +188,11 @@ Pour terminer la journée : Immersion dans le jardin des sculptures.
 ![Jean Dubuffet (1901-1985) - Jardin d'émail (1974) -  - Source : Musée Kröller-Müller - Crédit photo : Régis Leruste (2026)](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/email.jpg)
 
 ### Samedi 23 - Arnhem open air museum
-Reconstitution d’un village néerlandais au 19eme siècle. Un circuit de tramway encercle le village. Dès l’entrée,   nous l’empruntons et nous en descendons à l’arrêt Dorp (village en néerlandais). La gare abrite, sur des voies adjacentes, une collection de tramways, tous beaux et en très bon état. 
+A vingt kilomêtres de la frontière allemande, [Arnhem](https://fr.wikipedia.org/wiki/Arnhem) est la capitale de la [province](https://fr.wikipedia.org/wiki/Provinces_des_Pays-Bas) de [Gueldre](https://fr.wikipedia.org/wiki/Gueldre_(province)). Le bus n°105, nous dépose au cœur de la ville, nœud d'échange des tramways, trolleys-bus et bus. Un bus nous mène à l'open air museum.
+
+![La gare d'Arnhem-Central - Source : Wikimédia](https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/23_april_2016_CS_Arnhem.jpg/1280px-23_april_2016_CS_Arnhem.jpg)
+
+Situé à la périphérie d'Arnhem, l'open air museum est la reconstitution d’un village néerlandais au 19eme siècle. Un circuit de tramway encercle le village. Dès l’entrée,   nous l’empruntons et nous en descendons à l’arrêt Dorp (village en néerlandais). La gare abrite, sur des voies adjacentes, une collection de tramways, tous beaux et en très bon état. 
 
 ![Arnhem open air museum - Tramway - Crédit photo : Régis Leruste (2026)](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/village_tramway.jpg)
 
