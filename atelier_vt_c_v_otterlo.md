@@ -70,7 +70,7 @@ Le musée Kröller-Müller dispose notamment de la deuxième collection mondiale
 
 ## Le Voyage
 
-### Mardi 19 - Le voyage jusquà la tiny-house
+### Mardi 19 mai 2026 - Le voyage jusquà la tiny-house
 En voiture, je quitte Saint-Molf vers 11h, en oubliant l’essentiel : smartphone, portefeuille et porte-monnaie !  Bravo Régis ! J’ai été bon d’un aller retour supplémentaire (Saint-Molf-Guérande) pour réparer ma faute.
 
 ![Tiny House - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/tiny_house_2.jpg)
@@ -91,7 +91,7 @@ N.B. : la langue française est quasiment absente dans cette région, les langue
 
 L'Hôtel 4 étoiles de Sterrenberg est proche de l'entrée du Nationaal Park De Hoge Veluwe où se situe le musée Kröller-Müller. Il constitue une solution idéale pour le voyageur pressé et peu soucieux du coût journalier de la chambre (177 € pour 2 personnes en 2026). Il faut noter : qu'aucune possibilité d'hébergement n'est proposé à l'intérieur du parc national.
 
-### Mercredi 20 - Le musée Kröller-Müller
+### Mercredi 20 mai 2026 - Le musée Kröller-Müller
 
 ![Vincent van Gogh (1853-1890) - À la porte de l'éternité (1890) - Crédit photo : Régis Leruste (2026)](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/vvg_eternity_gate.jpg)
 
@@ -142,7 +142,7 @@ _La seconde exposition organisée dans le cadre de l'année commémorative Van G
 
 _Après cette exposition, Vincent Willem van Gogh prête la collection de ses parents au musée. Dans « De verzameling van Theo van Gogh » (La collection de Théo van Gogh), sont présentées des œuvres d'artistes tels que Breitner, Daumier, Corot, Gauguin, Israëls, Manet, Millet, Monticelli, Pissarro et Toulouse-Lautrec. Grâce notamment aux efforts du ministère de l'Éducation, des Arts et des Sciences, cette exposition Van Gogh est également présentée à Saint-Louis, Philadelphie et Toledo (Ohio). Plus de 150 000 visiteurs découvrent l'œuvre de Van Gogh à Saint-Louis seulement._
  
-### Jeudi 21 - L'acquisition des tableaux
+### Jeudi 21 mai 2026 - L'acquisition des tableaux
 
 ![Vincent van Gogh (1853-1890) - Bord d'un bois (1882) - Kröller-Müller Museum - Pays-Bas, Otterlo](https://upload.wikimedia.org/wikipedia/commons/f/f2/Van_Gogh_-_Waldrand.jpeg)
 
@@ -152,7 +152,7 @@ Aujourd'hui, Gwenola m'accompagne. Notre attention se porte sur une présentatio
 
 J'ai photographié l'ensemble de la présentation sous la forme de plusieurs photos dont celle ci-dessus, les autres sont accessibles par les liens : [1908 à 1911](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/presentation_1.jpg), [1911 à 1915](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/presentation_2.jpg), [1915 à 1920](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/presentation_3.jpg), [1922 à 1929](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/presentation_4.jpg), [Commentaire d'introduction](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/presentation_5.jpg), [Commentaire Guilder](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/presentation_6.jpg).
 
-### Vendredi 22 Les tableaux de Vincent et le jardin des sculptures
+### Vendredi 22 mai 2026 - Les tableaux de Vincent et le jardin des sculptures
 J'apprends que le tableau de Vincent "Le café de nuit" est parti au Japon jusqu'au mois de septembre.
 
 ![Vincent van Gogh (1853-1890) - La vigne verte (1888) - Kröller-Müller museum - Pays-Bas, Otterlo](https://upload.wikimedia.org/wikipedia/commons/e/ef/Vincent_Van_Gogh_-_The_Green_Vineyard_%281888%29.jpg)
@@ -187,7 +187,7 @@ Pour terminer la journée : Immersion dans le jardin des sculptures.
 
 ![Jean Dubuffet (1901-1985) - Jardin d'émail (1974) -  - Source : Musée Kröller-Müller - Crédit photo : Régis Leruste (2026)](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/email.jpg)
 
-### Samedi 23 - Arnhem open air museum
+### Samedi 23 mai 2026 - Arnhem open air museum
 A vingt kilomêtres de la frontière allemande, [Arnhem](https://fr.wikipedia.org/wiki/Arnhem) est la capitale de la [province](https://fr.wikipedia.org/wiki/Provinces_des_Pays-Bas) de [Gueldre](https://fr.wikipedia.org/wiki/Gueldre_(province)). Le bus n°105, nous dépose au cœur de la ville, nœud d'échange des tramways, trolleys-bus et bus. Un bus nous mène à l'open air museum.
 
 ![La gare d'Arnhem-Central - Source : Wikimédia](https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/23_april_2016_CS_Arnhem.jpg/1280px-23_april_2016_CS_Arnhem.jpg)
@@ -202,10 +202,11 @@ Nous visitons la maison d’un riche marchand : son bureau où il recevait ses c
 ![Arnhem open air museum - Devant un marchand de glaces - Crédit photo : Régis Leruste (2026)](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/village_1.jpg)
 
 ![Arnhem open air museum - Moulin - Crédit photo : Régis Leruste (2026)](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/village_moulin_1.jpg)
-### Dimanche 24 - La résidence de campagne
+### Dimanche 24 mai 2026 - La résidence de campagne
 Visite du parc d’Otterlo. Sous un soleil estival, nous empruntons chacun un vélo blanc pour rejoindre la résidence de campagne d’Hélène et Anton Kröller-Müller. La maison est visitable mais il aurait fallu faire une réservation préalable sur Internet.
 
 ![Parc national De Hoge Veluwe - Résidence de campagne Saint-Hubert - Crédit photo : Régis Leruste (2026)](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/hubertus_2.jpg)
 
-### Lundi 25 Pencôte - Dernière journée au paradis terrestre
-### Mardi 26 - Retour
+### Lundi de Pencôte 25 mai 2026 - Dernière journée au paradis terrestre
+En fin de matinée, au musée Kröller-Müller, nous sommes installés sur la terrasse de la cafétaria en vis à vis d'un imposant massif de Rhododendrons, nous dégustons notre café, les effets de la première vague de canicule se ressentent. Avant de jouir des beautés du lieu, en prévision de notre retour demain à destination de l'aéroport de Nantes, je profite de la disponibilité du réseau WI-FI pour concrétiser nos cartes d'embarquement. Non sans difficultés, je me débats pour effectuer cette formalité. Ensuite, nous décidons, chacun de notre côté, de revoir les œuvres les plus significatives découvertes durant ce séjour. J'imprime dans ma mémoire trois tableaux de Vincent : Les quatre tournesols fanés, La vigne verte et Les mangeurs de pommes de terre. L'après midi, nous nous immergeons une dernière fois dans le jardin des sculptures. La vigne verte est pour moi une découverte, les couleurs sont inhabituelles et me font rêver.
+### Mardi 26 mai 2026 - Retour
