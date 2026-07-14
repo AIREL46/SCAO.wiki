@@ -157,8 +157,6 @@ J'apprends que le tableau de Vincent "Le café de nuit" est parti au Japon jusqu
 
 ![Vincent van Gogh (1853-1890) - La vigne verte (1888) - Kröller-Müller museum - Pays-Bas, Otterlo](https://upload.wikimedia.org/wikipedia/commons/e/ef/Vincent_Van_Gogh_-_The_Green_Vineyard_%281888%29.jpg)
 
-![Vincent van Gogh (1853-1890) - La vigne verte, détail (1888) - Kröller-Müller museum - Pays-Bas, Otterlo - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/vvg_vignes_vertes_details.jpg)
-
 Je regarde les autres :
 
 * Four Sunflowers gone to seed
@@ -209,4 +207,7 @@ Visite du parc d’Otterlo. Sous un soleil estival, nous empruntons chacun un v�
 
 ### Lundi de Pencôte 25 mai 2026 - Dernière journée au paradis terrestre
 En fin de matinée, au musée Kröller-Müller, nous sommes installés sur la terrasse de la cafétaria en vis à vis d'un imposant massif de Rhododendrons, nous dégustons notre café, les effets de la première vague de canicule se ressentent. Avant de jouir des beautés du lieu, en prévision de notre retour demain à destination de l'aéroport de Nantes, je profite de la disponibilité du réseau WI-FI pour concrétiser nos cartes d'embarquement. Non sans difficultés, je me débats pour effectuer cette formalité. Ensuite, nous décidons, chacun de notre côté, de revoir les œuvres les plus significatives découvertes durant ce séjour. J'imprime dans ma mémoire trois tableaux de Vincent : Les quatre tournesols fanés, La vigne verte et Les mangeurs de pommes de terre. L'après midi, nous nous immergeons une dernière fois dans le jardin des sculptures. La vigne verte est pour moi une découverte, les couleurs sont inhabituelles et me font rêver.
+
+![Vincent van Gogh (1853-1890) - La vigne verte, détail (1888) - Kröller-Müller museum - Pays-Bas, Otterlo - Crédit photo : Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/vvg_vignes_vertes_details.jpg)
+
 ### Mardi 26 mai 2026 - Retour
