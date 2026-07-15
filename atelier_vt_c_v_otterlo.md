@@ -58,9 +58,12 @@ En langue française, la biographie d'Hélène Kröller-Müller est pauvre. Cell
 
 ## Le Voyage
 
-### Approche géographique
+### Localisation géographique
+Aux Pays-Bas, le village d'otterlo se situe à une vigtaine de kilomêtres au nord-ouest d'Arhem capitale de la province de la Gueldre. 
 
 ![Source : wikipédia - Carte des douze provinces des Pays-Bas](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Map_provinces_Netherlands-fr.svg/960px-Map_provinces_Netherlands-fr.svg.png)
+
+Le parc national De Hoge Veluwe est délimité par quatre routes nationales en exeptant une partie située au sud-est. Cette partie comprend : le terrain d'aviation militaire de Deelen qui est un aérodrome militaire de l'armée de l'air royale néerlandaise, une partie du village de Deelen et une partie du village de Schaarsbergen.
 
 ![Carte d'Otterlo - Source : Google maps](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/otterlo_map.png)
 
