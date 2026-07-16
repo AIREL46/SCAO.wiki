@@ -63,7 +63,7 @@ Aux Pays-Bas, le village d'otterlo se situe à une vigtaine de kilomêtres au no
 
 ![Source : wikipédia - Carte des douze provinces des Pays-Bas](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Map_provinces_Netherlands-fr.svg/960px-Map_provinces_Netherlands-fr.svg.png)
 
-La feuille de route du paradis terrestre affichée ci-dessous met en évidence les éléments essentiels permettant de se déplacer. Le parc national De Hoge Veluwe est délimité par quatre routes nationales en exeptant une partie du village d'otterlo ainsi qu'une autre parcelle située au sud-est. Cette dernière comprend : le terrain d'aviation militaire de Deelen qui est un aérodrome militaire de l'armée de l'air royale néerlandaise, une partie du village de Deelen et une partie du village de Schaarsbergen.
+La feuille de route du paradis terrestre affichée ci-dessous met en évidence les éléments essentiels permettant de se déplacer. Le parc national De Hoge Veluwe (vert soutenu) est délimité par quatre routes nationales en exeptant (vert clair) une partie du village d'otterlo ainsi qu'une autre parcelle située au sud-est. Cette dernière comprend : le terrain d'aviation militaire de Deelen qui est un aérodrome militaire de l'armée de l'air royale néerlandaise, une partie du village de Deelen et une partie du village de Schaarsbergen.
 
 ![Carte d'Otterlo - Source : Google maps](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/otterlo_map.png)
 
