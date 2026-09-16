@@ -1,0 +1,3 @@
+... pour avoir opté pour cette simplicité.[^1]
+
+[^1]: Pour retrouver le numéro de la lettre...
