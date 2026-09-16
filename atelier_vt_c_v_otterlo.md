@@ -118,15 +118,15 @@ Dès 1913, Hélène Kröller-Müller expose sa collection d'art sur la Lange Voo
 
 **Berlage et Van de Velde sur la Veluwe**
 
-Hélène décide qu'elle préfère construire son musée sur la Veluwe, au cœur de la nature. Il se doit d'être un musée grandiose et, en 1918, Berlage présente ses esquisses pour un bâtiment gigantesque comprenant des espaces de vie et d'exposition. Cependant, les relations entre Hélène et Berlage se détériorent et le projet est abandonné. Le successeur de Berlage est l'architecte belge Henry van de Velde, concepteur du musée Folkwang et professeur du précurseur Bauhaus. Les plans qu'il présente à l'automne 1920, également pour un immense musée, sont accueillis avec enthousiasme et la construction débute en 1921. Cependant, après seulement six mois, Müller & Co rencontre des difficultés financières et les travaux sont interrompus.
+Hélène choisit de construire son musée sur la Veluwe, au cœur de la nature. Il se doit d'être un musée grandiose et, en 1918, Berlage présente ses esquisses pour un bâtiment gigantesque comprenant des espaces de vie et d'exposition. Cependant, les relations entre Hélène et Berlage se détériorent et le projet est abandonné. Le successeur de Berlage est l'architecte belge Henry van de Velde, concepteur du musée Folkwang et professeur au précurseur Bauhaus. À l'automne 1920, les plans sont accueillis avec enthousiasme et la construction débute en 1921. Cependant, après seulement six mois, Müller & Co rencontre des difficultés financières. Les travaux sont interrompus.
 
 **Le « musée de transition » d'Henry Van de Velde**
 
-Afin de préserver l'immense collection d'art, celle-ci est placée dans une fondation en 1928, puis léguée à l'État néerlandais en 1935. Henry van de Velde est chargé de concevoir un musée beaucoup plus modeste, qui ouvre ses portes en 1938 et suscite un vif intérêt national et international, grâce à la beauté de sa collection, l'élégance de son bâtiment et son emplacement exceptionnel. Hélène, qui rêve encore de son « grand musée », s'obstine à le qualifier de « musée de transition ». Pourtant, le nouveau musée correspond à ses souhaits : des espaces intimes et chaleureux, une douce lumière zénithale, une « maison-musée », comme elle l'appelle, où les visiteurs peuvent s'approcher au plus près des œuvres. Le bâtiment, en briques, est presque entièrement clos afin de maximiser la surface murale consacrée aux nombreuses peintures.
+Afin de préserver l'immense collection d'art, une fondation créée en 1928 la gère, puis elle sera léguée à l'État néerlandais en 1935. Henry van de Velde est chargé de concevoir un musée beaucoup plus modeste, qui ouvre ses portes en 1938 et suscite un vif intérêt national et international, grâce à la beauté de sa collection, l'élégance de son bâtiment et son emplacement exceptionnel. Hélène, qui rêve encore de son « grand musée », s'obstine à le qualifier de « musée de transition ». Pourtant, le nouveau musée correspond à ses souhaits : des espaces intimes et chaleureux, une douce lumière zénithale, une « maison-musée », comme elle l'appelle, où les visiteurs peuvent s'approcher au plus près des œuvres. Le bâtiment, en briques, est presque entièrement clos afin de maximiser la surface murale consacrée aux nombreuses peintures.
 
 **Extension avec une galerie de sculptures**
 
-Après le décès d'Hélène en 1939 et la fin de la Seconde Guerre mondiale, Bram Hammacher prend la direction du musée Kröller-Müller. Il introduit la sculpture au sein du musée, en complément de la collection de peintures d'Hélène. Le musée est agrandi avec une galerie de sculptures et un auditorium, également conçus par Van de Velde. Contrastant avec le caractère fermé du reste du bâtiment, la galerie de sculptures possède des murs entièrement vitrés offrant une vue panoramique sur les bois environnants.
+Après le décès d'Hélène en 1939 et la fin de la Seconde Guerre mondiale, Bram Hammacher prend la direction du musée Kröller-Müller. Il agrandit le musée en introduisant une galerie de sculptures et un auditorium, également conçus par Van de Velde. Contrastant avec le caractère fermé du reste du bâtiment, la galerie de sculptures possède des murs entièrement vitrés offrant une vue panoramique sur les bois environnants.
 
 **Inauguration du jardin de sculptures**
 
@@ -148,27 +148,27 @@ Aujourd'hui, Gwenola m'accompagne. Notre attention se porte sur une présentatio
 J'ai photographié l'ensemble de la présentation sous la forme de plusieurs photos dont celle ci-dessus, les autres sont accessibles par les liens : [1908 à 1911](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/presentation_1.jpg), [1911 à 1915](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/presentation_2.jpg), [1915 à 1920](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/presentation_3.jpg), [1922 à 1929](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/presentation_4.jpg), [Commentaire d'introduction](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/presentation_5.jpg), [Commentaire Guilder](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/presentation_6.jpg).
 
 ### Vendredi 22 mai 2026 - Les tableaux de Vincent et le jardin des sculptures
-J'apprends que le tableau de Vincent "Le café de nuit" est parti au Japon jusqu'au mois de septembre.
+J'apprends que le tableau de Vincent "Le café de nuit" est parti au Japon jusqu'au mois de septembre. C'est l'œuvre essentielle, quele frustration !
 
-![Vincent van Gogh (1853-1890) - La vigne verte (1888) - Kröller-Müller museum - Pays-Bas, Otterlo](https://upload.wikimedia.org/wikipedia/commons/e/ef/Vincent_Van_Gogh_-_The_Green_Vineyard_%281888%29.jpg)
+![Vincent van Gogh (1853-1890) - _La vigne verte_ (1888) - Kröller-Müller museum - Pays-Bas, Otterlo](https://upload.wikimedia.org/wikipedia/commons/e/ef/Vincent_Van_Gogh_-_The_Green_Vineyard_%281888%29.jpg)
 
-Je regarde les autres :
+Je vous partage ceux qui ont particulièrement attirés mon attention :
 
-* Four Sunflowers gone to seed
-* Portrait de Joseph Roulin
-* Still life with the plate of onions
-* Path in the Park
-* The Green wineyard représenté ci-dessus
-* Pont de Langlois
-* La berceuse (portrait de madame Roulin)
-* Les mangeurs de pommes de terre
-* At éternity gate
+* _Four Sunflowers gone to seed_
+* _Portrait de Joseph Roulin_
+* _Still life with the plate of onions_
+* _Path in the Park_
+* **The Green wineyard** représenté ci-dessus
+* **Pont de Langlois**
+* _La berceuse_ (portrait de madame Roulin)
+* _Les mangeurs de pommes de terre_
+* _At eternity gate_
 
-Dans une autre salle, je regarde :
+Dans une autre salle, je contemple :
 
-* Marlow Moss - Composition in white  yelow, blue and black, with black lines
+* Marlow Moss - _Composition in white  yelow, blue and black, with black lines_
 
-![Marlow Moss (1889-1958) - Composition in white yelow, blue and black, with black lines - Kröller-Müller museum - Pays-Bas, Otterlo - Crédit photo : Régis Leruste (2026)](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/marlow_moss.jpg)
+![Marlow Moss (1889-1958) - _Composition in white yelow, blue and black, with black lines_ - Kröller-Müller museum - Pays-Bas, Otterlo - Crédit photo : Régis Leruste (2026)](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/marlow_moss.jpg)
 
 Pour terminer la journée : Immersion dans le jardin des sculptures.
 
@@ -181,7 +181,7 @@ Pour terminer la journée : Immersion dans le jardin des sculptures.
 ![Jean Dubuffet (1901-1985) - Jardin d'émail (1974) -  - Source : Musée Kröller-Müller - Crédit photo : Régis Leruste (2026)](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/email.jpg)
 
 ### Samedi 23 mai 2026 - Arnhem open air museum
-A vingt kilomètres de la frontière allemande, [Arnhem](https://fr.wikipedia.org/wiki/Arnhem) est la capitale de la [province](https://fr.wikipedia.org/wiki/Provinces_des_Pays-Bas) de [Gueldre](https://fr.wikipedia.org/wiki/Gueldre_(province)). Le bus n°105, nous dépose au cœur de la ville, nœud d'échange des tramways, trolleys-bus et bus. Un bus nous mène à l'open air museum.
+A vingt kilomètres de la frontière allemande, [Arnhem](https://fr.wikipedia.org/wiki/Arnhem) est la capitale de la [province](https://fr.wikipedia.org/wiki/Provinces_des_Pays-Bas) de [Gueldre](https://fr.wikipedia.org/wiki/Gueldre_(province)). Le bus n°105 nous dépose au cœur de la ville, nœud d'échange des tramways, trolleys-bus et bus. En un flash, je revois les trolleys-bus de mon enfance lors d'un passage à Lyon. Le bus 801 nous mène à l'open air museum.
 
 ![La gare d'Arnhem-Central - Source : Wikimédia](https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/23_april_2016_CS_Arnhem.jpg/1280px-23_april_2016_CS_Arnhem.jpg)
 
