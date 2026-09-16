@@ -1,3 +1,5 @@
-... pour avoir opté pour cette simplicité.[^1]
+# Test
 
-[^1]: Pour retrouver le numéro de la lettre...
+Une phrase avec une note.[^1]
+
+[^1]: Ceci est une note de test.
