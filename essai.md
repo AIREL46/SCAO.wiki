@@ -1,5 +1,4 @@
 # Test
 
-Une phrase avec une note.[^1]
+<a id="note1">1.</a> Pour retrouver le numéro de la lettre,
 
-[^1]: Ceci est une note de test.
