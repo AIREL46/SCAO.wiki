@@ -2,6 +2,7 @@
 L'objet de l'atelier d'écriture est le regroupement chronologique des différents événements et documents écrits par Régis Leruste ainsi que tous les outils logiciels nécessaires à cet atelier.
 ## Note de bas de page dans un wiki Github
 Editer le wiki, puis copier la syntaxe
+
 <a id="note1">1.</a> détail de la note.
 
 ## Couleurs rvb
