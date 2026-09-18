@@ -158,8 +158,8 @@ Je vous partage ceux qui ont particulièrement attirés mon attention :
 * _Portrait de Joseph Roulin_
 * _Still life with the plate of onions_
 * _Path in the Park_
-* **The Green wineyard** représenté ci-dessus
-* **Pont de Langlois**
+* _The Green wineyard_ représenté ci-dessus
+* _Pont de Langlois_
 * _La berceuse_ (portrait de madame Roulin)
 * _Les mangeurs de pommes de terre_
 * _At eternity gate_
