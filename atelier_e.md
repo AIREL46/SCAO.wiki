@@ -3,7 +3,7 @@ L'objet de l'atelier d'écriture est le regroupement chronologique des différen
 ## Note de bas de page dans un wiki Github
 Editer le wiki, puis copier la syntaxe
 
-<a id="note1">1.</a> détail de la note.
+<sub><a id="note1">Note 1 :</a> texte de la note.</sub>
 
 ## Couleurs rvb
 [Couleurs rvb](https://www.toutes-les-couleurs.com/code-couleur-rvb.php)
