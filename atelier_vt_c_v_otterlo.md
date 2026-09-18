@@ -94,7 +94,7 @@ L'Hôtel 4 étoiles de Sterrenberg est proche de l'entrée du Nationaal Park De 
 
 Je visite seul le parc  national et le musée Kröller-Müller. C’est un émerveillement. Parmi les 93 tableaux de Vincent, la majorité ont été récemment re-encadrés. Vincent attachait beaucoup d’importance à la qualité des cadres. De nos jours, la majorité d’entre-eux sont en plâtre recouverts de dorure, notamment dans nos musées  nationaux. Vincent, dans sa lettre à Théo numéro 776 consultable sur le [site Vincent Van Gogh - The letters](https://vangoghletters.org/vg/letters/let776/letter.html), préconisait des cadres simples en bois. En ce sens, je ne peux que féliciter les conservateurs du musée Kröller-Müller pour avoir opté pour cette simplicité.
 
-<a id="note1"> Note 1 :</a> Pour retrouver le numéro de la lettre, j'ai établi un dialogue avec chatgpt, le contenu de ce dialogue est accessible en cliquant sur le lien [Dialogue chatgpt du 8 juillet 2026](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/vvg_chatgpt.txt).
+<sub><a id="note1">Note 1 :</a> Pour retrouver le numéro de la lettre, j'ai établi un dialogue avec chatgpt, le contenu de ce dialogue est accessible en cliquant sur le lien [Dialogue chatgpt du 8 juillet 2026](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/vvg_chatgpt.txt).</sub>
 
 #### Le musée Kröller-Müller
 
