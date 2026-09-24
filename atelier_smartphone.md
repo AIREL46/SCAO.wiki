@@ -1,4 +1,9 @@
 # Samsung S24
+## Samsung Notes
+Voici le baratin de Samsung : _Prenez note de tout avec Samsung Notes. Écrivez, dessinez et mettez en surbrillance dans une variété de styles et de couleurs avec le S Pen._
+_Ajoutez des photos et des mémos vocaux et enregistrez vos notes avec des balises de recherche. Et chaque fois que l'inspiration vous vient, sortez simplement le S Pen pour prendre rapidement des notes sur votre écran verrouillé._
+Je l'utilise pour mémoriser des fichiers.pdf contenant des codes barre permettant les entrées dans les musées.
+N.B. : j'ai essuyé un echec avec des billets de théâtre téléchargés dans le répertoire download car les pdf du théâtre de St Nazaire sont sécurisés.
 ## Importation des contacts
 Les données de l'iphone ont été exportées manuellement vers la messagerie Thunderbird de l'ordinateur ASUS. Thunderbird permet l'exportation des contacts selon plusieurs formats :
 * séparé par des virgules (UTF-8) dans un fichier.csv
