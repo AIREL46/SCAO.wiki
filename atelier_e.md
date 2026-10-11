@@ -2,8 +2,8 @@
 L'objet de l'atelier d'écriture est le regroupement chronologique des différents événements et documents écrits par Régis Leruste ainsi que tous les outils logiciels nécessaires à cet atelier.
 ## Pitivi
 [Pitivi (wikipedia)](https://fr.wikipedia.org/wiki/Pitivi) est un [logiciel libre](https://fr.wikipedia.org/wiki/Logiciel_libre) de [montage vidéo](https://fr.wikipedia.org/wiki/Montage_vid%C3%A9o).
-[Pitivi (wikipedia)](https://fr.wikipedia.org/wiki/Pitivi) est utilisé par [atelier vidéo Arte](https://github.com/AIREL46/SCAO/wiki/atelier_arte_video#atelier-vid%C3%A9o-arte) pour réaliser la fusion des pistes vidéo et audio.
-Une autre utilisation est la constitution d'extrait de vidéo. Un exemple est, le 08 octobtre 2026, la récupération de la vidéo du journal de 19h45 d'Arte, suivi de la constitution de l'extrait concernant l'exposition "all our paintings" du musée Kroller Müller d'Otterlo.
+[Pitivi](https://fr.wikipedia.org/wiki/Pitivi) est utilisé par l'[atelier vidéo Arte](https://github.com/AIREL46/SCAO/wiki/atelier_arte_video#atelier-vid%C3%A9o-arte) pour réaliser la fusion des pistes vidéo et audio.
+Une autre utilisation est la constitution d'extrait de vidéo. Un exemple est, le 08 octobtre 2026, la récupération de la vidéo du journal de 19h45 d'Arte, suivi de la constitution de l'extrait concernant l'exposition "all our paintings" du musée Kroller Müller d'Otterlo. Cette opération a été réalisée en suivant la procédure proposée par Chatgpt accessible par le fichier [pitivi.odt](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/pitivi.odt). Le résultat est accessible par le lien [extrait_arte.webm](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/extrait_arte.webm).
 ## Note de bas de page dans un wiki Github
 Editer le wiki, puis copier la syntaxe
 
