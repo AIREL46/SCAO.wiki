@@ -43,6 +43,7 @@ L'exécution du **premier script** s'établit à partir de la commande :
 L'exécution du **second script** s'établit à partir de la commande : 
 
 * <code>./publie_html.sh "nom du wiki"</code>
+* <code>./publie_html.sh atelier_vt_c_v_otterlo</code>
 * l'accès à la page web est <code>https://airel46.github.io/SCAO/atelier_vt_c_v_otterlo.html</code>.
 
 ## Atelier Reconnaissance optique de caractères (OCR)
