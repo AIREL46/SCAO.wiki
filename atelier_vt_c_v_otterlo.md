@@ -1,6 +1,8 @@
 # Voyage à Otterlo
 Je suis allé à Otterlo pour découvrir une partie de l'œuvre de Vincent van Gogh et ce que j'y ai découvert, c'est l’œuvre d'Hélène kröller-Müller.
 
+N.B. : [Exhibition - Van Gogh, All Our Paintings - 15 September 2026 - 3 January 2027](https://www.krollermuller.nl/en/what-s-on/exhibitions/van-gogh-all-our-paintings) que j'ai découvert en regardant le journal d'Arte le 8 octobre 2026 dont un extrait est accessible par le lien [All Our Paintings](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/extrait_arte.webm).
+
 ## L’œuvre d'Hélène kröller-Müller
 
 ![Hélène Kröller-Müller (1869-1939) - Crédit photo : Régis Leruste - Poster exposé au musée Kröller-Müller](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/photos/helene_kroller_muller.jpg)
