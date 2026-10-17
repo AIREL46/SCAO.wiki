@@ -14,9 +14,9 @@ Une commande permet de lancer Pitivi tout en surveillant le déroulement de son 
 <code>GST_DEBUG=3 GST_DEBUG_NO_COLOR=1 pitivi 2>&1 | tee ~/pitivi-debug.log</code>
 
 Cette commande permet :
-    • d'activer la journalisation GStreamer au niveau 3 ;
-    • d'afficher les messages dans le terminal ;
-    • d'enregistrer les messages dans le fichier ~/pitivi-debug.log.
+* d'activer la journalisation GStreamer au niveau 3 ;
+* d'afficher les messages dans le terminal ;
+* d'enregistrer les messages dans le fichier ~/pitivi-debug.log.
 
 ## Note de bas de page dans un wiki Github
 Editer le wiki, puis copier la syntaxe
