@@ -18,6 +18,10 @@ Cette commande permet :
 * d'afficher les messages dans le terminal ;
 * d'enregistrer les messages dans le fichier ~/pitivi-debug.log.
 
+Pour extraire les messages pertinents, après avoir constaté l'erreur et fermé Pitivi, exécute :
+
+<code>grep -iE -C 5 'ERROR|not-negotiated|Internal data stream|streaming stopped|failed|error' ~/pitivi-debug.log | tail -100</code>
+
 ## Note de bas de page dans un wiki Github
 Editer le wiki, puis copier la syntaxe
 
