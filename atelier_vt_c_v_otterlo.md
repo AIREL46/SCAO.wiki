@@ -2,7 +2,7 @@
 Je suis allé à Otterlo pour découvrir une partie de l'œuvre de Vincent van Gogh et ce que j'y ai découvert, c'est l’œuvre d'Hélène Kröller-Müller.
 ## Sommaire
 
-- [L’œuvre d'Hélène kröller-Müller]()
+- [L’œuvre d'Hélène kröller-Müller](https://github.com/AIREL46/SCAO/wiki/atelier_vt_c_v_otterlo#l%C5%93uvre-dh%C3%A9l%C3%A8ne-kr%C3%B6ller-m%C3%BCller)
 - [Le Voyage]()
 
 N.B. : [Exhibition - Van Gogh, All Our Paintings - 15 September 2026 - 3 January 2027](https://www.krollermuller.nl/en/what-s-on/exhibitions/van-gogh-all-our-paintings) que j'ai découvert en regardant le journal d'Arte le 8 octobre 2026 dont un extrait est accessible par le lien [All Our Paintings](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/extrait_arte.webm). Le thème est : l'amour, la foi et l'espoir. Voici quelques extraits dits par la conservatrice et le directeur du musée Kröller-Müller. Ces extraits sont en langue anglaise et traduits simultanément en français :
