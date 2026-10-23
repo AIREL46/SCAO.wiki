@@ -4,19 +4,19 @@
 
 <summary> Cliquer ici pour afficher le sommaire</summary>
 
-- [Voyage à Otterlo](https://github.com/AIREL46/SCAO/wiki/atelier_vt_c_v_otterlo#voyage-%C3%A0-otterlo)
-- [L’œuvre d'Hélène kröller-Müller](https://github.com/AIREL46/SCAO/wiki/atelier_vt_c_v_otterlo#l%C5%93uvre-dh%C3%A9l%C3%A8ne-kr%C3%B6ller-m%C3%BCller)
--- [Biographie d'Hélène Kröller-Müller](https://github.com/AIREL46/SCAO/wiki/atelier_vt_c_v_otterlo#biographie-dh%C3%A9l%C3%A8ne-kr%C3%B6ller-m%C3%BCller)
-- [Le Voyage](https://github.com/AIREL46/SCAO/wiki/atelier_vt_c_v_otterlo#le-voyage)
-- [Localisation géographique](https://github.com/AIREL46/SCAO/wiki/atelier_vt_c_v_otterlo#localisation-g%C3%A9ographique)
-- [Mardi 19 mai 2026 - Le voyage jusque la tiny-house](https://github.com/AIREL46/SCAO/wiki/atelier_vt_c_v_otterlo#mardi-19-mai-2026---le-voyage-jusque-la-tiny-house)
-- [Mercredi 20 mai 2026 - La découverte du musée Kröller-Müller](https://github.com/AIREL46/SCAO/wiki/atelier_vt_c_v_otterlo#mercredi-20-mai-2026---la-d%C3%A9couverte-du-mus%C3%A9e-kr%C3%B6ller-m%C3%BCller)
-- [Jeudi 21 mai 2026 - L'acquisition des tableaux](https://github.com/AIREL46/SCAO/wiki/atelier_vt_c_v_otterlo#jeudi-21-mai-2026---lacquisition-des-tableaux)
-- [Vendredi 22 mai 2026 - Les tableaux de Vincent et le jardin des sculptures](https://github.com/AIREL46/SCAO/wiki/atelier_vt_c_v_otterlo#vendredi-22-mai-2026---les-tableaux-de-vincent-et-le-jardin-des-sculptures)
-- [Samedi 23 mai 2026 - Arnhem open air museum](https://github.com/AIREL46/SCAO/wiki/atelier_vt_c_v_otterlo#samedi-23-mai-2026---arnhem-open-air-museum)
-- [Dimanche 24 mai 2026 - Visite du parc d’Otterlo - La résidence de campagne](https://github.com/AIREL46/SCAO/wiki/atelier_vt_c_v_otterlo#dimanche-24-mai-2026---visite-du-parc-dotterlo---la-r%C3%A9sidence-de-campagne)
-- [Lundi de Pentecôte 25 mai 2026 - Dernière journée au paradis terrestre](https://github.com/AIREL46/SCAO/wiki/atelier_vt_c_v_otterlo#lundi-de-pentec%C3%B4te-25-mai-2026---derni%C3%A8re-journ%C3%A9e-au-paradis-terrestre)
-- [Mardi 26 mai 2026 - Retour](https://github.com/AIREL46/SCAO/wiki/atelier_vt_c_v_otterlo#mardi-26-mai-2026---retour)
+* [Voyage à Otterlo](https://github.com/AIREL46/SCAO/wiki/atelier_vt_c_v_otterlo#voyage-%C3%A0-otterlo)
+* [L’œuvre d'Hélène kröller-Müller](https://github.com/AIREL46/SCAO/wiki/atelier_vt_c_v_otterlo#l%C5%93uvre-dh%C3%A9l%C3%A8ne-kr%C3%B6ller-m%C3%BCller)
+* [Biographie d'Hélène Kröller-Müller](https://github.com/AIREL46/SCAO/wiki/atelier_vt_c_v_otterlo#biographie-dh%C3%A9l%C3%A8ne-kr%C3%B6ller-m%C3%BCller)
+* [Le Voyage](https://github.com/AIREL46/SCAO/wiki/atelier_vt_c_v_otterlo#le-voyage)
+* [Localisation géographique](https://github.com/AIREL46/SCAO/wiki/atelier_vt_c_v_otterlo#localisation-g%C3%A9ographique)
+* [Mardi 19 mai 2026 - Le voyage jusque la tiny-house](https://github.com/AIREL46/SCAO/wiki/atelier_vt_c_v_otterlo#mardi-19-mai-2026---le-voyage-jusque-la-tiny-house)
+* [Mercredi 20 mai 2026 - La découverte du musée Kröller-Müller](https://github.com/AIREL46/SCAO/wiki/atelier_vt_c_v_otterlo#mercredi-20-mai-2026---la-d%C3%A9couverte-du-mus%C3%A9e-kr%C3%B6ller-m%C3%BCller)
+* [Jeudi 21 mai 2026 - L'acquisition des tableaux](https://github.com/AIREL46/SCAO/wiki/atelier_vt_c_v_otterlo#jeudi-21-mai-2026---lacquisition-des-tableaux)
+* [Vendredi 22 mai 2026 - Les tableaux de Vincent et le jardin des sculptures](https://github.com/AIREL46/SCAO/wiki/atelier_vt_c_v_otterlo#vendredi-22-mai-2026---les-tableaux-de-vincent-et-le-jardin-des-sculptures)
+* [Samedi 23 mai 2026 - Arnhem open air museum](https://github.com/AIREL46/SCAO/wiki/atelier_vt_c_v_otterlo#samedi-23-mai-2026---arnhem-open-air-museum)
+* [Dimanche 24 mai 2026 - Visite du parc d’Otterlo - La résidence de campagne](https://github.com/AIREL46/SCAO/wiki/atelier_vt_c_v_otterlo#dimanche-24-mai-2026---visite-du-parc-dotterlo---la-r%C3%A9sidence-de-campagne)
+* [Lundi de Pentecôte 25 mai 2026 - Dernière journée au paradis terrestre](https://github.com/AIREL46/SCAO/wiki/atelier_vt_c_v_otterlo#lundi-de-pentec%C3%B4te-25-mai-2026---derni%C3%A8re-journ%C3%A9e-au-paradis-terrestre)
+* [Mardi 26 mai 2026 - Retour](https://github.com/AIREL46/SCAO/wiki/atelier_vt_c_v_otterlo#mardi-26-mai-2026---retour)
 
 
 </details>
