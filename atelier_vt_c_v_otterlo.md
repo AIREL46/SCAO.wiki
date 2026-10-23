@@ -6,7 +6,7 @@
 
 - [Voyage à Otterlo](https://github.com/AIREL46/SCAO/wiki/atelier_vt_c_v_otterlo#voyage-%C3%A0-otterlo)
 - [L’œuvre d'Hélène kröller-Müller](https://github.com/AIREL46/SCAO/wiki/atelier_vt_c_v_otterlo#l%C5%93uvre-dh%C3%A9l%C3%A8ne-kr%C3%B6ller-m%C3%BCller)
- - [Biographie d'Hélène Kröller-Müller](https://github.com/AIREL46/SCAO/wiki/atelier_vt_c_v_otterlo#biographie-dh%C3%A9l%C3%A8ne-kr%C3%B6ller-m%C3%BCller)
+-- [Biographie d'Hélène Kröller-Müller](https://github.com/AIREL46/SCAO/wiki/atelier_vt_c_v_otterlo#biographie-dh%C3%A9l%C3%A8ne-kr%C3%B6ller-m%C3%BCller)
 - [Le Voyage](https://github.com/AIREL46/SCAO/wiki/atelier_vt_c_v_otterlo#le-voyage)
 - [Localisation géographique](https://github.com/AIREL46/SCAO/wiki/atelier_vt_c_v_otterlo#localisation-g%C3%A9ographique)
 - [Mardi 19 mai 2026 - Le voyage jusque la tiny-house](https://github.com/AIREL46/SCAO/wiki/atelier_vt_c_v_otterlo#mardi-19-mai-2026---le-voyage-jusque-la-tiny-house)
