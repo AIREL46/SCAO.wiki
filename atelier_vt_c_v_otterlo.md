@@ -17,6 +17,7 @@
   * [Dimanche 24 mai 2026 - Visite du parc d’Otterlo - La résidence de campagne](https://github.com/AIREL46/SCAO/wiki/atelier_vt_c_v_otterlo#dimanche-24-mai-2026---visite-du-parc-dotterlo---la-r%C3%A9sidence-de-campagne)
   * [Lundi de Pentecôte 25 mai 2026 - Dernière journée au paradis terrestre](https://github.com/AIREL46/SCAO/wiki/atelier_vt_c_v_otterlo#lundi-de-pentec%C3%B4te-25-mai-2026---derni%C3%A8re-journ%C3%A9e-au-paradis-terrestre)
   * [Mardi 26 mai 2026 - Retour](https://github.com/AIREL46/SCAO/wiki/atelier_vt_c_v_otterlo#mardi-26-mai-2026---retour)
+* [Conclusion](https://github.com/AIREL46/SCAO/wiki/atelier_vt_c_v_otterlo#conclusion)
 
 
 </details>
@@ -243,4 +244,4 @@ Quelle richesse! En une semaine, la découverte de la Veluwe est un émerveillem
 
 L'œuvre de Vincent van Gogh est pour moi une œuvre commune qui est le cumul de celles de : Vincent, Théo, Jo, Hélène, Vincent l'ingénieur pour citer les principaux.
 
-* Gustave Fayet a fait l'objet d'un documentaire intitulé "Une vie pour l'art" diffusé sur Arte le 16 octobre 2026, les pistes vidéo et audio sont disponibles sur mon ordinateur dans le répertoire : <code>**Vidéos/arte.tv/gustave_fayet**</code>
+[*] Gustave Fayet a fait l'objet d'un documentaire intitulé "Une vie pour l'art" diffusé sur Arte le 16 octobre 2026, les pistes vidéo et audio sont disponibles sur mon ordinateur dans le répertoire : <code>**Vidéos/arte.tv/gustave_fayet**</code>
