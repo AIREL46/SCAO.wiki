@@ -19,6 +19,7 @@
   * [Dimanche 24 mai 2026 - Visite du parc d’Otterlo - La résidence de campagne](https://github.com/AIREL46/SCAO/wiki/atelier_vt_c_v_otterlo#dimanche-24-mai-2026---visite-du-parc-dotterlo---la-r%C3%A9sidence-de-campagne)
   * [Lundi de Pentecôte 25 mai 2026 - Dernière journée au paradis terrestre](https://github.com/AIREL46/SCAO/wiki/atelier_vt_c_v_otterlo#lundi-de-pentec%C3%B4te-25-mai-2026---derni%C3%A8re-journ%C3%A9e-au-paradis-terrestre)
   * [Mardi 26 mai 2026 - Retour](https://github.com/AIREL46/SCAO/wiki/atelier_vt_c_v_otterlo#mardi-26-mai-2026---retour)
+* [Exhibition - Van Gogh, All Our Paintings](https://github.com/AIREL46/SCAO/wiki/atelier_vt_c_v_otterlo#exhibition---van-gogh-all-our-paintings)
 * [Conclusion](https://github.com/AIREL46/SCAO/wiki/atelier_vt_c_v_otterlo#conclusion)
 
 
