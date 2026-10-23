@@ -1,9 +1,17 @@
-# Voyage à Otterlo
-Je suis allé à Otterlo pour découvrir une partie de l'œuvre de Vincent van Gogh et ce que j'y ai découvert, c'est l’œuvre d'Hélène Kröller-Müller.
-## Sommaire
+# Sommaire :
+
+<details>
+
+<summary> Cliquer ici pour afficher le sommaire</summary>
+
 
 - [L’œuvre d'Hélène kröller-Müller](https://github.com/AIREL46/SCAO/wiki/atelier_vt_c_v_otterlo#l%C5%93uvre-dh%C3%A9l%C3%A8ne-kr%C3%B6ller-m%C3%BCller)
 - [Le Voyage](https://github.com/AIREL46/SCAO/wiki/atelier_vt_c_v_otterlo#le-voyage)
+
+</details>
+
+# Voyage à Otterlo
+Je suis allé à Otterlo pour découvrir une partie de l'œuvre de Vincent van Gogh et ce que j'y ai découvert, c'est l’œuvre d'Hélène Kröller-Müller.
 
 N.B. : [Exhibition - Van Gogh, All Our Paintings - 15 September 2026 - 3 January 2027](https://www.krollermuller.nl/en/what-s-on/exhibitions/van-gogh-all-our-paintings) que j'ai découvert en regardant le journal d'Arte le 8 octobre 2026 dont un extrait est accessible par le lien [All Our Paintings](https://github.com/AIREL46/SCAO/blob/master/atelier_e/voyages/otterlo/extrait_arte.webm). Le thème est : l'amour, la foi et l'espoir. Voici quelques extraits dits par la conservatrice et le directeur du musée Kröller-Müller. Ces extraits sont en langue anglaise et traduits simultanément en français :
 * **Renske Cohen Tervaert** - Conservatrice du musée : en parlant de Vincent, _c'était un artiste qui avait un but dans la vie. Avant même de devenir artiste, il voulait avoir une raison de vivre et ce qui m'a fasciné, ce n'est pas seulement le fait qu'il évoque : la foi, l'espoir et l'amour. Cette référence biblique dans le seul sermon qu'il n'a jamais prononcé, c'est le fait que c'était aussi le socle de sa philosophie._
