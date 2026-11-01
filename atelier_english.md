@@ -1,7 +1,7 @@
 # English lessons:
-* UIA
-* Verona Grizaud
-* Every monday except school holidays
+* Organized by UIA
+* Teacher : Verona Grizaud
+* Time schedule every monday except school holidays
 ## My profil
 
 My name is Régis.
@@ -63,3 +63,17 @@ Examples:
 * I worked there for 8 years.
 * I’ve been working as a teacher for ever 20 years
 * There is two weeks, I sold my bike
+* I have sold my bike two weeks ago
+* I've drawn this painting last year
+* I drew this painting
+* I've read this book last month
+* I read this book
+* I've came to see you yesterday
+* I came to see you.
+
+Home work :
+
+* I've sold my bike two weeks ago but I regret it now
+* I sold my bike two weeks ago
+* I've lost my key last week, I am not carefully enough
+* I lost my key last week.
