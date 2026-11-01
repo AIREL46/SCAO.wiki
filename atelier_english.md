@@ -5,14 +5,19 @@
 ## Profil
 
 My name is Régis.
+
 I have lived on the Guérande Peninsula since 2008.
+
 I retired 18 years ago.
+
 My career was spent in the Paris region at Thales, a company specializing in defense electronics.
 I have two sons who live and work in the Paris region.
-My partner is named Gwenola; she is a widow. her husband was Irish, and speaks fluent English : so she learned the language "under the pillow."
-—her husband was Irish, so she learned the language "under the pillow."
+
+My partner is named Gwenola; she is a widow. her husband was Irish, and speaks fluent English : so she learned the language "under the pillow." —her husband was Irish, so she learned the language "under the pillow."
+
 I like to read, to write and I dislike noise.
 With Gwenola we practice yoga and cycling and she practices sea wading. 
+
 Following Gwenola’s advice, I listen to BBC World Service every day. I have noticed that this radio speaks a lot about the french students crisis more than french radio does to my opinion.
 ## Websites
 * [Pronunciation on Cambridge Dictionary](https://dictionary.cambridge.org/pronunciation/)
@@ -24,28 +29,28 @@ Following Gwenola’s advice, I listen to BBC World Service every day. I have no
 **Uses :** 
 
 1 - we use the present simple to :
-    • give a factual information about permanent activities, Valentino makes a luxury chocolate
-    • describe a state that doesn’t change, he looks like his father
-    • talk about routine activities, he works to his workshop.
+* give a factual information about permanent activities, Valentino makes a luxury chocolate
+* describe a state that doesn’t change, he looks like his father
+* talk about routine activities, he works to his workshop.
 
 2 – This use of present simple is associated with adverbs of frequency :
-    • we usually have our weekly sales meeting on Mondays
-    • I often travel abroad on business
-    • we sometimes get complaints but not many.
+* we usually have our weekly sales meeting on Mondays
+* I often travel abroad on business
+* we sometimes get complaints but not many.
 
 3 – Verbs that describe permanent states or situations are used in the present simple, not with ing:
-    • what do you mean? (situation)
-    • The decision involves taking a risk (situation)
-    • The premises don’t belong to them (situation)
-    • He doesn’t remember her name.
+* what do you mean? (situation)
+* The decision involves taking a risk (situation)
+* The premises don’t belong to them (situation)
+* He doesn’t remember her name.
 
 ### Present continuous
 
 **Uses :** 
-    • describe activities in progress at the moment of speaking, She’s talking to him on the phone right now
-    • describe temporary situations, The delegation is staying at the Hilton until friday
-    • refer to future arrangements, He’s stating a new job next week
-    • describe changing situation, We’re developing a new marketing strategy.
+* describe activities in progress at the moment of speaking, She’s talking to him on the phone right now
+* describe temporary situations, The delegation is staying at the Hilton until friday
+* refer to future arrangements, He’s stating a new job next week
+* describe changing situation, We’re developing a new marketing strategy.
 ## 12th october 2026 lesson
 ### Using for and since in the present perfect (passé composé)
 
@@ -53,7 +58,7 @@ The **present perfect** is a **grammatical combination** of the [**present tense
 
 Examples: 
 
-    • I’ve worked here for 8 years.
-    • I worked there for 8 years.
-    • I’ve been working as a teacher for ever 20 years
-    • There is two weeks, I sold my bike
+* I’ve worked here for 8 years.
+* I worked there for 8 years.
+* I’ve been working as a teacher for ever 20 years
+* There is two weeks, I sold my bike
