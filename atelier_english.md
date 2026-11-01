@@ -2,7 +2,7 @@
 * UIA
 * Verona Grizaud
 * Every monday except school holidays
-## Profil
+## My profil
 
 My name is Régis.
 
