@@ -77,3 +77,10 @@ Home work :
 * I sold my bike two weeks ago
 * I've lost my key last week, I am not carefully enough
 * I lost my key last week.
+## 2th November 2026 lesson
+### Present perfect continuous
+The present perfect continuous (or present perfect progressive) construction combines some of this [perfect progressive](https://en.wikipedia.org/wiki/Uses_of_English_verb_forms#Perfect_progressive) aspect with [present](https://en.wikipedia.org/wiki/Uses_of_English_verb_forms#Present) tense. It is formed with the present tense of have (have or has), the past participle of be (been), and the [present participle](https://en.wikipedia.org/wiki/Uses_of_English_verb_forms#Present_participle) of the main verb and the ending -ing.
+
+This construction is used for ongoing action in the past that continues right up to the present or has recently finished:
+* I have been writing this paper all morning.
+* 
