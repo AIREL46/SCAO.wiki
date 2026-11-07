@@ -83,4 +83,15 @@ The present perfect continuous (or present perfect progressive) construction com
 
 This construction is used for ongoing action in the past that continues right up to the present or has recently finished:
 * I have been writing this paper all morning.
-* 
+#### Conversation
+I have been learning English for a long time.
+
+I started learning English when I was at secondary school.
+
+I have continued learning throughout my professional career.
+
+Recently, I have continued learning with you.
+
+I am learning English because I enjoy travelling around Europe and I want to communicate more easily with people.
+
+Thank you for helping me improve my English!
