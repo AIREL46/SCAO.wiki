@@ -1,7 +1,6 @@
 # Avertissements :
 * The file [english_words.ods](https://github.com/AIREL46/SCAO/blob/master/atelier_e/atelier_english/english_words.ods) establish a list of a new vocabulary.
 
-![new vocabulary](https://github.com/AIREL46/SCAO/blob/master/atelier_e/atelier_english/english_words.png)
 # English lessons:
 * Organized by UIA
 * Teacher : Verona Grizaud
