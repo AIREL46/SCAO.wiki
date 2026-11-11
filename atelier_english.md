@@ -97,3 +97,17 @@ I am learning English because I enjoy travelling around Europe and I want to com
 Thank you for helping me improve my English!
 #### Conversation 2
 I remind you that I am eighty years old and I am learning english  because it is necessary for me to travel around Europe. I have been  following in Vincent van Gogh's footsteps  for twenty years  and I would like to continue if it is possible.
+## 9th november 2026 lesson
+### Past simple - Present perfect - Present perfect continuous
+#### Past simple :
+* Structure : Verb + ed/irregular form
+* When to use it : finished action in the past
+* Examples : I learned English last year. I wrote a book last summer.
+#### Present perfect :
+*  Structure : Have/Has + past participle
+* When to use it : past action connected to the present
+* Examples : I Have learned English since 2010
+#### Present perfect continuous :
+*  Structure : Have/Has + been +verb-ing
+* When to use it : action that started in the past and continues or has just stopped.
+* Examples : I have been learning English for a very long time.
