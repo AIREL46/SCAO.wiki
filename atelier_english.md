@@ -1,7 +1,9 @@
+# Avertissements :
+* The file [english_words.ods](https://github.com/AIREL46/SCAO/blob/master/atelier_e/atelier_english/english_words.ods) establish a list of a new vocabulary.
 # English lessons:
 * Organized by UIA
 * Teacher : Verona Grizaud
-* Time schedule every monday except school holidays
+* Time schedule : every monday except school holidays
 ## My profil
 
 My name is Régis.
