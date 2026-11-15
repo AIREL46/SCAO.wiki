@@ -123,8 +123,8 @@ I remind you that I am eighty years old and I am learning english  because it is
 #### Never (jamais) means that something has not happened at any time:
 * Structure: Subject + HAVE / HAS + NEVER + past participle.
 * When to use it: It is often used in affirmative grammatical sentences, but its meaning is negative. 
-* Examples: I have never visited London.
+* Examples: I have **never** visited London.
 #### Already (déjà) 
 * Structure: Subject + Have / Has + ALREADY + past participle
-* When to use it: ALREADY is generally used in affirmative sentences to say that something has happened before now, often sooner than expected.
+* When to use it: it is generally used in affirmative sentences to say that something has happened before now, often sooner than expected.
 * Examples: I have already finished my homework.
