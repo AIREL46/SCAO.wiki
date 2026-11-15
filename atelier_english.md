@@ -115,7 +115,7 @@ I remind you that I am eighty years old and I am learning english  because it is
 * When to use it : action that started in the past and continues or has just stopped.
 * Examples : I have been learning English for a very long time.
 ## 16th november 2026 lesson
-### Ever never already
+### Ever never already:
 #### Ever (déjà / à un moment quelconque)
 * Structure: Have / Has + subject + EVER + past participle?
 * When to use it: mainly in questions to ask whether something has happened at any time in someone's life.
@@ -124,7 +124,7 @@ I remind you that I am eighty years old and I am learning english  because it is
 * Structure: Subject + HAVE / HAS + NEVER + past participle.
 * When to use it: It is often used in affirmative grammatical sentences, but its meaning is negative. 
 * Examples: I have **never** visited London.
-#### Already (déjà) 
+#### Already (déjà):
 * Structure: Subject + Have / Has + ALREADY + past participle
 * When to use it: it is generally used in affirmative sentences to say that something has happened before now, often sooner than expected.
 * Examples: I have already finished my homework.
