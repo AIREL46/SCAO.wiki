@@ -64,22 +64,20 @@ Examples:
 
 * I’ve worked here for 8 years.
 * I worked there for 8 years.
-* I’ve been working as a teacher for ever 20 years
-* There is two weeks, I sold my bike
-* I have sold my bike two weeks ago
-* I've drawn this painting last year
+* I’ve been working as a teacher for over 20 years
+* Two weeks ago, I sold my bike.
+* I sold my bike two weeks ago
+* I drewn this painting last year
 * I drew this painting
-* I've read this book last month
+* I read this book last month
 * I read this book
 * I've came to see you yesterday
 * I came to see you.
 
 Home work :
 
-* I've sold my bike two weeks ago but I regret it now
-* I sold my bike two weeks ago
-* I've lost my key last week, I am not carefully enough
-* I lost my key last week.
+* I sold my bike two weeks ago, but I regret it now.
+* I lost my key last week. I'm not careful enough.
 ## 2th November 2026 lesson
 ### Present perfect continuous
 The present perfect continuous (or present perfect progressive) construction combines some of this [perfect progressive](https://en.wikipedia.org/wiki/Uses_of_English_verb_forms#Perfect_progressive) aspect with [present](https://en.wikipedia.org/wiki/Uses_of_English_verb_forms#Present) tense. It is formed with the present tense of have (have or has), the past participle of be (been), and the [present participle](https://en.wikipedia.org/wiki/Uses_of_English_verb_forms#Present_participle) of the main verb and the ending -ing.
@@ -137,3 +135,7 @@ I remind you that I am eighty years old and I am learning english  because it is
 * Me: No, I haven't, because it's difficult to get tickets. You need to book them about two months in advance.
 * John: Have you ever tried staying in an Airbnb?
 * Me: Yes, I have, and I think it's a better and cheaper option than staying in a hotel.
+### Exercises using the three tenses
+* Past Simple: I worked for the same company throughout my career, and I retired in 2007.
+* Present Perfect: I have acquired a lot of knowledge about electronics during my career, and I still use it today to develop an innovative project.
+* Present Perfect Continuous: I have been learning English throughout my career, and I am still learning today.
