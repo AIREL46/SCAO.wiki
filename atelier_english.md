@@ -132,7 +132,7 @@ I remind you that I am eighty years old and I am learning english  because it is
 * John: Which of Vincent van Gogh's paintings do you like best?
 * Me: I love all of them, but I particularly like The Potato Eaters.
 * John: Have you also ever visited the Anne Frank House in Amsterdam?
-* Me: No, I haven't, because it's difficult to get tickets. You need to book them about two months in advance.
+* Me: No, I haven't visited it yet, but I would love to go there next time. However, we would need to remember to book our tickets about two months in advance.
 * John: Have you ever tried staying in an Airbnb?
 * Me: Yes, I have, and I think it's a better and cheaper option than staying in a hotel.
 ### Exercises using the three tenses
