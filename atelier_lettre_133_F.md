@@ -161,9 +161,9 @@ On ne saurait toujours dire ce que c’est qui enferme, ce qui mure, ce qui semb
 
 Tout cela est-ce imaginaire, fantaisie ? Je ne le pense pas ; et puis on se demande : mon Dieu est-ce pour longtemps, est-ce pour toujours, est-ce pour l'éternité ?
 
-![Claudia Mejia - née le 9 décembre 1985 au Salvador en Amérique centrale et recontrée le 30 juillet 2022 dans le cadre de l'hommage à Vincent Van Gogh sur le site de Marcasse - "L'homme au fond de l'abime" - Photo prise par Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/marcasse/IMG_2145.JPG)
+![Claudia Mejia - née le 9 décembre 1985 au Salvador en Amérique centrale et rencontrée le 30 juillet 2022 dans le cadre de l'hommage à Vincent Van Gogh sur le site de Marcasse - "L'homme au fond de l'abime" - Photo prise par Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/marcasse/IMG_2145.JPG)
 
-[Claudia Mejia - née le 9 décembre 1985 au Salvador en Amérique centrale et recontrée le 30 juillet 2022 dans le cadre de l'hommage à Vincent Van Gogh sur le site de Marcasse - "L'homme au fond de l'abime" - Photo prise par Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/marcasse/IMG_2145.JPG)
+[Claudia Mejia - née le 9 décembre 1985 au Salvador en Amérique centrale et rencontrée le 30 juillet 2022 dans le cadre de l'hommage à Vincent Van Gogh sur le site de Marcasse - "L'homme au fond de l'abime" - Photo prise par Régis Leruste](https://github.com/AIREL46/SCAO/blob/master/atelier_e/marcasse/IMG_2145.JPG)
 
 Sais-tu ce qui fait disparaître la prison, c’est toute affection profonde, sérieuse. Être amis, être frères, aimer, cela ouvre la prison par puissance souveraine, par charme très puissant. Mais celui qui n’a pas cela demeure dans la mort.
 
