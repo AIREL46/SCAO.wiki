@@ -126,7 +126,7 @@ I remind you that I am eighty years old and I am learning english  because it is
 * Structure: Subject + Have / Has + ALREADY + past participle
 * When to use it: it is generally used in affirmative sentences to say that something has happened before now, often sooner than expected.
 * Examples: I have **already** finished my homework.
-### Dialogue between John and me
+### Dialogue between John and me:
 * John: Have you ever visited the Van Gogh Museum in Amsterdam?
 * Me: Yes, I have. I've visited it several times, and I would love to go there again.
 * John: Which of Vincent van Gogh's paintings do you like best?
@@ -135,6 +135,10 @@ I remind you that I am eighty years old and I am learning english  because it is
 * Me: No, I haven't visited it yet, but I would love to go there next time. However, we would need to remember to book our tickets about two months in advance.
 * John: Have you ever tried staying in an Airbnb?
 * Me: Yes, I have, and I think it's a better and cheaper option than staying in a hotel.
+* John: Have you ever visited the Rijksmuseum?
+* Me: No, I've never visited it, but I've already heard that it's a wonderful museum.
+* John: Have you ever been to Amsterdam during the Christmas season?
+* Me: Yes, I have. I've already visited Amsterdam in December, and I really enjoyed the Christmas atmosphere. However, I've never been there during the summer.
 ### Exercises using the three tenses
 * Past Simple: I worked for the same company throughout my career, and I retired in 2007.
 * Present Perfect: I have acquired a lot of knowledge about electronics during my career, and I still use it today to develop an innovative project.
