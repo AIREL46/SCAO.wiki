@@ -144,28 +144,6 @@ I remind you that I am eighty years old and I am learning english  because it is
 * Present Perfect: I have acquired a lot of knowledge about electronics during my career, and I still use it today to develop an innovative project.
 * Present Perfect Continuous: I have been learning English throughout my career, and I am still learning today.
 ### Irregular verbs
-<h3><span>The table you should learn</span></h3><p><span>Here are 20 very common irregular verbs to get started:</span></p><div><div><div>
-French | Infinitive | Past Simple | Past Participle
--- | -- | -- | --
-Être | Be | Was/Were | Been
-Avoir | Have | Had | Had
-Faire | Do | Did | Done
-Aller | Go | Went | Gone
-Venir | Come | Came | Come
-Voir | See | Saw | Seen
-Prendre | Take | Took | Taken
-Donner | Give | Gave | Given
-Écrire | Write | Wrote | Written
-Lire | Read | Read | Read
-Parler | Speak | Spoke | Spoken
-Manger | Eat | Ate | Eaten
-Boire | Drink | Drank | Drunk
-Acheter | Buy | Bought | Bought
-Penser | Think | Thought | Thought
-Enseigner | Teach | Taught | Taught
-Perdre | Lose | Lost | Lost
-Quitter | Leave | Left | Left
-Commencer | Begin | Began | Begun
-Connaître | Know | Knew | Known
-
-</div></div></div>
+[Irregular verbs](https://github.com/AIREL46/SCAO/blob/master/atelier_e/atelier_english/irregular_verb.ods)
+## 23th november 2026 lesson
+It was a special lesson. Verona introduced Luisa, who came from Essex, and we had a conversation with her. One after another, each of us introduced ourselves and talked about our backgrounds. I was very happy to learn a new expression: "Every day is a school day." Luisa told us about her job. She works in the oil industry. She also talked about the railway system in England. She lives about sixty miles from London and She travels to London three times a week. She explained that it is easier for people living in her area to travel to the capital than for people living in the suburbs.
