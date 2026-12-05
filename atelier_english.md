@@ -1,3 +1,16 @@
+# Summary:
+* [Avertissements](https://github.com/AIREL46/SCAO/wiki/atelier_english#avertissements-)
+* [My profil](https://github.com/AIREL46/SCAO/wiki/atelier_english#my-profil)
+* [Web sites](https://github.com/AIREL46/SCAO/wiki/atelier_english#websites)
+* [5th october 2026 lesson](https://github.com/AIREL46/SCAO/wiki/atelier_english#5th-october-2026-lesson)
+* [12th october 2026 lesson](https://github.com/AIREL46/SCAO/wiki/atelier_english#12th-october-2026-lesson)
+* [2th November 2026 lesson](https://github.com/AIREL46/SCAO/wiki/atelier_english#2th-november-2026-lesson)
+* []()
+* []()
+* []()
+* []()
+* []()
+
 # Avertissements :
 * The file [english_words.ods](https://github.com/AIREL46/SCAO/blob/master/atelier_e/atelier_english/english_words.ods) establish a list of a new vocabulary.
 
@@ -55,7 +68,7 @@ Following Gwenola’s advice, I listen to BBC World Service every day. I have no
 * describe temporary situations, The delegation is staying at the Hilton until friday
 * refer to future arrangements, He’s stating a new job next week
 * describe changing situation, We’re developing a new marketing strategy.
-## 12th october 2026 lesson
+## 12th october 2026 lesson - Using for and since in the present perfect
 ### Using for and since in the present perfect (passé composé)
 
 The **present perfect** is a **grammatical combination** of the [**present tense**](https://en.wikipedia.org/wiki/Present_tense) and [**perfect**](https://en.wikipedia.org/wiki/Perfect_(grammar)) **aspect** that is used to express a **past event** that has **present consequences**.
@@ -78,7 +91,9 @@ Home work :
 
 * I sold my bike two weeks ago, but I regret it now.
 * I lost my key last week. I'm not careful enough.
-## 2th November 2026 lesson
+## 19th October 2026 lesson: School holiday
+## 26th October 2026 lesson: School holiday
+## 2th November 2026 lesson - Present perfect continuous
 ### Present perfect continuous
 The present perfect continuous (or present perfect progressive) construction combines some of this [perfect progressive](https://en.wikipedia.org/wiki/Uses_of_English_verb_forms#Perfect_progressive) aspect with [present](https://en.wikipedia.org/wiki/Uses_of_English_verb_forms#Present) tense. It is formed with the present tense of have (have or has), the past participle of be (been), and the [present participle](https://en.wikipedia.org/wiki/Uses_of_English_verb_forms#Present_participle) of the main verb and the ending -ing.
 
@@ -98,7 +113,7 @@ I am learning English because I enjoy travelling around Europe and I want to com
 Thank you for helping me improve my English!
 #### Conversation 2
 I remind you that I am eighty years old and I am learning english  because it is necessary for me to travel around Europe. I have been  following in Vincent van Gogh's footsteps  for twenty years  and I would like to continue if it is possible.
-## 9th november 2026 lesson
+## 9th november 2026 lesson - Past simple - Present perfect - Present perfect continuous
 ### Past simple - Present perfect - Present perfect continuous
 #### Past simple :
 * Structure : Verb + ed/irregular form
@@ -112,7 +127,7 @@ I remind you that I am eighty years old and I am learning english  because it is
 * Structure : Have/Has + been +verb-ing
 * When to use it : action that started in the past and continues or has just stopped.
 * Examples : I have been learning English for a very long time.
-## 16th november 2026 lesson
+## 16th november 2026 lesson - Ever never already
 ### Ever never already:
 #### Ever (déjà) / à un moment quelconque:
 * Structure: Have / Has + Subject + ALREADY + past participle?
@@ -145,5 +160,11 @@ I remind you that I am eighty years old and I am learning english  because it is
 * Present Perfect Continuous: I have been learning English throughout my career, and I am still learning today.
 ### Irregular verbs
 [Irregular verbs](https://github.com/AIREL46/SCAO/blob/master/atelier_e/atelier_english/irregular_verb.ods)
-## 23th november 2026 lesson
+## 23th november 2026 lesson - Luisa
 It was a special lesson. Verona introduced Luisa, who came from Essex, and we had a conversation with her. One after another, each of us introduced ourselves and talked about our backgrounds. I was very happy to learn a new expression: "Every day is a school day." Luisa told us about her job. She works in the oil industry. She also talked about the railway system in England. She lives about sixty miles from London and She travels to London three times a week. She explained that it is easier for people living in her area to travel to the capital than for people living in the suburbs.
+## 30th november 2026 lesson: Comparatives
+## 07th december 2026 lesson: Quantity
+## 14th december 2026 lesson:
+## 21th december 2026 lesson: School holiday
+## 28th december 2026 lesson: School holiday
+## 04th January 2027 lesson:
