@@ -2,14 +2,14 @@
 * [Avertissements](https://github.com/AIREL46/SCAO/wiki/atelier_english#avertissements-)
 * [My profil](https://github.com/AIREL46/SCAO/wiki/atelier_english#my-profil)
 * [Web sites](https://github.com/AIREL46/SCAO/wiki/atelier_english#websites)
-* [5th october 2026 lesson](https://github.com/AIREL46/SCAO/wiki/atelier_english#5th-october-2026-lesson)
-* [12th october 2026 lesson](https://github.com/AIREL46/SCAO/wiki/atelier_english#12th-october-2026-lesson)
-* [2th November 2026 lesson](https://github.com/AIREL46/SCAO/wiki/atelier_english#2th-november-2026-lesson)
-* []()
-* []()
-* []()
-* []()
-* []()
+* [5th october 2026 lesson - Present simple - Present continuous](https://github.com/AIREL46/SCAO/wiki/atelier_english#5th-october-2026-lesson)
+* [12th october 2026 lesson - Using for and since in the present perfect](https://github.com/AIREL46/SCAO/wiki/atelier_english#12th-october-2026-lesson)
+* [2th November 2026 lesson - Present perfect continuous](https://github.com/AIREL46/SCAO/wiki/atelier_english#2th-november-2026-lesson)
+* [9th november 2026 lesson - Past simple - Present perfect - Present perfect continuous](https://github.com/AIREL46/SCAO/wiki/atelier_english#9th-november-2026-lesson---past-simple---present-perfect---present-perfect-continuous)
+* [16th november 2026 lesson - Ever never already](https://github.com/AIREL46/SCAO/wiki/atelier_english#16th-november-2026-lesson---ever-never-already)
+* [23th november 2026 lesson - Luisa](https://github.com/AIREL46/SCAO/wiki/atelier_english#23th-november-2026-lesson---luisa)
+* [30th november 2026 lesson: Comparatives](https://github.com/AIREL46/SCAO/wiki/atelier_english#30th-november-2026-lesson-comparatives)
+* [07th december 2026 lesson: Quantity](https://github.com/AIREL46/SCAO/wiki/atelier_english#07th-december-2026-lesson-quantity)
 
 # Avertissements :
 * The file [english_words.ods](https://github.com/AIREL46/SCAO/blob/master/atelier_e/atelier_english/english_words.ods) establish a list of a new vocabulary.
