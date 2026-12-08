@@ -1,5 +1,17 @@
 # Atelier logiciel
 Cet atelier logiciel complète celui édité sur Fablabo accessible par le lien [Atelier logiciel Fablabo](https://fablabo.net/index.php/Atelier_logiciel).
+## Blocage de l'imprimante HP causé par le swith D-Link DES-105
+Ce que je ferais à ta place dans cet ordre :
+
+* 1. Changer le port Ethernet : Déplace le câble de l'imprimante vers une autre sortie libre du switch.
+
+* 2. Surveiller le comportement : Si le problème revient, vérifie immédiatement si l'imprimante répond :
+
+<code>ping -c 4 192.168.1.117</code>
+
+* 3. Vérifier le câble : Si le problème persiste malgré le changement de port, essaie un autre câble Ethernet.
+* 4. Faut-il remplacer le switch ?  cinq ans, un switch D-Link n'est pas nécessairement en fin de vie. Cependant, si les déconnexions se répètent malgré le changement de port et de câble, son remplacement sera raisonnable.
+* 5. Le DES-105 utilise une alimentation externe. Un mauvais fonctionnement de celle-ci pourrait provoquer des dysfonctionnements intermittents du switch.
 ## Edition des étiquettes
 suite à un problème avec glabels-3, avec l'aide de chatgpt, l'application est accessible avec la commande :
 
