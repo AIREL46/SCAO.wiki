@@ -3,6 +3,7 @@ Cet atelier logiciel complète celui édité sur Fablabo accessible par le lien 
 ## Blocage de l'imprimante HP causé par le swith D-Link DES-105
 Ce que je ferais à ta place dans cet ordre :
 
+* 0. Débrancher puis rebrancher la fiche 230V du switch
 * 1. Changer le port Ethernet : Déplace le câble de l'imprimante vers une autre sortie libre du switch.
 
 * 2. Surveiller le comportement : Si le problème revient, vérifie immédiatement si l'imprimante répond :
