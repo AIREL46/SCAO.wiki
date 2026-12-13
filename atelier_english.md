@@ -165,7 +165,21 @@ I remind you that I am eighty years old and I am learning english  because it is
 ## 23th november 2026 lesson - Luisa
 It was a special lesson. Verona introduced Luisa, who came from Essex, and we had a conversation with her. One after another, each of us introduced ourselves and talked about our backgrounds. I was very happy to learn a new expression: "Every day is a school day." Luisa told us about her job. She works in the oil industry. She also talked about the railway system in England. She lives about sixty miles from London and She travels to London three times a week. She explained that it is easier for people living in her area to travel to the capital than for people living in the suburbs.
 ## 30th november 2026 lesson: Comparatives
-## 07th december 2026 lesson: Quantity
+## 07th december 2026 lesson: Quantifier
+<h1 class="Ro3lZr7V" dir="auto"><span>Summary table</span></h1><p class="kKnbIo6Y" dir="auto"><span>Here is a useful table to remember the rules.</span></p><div class="group/app-widget UfIOz_rg" data-markdown-table="true" data-wide-block="" tabindex="-1"><div class="ZhMTLBO9" data-horizontal-scroll="true" style="contain-intrinsic-block-size: auto calc(10 * (1lh + var(--markdown-space) * 5 + 1px));" dir="auto"><div class="i1mUIEfR">
+Quantifier | Countable | Uncountable | French
+-- | -- | -- | --
+MANY | ✅ | ❌ | Beaucoup de
+MUCH | ❌ | ✅ | Beaucoup de
+A LOT OF | ✅ | ✅ | Beaucoup de
+FEW | ✅ | ❌ | Peu de
+A FEW | ✅ | ❌ | Quelques
+LITTLE | ❌ | ✅ | Peu de
+A LITTLE | ❌ | ✅ | Un peu de
+SOME | ✅ | ✅ | Du, de la, des
+ANY | ✅ | ✅ | Du, de la, des / aucun
+
+</div></div></div>
 ## 14th december 2026 lesson:
 ## 21th december 2026 lesson: School holiday
 ## 28th december 2026 lesson: School holiday
