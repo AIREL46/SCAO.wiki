@@ -166,26 +166,6 @@ I remind you that I am eighty years old and I am learning english  because it is
 It was a special lesson. Verona introduced Luisa, who came from Essex, and we had a conversation with her. One after another, each of us introduced ourselves and talked about our backgrounds. I was very happy to learn a new expression: "Every day is a school day." Luisa told us about her job. She works in the oil industry. She also talked about the railway system in England. She lives about sixty miles from London and She travels to London three times a week. She explained that it is easier for people living in her area to travel to the capital than for people living in the suburbs.
 ## 30th november 2026 lesson: Comparatives
 ## 07th december 2026 lesson: Quantifier
-<!DOCTYPE html>
-<html>
-<head>
-	
-	<title></title>
-	<meta name="generator" content="LibreOffice 24.2.7.2 (Linux)"/>
-	<style type="text/css">
-		@page { size: 21.59cm 27.94cm; margin: 2cm }
-		th p { font-weight: bold; text-align: center; orphans: 0; widows: 0; background: transparent }
-		td p { orphans: 0; widows: 0; background: transparent }
-		h1 { margin-bottom: 0.21cm; background: transparent; page-break-after: avoid }
-		h1.western { font-family: "Liberation Serif", serif; font-size: 24pt; font-weight: bold }
-		h1.cjk { font-family: "Noto Serif CJK SC"; font-size: 24pt; font-weight: bold }
-		h1.ctl { font-family: "Noto Sans Devanagari"; font-size: 24pt; font-weight: bold }
-		p { line-height: 115%; margin-bottom: 0.25cm; background: transparent }
-	</style>
-</head>
-<body lang="en-US" link="#000080" vlink="#800000" dir="ltr"><h1 class="western">
-Summary table</h1>
-<p>Here is a useful table to remember the rules.</p>
 
 Quantifier | Countable | Uncountable | French
 -- | -- | -- | --
