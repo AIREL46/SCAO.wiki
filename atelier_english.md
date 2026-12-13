@@ -166,7 +166,27 @@ I remind you that I am eighty years old and I am learning english  because it is
 It was a special lesson. Verona introduced Luisa, who came from Essex, and we had a conversation with her. One after another, each of us introduced ourselves and talked about our backgrounds. I was very happy to learn a new expression: "Every day is a school day." Luisa told us about her job. She works in the oil industry. She also talked about the railway system in England. She lives about sixty miles from London and She travels to London three times a week. She explained that it is easier for people living in her area to travel to the capital than for people living in the suburbs.
 ## 30th november 2026 lesson: Comparatives
 ## 07th december 2026 lesson: Quantifier
-<h1 class="Ro3lZr7V" dir="auto"><span>Summary table</span></h1><p class="kKnbIo6Y" dir="auto"><span>Here is a useful table to remember the rules.</span></p><div class="group/app-widget UfIOz_rg" data-markdown-table="true" data-wide-block="" tabindex="-1"><div class="ZhMTLBO9" data-horizontal-scroll="true" style="contain-intrinsic-block-size: auto calc(10 * (1lh + var(--markdown-space) * 5 + 1px));" dir="auto"><div class="i1mUIEfR">
+<!DOCTYPE html>
+<html>
+<head>
+	
+	<title></title>
+	<meta name="generator" content="LibreOffice 24.2.7.2 (Linux)"/>
+	<style type="text/css">
+		@page { size: 21.59cm 27.94cm; margin: 2cm }
+		th p { font-weight: bold; text-align: center; orphans: 0; widows: 0; background: transparent }
+		td p { orphans: 0; widows: 0; background: transparent }
+		h1 { margin-bottom: 0.21cm; background: transparent; page-break-after: avoid }
+		h1.western { font-family: "Liberation Serif", serif; font-size: 24pt; font-weight: bold }
+		h1.cjk { font-family: "Noto Serif CJK SC"; font-size: 24pt; font-weight: bold }
+		h1.ctl { font-family: "Noto Sans Devanagari"; font-size: 24pt; font-weight: bold }
+		p { line-height: 115%; margin-bottom: 0.25cm; background: transparent }
+	</style>
+</head>
+<body lang="en-US" link="#000080" vlink="#800000" dir="ltr"><h1 class="western">
+Summary table</h1>
+<p>Here is a useful table to remember the rules.</p>
+
 Quantifier | Countable | Uncountable | French
 -- | -- | -- | --
 MANY | ✅ | ❌ | Beaucoup de
@@ -176,10 +196,8 @@ FEW | ✅ | ❌ | Peu de
 A FEW | ✅ | ❌ | Quelques
 LITTLE | ❌ | ✅ | Peu de
 A LITTLE | ❌ | ✅ | Un peu de
-SOME | ✅ | ✅ | Du, de la, des
-ANY | ✅ | ✅ | Du, de la, des / aucun
-
-</div></div></div>
+SOME | ✅ | ✅ | Du, de la, 				des
+ANY | ✅ | ✅ | Du, de la, 				des / aucun
 ## 14th december 2026 lesson:
 ## 21th december 2026 lesson: School holiday
 ## 28th december 2026 lesson: School holiday
